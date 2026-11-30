@@ -24,6 +24,7 @@ jobs:
       CLOUDFLARE_CF_FETCH_ENABLED: 'false'
       WRANGLER_SEND_METRICS: 'false'
       WRANGLER_WRITE_LOGS: 'false'
+      GRACE_PREVIEW_BUILD: ${{ github.ref == 'refs/heads/codex/r03-test-site' && '1' || '0' }}
     steps:
       - name: Check out tested commit
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -97,6 +98,8 @@ jobs:
             tests/order-flow.test.mjs \
             tests/order-service.test.mjs \
             tests/product-media.test.mjs \
+            tests/preview-metadata.test.mjs \
+            tests/preview-release.test.mjs \
             tests/saved-variants.test.mjs \
             tests/shop-state.test.mjs \
             tests/telegram-local.test.mjs \

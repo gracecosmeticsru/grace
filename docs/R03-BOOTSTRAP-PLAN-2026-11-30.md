@@ -23,7 +23,7 @@
 
 [Checks run46450018036](https://github.com/gracecosmeticsru/grace/actions/runs/46450018036) SUCCESS, attempt1; source `8d6dfe8bcd1d1a8cfc8b712933a61d0131283406`. Artifact15393782349 скачан и проверен: inner tar SHA256 `d5259d7a2a1fdacd306bc30da2cad839dc99fe3daaa434f5ae42b628b27da2db`, config SHA256 `32788e1b86dfe9bc24d88f42603a2ec2bf2afd8ed74feb9f035db06b0e7b0674`. Config `grace-review`, no-bundle/version previews, order flags0, без внешних bindings. Compiled HTTP и узкий viewport smoke пройдены локально. [CI evidence](r03-evidence-2026-11-30/CI-SOURCE.md).
 
-Будущий `deploy/preview-release.json`; сейчас он по-прежнему `enabled:false`:
+После OWNER_DONE и ROOT_VERIFIED наличия environment secret, account variable, точного branch restriction и пустого Worker list разрешён один bootstrap. Значение credential не читалось. Следующая запись подготовлена в `deploy/preview-release.json`; её commit/push запустит публикацию только указанного артефакта. Результат ещё не объявлен успешным:
 
 ```json
 {

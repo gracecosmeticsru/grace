@@ -1,0 +1,19 @@
+{
+  "sourceCommit": "93452834e9bec538d804b1e6eb6f7aa39763c8cb",
+  "correctedExport": "D:\\grace\\.unlazy\\audit-20261130\\implementation\\github-source-utf8",
+  "method": "git archive --format=zip immutable SHA; .NET ZipFile.ExtractToDirectory UTF8; validate all Git paths + blob SHA1",
+  "gitTreeFiles": 2147,
+  "rawBlobMatches": 1583,
+  "crlfNormalizedMatches": 564,
+  "errors": [],
+  "previousExportMissingPaths": 555,
+  "previousMissingByRoot": {
+    "graphify-out": 1,
+    "materials": 554
+  },
+  "runtimeComparedFiles": 543,
+  "runtimeByteDifferences": [],
+  "previousExportAndRunningPreviewUntouched": true,
+  "correctedExportUsedForRuntime": false,
+  "note": "Only CRLF->LF normalization is accepted for non-NUL text; all other file content must match the immutable Git blob. Original tests/preview remain valid for byte-identical runtime paths. Original Windows tar export had Unicode filename corruption in materials and one graphify path."
+}

@@ -1,0 +1,210 @@
+{
+  "sourceCommit": "93452834e9bec538d804b1e6eb6f7aa39763c8cb",
+  "date": "2026-11-30",
+  "nodeVersion": "v24.22.3",
+  "sourceKind": "Original runtime export matches Git source; full Unicode-safe Git ZIP export independently checked after review correction",
+  "checks": [
+    {
+      "exitCode": 0,
+      "files": [
+        "tests/catalog-variants.test.mjs",
+        "tests/cdek-service.test.mjs",
+        "tests/context-os.test.mjs",
+        "tests/friend-orders.test.mjs",
+        "tests/guest-checkout.test.mjs",
+        "tests/mobile-navigation.test.mjs",
+        "tests/one-c-diagnostic.test.mjs",
+        "tests/one-c-mapping.test.mjs",
+        "tests/order-client.test.mjs",
+        "tests/order-flow.test.mjs",
+        "tests/order-service.test.mjs",
+        "tests/product-media.test.mjs",
+        "tests/saved-variants.test.mjs",
+        "tests/shop-state.test.mjs",
+        "tests/telegram-local.test.mjs",
+        "tests/telegram-outbox.test.mjs",
+        "tests/variant-cards.test.mjs"
+      ],
+      "command": "node --experimental-strip-types --test --test-reporter=tap (all tests except catalog-api)"
+    },
+    {
+      "command": "node node_modules/typescript/bin/tsc --noEmit --incremental false",
+      "exitCode": 0
+    },
+    {
+      "exitCode": 1,
+      "command": "node node_modules/eslint/bin/eslint.js app components lib hooks tests scripts db vite.config.ts --format json"
+    },
+    {
+      "exitCode": 0,
+      "command": "node scripts/run-framework.mjs build",
+      "secretFilesCopied": false,
+      "ordersEnabled": false
+    },
+    {
+      "exitCode": 0,
+      "command": "GRACE_BASE_URL=http://127.0.0.1:5183 node --test --test-reporter=tap tests/catalog-api.test.mjs"
+    }
+  ],
+  "existingTests": {
+    "fail": 0,
+    "skipped": 0,
+    "pass": 150
+  },
+  "catalogApiTests": {
+    "pass": 2,
+    "fail": 0
+  },
+  "lint": {
+    "files": 169,
+    "errors": 24,
+    "scope": "app components lib hooks tests scripts db vite.config.ts",
+    "warnings": 16
+  },
+  "dataRuntime": {
+    "sourceCommit": "93452834e9bec538d804b1e6eb6f7aa39763c8cb",
+    "products": 4526,
+    "variants": 6089,
+    "pricedVariants": 5029,
+    "unknownAvailability": 6089,
+    "variantsWithMedia": 268,
+    "variantsWithoutMedia": 5821,
+    "preparedMedia": 267,
+    "legacyMedia": 1,
+    "contentRows": 92,
+    "withDescription": 84,
+    "withUsage": 80,
+    "withIngredients": 52,
+    "missingMediaFiles": [],
+    "invalidImages": [],
+    "invalidContent": [],
+    "catalogApi": {
+      "pages": 189,
+      "products": 4526,
+      "allIdsAndVariantsMatch": true
+    },
+    "closedOrders": [
+      {
+        "path": "/api/orders/session",
+        "status": 503,
+        "cookieIssued": false
+      },
+      {
+        "path": "/api/orders",
+        "status": 503,
+        "cookieIssued": false
+      }
+    ],
+    "cdekWithoutSecrets": 503,
+    "builtClientBoundary": {
+      "files": 35,
+      "serverMarkersAbsent": true,
+      "positiveControl": true
+    },
+    "limits": [
+      "Metadata/file presence is not visual authenticity or legal verification.",
+      "Catalog API is family-level; variant listing covered by unit tests.",
+      "Closed local intake is intentional; no real orders/messages were sent."
+    ]
+  },
+  "builtHttp": {
+    "base": "http://127.0.0.1:5184",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/catalog",
+        "status": 200
+      },
+      {
+        "path": "/catalog/skincare",
+        "status": 200
+      },
+      {
+        "path": "/search?q=Anua",
+        "status": 200
+      },
+      {
+        "path": "/brands",
+        "status": 200
+      },
+      {
+        "path": "/brands/anua",
+        "status": 200
+      },
+      {
+        "path": "/product/parent-0215?variant=gc005056",
+        "status": 200
+      },
+      {
+        "path": "/bag",
+        "status": 200
+      },
+      {
+        "path": "/favorites",
+        "status": 200
+      },
+      {
+        "path": "/checkout",
+        "status": 200
+      },
+      {
+        "path": "/blog",
+        "status": 200
+      },
+      {
+        "path": "/info",
+        "status": 200
+      },
+      {
+        "path": "/legal/privacy",
+        "status": 200
+      },
+      {
+        "path": "/api/catalog?page=189",
+        "status": 200
+      },
+      {
+        "path": "/api/orders",
+        "status": 503,
+        "noCookie": true
+      },
+      {
+        "path": "/api/orders/session",
+        "status": 503,
+        "noCookie": true
+      }
+    ],
+    "pass": true,
+    "limitation": "HTTP only; browser interactions use 5183 exact same source."
+  },
+  "dependencies": {
+    "checked": 42,
+    "mismatch": []
+  },
+  "productCodeChanged": false,
+  "externalOrdersOrMessagesSent": false,
+  "mainOrderDbTouched": false,
+  "fourPassesCompleted": true,
+  "exportVerification": {
+    "sourceCommit": "93452834e9bec538d804b1e6eb6f7aa39763c8cb",
+    "correctedExport": "D:\\grace\\.unlazy\\audit-20261130\\implementation\\github-source-utf8",
+    "method": "git archive --format=zip immutable SHA; .NET ZipFile.ExtractToDirectory UTF8; validate all Git paths + blob SHA1",
+    "gitTreeFiles": 2147,
+    "rawBlobMatches": 1583,
+    "crlfNormalizedMatches": 564,
+    "errors": [],
+    "previousExportMissingPaths": 555,
+    "previousMissingByRoot": {
+      "graphify-out": 1,
+      "materials": 554
+    },
+    "runtimeComparedFiles": 543,
+    "runtimeByteDifferences": [],
+    "previousExportAndRunningPreviewUntouched": true,
+    "correctedExportUsedForRuntime": false,
+    "note": "Only CRLF->LF normalization is accepted for non-NUL text; all other file content must match the immutable Git blob. Original tests/preview remain valid for byte-identical runtime paths. Original Windows tar export had Unicode filename corruption in materials and one graphify path."
+  }
+}

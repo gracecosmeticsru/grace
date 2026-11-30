@@ -1,0 +1,46 @@
+{
+  "sourceCommit": "93452834e9bec538d804b1e6eb6f7aa39763c8cb",
+  "products": 4526,
+  "variants": 6089,
+  "pricedVariants": 5029,
+  "unknownAvailability": 6089,
+  "variantsWithMedia": 268,
+  "variantsWithoutMedia": 5821,
+  "preparedMedia": 267,
+  "legacyMedia": 1,
+  "contentRows": 92,
+  "withDescription": 84,
+  "withUsage": 80,
+  "withIngredients": 52,
+  "missingMediaFiles": [],
+  "invalidImages": [],
+  "invalidContent": [],
+  "catalogApi": {
+    "pages": 189,
+    "products": 4526,
+    "allIdsAndVariantsMatch": true
+  },
+  "closedOrders": [
+    {
+      "path": "/api/orders/session",
+      "status": 503,
+      "cookieIssued": false
+    },
+    {
+      "path": "/api/orders",
+      "status": 503,
+      "cookieIssued": false
+    }
+  ],
+  "cdekWithoutSecrets": 503,
+  "builtClientBoundary": {
+    "files": 35,
+    "serverMarkersAbsent": true,
+    "positiveControl": true
+  },
+  "limits": [
+    "Metadata/file presence is not visual authenticity or legal verification.",
+    "Catalog API is family-level; variant listing covered by unit tests.",
+    "Closed local intake is intentional; no real orders/messages were sent."
+  ]
+}

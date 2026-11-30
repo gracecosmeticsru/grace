@@ -1,0 +1,73 @@
+{
+  "base": "http://127.0.0.1:5184",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/catalog",
+      "status": 200
+    },
+    {
+      "path": "/catalog/skincare",
+      "status": 200
+    },
+    {
+      "path": "/search?q=Anua",
+      "status": 200
+    },
+    {
+      "path": "/brands",
+      "status": 200
+    },
+    {
+      "path": "/brands/anua",
+      "status": 200
+    },
+    {
+      "path": "/product/parent-0215?variant=gc005056",
+      "status": 200
+    },
+    {
+      "path": "/bag",
+      "status": 200
+    },
+    {
+      "path": "/favorites",
+      "status": 200
+    },
+    {
+      "path": "/checkout",
+      "status": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "path": "/info",
+      "status": 200
+    },
+    {
+      "path": "/legal/privacy",
+      "status": 200
+    },
+    {
+      "path": "/api/catalog?page=189",
+      "status": 200
+    },
+    {
+      "path": "/api/orders",
+      "status": 503,
+      "noCookie": true
+    },
+    {
+      "path": "/api/orders/session",
+      "status": 503,
+      "noCookie": true
+    }
+  ],
+  "pass": true,
+  "limitation": "HTTP only; browser interactions use 5183 exact same source."
+}

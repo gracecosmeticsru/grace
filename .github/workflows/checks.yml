@@ -1,0 +1,140 @@
+name: Grace checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    env:
+      GRACE_ORDER_TEST_MODE: '0'
+      GRACE_ORDERS_ENABLED: '0'
+      CLOUDFLARE_CF_FETCH_ENABLED: 'false'
+      WRANGLER_SEND_METRICS: 'false'
+      WRANGLER_WRITE_LOGS: 'false'
+    steps:
+      - name: Check out tested commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.23.5'
+          package-manager-cache: false
+
+      - name: Record source and toolchain
+        run: |
+          mkdir -p evidence
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD > evidence/checkout-sha.txt
+          node --version | tee evidence/node-version.txt
+          npm --version | tee evidence/npm-version.txt
+          sha256sum package-lock.json > evidence/lockfile.sha256
+          cp .github/workflows/checks.yml evidence/checks.yml
+          node --input-type=module <<'NODE'
+          import {writeFileSync} from 'node:fs';
+          import {execFileSync} from 'node:child_process';
+          const event = JSON.parse(await (await import('node:fs/promises')).readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
+          writeFileSync('evidence/source.json', JSON.stringify({
+            checkoutSha: execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(),
+            githubSha: process.env.GITHUB_SHA,
+            event: process.env.GITHUB_EVENT_NAME,
+            ref: process.env.GITHUB_REF,
+            pullRequestHeadSha: event.pull_request?.head.sha ?? null,
+            pullRequestBaseSha: event.pull_request?.base.sha ?? null,
+            runId: process.env.GITHUB_RUN_ID,
+            runAttempt: process.env.GITHUB_RUN_ATTEMPT,
+            runnerOS: process.env.RUNNER_OS,
+            runnerImage: process.env.ImageVersion,
+            productionSecretsUsed: false,
+            publicArtifactRetest: 'NOT RUN - R03'
+          }, null, 2) + '\n');
+          NODE
+
+      - name: Clean lockfile install
+        run: npm run install:ci 2>&1 | tee evidence/install.log
+
+      - name: ESLint
+        run: |
+          node node_modules/eslint/bin/eslint.js app components lib hooks tests scripts db vite.config.ts --format json --output-file evidence/lint.json
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          const files = JSON.parse(readFileSync('evidence/lint.json', 'utf8'));
+          console.log(JSON.stringify({errors: files.reduce((n, f) => n + f.errorCount, 0), warnings: files.reduce((n, f) => n + f.warningCount, 0)}));
+          for (const file of files) for (const m of file.messages) console.log(`${file.filePath}:${m.line}:${m.column} ${m.ruleId} ${m.message}`);
+          NODE
+
+      - name: TypeScript
+        run: node node_modules/typescript/bin/tsc --noEmit 2>&1 | tee evidence/types.log
+
+      - name: Safe regression tests
+        run: |
+          node --experimental-strip-types --test --test-reporter=tap --test-concurrency=1 \
+            tests/catalog-variants.test.mjs \
+            tests/cdek-list-state.test.mjs \
+            tests/cdek-service.test.mjs \
+            tests/context-os.test.mjs \
+            tests/friend-orders.test.mjs \
+            tests/guest-checkout.test.mjs \
+            tests/mobile-navigation.test.mjs \
+            tests/one-c-diagnostic.test.mjs \
+            tests/one-c-mapping.test.mjs \
+            tests/order-client.test.mjs \
+            tests/order-flow.test.mjs \
+            tests/order-service.test.mjs \
+            tests/product-media.test.mjs \
+            tests/saved-variants.test.mjs \
+            tests/shop-state.test.mjs \
+            tests/telegram-local.test.mjs \
+            tests/telegram-outbox.test.mjs \
+            tests/variant-cards.test.mjs 2>&1 | tee evidence/tests.tap
+
+      - name: Catalog API on isolated local server
+        run: |
+          node scripts/run-framework.mjs dev --hostname 127.0.0.1 --port 5175 > evidence/api-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          ready=false
+          for attempt in {1..60}; do
+            if curl --silent --fail --max-time 2 'http://127.0.0.1:5175/api/catalog?page=1' > /dev/null; then
+              ready=true
+              break
+            fi
+            kill -0 "$server_pid"
+            sleep 1
+          done
+          test "$ready" = true
+          GRACE_BASE_URL=http://127.0.0.1:5175 node --test --test-reporter=tap tests/catalog-api.test.mjs 2>&1 | tee evidence/api-tests.tap
+
+      - name: Build
+        run: node scripts/run-framework.mjs build 2>&1 | tee evidence/build.log
+
+      - name: Package verified build
+        run: |
+          tar -czf "evidence/grace-build-${GITHUB_SHA}.tar.gz" dist
+          (cd evidence && sha256sum "grace-build-${GITHUB_SHA}.tar.gz" > build.sha256)
+          cat evidence/build.sha256 >> "$GITHUB_STEP_SUMMARY"
+          printf '\nTested checkout: `%s`\n\nAll preceding required commands exited 0. Windows-only test is skipped on Linux; see tests.tap. Public artifact verification remains R03.\n' "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload verified build and evidence
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: grace-build-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/
+          if-no-files-found: error
+          include-hidden-files: false
+          retention-days: 30

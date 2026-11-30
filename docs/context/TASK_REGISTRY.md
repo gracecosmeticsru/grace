@@ -18,4 +18,4 @@ Pointers only. State, requirements and next action live in each task; evidence l
 | [TASK-20261130-003](tasks/TASK-20261130-003.md) | [checkpoint](checkpoints/TASK-20261130-003-0004.md) |
 | [TASK-20261130-004](tasks/TASK-20261130-004.md) | [checkpoint](checkpoints/TASK-20261130-004-0004.md) |
 | [TASK-20261130-005](tasks/TASK-20261130-005.md) | [checkpoint](checkpoints/TASK-20261130-005-0002.md) |
-| [TASK-20261130-006](tasks/TASK-20261130-006.md) | [checkpoint](checkpoints/TASK-20261130-006-0003.md) |
+| [TASK-20261130-006](tasks/TASK-20261130-006.md) | [checkpoint](checkpoints/TASK-20261130-006-0005.md) |

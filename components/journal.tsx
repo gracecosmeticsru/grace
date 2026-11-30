@@ -1,3 +1,4 @@
+import Link from '@/components/site-link';
 import {ArrowUpRight} from 'lucide-react';
 import {autumnEditorial,autumnProductVariants} from '@/lib/autumn-editorial';
 import {bodyArticles} from '@/lib/body-editorial';
@@ -15,11 +16,11 @@ export function ArticleCards(){return articlePreviews.map(article=><a key={artic
  </a>);}
 export function HomeJournal(){return <>
  <section className="wrap home-section" aria-labelledby="grace-blog-title">
-  <div className="section-heading"><h2 id="grace-blog-title">Блог</h2><a href="/blog" className="text-link">Все статьи <ArrowUpRight size={17}/></a></div>
+  <div className="section-heading"><h2 id="grace-blog-title">Блог</h2><Link href="/blog" className="text-link">Все статьи <ArrowUpRight size={17}/></Link></div>
   <JournalStrip label="Статьи Grace" kind="articles"><ArticleCards/></JournalStrip>
  </section>
  <section className={'wrap home-section '+styles.brandSection} aria-labelledby="grace-brands-title">
-  <div className="section-heading"><h2 id="grace-brands-title">Бренды Grace</h2><a href="/brands" className="text-link">Все бренды <ArrowUpRight size={17}/></a></div>
+  <div className="section-heading"><h2 id="grace-brands-title">Бренды Grace</h2><Link href="/brands" className="text-link">Все бренды <ArrowUpRight size={17}/></Link></div>
   <JournalStrip label="Выбор бренда" kind="brands">{journalBrandNames.map(name=>{const brand=brands.find(brand=>brand.name===name);if(!brand)throw new Error('Unknown journal brand: '+name);return <a key={brand.slug} href={'/brands/'+brand.slug} className={styles.brand}>{brand.name}</a>;})}</JournalStrip>
  </section>
  </>;}

@@ -1,3 +1,4 @@
+import Link from '@/components/site-link';
 import type { Metadata } from 'next';
 import { ArrowDown, ArrowLeft, ArrowUpRight, ChevronRight } from 'lucide-react';
 import {ArticleProducts} from '@/components/journal';
@@ -15,7 +16,7 @@ export default function AutumnSkincareArticle() {
   return <main id="main" className={styles.journal}>
     <article>
       <header className={styles.articleHeader}>
-        <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><a href="/">Главная</a><ChevronRight size={14}/><a href="/blog">Блог</a></nav>
+        <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><Link href="/">Главная</Link><ChevronRight size={14}/><Link href="/blog">Блог</Link></nav>
         <div className={styles.articleHeading}><span className={styles.kicker}>GRACE JOURNAL / THE AUTUMN EDIT</span><h1>{autumnEditorial.title}</h1><p>{autumnEditorial.subtitle}</p><a className={styles.jump} href="#autumn-products">К подборке средств <ArrowDown size={16}/></a></div>
         <figure className={styles.cover}><img src={autumnEditorial.cover} width={1536} height={1024} alt="Уход как осенний ритуал: тёплый свет, кремовые текстуры и бордовый акцент" loading="eager" fetchPriority="high"/></figure>
       </header>
@@ -46,7 +47,7 @@ export default function AutumnSkincareArticle() {
     <section className={styles.products} id="autumn-products" aria-labelledby="autumn-products-title">
       <div className={styles.productsHeading}><span className={styles.kicker}>ПОДБОРКА GRACE</span><h2 id="autumn-products-title">Уход для нового сезона</h2><p>Очищение, увлажнение, барьерные кремы и SPF из каталога. Это варианты для выбора, а не список обязательных покупок: сверяй состав, инструкцию и потребности кожи.</p></div>
       <ArticleProducts/>
-      <a href="/blog" className={styles.back}><ArrowLeft size={16}/>Все статьи Grace</a>
+      <Link href="/blog" className={styles.back}><ArrowLeft size={16}/>Все статьи Grace</Link>
     </section>
   </main>;
 }

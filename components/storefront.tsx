@@ -21,6 +21,7 @@ const labels:Record<string,string>={skincare:'Уход за лицом',makeup:'
 function ViewMore({href,label='Смотреть все'}:{href:string;label?:string}){return <div className="view-more"><Link href={href} className="button secondary">{label}<ChevronRight size={17}/></Link></div>;}
 function RecentViewed(){
  const [items,setItems]=useState<SavedProduct[]>([]);
+ // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only viewed history is loaded after the matching empty server/client render.
  useEffect(()=>{setItems(readSavedProducts(shopKeys.viewed,12));},[]);
  const {products,loading,error,retry}=useSavedProducts(items);
  return items.length>0?<section className="wrap home-section"><div className="section-heading"><h2>Вы недавно смотрели</h2></div>{error?<div role="status"><p>Не получилось загрузить просмотренные товары.</p><button type="button" className="button secondary" onClick={retry}>Повторить</button></div>:loading?<p role="status">Загружаем просмотренные товары…</p>:<ProductRail label="Недавно просмотренные">{items.map((entry,index)=><div className="rail-item" role="group" aria-roledescription="slide" key={savedProductKey(entry)+index}><SavedProductCard entry={entry} product={products.find(product=>product.id===savedProductId(entry))}/></div>)}</ProductRail>}</section>:null;

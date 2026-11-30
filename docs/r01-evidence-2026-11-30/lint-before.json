@@ -1,0 +1,431 @@
+{
+  "scope": "app components lib hooks tests scripts db vite.config.ts",
+  "errors": 24,
+  "warnings": 16,
+  "records": [
+    {
+      "file": "app/blog/[slug]/page.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 12,
+          "column": 67
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 12,
+          "column": 123
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 14,
+          "column": 36
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 26,
+          "column": 2
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "app/blog/autumn-skincare/page.tsx",
+      "errors": 3,
+      "warnings": 3,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 18,
+          "column": 73
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 18,
+          "column": 121
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 20,
+          "column": 42
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 34,
+          "column": 49
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 39,
+          "column": 9
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 49,
+          "column": 7
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "app/blog/page.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 5,
+          "column": 66
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "app/info/page.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 8,
+          "column": 67
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/catalog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 10,
+          "column": 190
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/brands/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 10,
+          "column": 239
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 10,
+          "column": 278
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/legal/offer/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 32,
+          "column": 70
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/legal/privacy/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 32,
+          "column": 113
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/legal/consent/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 32,
+          "column": 169
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/legal/returns/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 32,
+          "column": 226
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "app/legal/[slug]/page.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 17,
+          "column": 67
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/autumn-editorial-promo.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 7,
+          "column": 35
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/brand-focus.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 38,
+          "column": 81
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/catalog-view.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-expressions",
+          "severity": 1,
+          "message": "Expected an assignment or function call and instead saw an expression.",
+          "line": 21,
+          "column": 61
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/cdek-pickup-list.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "severity": 2,
+          "message": "Error: Calling setState synchronously within an effect can trigger cascading renders\n\nEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:\n* Update external systems with the latest state from React.\n* Subscribe for updates from some external system, calling setState in a callback function when external state changes.\n\nCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).\n\nD:\\grace\\components\\cdek-pickup-list.tsx:13:18\n  11 |   const [state, setState] = useState<Load<T>>({loading: false, error: false});\n  12 |   useEffect(() => {\n> 13 |     if (!query) {setState({loading: false, error: false});return;}\n     |                  ^^^^^^^^ Avoid calling setState() directly within an effect\n  14 |     const controller = new AbortController();\n  15 |     setState({query, loading: true, error: false});\n  16 |     const timer = setTimeout(async () => {",
+          "line": 13,
+          "column": 18
+        },
+        {
+          "ruleId": "jsx-a11y/role-supports-aria-props",
+          "severity": 1,
+          "message": "The attribute aria-invalid is not supported by the role button. This role is implicit on the element button.",
+          "line": 60,
+          "column": 7
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/guest-checkout.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/legal/privacy/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 207,
+          "column": 11
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/hero.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 70,
+          "column": 9
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/journal.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 13,
+          "column": 36
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/blog/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 18,
+          "column": 71
+        },
+        {
+          "ruleId": "@next/next/no-html-link-for-pages",
+          "severity": 2,
+          "message": "Do not use an `<a>` element to navigate to `/brands/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "line": 22,
+          "column": 81
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/product-card.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 12,
+          "column": 35
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/site-footer.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 11,
+          "column": 83
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/store-shell.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "severity": 2,
+          "message": "Error: Calling setState synchronously within an effect can trigger cascading renders\n\nEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:\n* Update external systems with the latest state from React.\n* Subscribe for updates from some external system, calling setState in a callback function when external state changes.\n\nCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).\n\nD:\\grace\\components\\store-shell.tsx:34:71\n  32 |  const openCatalog=(event:React.MouseEvent<HTMLButtonElement>)=>{catalogOpener.current=event.currentTarget;setSearchOpen(false);setMenu(true);};\n  33 |  const persisted=useRef<{favorites:SavedProduct[];bag:BagLine[]}|null>(null);\n> 34 |  useEffect(()=>{const loaded=loadShopState();persisted.current=loaded;setFavorites(loaded.favorites);setBag(loaded.bag);setReady(true);},[]);\n     |                                                                       ^^^^^^^^^^^^ Avoid calling setState() directly within an effect\n  35 |  useEffect(()=>{if(!ready||!persisted.current||favorites===persisted.current.favorites)return;if(saveStoredValue(shopKeys.favorites,favorites))persisted.current.favorites=favorites;else toast.error('Не удалось сохранить избранное в этом браузере.');},[favorites,ready]);\n  36 |  useEffect(()=>{if(!ready||!persisted.current||bag===persisted.current.bag)return;if(saveStoredValue(shopKeys.bag,bag))persisted.current.bag=bag;else toast.error('Не удалось сохранить корзину в этом браузере.');},[bag,ready]);\n  37 |  useEffect(()=>{setMenu(false);},[pathname]);",
+          "line": 34,
+          "column": 71
+        },
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "severity": 2,
+          "message": "Error: Calling setState synchronously within an effect can trigger cascading renders\n\nEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:\n* Update external systems with the latest state from React.\n* Subscribe for updates from some external system, calling setState in a callback function when external state changes.\n\nCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).\n\nD:\\grace\\components\\store-shell.tsx:37:17\n  35 |  useEffect(()=>{if(!ready||!persisted.current||favorites===persisted.current.favorites)return;if(saveStoredValue(shopKeys.favorites,favorites))persisted.current.favorites=favorites;else toast.error('Не удалось сохранить избранное в этом браузере.');},[favorites,ready]);\n  36 |  useEffect(()=>{if(!ready||!persisted.current||bag===persisted.current.bag)return;if(saveStoredValue(shopKeys.bag,bag))persisted.current.bag=bag;else toast.error('Не удалось сохранить корзину в этом браузере.');},[bag,ready]);\n> 37 |  useEffect(()=>{setMenu(false);},[pathname]);\n     |                 ^^^^^^^ Avoid calling setState() directly within an effect\n  38 |  const toggleFavorite=(product:Product,variant:Variant)=>{if(ready)setFavorites(f=>toggleVariantFavorite(f,product,variant));};\n  39 |  const removeFavorite=(entry:SavedProduct)=>{if(ready)setFavorites(f=>f.filter(item=>!sameSavedProduct(item,entry)));};\n  40 |  const addToBag=(product:Product,variant:Variant)=>{if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info(demoInventory.enabled?'Тестовый остаток этого варианта — 1 шт. Она уже в корзине.':'Достигнуто максимальное количество.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};",
+          "line": 37,
+          "column": 17
+        },
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "severity": 2,
+          "message": "Error: Calling setState synchronously within an effect can trigger cascading renders\n\nEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:\n* Update external systems with the latest state from React.\n* Subscribe for updates from some external system, calling setState in a callback function when external state changes.\n\nCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).\n\nD:\\grace\\components\\store-shell.tsx:43:17\n  41 |  const changeQuantity=(id:string,q:number)=>setBag(b=>updateBagQuantity(b,id,q,purchaseQuantityLimit));\n  42 |  const consumeOrder=(items:Parameters<typeof consumeOrderedItems>[1])=>setBag(current=>consumeOrderedItems(current,items));\n> 43 |  useEffect(()=>{setRecent(readStringList(shopKeys.searches,5));},[]);\n     |                 ^^^^^^^^^ Avoid calling setState() directly within an effect\n  44 |  const rememberSearch=()=>{const q=query.trim();if(q)saveStoredValue(shopKeys.searches,[q,...recent.filter(x=>x!==q)].slice(0,5));};\n  45 |  const activeRoot=roots.find(r=>r.path===active)!;\n  46 |  const groups=nodes.filter(n=>n.parent===active);",
+          "line": 43,
+          "column": 17
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 52,
+          "column": 97
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/storefront.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "severity": 2,
+          "message": "Error: Calling setState synchronously within an effect can trigger cascading renders\n\nEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:\n* Update external systems with the latest state from React.\n* Subscribe for updates from some external system, calling setState in a callback function when external state changes.\n\nCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).\n\nD:\\grace\\components\\storefront.tsx:24:17\n  22 | function RecentViewed(){\n  23 |  const [items,setItems]=useState<SavedProduct[]>([]);\n> 24 |  useEffect(()=>{setItems(readSavedProducts(shopKeys.viewed,12));},[]);\n     |                 ^^^^^^^^ Avoid calling setState() directly within an effect\n  25 |  const {products,loading,error,retry}=useSavedProducts(items);\n  26 |  return items.length>0?<section className=\"wrap home-section\"><div className=\"section-heading\"><h2>Вы недавно смотрели</h2></div>{error?<div role=\"status\"><p>Не получилось загрузить просмотренные товары.</p><button type=\"button\" className=\"button secondary\" onClick={retry}>Повторить</button></div>:loading?<p role=\"status\">Загружаем просмотренные товары…</p>:<ProductRail label=\"Недавно просмотренные\">{items.map((entry,index)=><div className=\"rail-item\" role=\"group\" aria-roledescription=\"slide\" key={savedProductKey(entry)+index}><SavedProductCard entry={entry} product={products.find(product=>product.id===savedProductId(entry))}/></div>)}</ProductRail>}</section>:null;\n  27 | }",
+          "line": 24,
+          "column": 17
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 37,
+          "column": 299
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/variant-product-card.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 31,
+          "column": 11
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "lib/guest-checkout.ts",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "severity": 1,
+          "message": "'_request' is defined but never used.",
+          "line": 121,
+          "column": 40
+        }
+      ],
+      "suppressed": []
+    }
+  ]
+}

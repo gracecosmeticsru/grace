@@ -10,6 +10,7 @@ type Load<T> = {data?: Result<T>; loading: boolean; error: boolean; query?: stri
 function useCdekList<T>(query: string, retry: number): Load<T> {
   const [state, setState] = useState<Load<T>>({loading: false, error: false});
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- Reset/loading tracks each external request, including A-to-B-to-A; retain abort and debounce semantics.
     if (!query) {setState({loading: false, error: false});return;}
     const controller = new AbortController();
     setState({query, loading: true, error: false});

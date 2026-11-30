@@ -1,3 +1,4 @@
+import Link from '@/components/site-link';
 import {notFound} from 'next/navigation';
 import {ArrowDown,ArrowLeft,ArrowUpRight} from 'lucide-react';
 import {bodyArticles} from '@/lib/body-editorial';
@@ -9,7 +10,7 @@ export default async function BodyArticle({params}:Props){
  const {slug}=await params,article=bodyArticles.find(item=>item.slug===slug);if(!article)notFound();
  return <main id="main" className={'wrap '+styles.article}>
  <article>
-  <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog">Блог</a></nav>
+  <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><Link href="/">Главная</Link><span aria-hidden="true">/</span><Link href="/blog">Блог</Link></nav>
   <header className={styles.articleHeading}><span className={styles.kicker}>{article.kicker}</span><h1>{article.title}</h1><p>{article.subtitle}</p><a href="#article-products" className={styles.back}>К средствам Grace <ArrowDown size={16}/></a></header>
   <figure className={styles.cover}><img src={article.cover} alt={article.coverAlt} width={1536} height={1024} loading="eager" fetchPriority="high"/></figure>
   <div className={styles.body}>
@@ -23,6 +24,6 @@ export default async function BodyArticle({params}:Props){
   </div>
  </article>
  <section className={styles.products} id="article-products" aria-labelledby="article-products-title"><h2 id="article-products-title">Средства из каталога Grace</h2><p>{article.productIntro}</p><ArticleProducts items={article.products}/></section>
- <a href="/blog" className={styles.back}><ArrowLeft size={16}/>Все статьи Grace</a>
+ <Link href="/blog" className={styles.back}><ArrowLeft size={16}/>Все статьи Grace</Link>
  </main>;
 }

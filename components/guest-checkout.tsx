@@ -204,7 +204,7 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
           </section>}
           {(!review || uncertain) && <button type="submit" className="button primary" disabled={busy}>{busy ? 'Проверяем…' : uncertain ? 'Повторить неподтверждённую отправку' : friendsOrders ? 'Отправить заявку' : ordersEnabled ? 'Сохранить тестовую заявку' : 'Проверить данные'}<ArrowRight size={18}/></button>}
           <p className={styles.hint}>{ordersEnabled ? 'Успех будет показан только после сохранения. При ошибке повторите отправку с теми же данными. Контакты не сохраняются в браузере и пропадут после перезагрузки.' : 'Проверка не отправляет заказ. Данные остаются только в открытой форме и не сохраняются после перезагрузки.'}</p>
-          <a href="/legal/privacy" className={styles.privacy}>Политика конфиденциальности</a>
+          <Link href="/legal/privacy" className={styles.privacy}>Политика конфиденциальности</Link>
         </form>
         <aside className={styles.summary} aria-labelledby="checkout-summary-title">
           <div className={styles.summaryHeading}><h2 id="checkout-summary-title">Твой заказ</h2><Link href="/bag">Изменить</Link></div>

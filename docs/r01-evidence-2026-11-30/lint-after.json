@@ -1,0 +1,284 @@
+{
+  "scope": "app components lib hooks tests scripts db vite.config.ts",
+  "errors": 0,
+  "warnings": 16,
+  "records": [
+    {
+      "file": "app/blog/[slug]/page.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 15,
+          "column": 36
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "app/blog/autumn-skincare/page.tsx",
+      "errors": 0,
+      "warnings": 3,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 21,
+          "column": 42
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 35,
+          "column": 49
+        },
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 40,
+          "column": 9
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/autumn-editorial-promo.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 7,
+          "column": 35
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/brand-focus.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 38,
+          "column": 81
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/catalog-view.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-expressions",
+          "severity": 1,
+          "message": "Expected an assignment or function call and instead saw an expression.",
+          "line": 21,
+          "column": 61
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/cdek-pickup-list.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "jsx-a11y/role-supports-aria-props",
+          "severity": 1,
+          "message": "The attribute aria-invalid is not supported by the role button. This role is implicit on the element button.",
+          "line": 61,
+          "column": 7
+        }
+      ],
+      "suppressed": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "line": 14,
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": "Reset/loading tracks each external request, including A-to-B-to-A; retain abort and debounce semantics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "components/hero.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 70,
+          "column": 9
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/journal.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 14,
+          "column": 36
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/product-card.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 12,
+          "column": 35
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/site-footer.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 11,
+          "column": 83
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "components/store-shell.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 55,
+          "column": 97
+        }
+      ],
+      "suppressed": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "line": 35,
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": "Read browser storage after hydration; keep SSR empty and persistence gated by ready."
+            }
+          ]
+        },
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "line": 39,
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": "Close the dialog on external router transitions, including Back, without reopening an old route's menu."
+            }
+          ]
+        },
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "line": 46,
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": "Browser-only history must not change the server or first hydration render."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "components/storefront.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 38,
+          "column": 299
+        }
+      ],
+      "suppressed": [
+        {
+          "ruleId": "react-hooks/set-state-in-effect",
+          "line": 25,
+          "suppressions": [
+            {
+              "kind": "directive",
+              "justification": "Browser-only viewed history is loaded after the matching empty server/client render."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "components/variant-product-card.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@next/next/no-img-element",
+          "severity": 1,
+          "message": "Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element",
+          "line": 31,
+          "column": 11
+        }
+      ],
+      "suppressed": []
+    },
+    {
+      "file": "lib/guest-checkout.ts",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "ruleId": "@typescript-eslint/no-unused-vars",
+          "severity": 1,
+          "message": "'_request' is defined but never used.",
+          "line": 121,
+          "column": 40
+        }
+      ],
+      "suppressed": []
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import Link from '@/components/site-link';
 import {notFound} from 'next/navigation';
 import {legalDocuments} from '@/lib/legal-documents';
 import {storeDetails as store} from '@/lib/store-details';
@@ -14,7 +15,7 @@ export default async function LegalPage({params}:{params:Promise<{slug:string}>}
  const document=legalDocuments.find(d=>d.slug===slug);
  if(!document)notFound();
  return <main id="main" className={'wrap '+styles.info}>
-  <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><a href="/info#requisites">Информация и документы</a></nav>
+  <nav className={styles.breadcrumbs} aria-label="Хлебные крошки"><Link href="/">Главная</Link><span aria-hidden="true">/</span><a href="/info#requisites">Информация и документы</a></nav>
   <h1>{document.title}</h1><p className={styles.documentDate}>Редакция от 23 сентября 2026 года</p><p>{document.intro}</p>
   <nav className={styles.documentLinks} aria-label="Содержание документа">{document.sections.map((s,i)=><a href={'#section-'+(i+1)} key={s.title}>{s.title}</a>)}</nav>
   {document.sections.map((section,i)=><section id={'section-'+(i+1)} key={section.title}><h2>{section.title}</h2>{section.paragraphs.map(p=><p key={p}>{p}</p>)}</section>)}

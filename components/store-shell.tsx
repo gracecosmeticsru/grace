@@ -31,15 +31,18 @@ export default function StoreShell({children}:{children:React.ReactNode}){
  const [accountOpen,setAccountOpen]=useState(false);
  const openCatalog=(event:React.MouseEvent<HTMLButtonElement>)=>{catalogOpener.current=event.currentTarget;setSearchOpen(false);setMenu(true);};
  const persisted=useRef<{favorites:SavedProduct[];bag:BagLine[]}|null>(null);
+ // eslint-disable-next-line react-hooks/set-state-in-effect -- Read browser storage after hydration; keep SSR empty and persistence gated by ready.
  useEffect(()=>{const loaded=loadShopState();persisted.current=loaded;setFavorites(loaded.favorites);setBag(loaded.bag);setReady(true);},[]);
  useEffect(()=>{if(!ready||!persisted.current||favorites===persisted.current.favorites)return;if(saveStoredValue(shopKeys.favorites,favorites))persisted.current.favorites=favorites;else toast.error('Не удалось сохранить избранное в этом браузере.');},[favorites,ready]);
  useEffect(()=>{if(!ready||!persisted.current||bag===persisted.current.bag)return;if(saveStoredValue(shopKeys.bag,bag))persisted.current.bag=bag;else toast.error('Не удалось сохранить корзину в этом браузере.');},[bag,ready]);
+ // eslint-disable-next-line react-hooks/set-state-in-effect -- Close the dialog on external router transitions, including Back, without reopening an old route's menu.
  useEffect(()=>{setMenu(false);},[pathname]);
  const toggleFavorite=(product:Product,variant:Variant)=>{if(ready)setFavorites(f=>toggleVariantFavorite(f,product,variant));};
  const removeFavorite=(entry:SavedProduct)=>{if(ready)setFavorites(f=>f.filter(item=>!sameSavedProduct(item,entry)));};
  const addToBag=(product:Product,variant:Variant)=>{if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info(demoInventory.enabled?'Тестовый остаток этого варианта — 1 шт. Она уже в корзине.':'Достигнуто максимальное количество.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
  const changeQuantity=(id:string,q:number)=>setBag(b=>updateBagQuantity(b,id,q,purchaseQuantityLimit));
  const consumeOrder=(items:Parameters<typeof consumeOrderedItems>[1])=>setBag(current=>consumeOrderedItems(current,items));
+ // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only history must not change the server or first hydration render.
  useEffect(()=>{setRecent(readStringList(shopKeys.searches,5));},[]);
  const rememberSearch=()=>{const q=query.trim();if(q)saveStoredValue(shopKeys.searches,[q,...recent.filter(x=>x!==q)].slice(0,5));};
  const activeRoot=roots.find(r=>r.path===active)!;

@@ -7,7 +7,7 @@ import type {Product} from '@/lib/catalog-types';
 
 type MouseDrag={pointerId:number;x:number;y:number;left:number;active:boolean};
 
-export default function ProductRail({products=[],label,children}:{products?:Product[];label:string;children?:ReactNode}){
+export default function ProductRail({products=[],label,children,controlsLeading}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode}){
  const viewport=useRef<HTMLDivElement>(null);
  const track=useRef<HTMLDivElement>(null);
  const drag=useRef<MouseDrag|null>(null);
@@ -96,6 +96,7 @@ export default function ProductRail({products=[],label,children}:{products?:Prod
    <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product}/></div>)}</div>
   </div>
   <div className="rail-controls">
+   {controlsLeading}
    <button type="button" className="icon-button" data-slot="carousel-previous" disabled={!canScroll.previous} onClick={()=>step(-1)} aria-controls={viewportId} aria-label={'Предыдущие товары: '+label}><ArrowLeft/></button>
    <button type="button" className="icon-button" data-slot="carousel-next" disabled={!canScroll.next} onClick={()=>step(1)} aria-controls={viewportId} aria-label={'Следующие товары: '+label}><ArrowRight/></button>
   </div>

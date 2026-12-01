@@ -3,7 +3,7 @@
 import {useEffect,useId,useRef,useState} from 'react';
 import {Heart,ImageOff,ShoppingBag} from 'lucide-react';
 import type {Product,Variant} from '@/lib/catalog-types';
-import {formatPrice} from '@/lib/pricing';
+import {formatPrice,hasPrice} from '@/lib/pricing';
 import {variantProductName,variantProductUrl,variantPurchaseState} from '@/lib/variant-product';
 import type {VerifiedStock} from '@/lib/variant-product';
 import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
@@ -37,11 +37,11 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
     <div className={styles.copy}>
       <h3 className={styles.name}><a href={href}>{name}</a></h3>
       <div className={styles.purchase}>
-        <span className={styles.price} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
+        <span className={styles.price+(!hasPrice(variant.price)?' '+styles.noDesktopPrice:'')} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
         {purchase.waiting
           ? <button type="button" className={styles.waiting} disabled aria-describedby={noteId}>Добавить в лист ожидания</button>
           : <button type="button" className={styles.buy} disabled={!ready||atLimit} aria-label={(atLimit?'В корзине: ':'Купить: ')+name} aria-describedby={noteId} onClick={()=>{if(purchase.canAdd)addToBag(product,variant);}}><ShoppingBag size={16}/>{atLimit?'В корзине':'Купить'}</button>}
-        <span className={styles.note} id={noteId}>{purchase.waiting?<>{demoInventory.enabled&&<>{stockNotice}<br/></>}Подписка в WhatsApp пока недоступна</>:demoInventory.enabled?stockNotice:stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'}</span>
+        <span className={styles.note+(purchase.waiting||demoInventory.enabled?' '+styles.previewNotice:'')} id={noteId}>{purchase.waiting?<>{demoInventory.enabled&&<>{stockNotice}<br/></>}Подписка в WhatsApp пока недоступна</>:demoInventory.enabled?stockNotice:stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'}</span>
       </div>
     </div>
   </article>;

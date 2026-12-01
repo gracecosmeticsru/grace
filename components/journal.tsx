@@ -15,7 +15,7 @@ export function ArticleCards(){return articlePreviews.map(article=><a key={artic
  <span className={styles.kicker}>{article.kicker}</span><h3>{article.title}</h3><span className={styles.read}>Читать статью <ArrowUpRight size={18}/></span>
  </a>);}
 export function HomeJournal(){return <>
- <section className="wrap home-section" aria-labelledby="grace-blog-title">
+ <section className={'wrap home-section '+styles.homeBlog} aria-labelledby="grace-blog-title">
   <div className="section-heading"><h2 id="grace-blog-title">Блог</h2><Link href="/blog" className="text-link">Все статьи <ArrowUpRight size={17}/></Link></div>
   <JournalStrip label="Статьи Grace" kind="articles"><ArticleCards/></JournalStrip>
  </section>

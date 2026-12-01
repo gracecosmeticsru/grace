@@ -7,7 +7,7 @@ import type {Product} from '@/lib/catalog-types';
 
 type MouseDrag={pointerId:number;x:number;y:number;left:number;active:boolean};
 
-export default function ProductRail({products=[],label,children,controlsLeading}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode}){
+export default function ProductRail({products=[],label,children,controlsLeading,brandFocus=false}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode;brandFocus?:boolean}){
  const viewport=useRef<HTMLDivElement>(null);
  const track=useRef<HTMLDivElement>(null);
  const drag=useRef<MouseDrag|null>(null);
@@ -93,7 +93,7 @@ export default function ProductRail({products=[],label,children,controlsLeading}
    onDragStart={event=>event.preventDefault()}
    onClickCapture={event=>{if(suppressClick.current&&event.detail!==0){event.preventDefault();event.stopPropagation();suppressClick.current=false;}}}
    onKeyDown={event=>{if(event.altKey||event.ctrlKey||event.metaKey)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();step(event.key==='ArrowLeft'?-1:1);}else if(event.key==='Home'||event.key==='End'){event.preventDefault();scrollTo(event.key==='Home'?0:event.currentTarget.scrollWidth);}}}>
-   <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product}/></div>)}</div>
+   <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product} brandFocus={brandFocus}/></div>)}</div>
   </div>
   <div className="rail-controls">
    {controlsLeading}

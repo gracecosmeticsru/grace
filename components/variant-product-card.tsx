@@ -11,8 +11,9 @@ import {useShop} from './store-shell';
 import styles from './variant-product-card.module.css';
 import {productMedia} from '@/lib/product-media';
 import {favoriteMatches} from '@/lib/shop-state';
+import {brandCardTitle} from '@/lib/brand-card-title';
 
-export default function VariantProductCard({product,variant,stock='unknown',promotion}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string}) {
+export default function VariantProductCard({product,variant,stock='unknown',promotion,brandFocus=false}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
   const {favorites,toggleFavorite,addToBag,bag,ready}=useShop();
   const noteId=useId();
   const image=useRef<HTMLImageElement>(null);
@@ -21,6 +22,7 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
   const source=media?.src||'';
   useEffect(()=>{if(source&&image.current?.complete&&image.current.naturalWidth===0)setFailedSource(source);},[source]);
   const name=variantProductName(product,variant);
+  const title=brandFocus?brandCardTitle(name):null;
   const href=variantProductUrl(product,variant);
   const saved=favoriteMatches(favorites,product.id,variant.id);
   const purchase=variantPurchaseState(variant,stock);
@@ -35,7 +37,7 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
     </a>
     <button type="button" className={styles.favorite+(saved?' '+styles.saved:'')} onClick={()=>toggleFavorite(product,variant)} disabled={!ready} aria-label={(saved?'Убрать из избранного: ':'В избранное: ')+name} aria-pressed={saved}><Heart size={21} strokeWidth={1.5} fill={saved?'currentColor':'none'}/></button>
     <div className={styles.copy}>
-      <h3 className={styles.name}><a href={href}>{name}</a></h3>
+      <h3 className={styles.name+(brandFocus?' '+styles.brandName:'')}><a href={href}>{title?<><span className={styles.titleLead}>{title.prefix}</span><span className={styles.titleEnglish}>{title.suffix}</span></>:name}</a></h3>
       <div className={styles.purchase}>
         <span className={styles.price+(!hasPrice(variant.price)?' '+styles.noDesktopPrice:'')} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
         {purchase.waiting

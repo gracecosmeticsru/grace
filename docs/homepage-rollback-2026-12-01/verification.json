@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "base": "568efa52fb4765c4159cf6a754325495c7c2f7d7",
+  "final": "35baf6641c8acd9d8c7c23f28290513ebfee3e3a",
+  "steps": {
+    "1": "274bc4a414c54590e0e5f14fce916eda660cec26",
+    "2": "9890fb23ffa15a32390090bbc673b6551aa4f87e",
+    "3": "15f380152cef5f7e1167dbe6fb9f336cf13e7340",
+    "4": "35baf6641c8acd9d8c7c23f28290513ebfee3e3a",
+    "5": "efdfe2344cfd33071e600909189b362d47868698"
+  },
+  "productFiles": [
+    "components/brand-focus.module.css",
+    "components/homepage-owner.module.css",
+    "components/journal.module.css",
+    "components/journal.tsx",
+    "components/product-card.tsx",
+    "components/product-rail.tsx",
+    "components/storefront.tsx",
+    "components/variant-product-card.module.css",
+    "components/variant-product-card.tsx",
+    "lib/brand-card-title.ts",
+    "public/fonts/OFL-Montserrat.txt",
+    "public/fonts/montserrat-cyrillic-400-500.woff2",
+    "public/fonts/montserrat-latin-400-500.woff2",
+    "tests/brand-card-title.test.mjs"
+  ],
+  "productRootsCompared": [
+    "app",
+    "components",
+    "lib",
+    "public",
+    "data",
+    "hooks",
+    "db",
+    "tests",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts",
+    "tsconfig.json"
+  ],
+  "individual": [
+    {
+      "step": 1,
+      "commit": "274bc4a414c54590e0e5f14fce916eda660cec26",
+      "patch": "step-1-visual-only.patch",
+      "sha256": "02761a0719c2349ba65e8cd714fb60eefdc87abaa7fdd764eff9bf47094a7257",
+      "paths": [
+        "components/homepage-owner.module.css",
+        "components/storefront.tsx",
+        "components/variant-product-card.module.css"
+      ],
+      "status": "PASS"
+    },
+    {
+      "step": 2,
+      "commit": "9890fb23ffa15a32390090bbc673b6551aa4f87e",
+      "patch": "step-2.patch",
+      "sha256": "8ba24d985168eb1d5ef9fa75979430e6910410df9d3d68267fd8f03668cd2b74",
+      "paths": [
+        "components/brand-focus.module.css"
+      ],
+      "status": "PASS"
+    },
+    {
+      "step": 3,
+      "commit": "15f380152cef5f7e1167dbe6fb9f336cf13e7340",
+      "patch": "step-3-visual-only.patch",
+      "sha256": "ffbca8ceb55bcb818c31c6f39cbfe72fab83ab848be825f659283f24ee9ee87c",
+      "paths": [
+        "components/homepage-owner.module.css",
+        "components/storefront.tsx"
+      ],
+      "status": "PASS"
+    },
+    {
+      "step": 4,
+      "commit": "35baf6641c8acd9d8c7c23f28290513ebfee3e3a",
+      "patch": "step-4.patch",
+      "sha256": "07f19f3ca979c1775136f10071da192981d7fccaee9190bb4d9aeb62db6df5db",
+      "paths": [
+        "components/homepage-owner.module.css",
+        "components/product-card.tsx",
+        "components/product-rail.tsx",
+        "components/storefront.tsx",
+        "components/variant-product-card.module.css",
+        "components/variant-product-card.tsx",
+        "lib/brand-card-title.ts",
+        "tests/brand-card-title.test.mjs"
+      ],
+      "status": "PASS"
+    },
+    {
+      "step": 5,
+      "commit": "efdfe2344cfd33071e600909189b362d47868698",
+      "patch": "step-5.patch",
+      "sha256": "90523b972122aa3845692b5c5075e08dc59c3a66e3d5cddd9e4f30771c15c07c",
+      "paths": [
+        "components/journal.module.css",
+        "components/journal.tsx",
+        "public/fonts/OFL-Montserrat.txt",
+        "public/fonts/montserrat-cyrillic-400-500.woff2",
+        "public/fonts/montserrat-latin-400-500.woff2"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "full": {
+    "status": "PASS",
+    "reverseOrder": [
+      "35baf6641c8acd9d8c7c23f28290513ebfee3e3a",
+      "efdfe2344cfd33071e600909189b362d47868698",
+      "15f380152cef5f7e1167dbe6fb9f336cf13e7340",
+      "274bc4a414c54590e0e5f14fce916eda660cec26",
+      "9890fb23ffa15a32390090bbc673b6551aa4f87e"
+    ],
+    "patch": "all-steps.patch",
+    "sha256": "f42c424e7e73dcc8e7bc551a8c10e403ae515a802c0506eaa70176781a643572"
+  },
+  "realHeadIndexWorktreeUnchanged": true,
+  "limits": [
+    "Individual patches are proven independently from the exact frozen final version, not arbitrary future states or combinations.",
+    "These checks prove patch application, source preservation and complete blob restoration; they do not replace browser acceptance after a real rollback."
+  ]
+}

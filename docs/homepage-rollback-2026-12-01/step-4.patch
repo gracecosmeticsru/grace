@@ -1,0 +1,163 @@
+diff --git a/components/homepage-owner.module.css b/components/homepage-owner.module.css
+index be1b71ae3bb97253f2d3496beb946e3eb0268642..921adc38ba7c409f4dabb0d371b031ed045ede6c 100644
+--- a/components/homepage-owner.module.css
++++ b/components/homepage-owner.module.css
+@@ -1,25 +1,8 @@
+ .viewAll:global(.button){display:none}
+-.anuaLayout{display:contents}
+ @media(min-width:761px){
+  .reels :global(.section-heading){padding-right:260px!important}
+  .viewAll:global(.button){display:inline-flex;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}
+  .mobileOnly{display:none}
+  .selections :global(.home-tabs){width:calc(100% - 260px);height:44px!important;margin-bottom:12px!important}
+  .selections :global(.home-tabs)~:global([data-slot=tabs-content]) :global(.rail-controls){top:-64px}
+- .anuaSection:global(.wrap){width:100%;background:#f9f9fa}
+- .anuaLayout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:55px;align-items:start;width:min(1560px,100%);margin-inline:auto;padding:45px 40px}
+- .anuaSection .anuaBanner{aspect-ratio:1.47;margin-bottom:0}
+- .anuaSection .anuaCopy h2{font-size:clamp(34px,5.5vw,86px);margin:12px 0 16px}
+- .anuaSection .anuaCopy p{font-size:clamp(13px,1.2vw,18px);margin-bottom:16px}
+- .anuaLayout>:global(.product-rail){--rail-columns:3;--rail-gap:20px;min-width:0;padding:20px 13px}
+- .anuaLayout :global(.rail-controls){inset:0;display:block;pointer-events:none}
+- .anuaLayout :global(.rail-controls [data-slot^=carousel-]){position:absolute!important;top:50%;transform:translateY(-50%)!important;width:40px;height:40px;pointer-events:auto}
+- .anuaLayout :global([data-slot=carousel-previous]){left:-27px}
+- .anuaLayout :global([data-slot=carousel-next]){right:-27px}
+-}
+-@media(min-width:761px) and (max-width:1100px){
+- .anuaLayout>:global(.product-rail){--rail-columns:2}
+- .anuaSection .anuaCopy>span{font-size:10px}
+- .anuaSection .anuaCopy h2{margin:8px 0 12px}
+- .anuaSection .anuaCopy :global(.text-link){font-size:11px}
+ }
+diff --git a/components/product-card.tsx b/components/product-card.tsx
+index c3d960398b2253a84c9de515787ebdd9294446b8..9ebf3e77450e04bccf50d612b7a2de906eefed32 100644
+--- a/components/product-card.tsx
++++ b/components/product-card.tsx
+@@ -11,7 +11,7 @@ export function ProductImage({product,variant,large=false}:{product:Product;vari
+  useEffect(()=>{if(source&&image.current?.complete&&image.current.naturalWidth===0)setFailed(source);},[source]);
+  return media&&failed!==media.src?<img ref={image} src={media.src} alt={variantProductName(product,variant)} className={'real-product-image'+(media.prepared?' prepared-product-image':'')} loading={large?'eager':'lazy'} decoding="async" onError={()=>setFailed(media.src)}/>:<div className={'image-placeholder '+(large?'large':'')}><ImageOff strokeWidth={1}/><span>Фото пока нет</span></div>;
+ }
+-export default function ProductCard({product,promotion,brandFocus=false}:{product:Product;promotion?:string;brandFocus?:boolean}){
++export default function ProductCard({product,promotion}:{product:Product;promotion?:string}){
+  const variant=defaultCardVariant(product);
+- return variant?<VariantProductCard product={product} variant={variant} promotion={promotion} brandFocus={brandFocus}/>:null;
++ return variant?<VariantProductCard product={product} variant={variant} promotion={promotion}/>:null;
+ }
+diff --git a/components/product-rail.tsx b/components/product-rail.tsx
+index 1ada54508fe110a024f89364b55e06e7d02fcc13..653923e9835cb17eb1cb043dad53edd137c22a51 100644
+--- a/components/product-rail.tsx
++++ b/components/product-rail.tsx
+@@ -7,7 +7,7 @@ import type {Product} from '@/lib/catalog-types';
+ 
+ type MouseDrag={pointerId:number;x:number;y:number;left:number;active:boolean};
+ 
+-export default function ProductRail({products=[],label,children,controlsLeading,brandFocus=false}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode;brandFocus?:boolean}){
++export default function ProductRail({products=[],label,children,controlsLeading}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode}){
+  const viewport=useRef<HTMLDivElement>(null);
+  const track=useRef<HTMLDivElement>(null);
+  const drag=useRef<MouseDrag|null>(null);
+@@ -93,7 +93,7 @@ export default function ProductRail({products=[],label,children,controlsLeading,
+    onDragStart={event=>event.preventDefault()}
+    onClickCapture={event=>{if(suppressClick.current&&event.detail!==0){event.preventDefault();event.stopPropagation();suppressClick.current=false;}}}
+    onKeyDown={event=>{if(event.altKey||event.ctrlKey||event.metaKey)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();step(event.key==='ArrowLeft'?-1:1);}else if(event.key==='Home'||event.key==='End'){event.preventDefault();scrollTo(event.key==='Home'?0:event.currentTarget.scrollWidth);}}}>
+-   <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product} brandFocus={brandFocus}/></div>)}</div>
++   <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product}/></div>)}</div>
+   </div>
+   <div className="rail-controls">
+    {controlsLeading}
+diff --git a/components/storefront.tsx b/components/storefront.tsx
+index b87a618180996382170b0da2b6079cca52635482..daf2fc3271a0afe6946c9d2823a7d8a8191afc25 100644
+--- a/components/storefront.tsx
++++ b/components/storefront.tsx
+@@ -36,7 +36,7 @@ export default function Storefront({selections,collectionPhotos,highlights,brand
+  <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/><ViewMore href="/catalog" label="Перейти в каталог" className={ownerStyles.mobileOnly}/></section>
+  <GraceCollections photos={collectionPhotos}/>
+  <section className={'wrap home-section '+ownerStyles.selections}><div className="section-heading"><h2>Наши подборки</h2></div><Tabs value={category} onValueChange={setCategory}><TabsList variant="line" className="home-tabs">{Object.entries(labels).map(([k,v])=><TabsTrigger value={k} key={k}>{v}</TabsTrigger>)}</TabsList>{Object.keys(labels).map(k=><TabsContent value={k} key={k}><ProductRail products={selections[k]||[]} label={labels[k]} controlsLeading={<Link href={'/catalog/'+k} className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/></TabsContent>)}</Tabs><ViewMore href={'/catalog/'+category} className={ownerStyles.mobileOnly}/></section>
+- <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua"><div className={ownerStyles.anuaLayout}><div className={styles.anua+' '+ownerStyles.anuaBanner}><div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua" brandFocus/></div></section>
++ <section className="wrap home-section" aria-label="Бренд Anua"><div className={styles.anua}><div className={styles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua"/></section>
+  <section className="wrap home-section"><div className="section-heading"><h2>Парфюмерия</h2><Link href="/catalog/fragrance" className="text-link">Все ароматы <ChevronRight size={17}/></Link></div><ProductRail products={selections.fragrance} label="Парфюмерия"/></section>
+  {journal}
+  <RecentViewed/>
+diff --git a/components/variant-product-card.module.css b/components/variant-product-card.module.css
+index e5106fb2f6025182687c716704612d4d5f234b45..252fff4158ded6aa48b33bebf61e6db273dcf264 100644
+--- a/components/variant-product-card.module.css
++++ b/components/variant-product-card.module.css
+@@ -22,8 +22,6 @@
+ @media(min-width:761px){
+  .price{grid-row:3}.buy,.waiting{grid-row:4}.note{grid-row:5}
+  .noDesktopPrice,.previewNotice{display:none}
+- .brandName .titleLead{display:block;font-size:14px;line-height:1.5}
+- .brandName .titleEnglish{display:block;margin-top:5px;font-size:15px;font-weight:700;line-height:1.3}
+ }
+ @media(max-width:760px){.visual{aspect-ratio:3/4}.image{padding:10px}.name{margin:10px 0 8px;font-size:14px}.price{margin-bottom:7px;font-size:16px}.note{margin-top:7px}}
+ @supports not (grid-template-rows:subgrid){.card{display:flex;flex-direction:column;grid-row:auto;flex:1}.visual{flex:none}.copy{display:flex;flex-direction:column;flex:1;min-width:0}.purchase{display:flex;flex-direction:column;margin-top:auto}}
+diff --git a/components/variant-product-card.tsx b/components/variant-product-card.tsx
+index 05306c48bbbf3762fdd4eb12af22f41d0bbf6bf6..0bc72d7e7aab1d31dee42a9de877be3ac061b65e 100644
+--- a/components/variant-product-card.tsx
++++ b/components/variant-product-card.tsx
+@@ -11,9 +11,8 @@ import {useShop} from './store-shell';
+ import styles from './variant-product-card.module.css';
+ import {productMedia} from '@/lib/product-media';
+ import {favoriteMatches} from '@/lib/shop-state';
+-import {brandCardTitle} from '@/lib/brand-card-title';
+ 
+-export default function VariantProductCard({product,variant,stock='unknown',promotion,brandFocus=false}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
++export default function VariantProductCard({product,variant,stock='unknown',promotion}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string}) {
+   const {favorites,toggleFavorite,addToBag,bag,ready}=useShop();
+   const noteId=useId();
+   const image=useRef<HTMLImageElement>(null);
+@@ -22,7 +21,6 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
+   const source=media?.src||'';
+   useEffect(()=>{if(source&&image.current?.complete&&image.current.naturalWidth===0)setFailedSource(source);},[source]);
+   const name=variantProductName(product,variant);
+-  const title=brandFocus?brandCardTitle(name):null;
+   const href=variantProductUrl(product,variant);
+   const saved=favoriteMatches(favorites,product.id,variant.id);
+   const purchase=variantPurchaseState(variant,stock);
+@@ -37,7 +35,7 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
+     </a>
+     <button type="button" className={styles.favorite+(saved?' '+styles.saved:'')} onClick={()=>toggleFavorite(product,variant)} disabled={!ready} aria-label={(saved?'Убрать из избранного: ':'В избранное: ')+name} aria-pressed={saved}><Heart size={21} strokeWidth={1.5} fill={saved?'currentColor':'none'}/></button>
+     <div className={styles.copy}>
+-      <h3 className={styles.name+(brandFocus?' '+styles.brandName:'')}><a href={href}>{title?<><span className={styles.titleLead}>{title.prefix}</span><span className={styles.titleEnglish}>{title.suffix}</span></>:name}</a></h3>
++      <h3 className={styles.name}><a href={href}>{name}</a></h3>
+       <div className={styles.purchase}>
+         <span className={styles.price+(!hasPrice(variant.price)?' '+styles.noDesktopPrice:'')} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
+         {purchase.waiting
+diff --git a/lib/brand-card-title.ts b/lib/brand-card-title.ts
+deleted file mode 100644
+index 78f376663d0c4f91456aab1b6ecede1382bfaf46..0000000000000000000000000000000000000000
+--- a/lib/brand-card-title.ts
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export function brandCardTitle(name:string) {
+-  const index=name.search(/[A-Za-z]/);
+-  if(index<0||!/[А-Яа-яЁё]/.test(name.slice(0,index)))return null;
+-  return {prefix:name.slice(0,index),suffix:name.slice(index)};
+-}
+diff --git a/tests/brand-card-title.test.mjs b/tests/brand-card-title.test.mjs
+deleted file mode 100644
+index 47f75133fe7693822b5d0f0524bb9648a5e265e8..0000000000000000000000000000000000000000
+--- a/tests/brand-card-title.test.mjs
++++ /dev/null
+@@ -1,22 +0,0 @@
+-import test from 'node:test';
+-import assert from 'node:assert/strict';
+-import {brandCardTitle} from '../lib/brand-card-title.ts';
+-
+-test('brand focus separates only existing Latin text and preserves every source character',()=>{
+-  for(const name of [
+-    'Гидрофильное масло для глубокого очищения пор Anua 200 мл',
+-    'Гель-пенка для умывания с янтарной кислотой Anua Heartleaf Succinic Moisture Cleansing Foam 150 мл',
+-    'Увлажняющий капсульный мист с ПДРН Anua PDRN Hyaluronic Acid Mist · 100 мл',
+-    'Тонер  Anua Heartleaf 77% Clear Pad 70 шт',
+-  ]){
+-    const parts=brandCardTitle(name);
+-    assert.ok(parts);
+-    assert.equal(parts.prefix+parts.suffix,name);
+-    assert.ok(parts.suffix.startsWith('Anua'));
+-  }
+-  assert.deepEqual(brandCardTitle('Масло Anua 200 мл'),{prefix:'Масло ',suffix:'Anua 200 мл'});
+-});
+-
+-test('names without a Russian prefix and a Latin tail are left intact',()=>{
+-  for(const name of ['', 'Увлажняющий крем 50 мл', 'Anua Heartleaf Oil', 'Anua Масло 200 мл'])assert.equal(brandCardTitle(name),null);
+-});

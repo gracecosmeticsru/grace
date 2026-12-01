@@ -1,0 +1,1908 @@
+{
+  "sourceCommit": "35baf6641c8acd9d8c7c23f28290513ebfee3e3a",
+  "browser": "Chrome isolated Playwright context, local dev server",
+  "baseline": "Original public product source8d6dfe8 verified identical to568efa5 product files before edits",
+  "checks": [
+    {
+      "source": "stage1/result.json",
+      "total": 28,
+      "passed": 28,
+      "checks": [
+        {
+          "name": "Home HTTP 1440",
+          "pass": true
+        },
+        {
+          "name": "Product IDs/variants/links/titles unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "Tom Ford stays waiting 1440",
+          "pass": true
+        },
+        {
+          "name": "Correct price visibility 1440",
+          "pass": true
+        },
+        {
+          "name": "Notice visibility 1440",
+          "pass": true
+        },
+        {
+          "name": "Real prices preserved 1440",
+          "pass": true
+        },
+        {
+          "name": "View all link left of arrows",
+          "pass": true
+        },
+        {
+          "name": "Control height aligned",
+          "pass": true
+        },
+        {
+          "name": "Bottom desktop CTA hidden",
+          "pass": true
+        },
+        {
+          "name": "One selected variant added to bag",
+          "pass": true
+        },
+        {
+          "name": "Selected variant added to favorites",
+          "pass": true
+        },
+        {
+          "name": "Bag survives reload",
+          "pass": true
+        },
+        {
+          "name": "Favorite survives reload",
+          "pass": true
+        },
+        {
+          "name": "Catalog cards unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "Catalog notice scope 1440",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1440",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 390",
+          "pass": true
+        },
+        {
+          "name": "Product IDs/variants/links/titles unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "Tom Ford stays waiting 390",
+          "pass": true
+        },
+        {
+          "name": "Correct price visibility 390",
+          "pass": true
+        },
+        {
+          "name": "Notice visibility 390",
+          "pass": true
+        },
+        {
+          "name": "Real prices preserved 390",
+          "pass": true
+        },
+        {
+          "name": "Mobile original bottom CTA retained",
+          "pass": true
+        },
+        {
+          "name": "Mobile top link hidden",
+          "pass": true
+        },
+        {
+          "name": "Mobile Reels geometry unchanged",
+          "pass": true
+        },
+        {
+          "name": "Catalog cards unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "Catalog notice scope 390",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 390",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "stage2/result.json",
+      "total": 22,
+      "passed": 22,
+      "checks": [
+        {
+          "name": "HTTP 1440",
+          "pass": true
+        },
+        {
+          "name": "Content preserved 1440",
+          "pass": true
+        },
+        {
+          "name": "4 links 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed card 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed cover 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed copy 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed section 1440",
+          "pass": true
+        },
+        {
+          "name": "Desktop CTA hidden",
+          "pass": true
+        },
+        {
+          "name": "Internal 4 percent zoom",
+          "pass": true
+        },
+        {
+          "name": "Mouse leave reset 1440",
+          "pass": true
+        },
+        {
+          "name": "HTTP 390",
+          "pass": true
+        },
+        {
+          "name": "Content preserved 390",
+          "pass": true
+        },
+        {
+          "name": "4 links 390",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed card 390",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed cover 390",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed copy 390",
+          "pass": true
+        },
+        {
+          "name": "Hover fixed section 390",
+          "pass": true
+        },
+        {
+          "name": "Mobile CTA retained",
+          "pass": true
+        },
+        {
+          "name": "Mobile no new zoom",
+          "pass": true
+        },
+        {
+          "name": "Mobile section dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "Mobile child geometry unchanged",
+          "pass": true
+        },
+        {
+          "name": "Mouse leave reset 390",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "stage3/result.json",
+      "total": 64,
+      "passed": 64,
+      "checks": [
+        {
+          "name": "View-all before arrows 1440",
+          "pass": true
+        },
+        {
+          "name": "Tabs and controls aligned 1440",
+          "pass": true
+        },
+        {
+          "name": "Uniform controls44 1440",
+          "pass": true
+        },
+        {
+          "name": "Gap reduced from original 1440",
+          "pass": true
+        },
+        {
+          "name": "Desktop old bottom hidden 1440",
+          "pass": true
+        },
+        {
+          "name": "Page no overflow 1440",
+          "pass": true
+        },
+        {
+          "name": "Category skincare switches 1440",
+          "pass": true
+        },
+        {
+          "name": "Category skincare advances one card 1440",
+          "pass": true
+        },
+        {
+          "name": "Category makeup switches 1440",
+          "pass": true
+        },
+        {
+          "name": "Category makeup advances one card 1440",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance switches 1440",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance advances one card 1440",
+          "pass": true
+        },
+        {
+          "name": "Category hair switches 1440",
+          "pass": true
+        },
+        {
+          "name": "Category hair advances one card 1440",
+          "pass": true
+        },
+        {
+          "name": "Category body switches 1440",
+          "pass": true
+        },
+        {
+          "name": "Category body advances one card 1440",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1440",
+          "pass": true
+        },
+        {
+          "name": "View-all before arrows 1024",
+          "pass": true
+        },
+        {
+          "name": "Tabs and controls aligned 1024",
+          "pass": true
+        },
+        {
+          "name": "Uniform controls44 1024",
+          "pass": true
+        },
+        {
+          "name": "Gap reduced from original 1024",
+          "pass": true
+        },
+        {
+          "name": "Desktop old bottom hidden 1024",
+          "pass": true
+        },
+        {
+          "name": "Page no overflow 1024",
+          "pass": true
+        },
+        {
+          "name": "Category skincare switches 1024",
+          "pass": true
+        },
+        {
+          "name": "Category skincare advances one card 1024",
+          "pass": true
+        },
+        {
+          "name": "Category makeup switches 1024",
+          "pass": true
+        },
+        {
+          "name": "Category makeup advances one card 1024",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance switches 1024",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance advances one card 1024",
+          "pass": true
+        },
+        {
+          "name": "Category hair switches 1024",
+          "pass": true
+        },
+        {
+          "name": "Category hair advances one card 1024",
+          "pass": true
+        },
+        {
+          "name": "Category body switches 1024",
+          "pass": true
+        },
+        {
+          "name": "Category body advances one card 1024",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1024",
+          "pass": true
+        },
+        {
+          "name": "View-all before arrows 800",
+          "pass": true
+        },
+        {
+          "name": "Tabs and controls aligned 800",
+          "pass": true
+        },
+        {
+          "name": "Uniform controls44 800",
+          "pass": true
+        },
+        {
+          "name": "Gap reduced from original 800",
+          "pass": true
+        },
+        {
+          "name": "Desktop old bottom hidden 800",
+          "pass": true
+        },
+        {
+          "name": "Page no overflow 800",
+          "pass": true
+        },
+        {
+          "name": "Category skincare switches 800",
+          "pass": true
+        },
+        {
+          "name": "Category skincare advances one card 800",
+          "pass": true
+        },
+        {
+          "name": "Category makeup switches 800",
+          "pass": true
+        },
+        {
+          "name": "Category makeup advances one card 800",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance switches 800",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance advances one card 800",
+          "pass": true
+        },
+        {
+          "name": "Category hair switches 800",
+          "pass": true
+        },
+        {
+          "name": "Category hair advances one card 800",
+          "pass": true
+        },
+        {
+          "name": "Category body switches 800",
+          "pass": true
+        },
+        {
+          "name": "Category body advances one card 800",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 800",
+          "pass": true
+        },
+        {
+          "name": "Mobile old bottom kept",
+          "pass": true
+        },
+        {
+          "name": "Page no overflow 390",
+          "pass": true
+        },
+        {
+          "name": "Category skincare switches 390",
+          "pass": true
+        },
+        {
+          "name": "Category skincare advances one card 390",
+          "pass": true
+        },
+        {
+          "name": "Category makeup switches 390",
+          "pass": true
+        },
+        {
+          "name": "Category makeup advances one card 390",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance switches 390",
+          "pass": true
+        },
+        {
+          "name": "Category fragrance advances one card 390",
+          "pass": true
+        },
+        {
+          "name": "Category hair switches 390",
+          "pass": true
+        },
+        {
+          "name": "Category hair advances one card 390",
+          "pass": true
+        },
+        {
+          "name": "Category body switches 390",
+          "pass": true
+        },
+        {
+          "name": "Category body advances one card 390",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 390",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "stage4/result.json",
+      "total": 147,
+      "passed": 147,
+      "checks": [
+        {
+          "name": "Home HTTP 1920",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 1920",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 1920",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 1920",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 1920",
+          "pass": true
+        },
+        {
+          "name": "Two columns 1920",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 1920",
+          "pass": true
+        },
+        {
+          "name": "Gray section 1920",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 1920",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 1920",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 1920",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 1920",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 1920",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 1920",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 1920",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 1920",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 1920",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 1920",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1920",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 1440",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 1440",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 1440",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 1440",
+          "pass": true
+        },
+        {
+          "name": "Two columns 1440",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 1440",
+          "pass": true
+        },
+        {
+          "name": "Gray section 1440",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 1440",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 1440",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 1440",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 1440",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 1440",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 1440",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 1440",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 1440",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 1440",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 1440",
+          "pass": true
+        },
+        {
+          "name": "Shared buy retains exact variant",
+          "pass": true
+        },
+        {
+          "name": "Shared favorite retains exact variant",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1440",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 1101",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 1101",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 1101",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 1101",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 1101",
+          "pass": true
+        },
+        {
+          "name": "Two columns 1101",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 1101",
+          "pass": true
+        },
+        {
+          "name": "Gray section 1101",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 1101",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 1101",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 1101",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 1101",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 1101",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 1101",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 1101",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 1101",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 1101",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 1101",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1101",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 1100",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 1100",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 1100",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 1100",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 1100",
+          "pass": true
+        },
+        {
+          "name": "Two columns 1100",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 1100",
+          "pass": true
+        },
+        {
+          "name": "Gray section 1100",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 1100",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 1100",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 1100",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 1100",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 1100",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 1100",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 1100",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 1100",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 1100",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 1100",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1100",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 1024",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 1024",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 1024",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 1024",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 1024",
+          "pass": true
+        },
+        {
+          "name": "Two columns 1024",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 1024",
+          "pass": true
+        },
+        {
+          "name": "Gray section 1024",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 1024",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 1024",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 1024",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 1024",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 1024",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 1024",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 1024",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 1024",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 1024",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 1024",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1024",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 800",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 800",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 800",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 800",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 800",
+          "pass": true
+        },
+        {
+          "name": "Two columns 800",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 800",
+          "pass": true
+        },
+        {
+          "name": "Gray section 800",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 800",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 800",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 800",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 800",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 800",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 800",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 800",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 800",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 800",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 800",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 800",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 761",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 761",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 761",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 761",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 761",
+          "pass": true
+        },
+        {
+          "name": "Two columns 761",
+          "pass": true
+        },
+        {
+          "name": "Banner aspect1.47 761",
+          "pass": true
+        },
+        {
+          "name": "Gray section 761",
+          "pass": true
+        },
+        {
+          "name": "Responsive full card widths 761",
+          "pass": true
+        },
+        {
+          "name": "Card children fit width 761",
+          "pass": true
+        },
+        {
+          "name": "Last visible card not clipped 761",
+          "pass": true
+        },
+        {
+          "name": "Banner text fits 761",
+          "pass": true
+        },
+        {
+          "name": "Card gap20 761",
+          "pass": true
+        },
+        {
+          "name": "Arrows40 761",
+          "pass": true
+        },
+        {
+          "name": "Russian ordinary English bold 761",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 761",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 761",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 761",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 761",
+          "pass": true
+        },
+        {
+          "name": "Home HTTP 390",
+          "pass": true
+        },
+        {
+          "name": "All10 products/variants/links/titles unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "Banner/card images preserved 390",
+          "pass": true
+        },
+        {
+          "name": "All links and texts preserved 390",
+          "pass": true
+        },
+        {
+          "name": "No horizontal page overflow 390",
+          "pass": true
+        },
+        {
+          "name": "Mobile original section dimensions",
+          "pass": true
+        },
+        {
+          "name": "Mobile original banner/rail dimensions",
+          "pass": true
+        },
+        {
+          "name": "Mobile title inline old size",
+          "pass": true
+        },
+        {
+          "name": "One card per arrow 390",
+          "pass": true
+        },
+        {
+          "name": "Last product reachable 390",
+          "pass": true
+        },
+        {
+          "name": "Previous arrow works 390",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 390",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "stage5/result.json",
+      "total": 74,
+      "passed": 74,
+      "checks": [
+        {
+          "name": "HTTP 1280",
+          "pass": true
+        },
+        {
+          "name": "3 original blog articles and content 1280",
+          "pass": true
+        },
+        {
+          "name": "4 target columns 1280",
+          "pass": true
+        },
+        {
+          "name": "Reference image dimensions 1280",
+          "pass": true
+        },
+        {
+          "name": "Reference image position 1280",
+          "pass": true
+        },
+        {
+          "name": "Gap32 1280",
+          "pass": true
+        },
+        {
+          "name": "Title gap20 1280",
+          "pass": true
+        },
+        {
+          "name": "Target heading font 1280",
+          "pass": true
+        },
+        {
+          "name": "Target article font 1280",
+          "pass": true
+        },
+        {
+          "name": "Montserrat loaded 1280",
+          "pass": true
+        },
+        {
+          "name": "Kicker and read hidden 1280",
+          "pass": true
+        },
+        {
+          "name": "Target gray background 1280",
+          "pass": true
+        },
+        {
+          "name": "Hover scale1.1 1280",
+          "pass": true
+        },
+        {
+          "name": "Hover0.8s 1280",
+          "pass": true
+        },
+        {
+          "name": "Hover frames fixed 1280",
+          "pass": true
+        },
+        {
+          "name": "Hover resets 1280",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1280",
+          "pass": true
+        },
+        {
+          "name": "HTTP 1440",
+          "pass": true
+        },
+        {
+          "name": "3 original blog articles and content 1440",
+          "pass": true
+        },
+        {
+          "name": "4 target columns 1440",
+          "pass": true
+        },
+        {
+          "name": "Reference image dimensions 1440",
+          "pass": true
+        },
+        {
+          "name": "Reference image position 1440",
+          "pass": true
+        },
+        {
+          "name": "Gap32 1440",
+          "pass": true
+        },
+        {
+          "name": "Title gap20 1440",
+          "pass": true
+        },
+        {
+          "name": "Target heading font 1440",
+          "pass": true
+        },
+        {
+          "name": "Target article font 1440",
+          "pass": true
+        },
+        {
+          "name": "Montserrat loaded 1440",
+          "pass": true
+        },
+        {
+          "name": "Kicker and read hidden 1440",
+          "pass": true
+        },
+        {
+          "name": "Target gray background 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover scale1.1 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover0.8s 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover frames fixed 1440",
+          "pass": true
+        },
+        {
+          "name": "Hover resets 1440",
+          "pass": true
+        },
+        {
+          "name": "Brand content unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "Brand dimensions unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "blog-index content unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "blog-index heading styles unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "blog-index editorial heading dimensions unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "Blog index full dimensions unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "article content unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "article heading styles unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "article editorial heading dimensions unchanged 1440",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1440",
+          "pass": true
+        },
+        {
+          "name": "HTTP 1920",
+          "pass": true
+        },
+        {
+          "name": "3 original blog articles and content 1920",
+          "pass": true
+        },
+        {
+          "name": "4 target columns 1920",
+          "pass": true
+        },
+        {
+          "name": "Reference image dimensions 1920",
+          "pass": true
+        },
+        {
+          "name": "Reference image position 1920",
+          "pass": true
+        },
+        {
+          "name": "Gap32 1920",
+          "pass": true
+        },
+        {
+          "name": "Title gap20 1920",
+          "pass": true
+        },
+        {
+          "name": "Target heading font 1920",
+          "pass": true
+        },
+        {
+          "name": "Target article font 1920",
+          "pass": true
+        },
+        {
+          "name": "Montserrat loaded 1920",
+          "pass": true
+        },
+        {
+          "name": "Kicker and read hidden 1920",
+          "pass": true
+        },
+        {
+          "name": "Target gray background 1920",
+          "pass": true
+        },
+        {
+          "name": "Hover scale1.1 1920",
+          "pass": true
+        },
+        {
+          "name": "Hover0.8s 1920",
+          "pass": true
+        },
+        {
+          "name": "Hover frames fixed 1920",
+          "pass": true
+        },
+        {
+          "name": "Hover resets 1920",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1920",
+          "pass": true
+        },
+        {
+          "name": "HTTP 390",
+          "pass": true
+        },
+        {
+          "name": "3 original blog articles and content 390",
+          "pass": true
+        },
+        {
+          "name": "Mobile blog outer geometry unchanged",
+          "pass": true
+        },
+        {
+          "name": "Mobile blog title font unchanged",
+          "pass": true
+        },
+        {
+          "name": "Brand content unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "Brand dimensions unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "blog-index content unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "blog-index heading styles unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "blog-index editorial heading dimensions unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "Blog index full dimensions unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "article content unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "article heading styles unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "article editorial heading dimensions unchanged 390",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 390",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "stage5/narrow-result.json",
+      "total": 18,
+      "passed": 18,
+      "checks": [
+        {
+          "name": "Columns 800",
+          "pass": true
+        },
+        {
+          "name": "Reference image dimensions 800",
+          "pass": true
+        },
+        {
+          "name": "Gap32 800",
+          "pass": true
+        },
+        {
+          "name": "Two-row layout",
+          "pass": true
+        },
+        {
+          "name": "Row-gap0",
+          "pass": true
+        },
+        {
+          "name": "Font matches reference 800",
+          "pass": true
+        },
+        {
+          "name": "No horizontal overflow 800",
+          "pass": true
+        },
+        {
+          "name": "Hover scale1.1 800",
+          "pass": true
+        },
+        {
+          "name": "Outer bounds stable 800",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 800",
+          "pass": true
+        },
+        {
+          "name": "Columns 1024",
+          "pass": true
+        },
+        {
+          "name": "Reference image dimensions 1024",
+          "pass": true
+        },
+        {
+          "name": "Gap32 1024",
+          "pass": true
+        },
+        {
+          "name": "Font matches reference 1024",
+          "pass": true
+        },
+        {
+          "name": "No horizontal overflow 1024",
+          "pass": true
+        },
+        {
+          "name": "Hover scale1.1 1024",
+          "pass": true
+        },
+        {
+          "name": "Outer bounds stable 1024",
+          "pass": true
+        },
+        {
+          "name": "No runtime errors 1024",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "source": "combined/comparison.json",
+      "total": 110,
+      "passed": 110,
+      "checks": [
+        {
+          "name": "home-1440 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "home-1440 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "home-1440 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 all old links preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 all old text preserved except added view-all",
+          "pass": true
+        },
+        {
+          "name": "home-1440 hero content and geometry preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 Бренды Grace preserved",
+          "pass": true
+        },
+        {
+          "name": "home-1440 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 whole main dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-1440 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "article-1440 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "article-1440 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "article-1440 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "article-1440 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "article-1440 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "article-1440 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "article-1440 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "article-1440 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "article-1440 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "article-1440 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "catalog-1440 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "product-1440 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "product-1440 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "product-1440 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "product-1440 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "product-1440 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "product-1440 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "product-1440 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "product-1440 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "product-1440 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "product-1440 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "home-390 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "home-390 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "home-390 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 all old links preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 all old text preserved except added view-all",
+          "pass": true
+        },
+        {
+          "name": "home-390 hero content and geometry preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 Бренды Grace preserved",
+          "pass": true
+        },
+        {
+          "name": "All mobile section outer dimensions preserved",
+          "pass": true
+        },
+        {
+          "name": "home-390 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 whole main dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "blog-index-390 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "article-390 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "article-390 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "article-390 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "article-390 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "article-390 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "article-390 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "article-390 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "article-390 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "article-390 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "article-390 whole main dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "article-390 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 whole main dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "catalog-390 no new horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "product-390 HTTP and runtime",
+          "pass": true
+        },
+        {
+          "name": "product-390 exact product IDs variants titles links",
+          "pass": true
+        },
+        {
+          "name": "product-390 source image/alt preserved",
+          "pass": true
+        },
+        {
+          "name": "product-390 header content preserved",
+          "pass": true
+        },
+        {
+          "name": "product-390 header width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "product-390 footer content preserved",
+          "pass": true
+        },
+        {
+          "name": "product-390 footer width/height preserved",
+          "pass": true
+        },
+        {
+          "name": "product-390 all DOM text/links/images unchanged",
+          "pass": true
+        },
+        {
+          "name": "product-390 heading styles unchanged",
+          "pass": true
+        },
+        {
+          "name": "product-390 whole main dimensions unchanged",
+          "pass": true
+        },
+        {
+          "name": "product-390 no new horizontal overflow",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

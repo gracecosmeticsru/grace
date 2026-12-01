@@ -1,0 +1,14 @@
+diff --git a/components/brand-focus.module.css b/components/brand-focus.module.css
+index 10956623c78d13f0908e2fb12e27f55855cb5be3..f8599f43b099ec143ec693d7bf91fe88da7122ac 100644
+--- a/components/brand-focus.module.css
++++ b/components/brand-focus.module.css
+@@ -30,9 +30,3 @@
+  .section :global(.section-heading) h2{max-width:none;font-size:21px}.controls{display:flex;gap:2px;flex-shrink:0}.controls button{width:36px;height:44px}.controls svg{width:20px}.controls button:disabled{opacity:.3}
+  .anua{aspect-ratio:5/4;margin-bottom:55px}.anuaCopy{left:6%;top:8%;max-width:51%}.anuaCopy>span{font-size:9px}.anuaCopy h2{font-size:clamp(52px,16vw,104px);margin:12px 0}.anuaCopy p{font-size:clamp(14px,3.8vw,21px);line-height:1.3;margin-bottom:13px;max-width:170px}.anuaCopy :global(.text-link){font-size:11px;gap:2px;min-height:44px}.anuaPhoto{width:44%;height:70%;right:6%;bottom:8%;transform:rotate(7deg)}
+ }
+-@media(min-width:761px){
+- .cta{display:none}
+- .products{transition:transform .35s ease}
+- .card:hover .products{transform:scale(1.04)}
+-}
+-@media(min-width:761px) and (prefers-reduced-motion:reduce){.products{transition:none}.card:hover .products{transform:none}}

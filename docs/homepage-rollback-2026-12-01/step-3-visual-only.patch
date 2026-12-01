@@ -1,0 +1,26 @@
+diff --git a/components/homepage-owner.module.css b/components/homepage-owner.module.css
+index be1b71ae3bb97253f2d3496beb946e3eb0268642..af33c87135120d5d758126bbd50337d33299fd4d 100644
+--- a/components/homepage-owner.module.css
++++ b/components/homepage-owner.module.css
+@@ -4,8 +4,6 @@
+  .reels :global(.section-heading){padding-right:260px!important}
+  .viewAll:global(.button){display:inline-flex;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}
+  .mobileOnly{display:none}
+- .selections :global(.home-tabs){width:calc(100% - 260px);height:44px!important;margin-bottom:12px!important}
+- .selections :global(.home-tabs)~:global([data-slot=tabs-content]) :global(.rail-controls){top:-64px}
+  .anuaSection:global(.wrap){width:100%;background:#f9f9fa}
+  .anuaLayout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:55px;align-items:start;width:min(1560px,100%);margin-inline:auto;padding:45px 40px}
+  .anuaSection .anuaBanner{aspect-ratio:1.47;margin-bottom:0}
+diff --git a/components/storefront.tsx b/components/storefront.tsx
+index b87a618180996382170b0da2b6079cca52635482..2c803886937983d6bded324efff2064ba28b7a68 100644
+--- a/components/storefront.tsx
++++ b/components/storefront.tsx
+@@ -35,7 +35,7 @@ export default function Storefront({selections,collectionPhotos,highlights,brand
+  <AutumnEditorialPromo/></div>
+  <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/><ViewMore href="/catalog" label="Перейти в каталог" className={ownerStyles.mobileOnly}/></section>
+  <GraceCollections photos={collectionPhotos}/>
+- <section className={'wrap home-section '+ownerStyles.selections}><div className="section-heading"><h2>Наши подборки</h2></div><Tabs value={category} onValueChange={setCategory}><TabsList variant="line" className="home-tabs">{Object.entries(labels).map(([k,v])=><TabsTrigger value={k} key={k}>{v}</TabsTrigger>)}</TabsList>{Object.keys(labels).map(k=><TabsContent value={k} key={k}><ProductRail products={selections[k]||[]} label={labels[k]} controlsLeading={<Link href={'/catalog/'+k} className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/></TabsContent>)}</Tabs><ViewMore href={'/catalog/'+category} className={ownerStyles.mobileOnly}/></section>
++ <section className="wrap home-section"><div className="section-heading"><h2>Наши подборки</h2></div><Tabs value={category} onValueChange={setCategory}><TabsList variant="line" className="home-tabs">{Object.entries(labels).map(([k,v])=><TabsTrigger value={k} key={k}>{v}</TabsTrigger>)}</TabsList>{Object.keys(labels).map(k=><TabsContent value={k} key={k}><ProductRail products={selections[k]||[]} label={labels[k]}/></TabsContent>)}</Tabs><ViewMore href={'/catalog/'+category}/></section>
+  <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua"><div className={ownerStyles.anuaLayout}><div className={styles.anua+' '+ownerStyles.anuaBanner}><div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua" brandFocus/></div></section>
+  <section className="wrap home-section"><div className="section-heading"><h2>Парфюмерия</h2><Link href="/catalog/fragrance" className="text-link">Все ароматы <ChevronRight size={17}/></Link></div><ProductRail products={selections.fragrance} label="Парфюмерия"/></section>
+  {journal}

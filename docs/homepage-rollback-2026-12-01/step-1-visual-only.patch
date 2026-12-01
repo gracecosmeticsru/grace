@@ -1,0 +1,37 @@
+diff --git a/components/homepage-owner.module.css b/components/homepage-owner.module.css
+index be1b71ae3bb97253f2d3496beb946e3eb0268642..8959c3602e69c9ce0fe8b49a6693c3bf4d5115fb 100644
+--- a/components/homepage-owner.module.css
++++ b/components/homepage-owner.module.css
+@@ -1,7 +1,6 @@
+ .viewAll:global(.button){display:none}
+ .anuaLayout{display:contents}
+ @media(min-width:761px){
+- .reels :global(.section-heading){padding-right:260px!important}
+  .viewAll:global(.button){display:inline-flex;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}
+  .mobileOnly{display:none}
+  .selections :global(.home-tabs){width:calc(100% - 260px);height:44px!important;margin-bottom:12px!important}
+diff --git a/components/storefront.tsx b/components/storefront.tsx
+index b87a618180996382170b0da2b6079cca52635482..8a796adccb75b38d52a32cc2679ba06396e00383 100644
+--- a/components/storefront.tsx
++++ b/components/storefront.tsx
+@@ -33,7 +33,7 @@ export default function Storefront({selections,collectionPhotos,highlights,brand
+  <Hero/>
+  <div className="wrap"><nav className="category-shortcuts" aria-label="Быстрый выбор категории">{nodes.filter(n=>!n.parent).map(n=><Link key={n.path} href={'/catalog/'+n.path}><span className={'shortcut-icon icon-'+n.path}><CategoryIcon name={n.path} size={30}/></span><span>{n.name}</span></Link>)}<Link href="/catalog/skincare/extra/7"><span className="shortcut-icon"><CategoryIcon name="spf" size={30}/></span><span>SPF</span></Link><Link href="/catalog/makeup/more/2"><span className="shortcut-icon"><CategoryIcon name="sets" size={30}/></span><span>Наборы</span></Link></nav>
+  <AutumnEditorialPromo/></div>
+- <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/><ViewMore href="/catalog" label="Перейти в каталог" className={ownerStyles.mobileOnly}/></section>
++ <section className="wrap home-section" id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс"/><ViewMore href="/catalog" label="Перейти в каталог"/></section>
+  <GraceCollections photos={collectionPhotos}/>
+  <section className={'wrap home-section '+ownerStyles.selections}><div className="section-heading"><h2>Наши подборки</h2></div><Tabs value={category} onValueChange={setCategory}><TabsList variant="line" className="home-tabs">{Object.entries(labels).map(([k,v])=><TabsTrigger value={k} key={k}>{v}</TabsTrigger>)}</TabsList>{Object.keys(labels).map(k=><TabsContent value={k} key={k}><ProductRail products={selections[k]||[]} label={labels[k]} controlsLeading={<Link href={'/catalog/'+k} className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/></TabsContent>)}</Tabs><ViewMore href={'/catalog/'+category} className={ownerStyles.mobileOnly}/></section>
+  <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua"><div className={ownerStyles.anuaLayout}><div className={styles.anua+' '+ownerStyles.anuaBanner}><div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua" brandFocus/></div></section>
+diff --git a/components/variant-product-card.module.css b/components/variant-product-card.module.css
+index e5106fb2f6025182687c716704612d4d5f234b45..45c81b40ef2161bac061ff5e82ae385a3cba509b 100644
+--- a/components/variant-product-card.module.css
++++ b/components/variant-product-card.module.css
+@@ -21,7 +21,6 @@
+ .visual:focus-visible{outline-offset:-4px}
+ @media(min-width:761px){
+  .price{grid-row:3}.buy,.waiting{grid-row:4}.note{grid-row:5}
+- .noDesktopPrice,.previewNotice{display:none}
+  .brandName .titleLead{display:block;font-size:14px;line-height:1.5}
+  .brandName .titleEnglish{display:block;margin-top:5px;font-size:15px;font-weight:700;line-height:1.3}
+ }

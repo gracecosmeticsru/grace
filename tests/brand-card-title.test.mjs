@@ -116,3 +116,38 @@ test('measurement removal handles joined units, multipacks, counts and authored 
   assert.equal(productCardAccessibleName('Крем ma:nyo 50мл · 101 Cotton'), 'Крем ma:nyo 50мл · 101 Cotton');
   assert.equal(productCardAccessibleName('Исходное имя 50 мл',{ru:'Крем: для лица 50 мл',en:'Brand Cream50ml'}),'Исходное имя 50 мл · Крем для лица · Brand Cream');
 });
+
+test('only the exact contradictory factory-miniature format is shortened for display',()=>{
+  for(const label of ['Отливант Заводская миниатюра 5 мл','отливант  заводская миниатюра 3,5 мл']){
+    assert.deepEqual(productCardTitle("Dior J'adore L'Or",'Dior',label),{description:'Миниатюра',title:"Dior J'adore L'Or"});
+  }
+  const copy={ru:'Духи с жасмином'};
+  assert.equal(productCardTitle("Dior J'adore L'Or",'Dior','Отливант Заводская миниатюра 3,5 мл',copy).description,'Духи с жасмином · Миниатюра');
+  for(const [label,description] of [
+    ['Отливант 5 мл',''],['Флакон 50 мл',''],['Отливант','Отливант'],
+    ['Заводская миниатюра 5 мл','Заводская миниатюра'],
+    ['Отливант Заводская миниатюра Edition 2','Отливант Заводская миниатюра Edition 2'],
+    ['101 Cotton','101 Cotton'],['SPF50+ PA++++','SPF50+ PA++++'],['Series 10','Series 10'],
+  ])assert.equal(productCardTitle('Brand Product','Brand',label).description,description,label);
+  const fullName="Dior J'adore L'Or · Отливант Заводская миниатюра 3,5 мл";
+  assert.equal(productCardAccessibleName(fullName),fullName);
+  assert.equal(productCardAccessibleName(fullName,copy),fullName+' · Духи с жасмином');
+});
+
+test('all five catalogue factory miniatures retain their format without changing the source variants',()=>{
+  const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
+  const found=[];
+  for(const product of products)for(const variant of product.variants){
+    const label=product.decant&&variant.format!=='Флакон'?`Отливант ${variant.label}`:variant.label;
+    if(!/^Отливант Заводская миниатюра$/i.test(stripCardMeasurements(label)))continue;
+    found.push(variant.id);
+    const original=JSON.stringify(variant);
+    assert.equal(productCardTitle(product.name,product.brand,label).description,'Миниатюра');
+    assert.equal(JSON.stringify(variant),original);
+    const fullName=product.name+' · '+label;
+    assert.equal(productCardAccessibleName(fullName),fullName);
+  }
+  assert.deepEqual(found.sort(),[
+    'perf-0179-01314e65','perf-0180-a31664df','perf-0181-01314e65','perf-0182-e7ab2aa7','perf-0183-863ca9c8',
+  ]);
+});

@@ -1,0 +1,12 @@
+diff --git b/lib/brand-card-title.ts a/lib/brand-card-title.ts
+index 542cf86..a961882 100644
+--- b/lib/brand-card-title.ts
++++ a/lib/brand-card-title.ts
+@@ -45,7 +45,6 @@ export function productCardTitle(name:string,brand='',variantLabel='',copy?:Prod
+   description=tidy(stripCardMeasurements(copy?.ru?.trim()||description).replace(/[:：]/g,' '));
+   title=stripCardMeasurements(copy?.en?.trim()||tidy(title));
+   let visibleVariant=stripCardMeasurements(variantLabel).replace(/[:：]/g,' ').trim();
+-  if(/^Отливант Заводская миниатюра$/i.test(visibleVariant))visibleVariant='Миниатюра';
+   if(visibleVariant!==variantLabel.trim()&&/^(?:флакон|отливант|объём|объем|вес|набор)$/i.test(visibleVariant))visibleVariant='';
+   const numericVariant=/^\d+(?:[.,]\d+)?$/.test(visibleVariant);
+   const containsVariant=(value:string)=>numericVariant

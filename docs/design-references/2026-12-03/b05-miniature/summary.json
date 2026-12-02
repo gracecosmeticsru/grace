@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "baseline": "4733c583a6f58d148f626d5ae04a588294fb9d4d",
+  "completedAt": "2026-12-02T23:50:35.359Z",
+  "scope": "Exact processed factory miniature label only; no copy/data/UI-layout change",
+  "summary": {
+    "status": "PASS",
+    "censusVariants": 6089,
+    "changedRU": 5,
+    "unchanged": 6084,
+    "englishChanges": 0,
+    "accessibleNameChanges": 0,
+    "routeRows": 37,
+    "routePassed": 37,
+    "pdpPassed": 5,
+    "proposalPreflight": "PASS_PREFLIGHT_ONLY",
+    "hashesStable": true,
+    "errors": 0,
+    "pageErrors": 0,
+    "writes": 0
+  },
+  "changedVariantIds": [
+    "perf-0179-01314e65",
+    "perf-0180-a31664df",
+    "perf-0181-01314e65",
+    "perf-0182-e7ab2aa7",
+    "perf-0183-863ca9c8"
+  ],
+  "factoryMiniatures": {
+    "rows": 25,
+    "passed": 25,
+    "widths": [
+      320,
+      428,
+      761,
+      1440,
+      1920
+    ]
+  },
+  "controls": [
+    {
+      "kind": "ordinary-decant",
+      "productId": "gc003879",
+      "variantId": "gc003879-48d46f94",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    },
+    {
+      "kind": "bottle",
+      "productId": "perf-0180",
+      "variantId": "perf-0180-3c867eda",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    },
+    {
+      "kind": "shade",
+      "productId": "parent-0024",
+      "variantId": "gc000201",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    },
+    {
+      "kind": "series-X10",
+      "productId": "gc000804",
+      "variantId": "gc000804",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    },
+    {
+      "kind": "SPF50",
+      "productId": "gc002340",
+      "variantId": "gc002340",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    },
+    {
+      "kind": "numeric-shade",
+      "productId": "parent-0054",
+      "variantId": "gc004469",
+      "rows": 2,
+      "passed": 2,
+      "widths": [
+        320,
+        761
+      ]
+    }
+  ],
+  "pdp": {
+    "passed": 5,
+    "total": 5,
+    "scope": "Original factory-miniature labels and selected variant remain on live PDP"
+  },
+  "proposalPreflight": {
+    "status": "PASS_PREFLIGHT_ONLY",
+    "applied": false,
+    "total": 16,
+    "passed": 16,
+    "scope": "Isolated source-font/style DOM preflight only. Dior RU is not present in the unchanged live copy map; source provenance not independently re-researched."
+  },
+  "protectedDiff": [
+    "lib/brand-card-title.ts"
+  ],
+  "sourceBefore": {
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "data/product-card-copy.json": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "components/product-detail.tsx": "f0760821cf68ded12aa927bb2485158ae35642744aef99a8b8372f5b44f76aa3"
+  },
+  "sourceAfter": {
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "data/product-card-copy.json": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "components/product-detail.tsx": "f0760821cf68ded12aa927bb2485158ae35642744aef99a8b8372f5b44f76aa3"
+  },
+  "hashesStable": true,
+  "visualReview": {
+    "status": "PASS",
+    "screenshots": [
+      "perf-0180-320.png",
+      "perf-0181-761.png"
+    ],
+    "observations": [
+      "Миниатюра is legible without word split at 320 and 761.",
+      "English names retained. Existing missing photos/desktop waiting controls remain as before.",
+      "Dior new Russian descriptions are still unapplied."
+    ]
+  },
+  "method": "Isolated Chrome, native 15px scrollbar, hydration/CSS/fonts readiness, real catalog queries. No user windows, storage writes, purchase clicks or order requests.",
+  "review": {
+    "runtimeCallers": [
+      "components/variant-product-card.tsx:30"
+    ],
+    "accessibleName": "Independent unchanged path via lib/variant-product.ts and productCardAccessibleName",
+    "tests": "Both added tests read; actual independent full6089 formatter comparison supersedes relying on developer report.",
+    "findings": []
+  },
+  "setupAttempt": "Initial harness stopped before any browser work because nonexistent Chanel N5 catalogue control was requested. Actual numeric shade10 substituted; preserved setup-attempt-control-missing.json. Not a product failure.",
+  "limitations": [
+    "No physical phone/Safari or owner visual acceptance.",
+    "No earlier860-content rerun, source provenance re-audit or all-site audit.",
+    "Dior RU proposals remain applied=false and require a future separately authorized application."
+  ]
+}

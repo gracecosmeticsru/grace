@@ -45,6 +45,7 @@ export function productCardTitle(name:string,brand='',variantLabel='',copy?:Prod
   description=tidy(stripCardMeasurements(copy?.ru?.trim()||description).replace(/[:：]/g,' '));
   title=stripCardMeasurements(copy?.en?.trim()||tidy(title));
   let visibleVariant=stripCardMeasurements(variantLabel).replace(/[:：]/g,' ').trim();
+  if(/^Отливант Заводская миниатюра$/i.test(visibleVariant))visibleVariant='Миниатюра';
   if(visibleVariant!==variantLabel.trim()&&/^(?:флакон|отливант|объём|объем|вес|набор)$/i.test(visibleVariant))visibleVariant='';
   const numericVariant=/^\d+(?:[.,]\d+)?$/.test(visibleVariant);
   const containsVariant=(value:string)=>numericVariant

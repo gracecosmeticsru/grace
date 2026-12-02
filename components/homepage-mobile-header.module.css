@@ -1,0 +1,49 @@
+/* Existing licensed Montserrat subsets; scoped to the mobile homepage menu. */
+@font-face{font-family:'Grace Header Montserrat';font-style:normal;font-weight:400 500;font-display:swap;src:url('/fonts/montserrat-cyrillic-400-500.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Grace Header Montserrat';font-style:normal;font-weight:400 500;font-display:swap;src:url('/fonts/montserrat-latin-400-500.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Grace Header Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-cyrillic-700.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Grace Header Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-latin-700.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+.action{display:none}
+@media(max-width:760px){
+ .header:global(.site-header){background:#fff;border-bottom:1px solid #f5f5f5;color:#222}
+ .header :global(.header-inner.wrap){display:flex;align-items:center;width:100%;height:62px;min-height:62px;padding:0 7px 0 0;gap:0}
+ .header :global(.mobile-menu){flex:0 0 58px;width:58px;height:62px;justify-content:center}
+ .header :global(.mobile-menu svg){width:20px;height:20px}
+ .header :global(.header-wordmark){flex:0 1 156px;min-width:0;padding:0 5px 0 0}
+ /* Source PNG dark bounds y131..717/778: center the visible mark, not its white canvas. */
+ .header :global(.header-wordmark .brand-logo){width:156px;max-width:100%;max-height:60px;height:auto;filter:grayscale(1) contrast(2);mix-blend-mode:multiply;transform:translateY(-4.563%)}
+ .header :global(.header-actions){display:flex;flex:0 0 auto;align-items:center;width:auto;margin-left:auto;gap:0}
+ .header .action,.header :global(.header-actions) .bag{display:flex;align-items:center;justify-content:center;flex:0 0 40px;min-width:40px;width:40px;height:62px;min-height:44px;padding:0;color:#777;border:0;background:transparent}
+ .header .action svg,.header .bag svg{width:18px;height:18px;stroke-width:1.75}
+ .header .action:hover,.header .bag:hover{color:#222}
+ .header :global(.header-actions > .header-action):not(.bag){display:none}
+ .header .bag>span:last-child{display:none}
+ .header .bag :global(.count-icon){display:flex}
+ .header .bag :global(.count-icon b){top:-6px;right:-8px;font-size:9px;min-width:15px;line-height:15px}
+ .header :global(.main-nav),.promotions{display:none}
+ .header :global(.search-area){display:none;position:absolute;top:62px;left:0;right:0;z-index:2;padding:12px 16px;background:#fff;border-bottom:1px solid #eee}
+ .header.searchExpanded :global(.search-area){display:block}
+ .header :global(.search-suggestions){left:16px;right:16px;width:auto;max-height:calc(100dvh - 150px)}
+ .header .action:focus-visible,.header .bag:focus-visible{outline:2px solid var(--ring);outline-offset:-4px}
+ .catalog:global([data-slot=sheet-content]){display:block;inset:0 auto 0 0;width:300px;max-width:100%;height:100dvh;max-height:100dvh;padding:0;border:0;border-radius:0;overflow:hidden auto;overscroll-behavior:contain;background:#fff;color:#333;box-shadow:3px 0 10px #00000073;font-family:'Grace Header Montserrat',Arial,sans-serif;animation-duration:.4s}
+ .overlay:global([data-slot=sheet-overlay]){background:rgb(58 63 68 / 70%)}
+ .level{width:100%;min-height:100%;background:#fff}
+ .root,.categories{display:flex;flex-direction:column}
+ .root>a,.root>button,.categories>a,.categories>button{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:62px;padding:19px 20px 20px 19px;border:0;border-bottom:1px solid #f2f2f2;background:#fff;color:inherit;text-align:left;font-size:18.2px;font-weight:400;line-height:22px;text-decoration:none}
+ .root>a,.root>button{font-size:16.8px;font-weight:700}
+ .root svg,.categories svg{width:10px;height:10px;flex-shrink:0;margin-left:12px;color:#999}
+ .back,.levelTitle{display:flex;align-items:center;width:100%;min-height:64px;border:0;border-bottom:1px solid #f2f2f2;padding:22px 20px 23px 19px;font-size:15px;line-height:18px;text-align:left;background:#fff;color:#333}
+ .back{gap:19px;color:#999}
+ .levelTitle{font-weight:700;background:#fbfbfb}
+ .close{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .close:focus-visible{position:relative;display:grid;place-items:center;width:100%;height:44px;clip-path:none;white-space:normal;color:#333;background:#fff}
+ .catalog a:focus-visible,.catalog button:focus-visible{outline:2px solid var(--ring);outline-offset:-3px}
+ .forwards{animation:nextLevel .2s ease-in-out}
+ .backwards{animation:previousLevel .2s ease-in-out}
+ @keyframes nextLevel{from{transform:translateX(100%)}to{transform:translateX(0)}}
+ @keyframes previousLevel{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+}
+@media(max-width:400px){.header :global(.header-wordmark){flex-basis:112px}.header :global(.header-wordmark .brand-logo){width:112px}}
+@media(max-width:340px){.header :global(.mobile-menu){flex-basis:44px;width:44px}.header .action,.header :global(.header-actions) .bag{flex-basis:36px;width:36px;min-width:36px}}
+@media(min-width:761px){.catalog:global([data-slot=sheet-content]),.overlay:global([data-slot=sheet-overlay]){display:none}}
+@media(prefers-reduced-motion:reduce){.catalog:global([data-slot=sheet-content]),.overlay:global([data-slot=sheet-overlay]),.forwards,.backwards{animation:none!important;transition:none!important}}

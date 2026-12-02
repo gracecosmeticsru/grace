@@ -1,0 +1,527 @@
+{
+  "task": "TASK-20261202-001",
+  "scope": "B01 mobile homepage header and upper catalog only",
+  "baseline": {
+    "url": "http://127.0.0.1:5190/",
+    "sha": "3e0b4f60b6e99f9f6c224fb49bfa7486217f4110"
+  },
+  "candidate": "http://127.0.0.1:5191/",
+  "status": "TECHNICAL_QA_PASS_OWNER_NOT_ACCEPTED",
+  "time": "2026-12-02T13:16:33.231Z",
+  "runner": "Isolated installed headless Chrome via Playwright, DPR1; existing user browsers untouched",
+  "assertions": {
+    "main": {
+      "checks": 285,
+      "passed": 285,
+      "failed": []
+    },
+    "normalAndLogo": {
+      "checks": 9,
+      "failed": []
+    },
+    "total": 304,
+    "failed": 0,
+    "fontFinal": {
+      "checks": 10,
+      "failed": []
+    }
+  },
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      428,
+      926
+    ],
+    [
+      600,
+      900
+    ],
+    [
+      760,
+      900
+    ],
+    [
+      761,
+      900
+    ],
+    [
+      1024,
+      900
+    ],
+    [
+      1440,
+      1000
+    ]
+  ],
+  "geometry": {
+    "390": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 160.25
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 63
+      },
+      "logo": {
+        "box": {
+          "x": 58,
+          "y": 8.543914794921875,
+          "w": 107,
+          "h": 41.15625
+        },
+        "blend": "multiply",
+        "filter": "grayscale(1) contrast(2)",
+        "loaded": true
+      }
+    },
+    "428": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 428,
+        "h": 160.25
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 428,
+        "h": 63
+      },
+      "logo": {
+        "box": {
+          "x": 58,
+          "y": -0.69769287109375,
+          "w": 151,
+          "h": 58.09375
+        },
+        "blend": "multiply",
+        "filter": "grayscale(1) contrast(2)",
+        "loaded": true
+      }
+    },
+    "600": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 160.25
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 63
+      },
+      "logo": {
+        "box": {
+          "x": 58,
+          "y": -0.69769287109375,
+          "w": 151,
+          "h": 58.09375
+        },
+        "blend": "multiply",
+        "filter": "grayscale(1) contrast(2)",
+        "loaded": true
+      }
+    },
+    "760": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 160.25
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 63
+      },
+      "logo": {
+        "box": {
+          "x": 58,
+          "y": -0.69769287109375,
+          "w": 151,
+          "h": 58.09375
+        },
+        "blend": "multiply",
+        "filter": "grayscale(1) contrast(2)",
+        "loaded": true
+      }
+    },
+    "761": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 761,
+        "h": 140
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 761,
+        "h": 140
+      },
+      "logo": {
+        "box": {
+          "x": 24,
+          "y": 10,
+          "w": 194,
+          "h": 74
+        },
+        "blend": "screen",
+        "filter": "grayscale(1) contrast(2) invert(1)",
+        "loaded": true
+      }
+    },
+    "1024": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 140
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 140
+      },
+      "logo": {
+        "box": {
+          "x": 24,
+          "y": 10,
+          "w": 194,
+          "h": 74
+        },
+        "blend": "screen",
+        "filter": "grayscale(1) contrast(2) invert(1)",
+        "loaded": true
+      }
+    },
+    "1440": {
+      "beforeHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 140
+      },
+      "afterHeader": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 140
+      },
+      "logo": {
+        "box": {
+          "x": 120,
+          "y": 10,
+          "w": 194,
+          "h": 74
+        },
+        "blend": "screen",
+        "filter": "grayscale(1) contrast(2) invert(1)",
+        "loaded": true
+      }
+    }
+  },
+  "menu": {
+    "width": 300,
+    "heights": [
+      844,
+      926,
+      900
+    ],
+    "allCategories": 117,
+    "levels": 3,
+    "normalMotionClose": [
+      {
+        "method": "Escape",
+        "animation": "0.4s",
+        "settledMs": 407,
+        "active": "Открыть каталог"
+      },
+      {
+        "method": "overlay",
+        "animation": "0.4s",
+        "settledMs": 462,
+        "active": "Открыть каталог"
+      },
+      {
+        "method": "keyboard-close",
+        "animation": "0.4s",
+        "settledMs": 445,
+        "active": "Открыть каталог"
+      }
+    ]
+  },
+  "logoInk": {
+    "390": {
+      "minX": 66,
+      "maxX": 155,
+      "minY": 15,
+      "maxY": 46,
+      "count": 301,
+      "centerY": 31,
+      "headerCenter": 31.5,
+      "darkDensity": 0.10451388888888889
+    },
+    "428": {
+      "minX": 70,
+      "maxX": 196,
+      "minY": 9,
+      "maxY": 52,
+      "count": 609,
+      "centerY": 31,
+      "headerCenter": 31.5,
+      "darkDensity": 0.10898353614889048
+    },
+    "600": {
+      "minX": 70,
+      "maxX": 196,
+      "minY": 9,
+      "maxY": 52,
+      "count": 609,
+      "centerY": 31,
+      "headerCenter": 31.5,
+      "darkDensity": 0.10898353614889048
+    }
+  },
+  "font": {
+    "beforeSynthetic": {
+      "time": "2026-12-02T13:07:06.110Z",
+      "css": {
+        "family": "\"Grace Header Montserrat\", Arial, sans-serif",
+        "weight": "700",
+        "faces": [
+          {
+            "family": "Grace Header Montserrat",
+            "status": "loaded",
+            "weight": "400 500"
+          },
+          {
+            "family": "Grace Header Montserrat",
+            "status": "loaded",
+            "weight": "400 500"
+          }
+        ]
+      },
+      "actualPlatformFonts": {
+        "fonts": [
+          {
+            "familyName": "Montserrat Thin",
+            "postScriptName": "Montserrat-Thin-Medium",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      }
+    },
+    "final": {
+      "rootPlatform": {
+        "fonts": [
+          {
+            "familyName": "Montserrat Thin",
+            "postScriptName": "MontserratThin-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nestedPlatform": {
+        "fonts": [
+          {
+            "familyName": "Montserrat Thin",
+            "postScriptName": "Montserrat-Thin",
+            "isCustomFont": true,
+            "glyphCount": 8
+          }
+        ]
+      },
+      "titlePlatform": {
+        "fonts": [
+          {
+            "familyName": "Montserrat Thin",
+            "postScriptName": "MontserratThin-Bold",
+            "isCustomFont": true,
+            "glyphCount": 4
+          }
+        ]
+      },
+      "requests": [
+        {
+          "url": "http://127.0.0.1:5191/fonts/montserrat-cyrillic-700.woff2",
+          "status": 200
+        },
+        {
+          "url": "http://127.0.0.1:5191/fonts/montserrat-latin-700.woff2",
+          "status": 200
+        }
+      ],
+      "faces": [
+        {
+          "family": "Grace Header Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        },
+        {
+          "family": "Grace Header Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        },
+        {
+          "family": "Grace Header Montserrat",
+          "weight": "700",
+          "status": "loaded"
+        },
+        {
+          "family": "Grace Header Montserrat",
+          "weight": "700",
+          "status": "loaded"
+        }
+      ],
+      "rootRows": [
+        {
+          "text": "Каталог",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Бренды A–Я",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "K-Beauty",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Люкс",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Подарки",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Миниатюры",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Из наших Reels",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Sale",
+          "height": 62,
+          "weight": "700",
+          "size": "16.8px"
+        },
+        {
+          "text": "Помощь — связаться с Grace",
+          "height": 84,
+          "weight": "700",
+          "size": "16.8px"
+        }
+      ],
+      "note": "Actual static700 custom font used, no synthetic bold. Long original Help label wraps naturally into84px; other root rows62px. Final font-only change covered by narrow10-assertion rerun; full285 not repeated."
+    }
+  },
+  "coordinatorCua": {
+    "provenance": "Coordinator read-only CUA observation communicated to independent QA on 2026-12-02; separate from headless measurements",
+    "viewport": {
+      "width": 428,
+      "height": 926
+    },
+    "referenceUrl": "https://www.heybabescosmetics.com/",
+    "referenceLogoContainer": {
+      "x": 58,
+      "y": 0,
+      "w": 156,
+      "h": 60
+    },
+    "referenceLogoBlock": {
+      "x": 58,
+      "y": 0,
+      "w": 161,
+      "h": 62.2
+    },
+    "referenceImg": {
+      "x": 58,
+      "y": 4.5625,
+      "w": 155.975,
+      "h": 53.9125,
+      "naturalW": 217,
+      "naturalH": 75
+    },
+    "graceImg": {
+      "x": 58,
+      "y": -0.70053,
+      "w": 151,
+      "h": 58.0875
+    },
+    "graceInkCenter": 30.96,
+    "graceHeaderCenter": 31.4,
+    "note": "Different original wordmark aspect ratios preserved. Coordinator also confirmed visible compact header, menu300, Catalog→Makeup, search Escape and account focus."
+  },
+  "preservation": [
+    "Homepage text/links/images and section dimensions at all7widths",
+    "Desktop header visible geometry at761/1024/1440",
+    "Old bottom catalog428 and desktop catalog1440",
+    "Other-route header/content/main geometry: catalog, first product and blog at428/1440",
+    "Footer and bottom navigation content/dimensions"
+  ],
+  "interactions": [
+    "All117 category paths rendered through UI levels and checked; deep leaf link navigates",
+    "Search q submit, query clear, history persistence/clear, brand links and Escape focus",
+    "Upper/bottom account close focus and760→761 fallback",
+    "Upper catalog760→761 closes with visible desktop focus",
+    "Tab trapping, Escape/overlay/keyboard close; body unlocked after normal animation",
+    "One isolated cart addition updates header count and bag navigation; no checkout"
+  ],
+  "screenshots": [
+    "b01-before-428.png",
+    "b01-after-428.png",
+    "b01-menu-428.png",
+    "b01-menu-nested-428.png"
+  ],
+  "localEvidence": ".unlazy/b01-qa/{run.cjs,result.json,normal-and-logo.cjs,normal-and-logo.json,menu-fonts.json}{font-final.cjs,font-final.json}",
+  "limitations": [
+    "Headless direct reference attempt timed out after30s; reference DOM at428 supplied separately by coordinator",
+    "390/600 reference-logo widths derive from sourceCSS; reference computed observations supplied only at428",
+    "No physical iPhone/Safari or other browser engines",
+    "Telephone href verified; no real phone call",
+    "Owner acceptance, merge into original checkout, public deployment and push not performed"
+  ],
+  "sourceHashes": {
+    "components/store-shell.tsx": "d0e06def5c3d645a1306263c43903e9422851f0e8bc680c83233edc48d530b99",
+    "components/ui/sheet.tsx": "b28a0f2dc7e28762555e633cc2ec1ddd1117a9ca62f33eafb99cee09e1983dc4",
+    "components/homepage-mobile-catalog.tsx": "9e72f6dab21efed0b50a131a3d47123b14db563e345e91e27760f26d6d90fb16",
+    "components/homepage-mobile-header.module.css": "0ebd016da67ec1cd209f30ebdbfa31bd115da88239ab40b41d31d40d5a1786e7",
+    "lib/account-focus.ts": "add785083131597782b7cb9cea22bef155a17ffc9f86cb6649eb19398c4e7d18",
+    "tests/account-focus.test.mjs": "8dcfaf19d0e319c814cabeff0d4bfced98c12c4e268a66d84d3cd033a507f140",
+    "public/fonts/montserrat-cyrillic-700.woff2": "c6880741986ff5648d6b6c08ebbacfe7ba77861a002bff2643b8af4221f40d34",
+    "public/fonts/montserrat-latin-700.woff2": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+    "public/fonts/OFL-Montserrat.txt": "1326128ea94d4c0940b13ca6c9ad2888fe395ee02d4b0beb4d628f50e84aa427"
+  }
+}

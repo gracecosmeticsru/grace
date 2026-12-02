@@ -1,0 +1,77 @@
+{
+  "at": "2026-12-02",
+  "site": "https://www.heybabescosmetics.com/",
+  "source": "Independent reference agent: dynamic New arrivals DOM at428/1440 plus raw public CSS; root reviewed implementation proof.",
+  "css": "https://www.heybabescosmetics.com/local/templates/aspro_max/components/bitrix/catalog.section/catalog_block_banner/style.css?17706411945064",
+  "font": "Montserrat, actual400/500/700; existing OFL Grace assets reused",
+  "mobile428": {
+    "ru": {
+      "fontSize": 11,
+      "lineHeight": 18.7,
+      "weight": 500,
+      "maxLines": 2
+    },
+    "english": {
+      "fontSize": 13,
+      "lineHeight": 19.5,
+      "weight": 700,
+      "paddingTop": 5
+    },
+    "title": {
+      "maxLines": 5,
+      "minHeight": 0,
+      "variableHeight": true
+    },
+    "buy": {
+      "width": 171,
+      "height": 31.65625,
+      "fontSize": 10.2662,
+      "lineHeight": 14.666,
+      "weight": 400,
+      "letterSpacing": 0.8,
+      "transform": "uppercase",
+      "padding": "8px 5px 7px",
+      "radius": 0
+    },
+    "favorite": {
+      "circle": 32,
+      "svg": "16x13"
+    },
+    "navigation": {
+      "headingFontSize": 22.4,
+      "headingWeight": 500,
+      "linkFontSize": 10.08,
+      "linkLineHeight": 13.104,
+      "linkWeight": 400,
+      "linkLetterSpacing": 0.8,
+      "rightInset": 16,
+      "linkWidth": 91.765625
+    }
+  },
+  "desktop1440": {
+    "ru": {
+      "fontSize": 14,
+      "lineHeight": 23.8,
+      "weight": 500,
+      "maxLines": 2
+    },
+    "english": {
+      "fontSize": 15,
+      "lineHeight": 19.6061,
+      "weight": 700,
+      "paddingTop": 5
+    },
+    "buy": "Hidden outside hover; visible desktop geometry NOT VERIFIED, not copied into Grace"
+  },
+  "adaptations": {
+    "buy": "Grace visible rectangle32 and hit44; original Grace color/label/logic retained, glyph12 proportional reduction. Remains visible on desktop.",
+    "favorite": "Original Grace circle44/SVG21 scaled to visible32/SVG15.2727; hit44. Hover fills only heart light purple.",
+    "navigationColor": "Grace #707070 instead of reference #999; actual backgroundrgb253252253 gives4.8387 contrast.",
+    "image": "Only border removed; original3:4 frame/background/padding/assets retained."
+  },
+  "limitations": [
+    "Physical Safari NOT RUN",
+    "Reference buy SVG19x16 exists in DOM; rendered visibility not confirmed",
+    "No invented English/Russian names; missing script fragment uses existing text fallback"
+  ]
+}

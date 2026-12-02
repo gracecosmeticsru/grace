@@ -1,0 +1,2867 @@
+diff --git a/.github/workflows/checks.yml b/.github/workflows/checks.yml
+index ed5584c..208370d 100644
+--- a/.github/workflows/checks.yml
++++ b/.github/workflows/checks.yml
+@@ -85,6 +85,7 @@ jobs:
+       - name: Safe regression tests
+         run: |
+           node --experimental-strip-types --test --test-reporter=tap --test-concurrency=1 \
++            tests/brand-card-title.test.mjs \
+             tests/catalog-variants.test.mjs \
+             tests/cdek-list-state.test.mjs \
+             tests/cdek-service.test.mjs \
+diff --git a/components/guest-checkout.tsx b/components/guest-checkout.tsx
+index b15b7c0..5e1bfe2 100644
+--- a/components/guest-checkout.tsx
++++ b/components/guest-checkout.tsx
+@@ -8,7 +8,8 @@ import {ProductImage} from './product-card';
+ import {Skeleton} from './ui/skeleton';
+ import {formatPrice} from '@/lib/pricing';
+ import {variantProductUrl} from '@/lib/variant-product';
+-import {demoInventory, stockNotice} from '@/lib/demo-inventory';
++import {isProductVisible} from '@/lib/product-visibility';
++
+ import {
+   checkoutTotal, checkoutUnavailableMessage, emptyCheckoutFields, prepareGuestOrder, submitGuestOrder,
+   type CheckoutErrors, type CheckoutFields,
+@@ -19,8 +20,11 @@ import {confirmOrderQuote, createOrderClient, orderSubmission} from '@/lib/order
+ import type {OrderQuoteLine, OrderSubmission} from '@/lib/order-contract';
+ import {storeDetails} from '@/lib/store-details';
+ 
++const hiddenBagMessage='В корзине есть товар, скрытый с витрины. Для новой заявки удалите его в корзине. Если заявка уже отправлялась, повторите неподтверждённую отправку.';
++
+ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pickupEnabled = true}: {ordersEnabled?: boolean; friendsOrders?: boolean; pickupEnabled?: boolean}) {
+   const {bag, ready, consumeOrder} = useShop();
++  const hiddenBag=bag.some(line=>!isProductVisible(line.product.id));
+   const [fields, setFields] = useState<CheckoutFields>({...emptyCheckoutFields, ...(!pickupEnabled ? {delivery: 'cdek-courier' as const} : {})});
+   const [errors, setErrors] = useState<CheckoutErrors>({});
+   const [message, setMessage] = useState('');
+@@ -202,6 +206,7 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
+             {confirmOrderQuote(review.submission, review.quote) ? <button type="button" className="button primary" disabled={busy} onClick={() => check(undefined, true)}>{friendsOrders ? 'Подтвердить изменения и отправить заявку' : 'Подтвердить изменения и сохранить тестовую заявку'}</button> : <p>Нет доступных позиций для подтверждения. Измените корзину.</p>}
+             <button type="button" className="button" disabled={busy} onClick={() => {setReview(null);setMessage('Изменения не приняты. Корзина и данные формы сохранены.');}}>Не принимать изменения</button>
+           </section>}
++          {hiddenBag&&<p role="status">{hiddenBagMessage} <Link href="/bag">Вернуться в корзину</Link></p>}
+           {(!review || uncertain) && <button type="submit" className="button primary" disabled={busy}>{busy ? 'Проверяем…' : uncertain ? 'Повторить неподтверждённую отправку' : friendsOrders ? 'Отправить заявку' : ordersEnabled ? 'Сохранить тестовую заявку' : 'Проверить данные'}<ArrowRight size={18}/></button>}
+           <p className={styles.hint}>{ordersEnabled ? 'Успех будет показан только после сохранения. При ошибке повторите отправку с теми же данными. Контакты не сохраняются в браузере и пропадут после перезагрузки.' : 'Проверка не отправляет заказ. Данные остаются только в открытой форме и не сохраняются после перезагрузки.'}</p>
+           <Link href="/legal/privacy" className={styles.privacy}>Политика конфиденциальности</Link>
+@@ -209,8 +214,8 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
+         <aside className={styles.summary} aria-labelledby="checkout-summary-title">
+           <div className={styles.summaryHeading}><h2 id="checkout-summary-title">Твой заказ</h2><Link href="/bag">Изменить</Link></div>
+           <ul className={styles.items}>{bag.map(line => <li key={line.variant.id}>
+-            <Link className={styles.image} href={variantProductUrl(line.product, line.variant)} aria-label={`${line.product.name}, ${line.variant.label}`}><ProductImage product={line.product} variant={line.variant}/></Link>
+-            <div className={styles.itemCopy}><span className="product-brand">{line.product.brand}</span><Link href={variantProductUrl(line.product, line.variant)}>{line.product.name}</Link>
++            {isProductVisible(line.product.id)?<Link className={styles.image} href={variantProductUrl(line.product, line.variant)} aria-label={`${line.product.name}, ${line.variant.label}`}><ProductImage product={line.product} variant={line.variant}/></Link>:<div className={styles.image}><ProductImage product={line.product} variant={line.variant}/></div>}
++            <div className={styles.itemCopy}><span className="product-brand">{line.product.brand}</span>{isProductVisible(line.product.id)?<Link href={variantProductUrl(line.product, line.variant)}>{line.product.name}</Link>:<><span>{line.product.name}</span><p>Товар скрыт с витрины</p></>}
+               <p>{line.variant.label} · {line.quantity} шт.</p><p className={styles.hint}>Код: {line.variant.sku || line.variant.id}</p>
+               <strong>{formatPrice(line.variant.price)}{line.quantity > 1 && ' / шт.'}</strong>
+             </div>
+@@ -218,7 +223,7 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
+           <div className={styles.total}><span>Сумма товаров · {bag.reduce((count, line) => count + line.quantity, 0)} шт.</span><strong>{formatPrice(total)}</strong></div>
+           {total === null && <p className={styles.hint}>Цена есть не у всех товаров. Сумму уточнит менеджер.</p>}
+           <p className={styles.deliveryNote}>{deliveryNote}</p>
+-          <p className={styles.hint}>{demoInventory.enabled && `${stockNotice} `}Цену и наличие подтвердит менеджер.</p>
++          <p className={styles.hint}>Цену и наличие подтвердит менеджер.</p>
+           <Link href="/bag" className={styles.back}><ArrowLeft size={16}/> Вернуться в корзину</Link>
+         </aside>
+       </div>
+diff --git a/components/homepage-owner.module.css b/components/homepage-owner.module.css
+index be1b71a..e0ab22f 100644
+--- a/components/homepage-owner.module.css
++++ b/components/homepage-owner.module.css
+@@ -1,5 +1,13 @@
+ .viewAll:global(.button){display:none}
++.reelsMobileViewAll{display:none}
+ .anuaLayout{display:contents}
++@media(max-width:760px){
++ .reels :global(.section-heading){position:relative;align-items:flex-start;min-height:0;margin-bottom:15px;padding:8px 104px 15px 0}
++ .reels :global(.section-heading) h2{max-width:none;margin:0;font:500 22.4px/25.2224px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:normal;color:#333}
++ .reelsMobileViewAll{display:block;position:absolute;top:20px;right:0;font:400 10.08px/13.104px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;color:#707070;text-decoration:none}
++ .reelsMobileViewAll::after{content:'';position:absolute;inset:-6px 0}
++ .reels :global(.rail-controls){display:none}
++}
+ @media(min-width:761px){
+  .reels :global(.section-heading){padding-right:260px!important}
+  .viewAll:global(.button){display:inline-flex;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}
+diff --git a/components/journal.tsx b/components/journal.tsx
+index eaddc4c..b196951 100644
+--- a/components/journal.tsx
++++ b/components/journal.tsx
+@@ -7,6 +7,7 @@ import collectionPhotos from '@/docs/step05a-photo-sources.json';
+ import VariantProductCard from './variant-product-card';
+ import JournalStrip from './journal-strip';
+ import styles from './journal.module.css';
++import {isProductVisible} from '@/lib/product-visibility';
+ 
+ export const articlePreviews=[{slug:'autumn-skincare',title:autumnEditorial.title,subtitle:autumnEditorial.subtitle,cover:autumnEditorial.cover,coverAlt:'Осенний ритуал ухода в тёплых оттенках',kicker:'СЕЗОННЫЙ УХОД'},...bodyArticles];
+ export const journalBrandNames=['Celimax','Anua','Dr. Althea','Charlotte Tilbury','Dior','Rare Beauty','Haus Labs'];
+@@ -25,5 +26,5 @@ export function HomeJournal(){return <>
+  </section>
+  </>;}
+ export function ArticleProducts({items=autumnProductVariants}:{items?:ReadonlyArray<{productId:string;variantId:string}>}){return <div className="product-grid">
+- {items.map(({productId,variantId})=>{const product=getProduct(productId),variant=product?.variants.find(item=>item.id===variantId);if(!product||!variant)throw new Error('Invalid article product variant: '+productId+'/'+variantId);const photo=collectionPhotos.find(item=>item.productId===productId&&item.variantId===variantId);const illustrated=photo?{...product,image:'/'+photo.publicPath.replace(/^public\//,'')}:product;return <VariantProductCard key={variant.id} product={illustrated} variant={variant}/>;})}
++ {items.filter(({productId})=>isProductVisible(productId)).map(({productId,variantId})=>{const product=getProduct(productId),variant=product?.variants.find(item=>item.id===variantId);if(!product||!variant)throw new Error('Invalid article product variant: '+productId+'/'+variantId);const photo=collectionPhotos.find(item=>item.productId===productId&&item.variantId===variantId);const illustrated=photo?{...product,image:'/'+photo.publicPath.replace(/^public\//,'')}:product;return <VariantProductCard key={variant.id} product={illustrated} variant={variant}/>;})}
+  </div>;}
+diff --git a/components/personal-pages.tsx b/components/personal-pages.tsx
+index 6b58c04..b29e66c 100644
+--- a/components/personal-pages.tsx
++++ b/components/personal-pages.tsx
+@@ -11,19 +11,21 @@ import {ProductImage} from './product-card';
+ import {SavedProductCard,useSavedProducts} from './saved-products';
+ import {savedProductId,savedProductKey} from '@/lib/shop-state';
+ import {formatPrice,hasPrice} from '@/lib/pricing';
+-import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
++import {demoInventory,purchaseQuantityLimit} from '@/lib/demo-inventory';
+ import {variantProductUrl} from '@/lib/variant-product';
++import {isProductVisible} from '@/lib/product-visibility';
+ export function Favorites(){
+  const {favorites,ready}=useShop();const [requestedPage,setPage]=useState(1);
+- const pages=Math.max(1,Math.ceil(favorites.length/24)),page=Math.min(requestedPage,pages);
+- const entries=favorites.slice((page-1)*24,page*24);
++ const visibleFavorites=favorites.filter(entry=>isProductVisible(savedProductId(entry)));
++ const pages=Math.max(1,Math.ceil(visibleFavorites.length/24)),page=Math.min(requestedPage,pages);
++ const entries=visibleFavorites.slice((page-1)*24,page*24);
+  const {products,loading,error,retry}=useSavedProducts(entries,ready);
+- return <main id="main" className="wrap personal-main"><div className="breadcrumbs"><Link href="/">Главная</Link><span>/</span><span>Избранное</span></div><span className="eyebrow">SAVED WITH LOVE</span><div className="catalog-title-row"><h1>То, что нравится</h1><span>{favorites.length} в избранном</span></div><p className="personal-intro">Твои находки сохранены в этом браузере.</p>{ready&&!favorites.length?<Empty className="personal-empty"><EmptyHeader><Heart size={42} strokeWidth={1}/><EmptyTitle>Здесь будет твоя коллекция</EmptyTitle><EmptyDescription>Нажми на сердечко у понравившегося товара, чтобы сохранить его.</EmptyDescription></EmptyHeader><Link href="/catalog" className="button primary">Найти любимое <ArrowUpRight size={18}/></Link></Empty>:error?<Empty><EmptyTitle>Не получилось загрузить избранное</EmptyTitle><button className="button primary" onClick={retry}>Повторить</button></Empty>:loading?<div className="product-grid">{[1,2,3,4].map(n=><Skeleton key={n} className="h-80"/>)}</div>:<><div className="product-grid favorites-grid">{entries.map((entry,index)=><SavedProductCard key={savedProductKey(entry)+index} entry={entry} product={products.find(product=>product.id===savedProductId(entry))} removable/>)}</div>{pages>1&&<Pagination className="catalog-pagination" aria-label="Страницы избранного"><PaginationContent><PaginationItem><PaginationLink href="#main" aria-label="Назад" aria-disabled={page===1} onClick={e=>{e.preventDefault();setPage(Math.max(1,page-1));}}><ChevronLeft size={18}/></PaginationLink></PaginationItem><PaginationItem><span>{page} / {pages}</span></PaginationItem><PaginationItem><PaginationLink href="#main" aria-label="Вперёд" aria-disabled={page===pages} onClick={e=>{e.preventDefault();setPage(Math.min(pages,page+1));}}><ChevronRight size={18}/></PaginationLink></PaginationItem></PaginationContent></Pagination>}</>}</main>;
++ return <main id="main" className="wrap personal-main"><div className="breadcrumbs"><Link href="/">Главная</Link><span>/</span><span>Избранное</span></div><span className="eyebrow">SAVED WITH LOVE</span><div className="catalog-title-row"><h1>То, что нравится</h1><span>{visibleFavorites.length} в избранном</span></div><p className="personal-intro">Твои находки сохранены в этом браузере.</p>{ready&&!visibleFavorites.length?<Empty className="personal-empty"><EmptyHeader><Heart size={42} strokeWidth={1}/><EmptyTitle>Здесь будет твоя коллекция</EmptyTitle><EmptyDescription>Нажми на сердечко у понравившегося товара, чтобы сохранить его.</EmptyDescription></EmptyHeader><Link href="/catalog" className="button primary">Найти любимое <ArrowUpRight size={18}/></Link></Empty>:error?<Empty><EmptyTitle>Не получилось загрузить избранное</EmptyTitle><button className="button primary" onClick={retry}>Повторить</button></Empty>:loading?<div className="product-grid">{[1,2,3,4].map(n=><Skeleton key={n} className="h-80"/>)}</div>:<><div className="product-grid favorites-grid">{entries.map((entry,index)=><SavedProductCard key={savedProductKey(entry)+index} entry={entry} product={products.find(product=>product.id===savedProductId(entry))} removable/>)}</div>{pages>1&&<Pagination className="catalog-pagination" aria-label="Страницы избранного"><PaginationContent><PaginationItem><PaginationLink href="#main" aria-label="Назад" aria-disabled={page===1} onClick={e=>{e.preventDefault();setPage(Math.max(1,page-1));}}><ChevronLeft size={18}/></PaginationLink></PaginationItem><PaginationItem><span>{page} / {pages}</span></PaginationItem><PaginationItem><PaginationLink href="#main" aria-label="Вперёд" aria-disabled={page===pages} onClick={e=>{e.preventDefault();setPage(Math.min(pages,page+1));}}><ChevronRight size={18}/></PaginationLink></PaginationItem></PaginationContent></Pagination>}</>}</main>;
+ }
+ export function Bag(){
+  const {bag,changeQuantity,ready}=useShop();const [copyFallback,setCopyFallback]=useState(false);
+  const text='Здравствуйте! Хочу уточнить цену и наличие товаров Grace Cosmetics:\n\n'+bag.map((b,i)=>`${i+1}. ${b.product.name}\nВариант: ${b.variant.label}\nКод: ${b.variant.sku||b.product.id.toUpperCase()}\nКоличество: ${b.quantity}`).join('\n\n')+'\n\nПожалуйста, уточните итоговую стоимость и условия доставки.';
+  const copy=async()=>{try{await navigator.clipboard.writeText(text);toast.success('Список скопирован. Теперь его можно отправить менеджеру.');}catch{setCopyFallback(true);toast.info('Выделите и скопируйте список ниже.');}};
+- return <main id="main" className="wrap personal-main"><div className="breadcrumbs"><Link href="/">Главная</Link><span>/</span><span>Корзина</span></div><span className="eyebrow">YOUR BEAUTY BAG</span><div className="catalog-title-row"><h1>Твоя корзина</h1><span>{bag.reduce((n,b)=>n+b.quantity,0)} шт.</span></div>{!ready?<Skeleton className="h-72 w-full"/>:!bag.length?<Empty className="personal-empty"><EmptyHeader><ShoppingBag size={42} strokeWidth={1}/><EmptyTitle>Время выбрать что-то для себя</EmptyTitle><EmptyDescription>Добавь товары в корзину, выбрав нужные объёмы и оттенки.</EmptyDescription></EmptyHeader><Link href="/catalog" className="button primary">Перейти в каталог <ArrowRight size={18}/></Link></Empty>:<div className="bag-layout"><div className="bag-items">{bag.map(b=><article className="bag-item" key={b.variant.id}><Link className="bag-image" href={variantProductUrl(b.product,b.variant)}><ProductImage product={b.product} variant={b.variant}/></Link><div className="bag-item-copy"><span className="product-brand">{b.product.brand}</span><Link href={variantProductUrl(b.product,b.variant)}>{b.product.name}</Link><p>{b.variant.label}</p>{demoInventory.enabled&&<p>{stockNotice}{b.quantity>purchaseQuantityLimit?' · Ранее сохранённое количество не изменено':''}</p>}<span className="bag-price">{formatPrice(b.variant.price)}</span><div className="quantity-control"><button aria-label={'Уменьшить количество '+b.product.name} onClick={()=>changeQuantity(b.variant.id,b.quantity-1)}><Minus size={15}/></button><span aria-live="polite">{b.quantity}</span><button aria-label={'Увеличить количество '+b.product.name} onClick={()=>changeQuantity(b.variant.id,b.quantity+1)} disabled={b.quantity>=purchaseQuantityLimit}><Plus size={15}/></button></div></div><button className="remove-item icon-button" onClick={()=>changeQuantity(b.variant.id,0)} aria-label={'Удалить '+b.product.name}><Trash2 size={19}/></button></article>)}<Link className="text-link" href="/catalog"><ChevronLeft size={16}/> Продолжить выбор</Link></div><aside className="bag-summary"><span className="eyebrow">СЛЕДУЮЩИЙ ШАГ</span><h2>Уточнить заказ</h2><p>Менеджеру понадобятся выбранные товары, варианты и количество.</p><div className="bag-summary-line"><span>Товаров в списке</span><strong>{bag.reduce((n,b)=>n+b.quantity,0)} шт.</strong></div><div className="bag-summary-line"><span>Итоговая стоимость</span><strong>{formatPrice(bag.every(b=>hasPrice(b.variant.price))?bag.reduce((sum,b)=>sum+b.variant.price!*b.quantity,0):null)}</strong></div><Link href="/checkout" className="button primary">Перейти к оформлению <ArrowRight size={18}/></Link><p className="bag-note">Укажите получателя и доставку. Цену, наличие и условия заказа подтвердит менеджер.</p><button className="button secondary" onClick={copy}><Copy size={18}/>Скопировать список</button><a className="button secondary" href="https://www.instagram.com/grace_cosmetics.ru/" target="_blank" rel="noreferrer">Открыть Instagram <ArrowUpRight size={18}/></a><p className="bag-note">Вставьте список в сообщение Grace Cosmetics. До покупки уточните цену, наличие и доставку. Список сам не отправляется.</p>{copyFallback&&<textarea className="copy-fallback" aria-label="Список заказа для копирования" readOnly value={text} onFocus={e=>e.target.select()}/>}</aside></div>}</main>;
++ return <main id="main" className="wrap personal-main"><div className="breadcrumbs"><Link href="/">Главная</Link><span>/</span><span>Корзина</span></div><span className="eyebrow">YOUR BEAUTY BAG</span><div className="catalog-title-row"><h1>Твоя корзина</h1><span>{bag.reduce((n,b)=>n+b.quantity,0)} шт.</span></div>{!ready?<Skeleton className="h-72 w-full"/>:!bag.length?<Empty className="personal-empty"><EmptyHeader><ShoppingBag size={42} strokeWidth={1}/><EmptyTitle>Время выбрать что-то для себя</EmptyTitle><EmptyDescription>Добавь товары в корзину, выбрав нужные объёмы и оттенки.</EmptyDescription></EmptyHeader><Link href="/catalog" className="button primary">Перейти в каталог <ArrowRight size={18}/></Link></Empty>:<div className="bag-layout"><div className="bag-items">{bag.map(b=><article className="bag-item" key={b.variant.id}>{isProductVisible(b.product.id)?<Link className="bag-image" href={variantProductUrl(b.product,b.variant)}><ProductImage product={b.product} variant={b.variant}/></Link>:<div className="bag-image"><ProductImage product={b.product} variant={b.variant}/></div>}<div className="bag-item-copy"><span className="product-brand">{b.product.brand}</span>{isProductVisible(b.product.id)?<Link href={variantProductUrl(b.product,b.variant)}>{b.product.name}</Link>:<><span>{b.product.name}</span><p>Товар скрыт с витрины</p></>}<p>{b.variant.label}</p>{demoInventory.enabled&&b.quantity>purchaseQuantityLimit&&<p>Ранее сохранённое количество не изменено</p>}<span className="bag-price">{formatPrice(b.variant.price)}</span><div className="quantity-control"><button aria-label={'Уменьшить количество '+b.product.name} onClick={()=>changeQuantity(b.variant.id,b.quantity-1)}><Minus size={15}/></button><span aria-live="polite">{b.quantity}</span><button aria-label={'Увеличить количество '+b.product.name} onClick={()=>changeQuantity(b.variant.id,b.quantity+1)} disabled={b.quantity>=purchaseQuantityLimit}><Plus size={15}/></button></div></div><button className="remove-item icon-button" onClick={()=>changeQuantity(b.variant.id,0)} aria-label={'Удалить '+b.product.name}><Trash2 size={19}/></button></article>)}<Link className="text-link" href="/catalog"><ChevronLeft size={16}/> Продолжить выбор</Link></div><aside className="bag-summary"><span className="eyebrow">СЛЕДУЮЩИЙ ШАГ</span><h2>Уточнить заказ</h2><p>Менеджеру понадобятся выбранные товары, варианты и количество.</p><div className="bag-summary-line"><span>Товаров в списке</span><strong>{bag.reduce((n,b)=>n+b.quantity,0)} шт.</strong></div><div className="bag-summary-line"><span>Итоговая стоимость</span><strong>{formatPrice(bag.every(b=>hasPrice(b.variant.price))?bag.reduce((sum,b)=>sum+b.variant.price!*b.quantity,0):null)}</strong></div><Link href="/checkout" className="button primary">Перейти к оформлению <ArrowRight size={18}/></Link><p className="bag-note">Укажите получателя и доставку. Цену, наличие и условия заказа подтвердит менеджер.</p><button className="button secondary" onClick={copy}><Copy size={18}/>Скопировать список</button><a className="button secondary" href="https://www.instagram.com/grace_cosmetics.ru/" target="_blank" rel="noreferrer">Открыть Instagram <ArrowUpRight size={18}/></a><p className="bag-note">Вставьте список в сообщение Grace Cosmetics. До покупки уточните цену, наличие и доставку. Список сам не отправляется.</p>{copyFallback&&<textarea className="copy-fallback" aria-label="Список заказа для копирования" readOnly value={text} onFocus={e=>e.target.select()}/>}</aside></div>}</main>;
+ }
+ 
+diff --git a/components/product-detail.tsx b/components/product-detail.tsx
+index 00e8424..ba03412 100644
+--- a/components/product-detail.tsx
++++ b/components/product-detail.tsx
+@@ -9,7 +9,7 @@ import {ProductImage} from './product-card';
+ import VariantProductCard from './variant-product-card';
+ import type {Product,NavNode,VariantCatalogItem} from '@/lib/catalog-types';
+ import {formatPrice,hasPrice} from '@/lib/pricing';
+-import {purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
++import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
+ import {productMedia} from '@/lib/product-media';
+ import {resolveProductVariant,variantProductName} from '@/lib/variant-product';
+ import type {ProductContent} from '@/lib/product-content';
+@@ -45,7 +45,7 @@ export default function ProductDetail({product:p,related,trail,initialVariantId,
+     {p.brand&&<p className={styles.brand}>{p.brand}</p>}
+     <h1 className={styles.title}>{variant?variantProductName(p,variant):p.name}</h1>
+     <div className={styles.price}><strong>{variant?formatPrice(variant.price):'Выберите вариант'}</strong></div>
+-    <p className={styles.stock}>{stockNotice}</p>
++    {!demoInventory.enabled&&<p className={styles.stock}>{stockNotice}</p>}
+     {needsChoice&&<p className={styles.choice} role="status">В старой записи вариант не сохранён. Выберите нужный объём или оттенок.</p>}
+     <div className={styles.variantHeading}><span>{isShade?'Оттенок':p.decant||p.variants.some(v=>v.type==='Объём')?'Объём':'Вариант'}{variant&&<>: <strong>{variant.label}</strong></>}</span>{p.variants.length>1&&<span>{p.variants.length} на выбор</span>}</div>
+     <RadioGroup className={styles.options} value={variant?.id||''} onValueChange={selectVariant} aria-label={isShade?'Выберите оттенок':'Выберите вариант товара'}>{p.variants.map(v=><label key={v.id} className={styles.option+(variant?.id===v.id?' '+styles.selected:'')}><RadioGroupItem value={v.id} className="sr-only"/><span>{v.label}</span></label>)}</RadioGroup>
+diff --git a/components/saved-products.tsx b/components/saved-products.tsx
+index 9f5c391..5c3821a 100644
+--- a/components/saved-products.tsx
++++ b/components/saved-products.tsx
+@@ -9,10 +9,11 @@ import type {SavedProduct} from '@/lib/shop-state';
+ import {useShop} from './store-shell';
+ import VariantProductCard from './variant-product-card';
+ import styles from './variant-product-card.module.css';
++import {isProductVisible} from '@/lib/product-visibility';
+ 
+ // Callers paginate saved references first: at most 24 families fit one API page.
+ export function useSavedProducts(entries:SavedProduct[],ready=true){
+- const ids=[...new Set(entries.map(savedProductId).filter(id=>/^[a-z0-9-]+$/.test(id)))].join(',');
++ const ids=[...new Set(entries.map(savedProductId).filter(id=>isProductVisible(id)&&/^[a-z0-9-]+$/.test(id)))].join(',');
+  const [attempt,setAttempt]=useState(0);
+  const request=ids+'#'+attempt;
+  const [result,setResult]=useState<{request:string;products:Product[];error:boolean}|null>(null);
+@@ -31,6 +32,7 @@ export function useSavedProducts(entries:SavedProduct[],ready=true){
+ 
+ export function SavedProductCard({entry,product,removable=false}:{entry:SavedProduct;product?:Product;removable?:boolean}){
+  const {removeFavorite,ready}=useShop();
++ if(!isProductVisible(savedProductId(entry)))return null;
+  const variant=resolveSavedVariant(entry,product);
+  if(product&&variant)return <VariantProductCard product={product} variant={variant}/>;
+  const legacy=typeof entry==='string';
+diff --git a/components/store-shell.tsx b/components/store-shell.tsx
+index bf8024f..2a50c34 100644
+--- a/components/store-shell.tsx
++++ b/components/store-shell.tsx
+@@ -17,9 +17,10 @@ import nodes from '@/data/navigation.json';
+ import type {Product,Variant} from '@/lib/catalog-types';
+ import {collectionMeta} from '@/lib/collection-meta';
+ import {Flower2,Diamond,Gift,Play,Tag} from 'lucide-react';
+-import {shopKeys,loadShopState,readStringList,saveStoredValue,removeStoredValue,addBagLine,updateBagQuantity,toggleVariantFavorite,sameSavedProduct,consumeOrderedItems} from '@/lib/shop-state';
++import {shopKeys,loadShopState,readStringList,saveStoredValue,removeStoredValue,addBagLine,updateBagQuantity,toggleVariantFavorite,sameSavedProduct,consumeOrderedItems,savedProductId} from '@/lib/shop-state';
+ import type {BagLine,SavedProduct} from '@/lib/shop-state';
+-import {demoInventory,purchaseQuantityLimit} from '@/lib/demo-inventory';
++import {purchaseQuantityLimit} from '@/lib/demo-inventory';
++import {isProductVisible} from '@/lib/product-visibility';
+ 
+ type ShopContext={favorites:SavedProduct[];toggleFavorite:(p:Product,v:Variant)=>void;removeFavorite:(entry:SavedProduct)=>void;bag:BagLine[];addToBag:(p:Product,v:Variant)=>void;changeQuantity:(id:string,q:number)=>void;consumeOrder:(items:Parameters<typeof consumeOrderedItems>[1])=>void;ready:boolean};
+ const Shop=createContext<ShopContext>({favorites:[],toggleFavorite:()=>{},removeFavorite:()=>{},bag:[],addToBag:()=>{},changeQuantity:()=>{},consumeOrder:()=>{},ready:false});
+@@ -49,12 +50,13 @@ export default function StoreShell({children}:{children:React.ReactNode}){
+  useEffect(()=>{setMenu(false);setHomeCatalogOpen(false);setMobileSearchOpen(false);},[pathname]);
+  const toggleFavorite=(product:Product,variant:Variant)=>{if(ready)setFavorites(f=>toggleVariantFavorite(f,product,variant));};
+  const removeFavorite=(entry:SavedProduct)=>{if(ready)setFavorites(f=>f.filter(item=>!sameSavedProduct(item,entry)));};
+- const addToBag=(product:Product,variant:Variant)=>{if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info(demoInventory.enabled?'Тестовый остаток этого варианта — 1 шт. Она уже в корзине.':'Достигнуто максимальное количество.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
++ const addToBag=(product:Product,variant:Variant)=>{if(!isProductVisible(product.id)){toast.info('Товар скрыт с витрины и недоступен для добавления.');return;}if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info('Достигнуто максимальное количество этого варианта.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
+  const changeQuantity=(id:string,q:number)=>setBag(b=>updateBagQuantity(b,id,q,purchaseQuantityLimit));
+  const consumeOrder=(items:Parameters<typeof consumeOrderedItems>[1])=>setBag(current=>consumeOrderedItems(current,items));
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only history must not change the server or first hydration render.
+  useEffect(()=>{setRecent(readStringList(shopKeys.searches,5));},[]);
+  const rememberSearch=()=>{const q=query.trim();if(q)saveStoredValue(shopKeys.searches,[q,...recent.filter(x=>x!==q)].slice(0,5));};
++ const visibleFavoriteCount=favorites.filter(entry=>isProductVisible(savedProductId(entry))).length;
+  const activeRoot=roots.find(r=>r.path===active)!;
+  const groups=nodes.filter(n=>n.parent===active);
+  return <Shop.Provider value={{favorites,toggleFavorite,removeFavorite,bag,addToBag,changeQuantity,consumeOrder,ready}}>
+@@ -73,7 +75,7 @@ export default function StoreShell({children}:{children:React.ReactNode}){
+      </div>
+      <div className="header-actions">
+       {isHome&&<><a href={'tel:'+storeDetails.phone} className={mobileHeader.action} aria-label="Позвонить в Grace"><Phone size={18}/></a><button type="button" className={mobileHeader.action} ref={searchOpener} aria-label={mobileSearchOpen?'Закрыть поиск':'Открыть поиск'} aria-expanded={mobileSearchOpen} aria-controls="homepage-header-search" onClick={toggleMobileSearch}>{mobileSearchOpen?<X size={18}/>:<Search size={18}/>}</button><button type="button" className={mobileHeader.action} aria-label="Личный кабинет" aria-haspopup="dialog" aria-expanded={accountOpen} onClick={openAccount}><UserRound size={18}/></button></>}
+-      <Link href="/favorites" className="header-action" aria-label={'Избранное, '+favorites.length}><span className="count-icon"><Heart size={25}/>{favorites.length>0&&<b>{favorites.length}</b>}</span><span>Избранное</span></Link>
++      <Link href="/favorites" className="header-action" aria-label={'Избранное, '+visibleFavoriteCount}><span className="count-icon"><Heart size={25}/>{visibleFavoriteCount>0&&<b>{visibleFavoriteCount}</b>}</span><span>Избранное</span></Link>
+       <Link href="/bag" className={'header-action '+(isHome?mobileHeader.bag:'')} aria-label={'Корзина, '+bag.reduce((a,b)=>a+b.quantity,0)}><span className="count-icon"><ShoppingBag size={25}/>{bag.length>0&&<b>{bag.reduce((a,b)=>a+b.quantity,0)}</b>}</span><span>Корзина</span></Link>
+       <a href="https://www.instagram.com/grace_cosmetics.ru/" target="_blank" rel="noreferrer" className="header-action header-help" aria-label="Помощь — связаться с Grace"><MessageCircle size={25}/><span>Помощь</span></a>
+      </div>
+diff --git a/components/storefront.tsx b/components/storefront.tsx
+index ae34d6a..9ae3520 100644
+--- a/components/storefront.tsx
++++ b/components/storefront.tsx
+@@ -16,6 +16,7 @@ import nodes from '@/data/navigation.json';
+ import {readSavedProducts,savedProductId,savedProductKey,shopKeys} from '@/lib/shop-state';
+ import type {SavedProduct} from '@/lib/shop-state';
+ import {SavedProductCard,useSavedProducts} from './saved-products';
++import {isProductVisible} from '@/lib/product-visibility';
+ 
+ type HomeProps={selections:Record<string,Product[]>;collectionPhotos:Record<string,CollectionPhoto[]>;highlights:Product[];brandProducts:Product[];journal:ReactNode};
+ const labels:Record<string,string>={skincare:'Уход за лицом',makeup:'Макияж',fragrance:'Парфюмерия',hair:'Волосы',body:'Тело'};
+@@ -23,7 +24,7 @@ function ViewMore({href,label='Смотреть все',className=''}:{href:stri
+ function RecentViewed(){
+  const [items,setItems]=useState<SavedProduct[]>([]);
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only viewed history is loaded after the matching empty server/client render.
+- useEffect(()=>{setItems(readSavedProducts(shopKeys.viewed,12));},[]);
++ useEffect(()=>{setItems(readSavedProducts(shopKeys.viewed).filter(entry=>isProductVisible(savedProductId(entry))).slice(0,12));},[]);
+  const {products,loading,error,retry}=useSavedProducts(items);
+  return items.length>0?<section className="wrap home-section"><div className="section-heading"><h2>Вы недавно смотрели</h2></div>{error?<div role="status"><p>Не получилось загрузить просмотренные товары.</p><button type="button" className="button secondary" onClick={retry}>Повторить</button></div>:loading?<p role="status">Загружаем просмотренные товары…</p>:<ProductRail label="Недавно просмотренные">{items.map((entry,index)=><div className="rail-item" role="group" aria-roledescription="slide" key={savedProductKey(entry)+index}><SavedProductCard entry={entry} product={products.find(product=>product.id===savedProductId(entry))}/></div>)}</ProductRail>}</section>:null;
+ }
+@@ -33,7 +34,7 @@ export default function Storefront({selections,collectionPhotos,highlights,brand
+  <Hero/>
+  <div className="wrap"><nav className="category-shortcuts" aria-label="Быстрый выбор категории">{nodes.filter(n=>!n.parent).map(n=><Link key={n.path} href={'/catalog/'+n.path}><span className={'shortcut-icon icon-'+n.path}><HomepageCategoryIcon name={n.path} size={30}/></span><span>{n.name}</span></Link>)}<Link href="/catalog/skincare/extra/7"><span className="shortcut-icon"><HomepageCategoryIcon name="spf" size={30}/></span><span>SPF</span></Link><Link href="/catalog/makeup/more/2"><span className="shortcut-icon"><HomepageCategoryIcon name="sets" size={30}/></span><span>Наборы</span></Link></nav>
+  </div><AutumnEditorialPromo/>
+- <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/><ViewMore href="/catalog" label="Перейти в каталог" className={ownerStyles.mobileOnly}/></section>
++ <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2><Link href="/catalog" className={ownerStyles.reelsMobileViewAll}>Смотреть всё</Link></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/></section>
+  <GraceCollections photos={collectionPhotos}/>
+  <section className={'wrap home-section '+ownerStyles.selections}><div className="section-heading"><h2>Наши подборки</h2></div><Tabs value={category} onValueChange={setCategory}><TabsList variant="line" className="home-tabs">{Object.entries(labels).map(([k,v])=><TabsTrigger value={k} key={k}>{v}</TabsTrigger>)}</TabsList>{Object.keys(labels).map(k=><TabsContent value={k} key={k}><ProductRail products={selections[k]||[]} label={labels[k]} controlsLeading={<Link href={'/catalog/'+k} className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/></TabsContent>)}</Tabs><ViewMore href={'/catalog/'+category} className={ownerStyles.mobileOnly}/></section>
+  <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua"><div className={ownerStyles.anuaLayout}><div className={styles.anua+' '+ownerStyles.anuaBanner}><div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua" brandFocus/></div></section>
+diff --git a/components/variant-product-card.module.css b/components/variant-product-card.module.css
+index e5106fb..66af5b6 100644
+--- a/components/variant-product-card.module.css
++++ b/components/variant-product-card.module.css
+@@ -1,19 +1,32 @@
++/* Existing OFL Montserrat assets; scoped card typography only. */
++@font-face{font-family:'Grace Cards Montserrat';font-style:normal;font-weight:400 500;font-display:swap;src:url('/fonts/montserrat-cyrillic-400-500.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
++@font-face{font-family:'Grace Cards Montserrat';font-style:normal;font-weight:400 500;font-display:swap;src:url('/fonts/montserrat-latin-400-500.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
++@font-face{font-family:'Grace Cards Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-cyrillic-700.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
++@font-face{font-family:'Grace Cards Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/montserrat-latin-700.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+ .card{position:relative;display:grid;grid-row:span 5;grid-template-rows:subgrid;min-width:0;color:var(--foreground)}
+-.visual{position:relative;display:block;width:100%;min-height:0;aspect-ratio:3/4;align-self:start;background:var(--card);border:1px solid var(--border);overflow:hidden}
++.visual{position:relative;display:block;width:100%;min-height:0;aspect-ratio:3/4;align-self:start;background:var(--card);overflow:hidden}
+ .image{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;padding:20px}
+ .placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;height:100%;background:var(--secondary);color:var(--muted-foreground);font-size:13px}
+ .imageNote{position:absolute;bottom:9px;left:9px;max-width:calc(100% - 18px);padding:4px 7px;background:var(--card);color:var(--muted-foreground);font-size:11px;line-height:1.4}
+ .badge{position:absolute;top:8px;left:8px;max-width:calc(100% - 68px);padding:4px 6px;background:var(--card);color:var(--primary);border:1px solid var(--border);font-size:11px;line-height:1.4}
+-.favorite{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--border);border-radius:50%;background:var(--card);color:var(--primary);cursor:pointer}
+-.favorite:hover,.saved{background:var(--secondary);color:var(--grace-action-hover)}
++.favorite{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--primary);cursor:pointer}
++.favorite::before{content:'';position:absolute;inset:6px;border:1px solid var(--border);border-radius:50%;background:var(--card)}
++.favorite svg{position:relative;width:15.2727px;height:15.2727px}
++.saved{color:var(--grace-action-hover)}
++@media(hover:hover){.favorite:not(:disabled):hover svg{fill:#dfd3f0}}
+ .favorite:disabled{cursor:default}
+ .copy,.purchase{display:contents}
+-.name{margin:12px 0 10px;font-size:14px;font-weight:400;line-height:1.4;overflow-wrap:anywhere}
++.name{margin:12px 0 10px;font-family:'Grace Cards Montserrat',Arial,sans-serif;font-size:14px;font-weight:500;line-height:1.4;overflow-wrap:anywhere;letter-spacing:normal;color:#333}
++.name a{display:block;overflow:hidden}
++.titleLead{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;height:3.4em;font-size:14px;font-weight:500;line-height:1.7}
++.titleEnglish{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;height:44.2122px;padding-top:5px;font-size:15px;font-weight:700;line-height:19.6061px}
+ .name a:hover{color:var(--primary)}
+ .price{margin-bottom:8px;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3}
+ .buy,.waiting{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--primary);border-radius:3px;font-size:14px;font-weight:500;line-height:1.4;text-align:center}
+-.buy{background:var(--primary);color:var(--primary-foreground);cursor:pointer}
+-.buy:hover{background:var(--grace-action-hover)}
++.buy{position:relative;isolation:isolate;min-height:44px;padding:0 6px;border:0;border-radius:0;background:transparent;color:var(--primary-foreground);cursor:pointer;font:400 10.2662px/14.666px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;gap:6px}
++.buy::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:50%;height:32px;transform:translateY(-50%);background:var(--primary)}
++.buy svg{width:12px;height:12px}
++.buy:hover::before{background:var(--grace-action-hover)}
+ .buy:disabled{cursor:default;opacity:.7}
+ .waiting{background:var(--secondary);color:var(--muted-foreground);border-color:var(--border);cursor:not-allowed}
+ .note{margin-top:8px;font-size:12px;line-height:1.4;color:var(--muted-foreground)}
+@@ -22,10 +35,8 @@
+ @media(min-width:761px){
+  .price{grid-row:3}.buy,.waiting{grid-row:4}.note{grid-row:5}
+  .noDesktopPrice,.previewNotice{display:none}
+- .brandName .titleLead{display:block;font-size:14px;line-height:1.5}
+- .brandName .titleEnglish{display:block;margin-top:5px;font-size:15px;font-weight:700;line-height:1.3}
+ }
+-@media(max-width:760px){.visual{aspect-ratio:3/4}.image{padding:10px}.name{margin:10px 0 8px;font-size:14px}.price{margin-bottom:7px;font-size:16px}.note{margin-top:7px}}
++@media(max-width:760px){.visual{aspect-ratio:3/4}.image{padding:10px}.name{margin:10px 0 8px}.titleLead{font-size:11px;line-height:1.7}.titleEnglish{height:44px;font-size:13px;line-height:19.5px}.price{margin-bottom:7px;font-size:16px}.note{margin-top:7px}}
+ @supports not (grid-template-rows:subgrid){.card{display:flex;flex-direction:column;grid-row:auto;flex:1}.visual{flex:none}.copy{display:flex;flex-direction:column;flex:1;min-width:0}.purchase{display:flex;flex-direction:column;margin-top:auto}}
+ 
+ /* Prepared assets already include their optical scale and white canvas. */
+diff --git a/components/variant-product-card.tsx b/components/variant-product-card.tsx
+index 05306c4..8f05796 100644
+--- a/components/variant-product-card.tsx
++++ b/components/variant-product-card.tsx
+@@ -6,14 +6,19 @@ import type {Product,Variant} from '@/lib/catalog-types';
+ import {formatPrice,hasPrice} from '@/lib/pricing';
+ import {variantProductName,variantProductUrl,variantPurchaseState} from '@/lib/variant-product';
+ import type {VerifiedStock} from '@/lib/variant-product';
+-import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
++import {demoInventory,purchaseQuantityLimit} from '@/lib/demo-inventory';
+ import {useShop} from './store-shell';
+ import styles from './variant-product-card.module.css';
+ import {productMedia} from '@/lib/product-media';
+ import {favoriteMatches} from '@/lib/shop-state';
+-import {brandCardTitle} from '@/lib/brand-card-title';
++import {productCardTitle,productCardAccessibleName} from '@/lib/brand-card-title';
++import type {ProductCardCopy} from '@/lib/brand-card-title';
++import cardCopy from '@/data/product-card-copy.json';
++import {isProductVisible} from '@/lib/product-visibility';
+ 
+-export default function VariantProductCard({product,variant,stock='unknown',promotion,brandFocus=false}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
++const copyByProduct:Record<string,ProductCardCopy>=cardCopy;
++
++export default function VariantProductCard({product,variant,stock='unknown',promotion}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
+   const {favorites,toggleFavorite,addToBag,bag,ready}=useShop();
+   const noteId=useId();
+   const image=useRef<HTMLImageElement>(null);
+@@ -22,11 +27,13 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
+   const source=media?.src||'';
+   useEffect(()=>{if(source&&image.current?.complete&&image.current.naturalWidth===0)setFailedSource(source);},[source]);
+   const name=variantProductName(product,variant);
+-  const title=brandFocus?brandCardTitle(name):null;
++  const title=productCardTitle(product.name,product.brand,product.decant&&variant.format!=='Флакон'?`Отливант ${variant.label}`:variant.label,copyByProduct[product.id]);
+   const href=variantProductUrl(product,variant);
+   const saved=favoriteMatches(favorites,product.id,variant.id);
+   const purchase=variantPurchaseState(variant,stock);
++  const note=purchase.waiting?'Подписка в WhatsApp пока недоступна':!demoInventory.enabled?(stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'):undefined;
+   const atLimit=(bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit;
++  if(!isProductVisible(product.id))return null;
+   return <article className={styles.card} data-product-id={product.id} data-variant-id={variant.id}>
+     <a href={href} className={styles.visual} draggable={false} aria-label={'Открыть товар: '+name}>
+       {source&&failedSource!==source
+@@ -37,13 +44,13 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
+     </a>
+     <button type="button" className={styles.favorite+(saved?' '+styles.saved:'')} onClick={()=>toggleFavorite(product,variant)} disabled={!ready} aria-label={(saved?'Убрать из избранного: ':'В избранное: ')+name} aria-pressed={saved}><Heart size={21} strokeWidth={1.5} fill={saved?'currentColor':'none'}/></button>
+     <div className={styles.copy}>
+-      <h3 className={styles.name+(brandFocus?' '+styles.brandName:'')}><a href={href}>{title?<><span className={styles.titleLead}>{title.prefix}</span><span className={styles.titleEnglish}>{title.suffix}</span></>:name}</a></h3>
++      <h3 className={styles.name}><a href={href} aria-label={productCardAccessibleName(name,copyByProduct[product.id])} title={name}><span className={styles.titleLead}>{title.description}</span><span className={styles.titleEnglish}>{title.title}</span></a></h3>
+       <div className={styles.purchase}>
+         <span className={styles.price+(!hasPrice(variant.price)?' '+styles.noDesktopPrice:'')} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
+         {purchase.waiting
+-          ? <button type="button" className={styles.waiting} disabled aria-describedby={noteId}>Добавить в лист ожидания</button>
+-          : <button type="button" className={styles.buy} disabled={!ready||atLimit} aria-label={(atLimit?'В корзине: ':'Купить: ')+name} aria-describedby={noteId} onClick={()=>{if(purchase.canAdd)addToBag(product,variant);}}><ShoppingBag size={16}/>{atLimit?'В корзине':'Купить'}</button>}
+-        <span className={styles.note+(purchase.waiting||demoInventory.enabled?' '+styles.previewNotice:'')} id={noteId}>{purchase.waiting?<>{demoInventory.enabled&&<>{stockNotice}<br/></>}Подписка в WhatsApp пока недоступна</>:demoInventory.enabled?stockNotice:stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'}</span>
++          ? <button type="button" className={styles.waiting} disabled aria-describedby={note?noteId:undefined}>Добавить в лист ожидания</button>
++          : <button type="button" className={styles.buy} disabled={!ready||atLimit} aria-label={(atLimit?'В корзине: ':'Купить: ')+name} aria-describedby={note?noteId:undefined} onClick={()=>{if(purchase.canAdd)addToBag(product,variant);}}><ShoppingBag size={16}/>{atLimit?'В корзине':'Купить'}</button>}
++        {note&&<span className={styles.note+(purchase.waiting?' '+styles.previewNotice:'')} id={noteId}>{note}</span>}
+       </div>
+     </div>
+   </article>;
+diff --git a/lib/brand-card-title.ts b/lib/brand-card-title.ts
+index 78f3766..a961882 100644
+--- a/lib/brand-card-title.ts
++++ b/lib/brand-card-title.ts
+@@ -3,3 +3,61 @@ export function brandCardTitle(name:string) {
+   if(index<0||!/[А-Яа-яЁё]/.test(name.slice(0,index)))return null;
+   return {prefix:name.slice(0,index),suffix:name.slice(index)};
+ }
++
++// Presentation only; links and accessible names keep the complete source name.
++// Remove explicit measurements, never bare numbers/SPF/shade or series codes.
++export function stripCardMeasurements(value:string){
++  const measurement=/(?<![\p{N}°№])\d+(?:[.,]\d+)?(?:\s*[xх×*]\s*\d+(?:[.,]\d+)?)*\s*(?:fl\.?\s*oz|мл|ml|кг|kg|мг|mg|гр|gr|г|g|л|l|oz|шт|pcs|капсул[аы]?|саше|пакет(?:а|ов)?|пар[аы]?)(?![\p{L}\p{N}'’])(?:\.(?!\p{L}))?(?:\s*[xх×*]\s*\d+(?![\p{L}\p{N}]))?/giu;
++  const marker='\u0000';
++  const stripped=value.replace(measurement,(part,offset:number)=>{
++    if(/(?:^|[^\p{L}\p{N}])(?:SPF|PA|No\.?)\s*$|[№°]\s*$/iu.test(value.slice(0,offset)))return part;
++    return marker;
++  });
++  return stripped.replace(/\u0000(?:\s*[+/*×хx]\s*\u0000)+/g,marker).replaceAll(marker,' ')
++    .replace(/\(\s*\)|\[\s*\]/g,'').replace(/\s+/g,' ')
++    .replace(/^[\s·,;|–—*/-]+|[\s·,;|–—*/-]+$/g,'').trim();
++}
++
++export type ProductCardCopy={ru?:string;en?:string};
++export function productCardTitle(name:string,brand='',variantLabel='',copy?:ProductCardCopy) {
++  const compact=(value:string)=>value.toLocaleLowerCase('ru').replace(/(?<=\d)\s*ml\b/g,'мл').replace(/(?<=\d)\s*g\b/g,'г').replace(/\s+/g,'');
++  const tidy=(value:string)=>value.replace(/\(\s*\)|\[\s*\]/g,'').replace(/\s+/g,' ').replace(/^[\s·,;|–—-]+|[\s·,;|–—-]+$/g,'').trim();
++  const source=stripCardMeasurements(name);
++  const escaped=brand.trim().replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/\s+/g,'\\s+');
++  const brandMatch=escaped?new RegExp('(?<![\\p{L}\\p{N}])'+escaped+'(?![\\p{L}\\p{N}])','iu').exec(source):null;
++  let index=brandMatch&&/\p{Script=Latin}/u.test(brandMatch[0])?brandMatch.index:-1;
++  if(index<0){
++    const candidates=[...source.matchAll(/\p{Script=Latin}[\p{Script=Latin}\d:.'’+/%-]*/gu)];
++    const match=candidates.find(part=>!(/^(?:[ABCDE]|BB|CC|DD|EE|SPF\d*|PA|AHA|BHA|PHA|UV|LED|PDRN)\+*$/i.test(part[0])&&/[А-Яа-яЁё]/.test(source.slice(part.index!+part[0].length))));
++    index=match?.index??-1;
++  }
++  if(index>0&&!/[А-Яа-яЁё]/.test(source.slice(0,index)))index=0;
++  let description=index<0?tidy(source):tidy(source.slice(0,index));
++  let title='';
++  if(index>=0){
++    let russian=false;
++    for(const token of source.slice(index).split(/\s+/).filter(Boolean)){
++      if(/[А-Яа-яЁё]/.test(token))russian=true;
++      else if(/\p{Script=Latin}/u.test(token)&&!(russian&&/^(?:[ABCDE]|BB|CC|DD|EE|SPF\d*|PA|AHA|BHA|PHA|UV|LED|PDRN)\+*[,.;:]?$/i.test(token)))russian=false;
++      if(russian)description+=' '+token;else title+=' '+token;
++    }
++  }
++  description=tidy(stripCardMeasurements(copy?.ru?.trim()||description).replace(/[:：]/g,' '));
++  title=stripCardMeasurements(copy?.en?.trim()||tidy(title));
++  let visibleVariant=stripCardMeasurements(variantLabel).replace(/[:：]/g,' ').trim();
++  if(visibleVariant!==variantLabel.trim()&&/^(?:флакон|отливант|объём|объем|вес|набор)$/i.test(visibleVariant))visibleVariant='';
++  const numericVariant=/^\d+(?:[.,]\d+)?$/.test(visibleVariant);
++  const containsVariant=(value:string)=>numericVariant
++    ? new RegExp('(?<![\\p{L}\\p{N}.,])'+visibleVariant.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![\\p{L}\\p{N}.,])','u').test(value)
++    : compact(value).includes(compact(visibleVariant));
++  if(visibleVariant&&!['стандарт','стандартный','один вариант'].includes(visibleVariant.toLocaleLowerCase('ru'))&&![description,title].some(containsVariant))description=[description,visibleVariant].filter(Boolean).join(' · ');
++  return {description,title};
++}
++
++export function productCardAccessibleName(name:string,copy?:ProductCardCopy){
++  const normalize=(text:string)=>text.normalize('NFKC').toLocaleLowerCase('ru').replace(/\s+/g,' ').trim();
++  let label=name;
++  const visibleCopy=[stripCardMeasurements(copy?.ru||'').replace(/[:：]/g,' ').replace(/\s+/g,' ').trim(),stripCardMeasurements(copy?.en||'')];
++  for(const text of visibleCopy)if(text&&!normalize(label).includes(normalize(text)))label+=' · '+text;
++  return label;
++}
+diff --git a/lib/catalog.ts b/lib/catalog.ts
+index e802668..1ecc369 100644
+--- a/lib/catalog.ts
++++ b/lib/catalog.ts
+@@ -3,10 +3,11 @@ import rawNavigation from '@/data/navigation.json';
+ import rawBrands from '@/data/brands.json';
+ import summary from '@/data/summary.json';
+ import productImages from '@/data/product-images.json';
++import {isProductVisible} from './product-visibility';
+ import type { Product, NavNode, Brand, CatalogFilters, CatalogResult, VariantCatalogItem, VariantCatalogResult } from './catalog-types';
+-export const products=(rawProducts as Product[]).map(p=>({...p,image:(productImages as Record<string,string>)[p.id]||p.image}));
+-export const navigation=rawNavigation as NavNode[];
+-export const brands=rawBrands as Brand[];
++export const products=(rawProducts as Product[]).filter(p=>isProductVisible(p.id)).map(p=>({...p,image:(productImages as Record<string,string>)[p.id]||p.image}));
++export const navigation=(rawNavigation as NavNode[]).map(node=>({...node,count:products.filter(p=>p.paths.some(path=>path===node.path||path.startsWith(node.path+'/'))).length}));
++export const brands=(rawBrands as Brand[]).map(brand=>({...brand,count:products.filter(p=>p.brand===brand.name).length}));
+ export {summary};
+ export const roots=navigation.filter(n=>!n.parent);
+ const norm=(s:string)=>s.toLocaleLowerCase('ru').replace(/ё/g,'е').normalize('NFKC');
+diff --git a/tests/brand-card-title.test.mjs b/tests/brand-card-title.test.mjs
+index 47f7513..3dae47d 100644
+--- a/tests/brand-card-title.test.mjs
++++ b/tests/brand-card-title.test.mjs
+@@ -1,6 +1,16 @@
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+-import {brandCardTitle} from '../lib/brand-card-title.ts';
++import {brandCardTitle,productCardTitle,productCardAccessibleName,stripCardMeasurements} from '../lib/brand-card-title.ts';
++import {readFileSync} from 'node:fs';
++
++test('editorial labels are accessible without losing the source identity or duplicating existing words',()=>{
++  const russian='Гидрофильное масло для глубокого очищения пор Anua · 200 мл';
++  assert.equal(productCardAccessibleName(russian,{en:'Anua Heartleaf Pore Control Cleansing Oil'}),russian+' · Anua Heartleaf Pore Control Cleansing Oil');
++  const english='Tom Ford Tobacco Vanille · Флакон 50 мл';
++  assert.equal(productCardAccessibleName(english,{ru:'Пряная парфюмерная вода',en:'Tom Ford Tobacco Vanille'}),english+' · Пряная парфюмерная вода');
++  assert.equal(productCardAccessibleName(english),english);
++  assert.equal(productCardAccessibleName(english,{en:'Tom  Ford Tobacco Vanille'}),english);
++});
+ 
+ test('brand focus separates only existing Latin text and preserves every source character',()=>{
+   for(const name of [
+@@ -20,3 +30,89 @@ test('brand focus separates only existing Latin text and preserves every source
+ test('names without a Russian prefix and a Latin tail are left intact',()=>{
+   for(const name of ['', 'Увлажняющий крем 50 мл', 'Anua Heartleaf Oil', 'Anua Масло 200 мл'])assert.equal(brandCardTitle(name),null);
+ });
++
++test('global cards separate existing Russian copy and English name, omitting displayed measurements',()=>{
++  assert.deepEqual(productCardTitle('Матирующая Пенка-праймер для умывания Косточки киви Vitex FRUIT Therapy 200 мл','Vitex','200мл'),{
++    description:'Матирующая Пенка-праймер для умывания Косточки киви',title:'Vitex FRUIT Therapy',
++  });
++  assert.deepEqual(productCardTitle('Bielenda Camellia Oil Эксклюзивное гидрофильное масло для умывания, 140 мл','Bielenda','140 мл'),{
++    description:'Эксклюзивное гидрофильное масло для умывания',title:'Bielenda Camellia Oil',
++  });
++});
++
++test('brand boundary retains Latin abbreviations within the Russian description',()=>{
++  const parts=productCardTitle('Осветляющий BB-крем с витамином C Secret Key Finish Up SPF50+ PA++++ 50 мл','Secret Key');
++  assert.equal(parts.description,'Осветляющий BB-крем с витамином C');
++  assert.equal(parts.title,'Secret Key Finish Up SPF50+ PA++++');
++  assert.equal(productCardTitle('Тональная основа SHIK Velvet Cover 101 Cotton','SHIK').title,'SHIK Velvet Cover 101 Cotton');
++  assert.equal(productCardTitle('Тонер Anua Heartleaf 77% Clear Pad 70 шт','Anua').title,'Anua Heartleaf 77% Clear Pad');
++  assert.equal(productCardTitle('Тонер Anua Heartleaf 77% Clear Pad 70 шт','Anua').description,'Тонер');
++  assert.deepEqual(productCardTitle('Brand Крем с витамином C 50 мл','Brand'),{description:'Крем с витамином C',title:'Brand'});
++});
++
++test('fallbacks do not invent English or Russian names and preserve variant identifiers',()=>{
++  assert.deepEqual(productCardTitle('Увлажняющий крем 50 мл','Бренд не подтверждён','50 мл'),{description:'Увлажняющий крем',title:''});
++  assert.deepEqual(productCardTitle('Tom Ford Tobacco Vanille','Tom Ford','Отливант 10 мл'),{description:'',title:'Tom Ford Tobacco Vanille'});
++  assert.deepEqual(productCardTitle('Тональная основа SHIK Velvet Cover','SHIK','101 Cotton'),{description:'Тональная основа · 101 Cotton',title:'SHIK Velvet Cover'});
++  assert.deepEqual(productCardTitle('',''),{description:'',title:''});
++  assert.deepEqual(productCardTitle('La Sultane de Saba Баттер карите (300ml)','La Sultane de Saba','300мл'),{description:'Баттер карите',title:'La Sultane de Saba'});
++  assert.deepEqual(productCardTitle('1872 Clive Christian','Clive Christian'),{description:'',title:'1872 Clive Christian'});
++});
++
++test('only explicit measurement units disappear; series numbers, percentages and SPF stay',()=>{
++  const parts=productCardTitle('Сыворотка Brand No. 5 10% SPF50 1.5 fl oz','Brand','Стандарт');
++  assert.equal(parts.title,'Brand No. 5 10% SPF50');
++  assert.equal(parts.description,'Сыворотка');
++  assert.equal(productCardTitle('Набор Brand Duo 2×50ml','Brand').description,'Набор');
++  assert.deepEqual(productCardTitle("Chanel N°5 L'Eau 50 мл",'Chanel'),{description:'',title:"Chanel N°5 L'Eau"});
++  assert.deepEqual(productCardTitle('Chanel No.5 L’Eau','Chanel'),{description:'',title:'Chanel No.5 L’Eau'});
++  assert.deepEqual(productCardTitle('Medicube PDRN Pink Hyaluronic Moisturizing Cream50ml','Medicube','50мл'),{description:'',title:'Medicube PDRN Pink Hyaluronic Moisturizing Cream'});
++  assert.deepEqual(productCardTitle("HFC Devil's Intrigue75ml",'HFC','75 мл'),{description:'',title:"HFC Devil's Intrigue"});
++  assert.deepEqual(productCardTitle('Шампунь Shiseido Fino 500 мл','Shiseido','500 мл'),{description:'Шампунь',title:'Shiseido Fino'});
++  assert.deepEqual(productCardTitle('Крем Ecolab Argana SPA 350 мл','Ecolab','350 мл'),{description:'Крем',title:'Ecolab Argana SPA'});
++});
++
++test('verified optional copy overrides only its own field without splitting authored language',()=>{
++  const original='Увлажняющий крем Anua 50 мл';
++  assert.deepEqual(productCardTitle(original,'Anua','50мл',{ru:'Крем с витамином C',en:'Anua Moisture Cream'}),{description:'Крем с витамином C',title:'Anua Moisture Cream'});
++  assert.deepEqual(productCardTitle(original,'Anua','50мл',{en:'Anua Moisture Cream'}),{description:'Увлажняющий крем',title:'Anua Moisture Cream'});
++  assert.deepEqual(productCardTitle(original,'Anua','50мл',{ru:'Крем для лица'}),{description:'Крем для лица',title:'Anua'});
++  assert.deepEqual(productCardTitle(original,'Anua','50мл',{ru:'',en:''}),productCardTitle(original,'Anua','50мл'));
++  assert.deepEqual(productCardTitle('Тональная основа SHIK Velvet Cover 101 Cotton','SHIK','101 Cotton',{ru:'Тональная основа лица',en:'SHIK Velvet Cover'}),{description:'Тональная основа лица · 101 Cotton',title:'SHIK Velvet Cover'});
++  assert.deepEqual(productCardTitle('Крем Brand SPF15','Brand','1',{ru:'Тональный крем лица',en:'Brand SPF15'}),{description:'Тональный крем лица · 1',title:'Brand SPF15'});
++});
++
++test('current catalogue keeps non-measurement words and shade identities while full accessible names stay intact',()=>{
++  const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
++  const words=value=>value.match(/\p{L}+|\p{N}+/gu)||[];
++  const compact=value=>value.toLocaleLowerCase('ru').replace(/(?<=\d)\s*ml\b/g,'мл').replace(/(?<=\d)\s*g\b/g,'г').replace(/\s+/g,'');
++  for(const product of products)for(const variant of product.variants){
++    const parts=productCardTitle(product.name,product.brand,variant.label);
++    const displayed=parts.description+' '+parts.title;
++    const output=words(displayed);
++    for(const word of words(stripCardMeasurements(product.name)))assert.ok(output.includes(word),`${product.id}: lost source word ${word}`);
++    const visibleVariant=stripCardMeasurements(variant.label).replace(/[:：]/g,' ').trim();
++    if(visibleVariant&&!['стандарт','стандартный','один вариант','флакон','отливант','объём','объем','вес','набор'].includes(visibleVariant.toLocaleLowerCase('ru'))){
++      assert.ok(compact(displayed).includes(compact(visibleVariant)),`${product.id}/${variant.id}: lost visible variant ${visibleVariant}`);
++    }
++    const fullName=product.name+' · '+variant.label;
++    assert.equal(productCardAccessibleName(fullName),fullName);
++  }
++});
++
++
++test('measurement removal handles joined units, multipacks, counts and authored fields without touching shade/series codes',()=>{
++  for(const [input,output] of [
++    ['Brand Cream50ml','Brand Cream'],['HFC Intrigue75ml','HFC Intrigue'],
++    ['Набор Brand 2×50ml + 3*5 г','Набор Brand'],['Набор Brand 50 мл x2','Набор Brand'],
++    ['Патчи Brand 60 шт. (30 пар)','Патчи Brand'],['Набор Brand 2x3x7ml/5g','Набор Brand'],
++    ['Капсулы Brand 30 капсул','Капсулы Brand'],['Сыворотка Brand 1,5 fl. oz','Сыворотка Brand'],
++    ["Chanel N°5 L'Eau 50ml","Chanel N°5 L'Eau"],
++    ['Brand SPF50+ PA++++ 50 Series 101 Cotton 77% 200ml','Brand SPF50+ PA++++ 50 Series 101 Cotton 77%'],
++    ['Enough Ultra X10 SPF50+ PA+++ №21','Enough Ultra X10 SPF50+ PA+++ №21']
++  ])assert.equal(stripCardMeasurements(input),output,input);
++  assert.deepEqual(productCardTitle('Крем ma:nyo 50мл','ma:nyo','101 Cotton 50ml',{ru:'Крем: для лица 50 мл',en:'ma:nyo Moisture Cream 2×50ml'}),{description:'Крем для лица · 101 Cotton',title:'ma:nyo Moisture Cream'});
++  assert.deepEqual(productCardTitle('Парфюм Brand 50 мл','Brand','Отливант 5 мл',{ru:'Пряная парфюмерная вода',en:'Brand Eau de Parfum 50ml'}),{description:'Пряная парфюмерная вода',title:'Brand Eau de Parfum'});
++  assert.equal(productCardAccessibleName('Крем ma:nyo 50мл · 101 Cotton'), 'Крем ma:nyo 50мл · 101 Cotton');
++  assert.equal(productCardAccessibleName('Исходное имя 50 мл',{ru:'Крем: для лица 50 мл',en:'Brand Cream50ml'}),'Исходное имя 50 мл · Крем для лица · Brand Cream');
++});
+diff --git a/tests/catalog-api.test.mjs b/tests/catalog-api.test.mjs
+index 8fccf51..aa51736 100644
+--- a/tests/catalog-api.test.mjs
++++ b/tests/catalog-api.test.mjs
+@@ -1,14 +1,15 @@
+ import test from 'node:test';
+ import assert from 'node:assert/strict';
+ import {readFileSync} from 'node:fs';
+-const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
++const hidden=JSON.parse(readFileSync(new URL('../data/hidden-products.json',import.meta.url),'utf8'));
++const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8')).filter(product=>!hidden.includes(product.id));
+ const base=process.env.GRACE_BASE_URL||'http://127.0.0.1:5173';
+ async function catalog(params){
+   const response=await fetch(base+'/api/catalog?'+new URLSearchParams(params),{signal:AbortSignal.timeout(30000)});
+   assert.equal(response.status,200);
+   return response.json();
+ }
+-test('all 501 saved product IDs remain reachable through the real paginated API',async()=>{
++test('all 501 visible saved product IDs remain reachable through the real paginated API',async()=>{
+   const ids=products.slice(0,501).map(p=>p.id);
+   const first=await catalog({ids:ids.join(',')});
+   assert.equal(first.total,501);
+diff --git a/tests/catalog-variants.test.mjs b/tests/catalog-variants.test.mjs
+index 298a29e..ad9fdca 100644
+--- a/tests/catalog-variants.test.mjs
++++ b/tests/catalog-variants.test.mjs
+@@ -3,18 +3,26 @@ import assert from 'node:assert/strict';
+ import {readFileSync} from 'node:fs';
+ import {createRequire} from 'node:module';
+ import ts from 'typescript';
++import {reviewCatalogVariant} from '../lib/friend-orders.ts';
++import {loadShopState,readSavedProducts,savedProductId,shopKeys} from '../lib/shop-state.ts';
+ 
+-// Execute the production module with the existing TypeScript compiler; resolve only its JSON aliases.
++// Execute production catalog and visibility modules with the existing compiler and JSON data.
+ const require=createRequire(new URL('../lib/catalog.ts',import.meta.url));
+ const source=readFileSync(new URL('../lib/catalog.ts',import.meta.url),'utf8');
+ const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}});
++const visibility={};
++const visibilitySource=ts.transpileModule(readFileSync(new URL('../lib/product-visibility.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,esModuleInterop:true}});
++new Function('require','exports',visibilitySource.outputText)(id=>require('../'+id.slice(2)),visibility);
+ const catalog={};
+ new Function('require','exports',compiled.outputText)(id=>{
++  if(id==='./product-visibility')return visibility;
+   assert.ok(id.startsWith('@/data/')&&id.endsWith('.json'),'Unexpected catalog runtime dependency: '+id);
+   return require('../'+id.slice(2));
+ },catalog);
+ const {queryCatalog,queryVariantCatalog,variantNavigation,variantBrands}=catalog;
+-const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
++const sourceProducts=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
++const hidden=JSON.parse(readFileSync(new URL('../data/hidden-products.json',import.meta.url),'utf8'));
++const products=sourceProducts.filter(p=>!hidden.includes(p.id));
+ const rows=products.flatMap(product=>product.variants.map(variant=>({product,variant})));
+ const ids=items=>items.map(item=>item.variant.id);
+ function all(filters={}){
+@@ -24,13 +32,13 @@ function all(filters={}){
+ }
+ const anua=products.find(p=>p.id==='parent-0215');
+ 
+-test('all pages contain every source variant exactly once, including unpriced and uncategorized rows',()=>{
++test('all pages contain every visible source variant exactly once, including unpriced and uncategorized rows',()=>{
+   const first=queryVariantCatalog(),last=queryVariantCatalog({page:999});
+   assert.equal(first.total,rows.length);
+-  assert.equal(first.total,6089);
++  assert.equal(first.total,6089-hidden.reduce((n,id)=>n+sourceProducts.find(p=>p.id===id).variants.length,0));
+   assert.equal(first.pages,Math.ceil(rows.length/24));
+   assert.equal(first.pages,254);
+-  assert.equal(last.items.length,17);
++  assert.equal(last.items.length,rows.length%24||24);
+   const found=all(),seen=ids(found);
+   assert.equal(new Set(seen).size,rows.length);
+   assert.deepEqual(new Set(seen),new Set(ids(rows)));
+@@ -99,14 +107,16 @@ test('sorts keep stable source variant order and the established default brand r
+   }
+ });
+ 
+-test('category and brand presentation counts agree with variant queries and do not alter family counts',()=>{
++test('category and brand presentation counts agree with visible variant and family queries',()=>{
+   for(const node of variantNavigation)assert.equal(node.count,queryVariantCatalog({path:node.path}).total,node.path);
+   for(const brand of variantBrands)assert.equal(brand.count,queryVariantCatalog({brand:brand.name}).total,brand.name);
+   assert.equal(variantBrands.find(b=>b.name==='Anua').count,29);
+   const originalBrands=JSON.parse(readFileSync(new URL('../data/brands.json',import.meta.url),'utf8'));
+   const originalNavigation=JSON.parse(readFileSync(new URL('../data/navigation.json',import.meta.url),'utf8'));
+-  assert.deepEqual(catalog.brands,originalBrands);
+-  assert.deepEqual(catalog.navigation,originalNavigation);
++  assert.deepEqual(catalog.brands.map(brand=>({...brand,count:0})),originalBrands.map(brand=>({...brand,count:0})));
++  for(const brand of catalog.brands)assert.equal(brand.count,queryCatalog({brand:brand.name}).total);
++  assert.deepEqual(catalog.navigation.map(node=>({...node,count:0})),originalNavigation.map(node=>({...node,count:0})));
++  for(const node of catalog.navigation)assert.equal(node.count,queryCatalog({path:node.path}).total);
+   const result=queryVariantCatalog({q:anua.name,brand:'not-a-brand',type:'shade'});
+   assert.equal(result.total,0);
+   assert.equal(result.brands.find(b=>b.name==='Anua').count,2,'Facets remain available before brand/type filters');
+@@ -125,7 +135,7 @@ test('legacy family query keeps the existing API shape, ID selection and family
+   const result=queryCatalog();
+   assert.deepEqual(Object.keys(result).sort(),['brands','page','pages','products','total']);
+   assert.equal(result.total,products.length);
+-  assert.equal(result.total,4526);
++  assert.equal(result.total,4526-hidden.length);
+   assert.equal(result.pages,Math.ceil(products.length/24));
+   const selected=queryCatalog({ids:[anua.id,anua.id],page:999});
+   assert.deepEqual([selected.total,selected.page,selected.pages],[1,1,1]);
+@@ -133,3 +143,39 @@ test('legacy family query keeps the existing API shape, ID selection and family
+   assert.equal(queryCatalog({q:'GC005056'}).products[0].id,anua.id);
+   assert.deepEqual(queryCatalog({q:'GC005056'}).products[0].variants,anua.variants);
+ });
++
++
++test('only the six reviewed IDs are hidden at public lookup and order review boundaries',()=>{
++  assert.equal(hidden.length,6);assert.equal(new Set(hidden).size,6);
++  assert.equal(sourceProducts.length,4526);
++  assert.deepEqual(new Set(catalog.products.map(p=>p.id)),new Set(products.map(p=>p.id)));
++  for(const id of hidden){
++    const source=sourceProducts.find(p=>p.id===id);assert.ok(source);
++    assert.equal(visibility.isProductVisible(id),false);
++    assert.equal(visibility.isProductVisible(id.toUpperCase()),false);
++    assert.equal(catalog.getProduct(id),undefined);
++    assert.equal(queryCatalog({ids:[id]}).total,0);
++    assert.equal(queryVariantCatalog({ids:[id]}).total,0);
++    assert.equal(reviewCatalogVariant(catalog.getProduct(id),source.variants[0].id,1),null);
++  }
++  const control=products.find(p=>p.variants.some(v=>v.price>0));
++  const variant=control.variants.find(v=>v.price>0);
++  assert.ok(visibility.isProductVisible(control.id));
++  assert.deepEqual(catalog.getProduct(control.id).variants,control.variants);
++  assert.equal(queryCatalog({ids:[...hidden,control.id],page:99}).total,1);
++  assert.equal(reviewCatalogVariant(catalog.getProduct(control.id),variant.id,1).unitPriceKopecks,Math.round(variant.price*100));
++});
++
++test('visibility is a display filter; hidden saved references and existing bag are never deleted on load',()=>{
++  const product=sourceProducts.find(p=>p.id===hidden[0]),variant=product.variants[0],control=products[0];
++  const saved=[product.id,{productId:product.id,variantId:variant.id},{productId:control.id,variantId:control.variants[0].id}];
++  const bag=[{product,variant,quantity:1}];
++  const values={[shopKeys.favorites]:JSON.stringify(saved),[shopKeys.viewed]:JSON.stringify(saved),[shopKeys.bag]:JSON.stringify(bag)};
++  const initial=JSON.stringify(values),writes=[];
++  const storage=()=>({getItem:key=>values[key]??null,setItem:(...args)=>writes.push(args),removeItem:(...args)=>writes.push(args)});
++  const state=loadShopState(storage);
++  assert.deepEqual(state.bag,bag);assert.deepEqual(state.favorites,saved);
++  assert.deepEqual(state.favorites.filter(entry=>visibility.isProductVisible(savedProductId(entry))),saved.slice(2));
++  assert.deepEqual(readSavedProducts(shopKeys.viewed,undefined,storage).filter(entry=>visibility.isProductVisible(savedProductId(entry))).slice(0,12),saved.slice(2));
++  assert.equal(JSON.stringify(values),initial);assert.deepEqual(writes,[]);
++});
+diff --git a/lib/product-visibility.ts b/lib/product-visibility.ts
+new file mode 100644
+index 0000000..90aa251
+--- /dev/null
++++ b/lib/product-visibility.ts
+@@ -0,0 +1,6 @@
++import hiddenProductIds from '@/data/hidden-products.json';
++
++const hidden = new Set(hiddenProductIds);
++
++// Owner-reviewed presentation exclusions; source products and saved records remain intact.
++export const isProductVisible = (productId: string) => !hidden.has(productId.toLowerCase());
+diff --git a/data/product-card-copy.json b/data/product-card-copy.json
+new file mode 100644
+index 0000000..ac1b07e
+--- /dev/null
++++ b/data/product-card-copy.json
+@@ -0,0 +1,2130 @@
++{
++  "gc000622": {
++    "en": "Compliment #INSTA MAGIC BEAUTY Cream Primer"
++  },
++  "parent-0012": {
++    "en": "Rare Beauty Liquid Touch Weightless Foundation"
++  },
++  "parent-0060": {
++    "en": "Charlotte Tilbury Pillow Talk Blush Balm Lip Tint"
++  },
++  "gc003036": {
++    "en": "Dabur Vatika Conditioner - Black Seed",
++    "ru": "Кондиционер с чёрным тмином"
++  },
++  "parent-0173": {
++    "en": "Charlotte Tilbury Lip Cheat"
++  },
++  "gc000616": {
++    "en": "Compliment Hydrophilic Gel Oil for Deep Cleansing"
++  },
++  "gc001932": {
++    "en": "The Act Hydrophilic Cleansing Oil",
++    "ru": "Гидрофильное масло для умывания"
++  },
++  "gc000016": {
++    "en": "Angiopharm Light Hydrophilic Oil"
++  },
++  "gc002705": {
++    "en": "Anua Heartleaf Pore Control Cleansing Oil",
++    "ru": "Гидрофильное очищающее масло"
++  },
++  "gc000137": {
++    "en": "Anua Heartleaf Quercetinol Pore Deep Cleansing Foam"
++  },
++  "gc002344": {
++    "en": "Anua Heartleaf 77 Soothing Toner",
++    "ru": "Тоник с хауттюйнией"
++  },
++  "gc003513": {
++    "en": "Anua Rice 70 Glow Milky Toner"
++  },
++  "gc004968": {
++    "en": "Anua Peach 77 Niacin Essence Toner",
++    "ru": "Тонер-эссенция с персиком"
++  },
++  "perf-0001": {
++    "ru": "Древесно-амбровая парфюмерная вода"
++  },
++  "perf-0011": {
++    "ru": "Цветочно-фруктовая парфюмерная вода"
++  },
++  "perf-0029": {
++    "ru": "Цитрусовый мужской одеколон"
++  },
++  "perf-0041": {
++    "ru": "Женская туалетная вода"
++  },
++  "perf-0072": {
++    "ru": "Фруктовая парфюмерная вода"
++  },
++  "perf-0082": {
++    "ru": "Восточная парфюмерная вода"
++  },
++  "perf-0139": {
++    "ru": "Пряная парфюмерная вода"
++  },
++  "gc003033": {
++    "en": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Conditioner"
++  },
++  "gc001867": {
++    "en": "Sol de Janeiro Brazilian Bum Bum Cream"
++  },
++  "gc000077": {
++    "en": "La Sultane de Saba BB Rose Brides Cream"
++  },
++  "parent-0022": {
++    "en": "La Sultane de Saba BB Rose Brides Cream"
++  },
++  "gc000085": {
++    "en": "La Sultane de Saba Micellar Water"
++  },
++  "parent-0206": {
++    "en": "La Sultane de Saba Brides Elixir - Face Toning Water"
++  },
++  "gc000071": {
++    "en": "La Sultane de Saba Argan Face Cream — Orange Blossom"
++  },
++  "parent-0240": {
++    "en": "La Sultane de Saba Healing Honey Rose & Ginger Face Mask"
++  },
++  "gc000084": {
++    "en": "La Sultane de Saba Rassoul Lava Clay"
++  },
++  "gc001259": {
++    "en": "La Sultane de Saba Rassoul Lava Clay"
++  },
++  "gc001277": {
++    "en": "La Sultane de Saba Purifying Mineral Mud Mask — Rose",
++    "ru": "Минеральная очищающая маска"
++  },
++  "gc001319": {
++    "en": "La Sultane de Saba Rose & Carrot Face Scrub"
++  },
++  "gc001294": {
++    "en": "La Sultane de Saba Eau de Parfum — Ayurvedic Oriental - Amber Vanilla Patchouli"
++  },
++  "perf-0085": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0088": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0087": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "gc001292": {
++    "en": "La Sultane de Saba Eau de Parfum — Orange Blossom",
++    "ru": "Парфюм с цветами апельсина"
++  },
++  "gc001295": {
++    "en": "La Sultane de Saba Eau de Parfum — Ayurvedic Oriental - Amber Vanilla Patchouli"
++  },
++  "perf-0076": {
++    "ru": "Восточная парфюмерная вода"
++  },
++  "perf-0077": {
++    "ru": "Цветочная парфюмерная вода"
++  },
++  "perf-0078": {
++    "ru": "Цветочная парфюмерная вода"
++  },
++  "perf-0079": {
++    "ru": "Древесная парфюмерная вода"
++  },
++  "perf-0080": {
++    "ru": "Восточная парфюмерная вода"
++  },
++  "perf-0081": {
++    "ru": "Свежая парфюмерная вода"
++  },
++  "perf-0083": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0084": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0086": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0089": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0090": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "perf-0091": {
++    "ru": "Парфюмированный спрей для тела"
++  },
++  "parent-0257": {
++    "en": "La Sultane de Saba Ambient Candle — Ayurvedic Oriental"
++  },
++  "gc001312": {
++    "en": "La Sultane de Saba Scented Candle — Green Tea Ginger"
++  },
++  "parent-0258": {
++    "en": "La Sultane de Saba Scented Candle — Amber Musk Sandalwood"
++  },
++  "gc001315": {
++    "en": "La Sultane de Saba Ambience Candle — Musk Incense Vanilla"
++  },
++  "gc001316": {
++    "en": "La Sultane de Saba Ambient Candle — Lotus & Frangipani Flower"
++  },
++  "gc001317": {
++    "en": "La Sultane de Saba Scented Candle — Rose"
++  },
++  "gc001318": {
++    "en": "La Sultane de Saba Orange Blossom Candle"
++  },
++  "gc001223": {
++    "en": "La Sultane de Saba Shower Cream — Green Tea Ginger",
++    "ru": "Гель для душа с имбирём"
++  },
++  "gc001224": {
++    "en": "La Sultane de Saba Shower Cream — Jasmine & Tropical Flowers"
++  },
++  "gc001226": {
++    "en": "La Sultane de Saba Shower Cream — Amber Musk Sandalwood"
++  },
++  "gc001227": {
++    "en": "La Sultane de Saba Shower Cream — Rose"
++  },
++  "gc001228": {
++    "en": "La Sultane de Saba Shower Cream — Musk Incense Rose"
++  },
++  "gc001229": {
++    "en": "La Sultane de Saba Shower Cream — Orange Blossom"
++  },
++  "gc001230": {
++    "en": "La Sultane de Saba Shower Cream — Lotus & Frangipani Flower"
++  },
++  "gc000087": {
++    "en": "La Sultane de Saba Silk Protein Scrub — Green Tea Ginger"
++  },
++  "gc000088": {
++    "en": "La Sultane de Saba Exfoliating Wax — Jasmine & Tropical Flowers"
++  },
++  "gc001232": {
++    "en": "La Sultane de Saba Lulur Scrub — Lotus & Frangipani Flower",
++    "ru": "Гоммаж для тела Бали"
++  },
++  "gc001233": {
++    "en": "La Sultane de Saba Exfoliating Salts — Oriental Ayurvedic, Amber Vanilla Patchouli",
++    "ru": "Солевой гоммаж Аюрведа"
++  },
++  "gc001287": {
++    "en": "La Sultane de Saba Travel Kit — Ayurvedic Oriental - Amber Vanilla Patchouli",
++    "ru": "Набор для тела с амброй"
++  },
++  "gc001302": {
++    "en": "La Sultane de Saba Silk Protein Scrub — Ayurvedic Oriental - Amber Vanilla Patchouli",
++    "ru": "Протеиновый скраб с амброй"
++  },
++  "gc001303": {
++    "en": "La Sultane de Saba Silk Protein Scrub — Orange Blossom",
++    "ru": "Протеиновый скраб с апельсином"
++  },
++  "gc001304": {
++    "en": "La Sultane de Saba Silk Protein Scrub — Amber Musk Sandalwood",
++    "ru": "Протеиновый скраб с мускусом"
++  },
++  "gc001305": {
++    "en": "La Sultane de Saba Silk Protein Scrub — Musk Incense Rose",
++    "ru": "Протеиновый скраб с ладаном"
++  },
++  "gc001308": {
++    "en": "La Sultane de Saba Exfoliating Sugar — Rose",
++    "ru": "Сахарный гоммаж с розой"
++  },
++  "gc001309": {
++    "en": "La Sultane de Saba Exfoliating Sugar Scrub — Musk Incense Vanilla",
++    "ru": "Сахарный гоммаж с мускусом"
++  },
++  "gc001320": {
++    "en": "La Sultane de Saba Exfoliating Salts — Orange Blossom",
++    "ru": "Скраб с цветами апельсина"
++  },
++  "gc001321": {
++    "en": "La Sultane de Saba Exfoliating Salts — Green Tea Ginger"
++  },
++  "gc003601": {
++    "en": "La Sultane de Saba Ayurvedic Body Care Set — Mist, Scrub & Oil"
++  },
++  "gc001209": {
++    "en": "La Sultane de Saba Melting Balm — Oriental Ayurvedic - Amber Vanilla Patchouli",
++    "ru": "Бальзам с амброй"
++  },
++  "gc001210": {
++    "en": "La Sultane de Saba Majestic Balm — Rose"
++  },
++  "gc001246": {
++    "en": "La Sultane de Saba Body Lotion — Aloe Vera and Tiare Flower",
++    "ru": "Лосьон с алоэ и тиаре"
++  },
++  "parent-0321": {
++    "en": "La Sultane de Saba Body Milk — Oriental Ayurvedic - Amber Vanilla Patchouli"
++  },
++  "gc001250": {
++    "en": "La Sultane de Saba Body Lotion — Green Tea Ginger"
++  },
++  "gc001251": {
++    "en": "La Sultane de Saba Body Lotion — Lotus & Frangipani Flower"
++  },
++  "gc001252": {
++    "en": "La Sultane de Saba Body Lotion — Turkish Delight"
++  },
++  "gc001253": {
++    "en": "La Sultane de Saba Body Lotion — Jasmine & Tropical Flowers"
++  },
++  "gc001254": {
++    "en": "La Sultane de Saba Body Lotion Monoi"
++  },
++  "gc001255": {
++    "en": "La Sultane de Saba Body Lotion — Amber Musk Sandalwood"
++  },
++  "gc001256": {
++    "en": "La Sultane de Saba Body Lotion — Musk Incense Rose"
++  },
++  "gc001257": {
++    "en": "La Sultane de Saba Body Milk — Musk Incense Vanilla",
++    "ru": "Лосьон с мускусом"
++  },
++  "gc001258": {
++    "en": "La Sultane de Saba Body Milk — Orange Blossom"
++  },
++  "gc000076": {
++    "en": "La Sultane de Saba Shea Butter — Green Tea Ginger"
++  },
++  "gc001211": {
++    "en": "La Sultane de Saba Shea Butter — Oriental Ayurvedic - Amber Vanilla Patchouli",
++    "ru": "Баттер с амброй"
++  },
++  "gc001212": {
++    "en": "La Sultane de Saba Shea Butter — Orange Blossom",
++    "ru": "Баттер с цветами апельсина"
++  },
++  "gc001213": {
++    "en": "La Sultane de Saba Shea Butter — Green Tea Ginger",
++    "ru": "Баттер с чаем и имбирём"
++  },
++  "gc001214": {
++    "en": "La Sultane de Saba Shea Butter — Jasmine & Tropical Flowers",
++    "ru": "Баттер для тела Малайзия"
++  },
++  "gc001215": {
++    "en": "La Sultane de Saba Shea Butter — Amber Musk Sandalwood",
++    "ru": "Баттер с мускусом"
++  },
++  "gc001216": {
++    "en": "La Sultane de Saba Shea Butter — Musk Incense Vanilla",
++    "ru": "Баттер с ладаном"
++  },
++  "gc001217": {
++    "en": "La Sultane de Saba Shea Butter — Lotus & Frangipani Flower",
++    "ru": "Баттер для тела Бали"
++  },
++  "gc001218": {
++    "en": "La Sultane de Saba Shea Butter — Turkish Delight",
++    "ru": "Баттер Турецкий лукум"
++  },
++  "gc001219": {
++    "en": "La Sultane de Saba Shea Butter — Green Tea Ginger",
++    "ru": "Баттер карите с имбирём"
++  },
++  "gc001260": {
++    "en": "La Sultane de Saba Beauty Oil — Green Tea Ginger",
++    "ru": "Масло с чаем и имбирём"
++  },
++  "gc001261": {
++    "en": "La Sultane de Saba Beauty Oil — Oriental Ayurvedic - Amber Vanilla Patchouli",
++    "ru": "Масло с амброй и ванилью"
++  },
++  "gc001262": {
++    "en": "La Sultane de Saba Beauty Oil — Rose"
++  },
++  "gc001263": {
++    "en": "La Sultane de Saba Beauty Oil — Turkish Delight",
++    "ru": "Масло Турецкий лукум"
++  },
++  "gc001264": {
++    "en": "La Sultane de Saba Beauty Oil — Lotus & Frangipani Flower"
++  },
++  "gc001265": {
++    "en": "La Sultane de Saba Beauty Oil — Ayurvedic Oriental - Amber Vanilla Patchouli",
++    "ru": "Масло с амброй и ванилью"
++  },
++  "gc001266": {
++    "en": "La Sultane de Saba Beauty Oil — Amber Musk Sandalwood",
++    "ru": "Масло с амброй и мускусом"
++  },
++  "gc001267": {
++    "en": "La Sultane de Saba Beauty Oil — Orange Blossom",
++    "ru": "Масло с цветами апельсина"
++  },
++  "gc001268": {
++    "en": "La Sultane de Saba Beauty Oil — Green Tea Ginger",
++    "ru": "Масло с чаем и имбирём"
++  },
++  "gc001269": {
++    "en": "La Sultane de Saba Beauty Oil — Musk Incense Vanilla"
++  },
++  "gc001270": {
++    "en": "La Sultane de Saba Beauty Oil  — Aloe Vera and Tiare Flower",
++    "ru": "Масло Путешествие на острова"
++  },
++  "gc001271": {
++    "en": "La Sultane de Saba Beauty Oil  — Aloe Vera and Tiare Flower",
++    "ru": "Масло Путешествие на острова"
++  },
++  "gc001272": {
++    "en": "La Sultane de Saba Beauty Oil — Lotus & Frangipani Flower",
++    "ru": "Масло Путешествие по Бали"
++  },
++  "gc001273": {
++    "en": "La Sultane de Saba Beauty Oil — Rose"
++  },
++  "gc001274": {
++    "en": "La Sultane de Saba Beauty Oil — Rose Incense Musk"
++  },
++  "gc001275": {
++    "en": "La Sultane de Saba Beauty Oil — Rose Incense Musk"
++  },
++  "gc001276": {
++    "en": "La Sultane de Saba Beauty Oil — Musk Incense Vanilla",
++    "ru": "Масло с мускусом"
++  },
++  "gc001238": {
++    "en": "La Sultane de Saba Hand Wash Cream — Oriental Ayurvedic - Amber Vanilla Patchouli"
++  },
++  "gc001239": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Oriental Ayurvedic - Amber Vanilla Patchouli"
++  },
++  "gc001240": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Jasmine & Tropical Flowers",
++    "ru": "Крем для рук с жасмином"
++  },
++  "gc001241": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Green Tea Ginger"
++  },
++  "gc001242": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Musk Incense Vanilla",
++    "ru": "Крем для рук с мускусом"
++  },
++  "gc001243": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Rose Incense Musk"
++  },
++  "gc001244": {
++    "en": "La Sultane de Saba Moisturizing Hand Cream — Orange Blossom"
++  },
++  "gc001323": {
++    "en": "La Sultane de Saba Hand Moisturizer — Amber Musk Sandalwood"
++  },
++  "gc000079": {
++    "en": "La Sultane de Saba Deodorant — Orange Blossom"
++  },
++  "gc001234": {
++    "en": "La Sultane de Saba Deodorant — Oriental Ayurvedic - Amber Vanilla Patchouli"
++  },
++  "gc001235": {
++    "en": "La Sultane de Saba Deodorant — Green Tea Ginger",
++    "ru": "Дезодорант с чаем и имбирём"
++  },
++  "gc001236": {
++    "en": "La Sultane de Saba Deodorant — Amber Musk Sandalwood"
++  },
++  "gc001284": {
++    "en": "La Sultane de Saba Travel Kit — Musk Incense Vanilla"
++  },
++  "gc001285": {
++    "en": "La Sultane de Saba Travel Kit — Lotus & Frangipani Flower"
++  },
++  "gc001286": {
++    "en": "La Sultane de Saba Travel Kit — Hammam Ritual"
++  },
++  "gc001288": {
++    "en": "La Sultane de Saba Travel Kit — Green Tea Ginger",
++    "ru": "Набор с чаем и имбирём"
++  },
++  "gc001289": {
++    "en": "La Sultane de Saba Travel Kit — Rose Incense Musk"
++  },
++  "gc003570": {
++    "en": "La Sultane de Saba Eau de Parfum Gift Set — Ayurvedic Oriental - Amber Vanilla Patchouli"
++  },
++  "gc001306": {
++    "en": "La Sultane de Saba Kessa Glove — Hammam Ritual"
++  },
++  "gc001307": {
++    "en": "La Sultane de Saba Kessa Glove — Hammam Ritual"
++  },
++  "perf-0166": {
++    "en": "Zielinski & Rozen Vanilla Blend Perfume"
++  },
++  "perf-0163": {
++    "en": "Zielinski & Rozen Ginger, Patchouli, Black Pepper, Aloysia Perfume"
++  },
++  "perf-0158": {
++    "en": "Zielinski & Rozen Ylang-Ylang, Jasmine, Neroli Perfume"
++  },
++  "perf-0168": {
++    "en": "Zielinski & Rozen Lemongrass & Vetiver, Amber Perfume"
++  },
++  "perf-0172": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Perfume"
++  },
++  "gc002116": {
++    "en": "Zielinski & Rozen 717 Perfume"
++  },
++  "gc002117": {
++    "en": "Zielinski & Rozen Tobacco, Amber, Patchouli Perfume"
++  },
++  "gc002118": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Perfume"
++  },
++  "gc002119": {
++    "en": "Zielinski & Rozen Vanilla Blend Perfume"
++  },
++  "gc002121": {
++    "en": "Zielinski & Rozen Ilang-Ilang, Vetiver, Musk Perfume"
++  },
++  "gc002123": {
++    "en": "Zielinski & Rozen Ylang-Ylang, Jasmine, Neroli Perfume"
++  },
++  "gc002126": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Perfume"
++  },
++  "perf-0153": {
++    "en": "Zielinski & Rozen Oakmoss & Amber Perfume"
++  },
++  "perf-0154": {
++    "en": "Zielinski & Rozen Rose, Jasmine, Narcissus Perfume"
++  },
++  "perf-0155": {
++    "en": "Zielinski & Rozen Orchid, Vanilla, Amber Perfume"
++  },
++  "perf-0156": {
++    "en": "Zielinski & Rozen 22 Perfume"
++  },
++  "perf-0159": {
++    "en": "Zielinski & Rozen Leather, Sandalwood, Amber Perfume"
++  },
++  "perf-0160": {
++    "en": "Zielinski & Rozen Sandalwood, Cedarwood, Vetiver, Amber Perfume"
++  },
++  "perf-0161": {
++    "en": "Zielinski & Rozen 717 Perfume"
++  },
++  "perf-0162": {
++    "ru": "Духи с табачными нотами"
++  },
++  "perf-0164": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Perfume"
++  },
++  "perf-0165": {
++    "en": "Zielinski & Rozen Bergamot, Neroli, Orange Perfume"
++  },
++  "perf-0167": {
++    "en": "Zielinski & Rozen Leather, Black Pepper, Tobacco Perfume"
++  },
++  "perf-0169": {
++    "en": "Zielinski & Rozen Neroli, Grapefruit, Vetiver Perfume"
++  },
++  "perf-0170": {
++    "en": "Zielinski & Rozen Rosewood, Sandalwood, Cedarwood Perfume"
++  },
++  "perf-0171": {
++    "en": "Zielinski & Rozen Patchouli, Jasmine, Lemon Perfume"
++  },
++  "gc002109": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Diffuser"
++  },
++  "gc002110": {
++    "en": "Zielinski & Rozen Bergamot, Neroli, Orange Diffuser"
++  },
++  "gc002111": {
++    "en": "Zielinski & Rozen Vetiver, Lemon, Bergamot Diffuser"
++  },
++  "gc002112": {
++    "en": "Zielinski & Rozen Neroli, Grapefruit, Vetiver Diffuser"
++  },
++  "gc002113": {
++    "en": "Zielinski & Rozen Patchouli, Jasmine, Lemon Diffuser"
++  },
++  "gc002114": {
++    "en": "Zielinski & Rozen Rosemary, Lemon, Neroli Diffuser"
++  },
++  "gc002115": {
++    "en": "Zielinski & Rozen Vanilla Blend Diffuser"
++  },
++  "gc002171": {
++    "en": "Zielinski & Rozen 717 Candle"
++  },
++  "gc002172": {
++    "en": "Zielinski & Rozen Vanilla Blend Candle"
++  },
++  "gc002173": {
++    "en": "Zielinski & Rozen Vetiver, Lemon, Bergamot Candle"
++  },
++  "gc002176": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Candle"
++  },
++  "gc002206": {
++    "en": "Zielinski & Rozen Orange & Jasmine Shampoo"
++  },
++  "gc002207": {
++    "en": "Zielinski & Rozen Vetiver, Lemon Shampoo"
++  },
++  "gc002209": {
++    "en": "Zielinski & Rozen Rosemary, Lemon, Neroli Shampoo"
++  },
++  "gc002210": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Shampoo"
++  },
++  "gc002135": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Conditioner"
++  },
++  "gc002136": {
++    "en": "Zielinski & Rozen Vanilla Blend Conditioner"
++  },
++  "gc002137": {
++    "en": "Zielinski & Rozen Ylang-Ylang, Vetiver, Musk Conditioner"
++  },
++  "gc002138": {
++    "en": "Zielinski & Rozen Orchid, Vanilla, Amber Conditioner"
++  },
++  "gc002139": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Conditioner"
++  },
++  "gc002164": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Hair Mask"
++  },
++  "gc002166": {
++    "en": "Zielinski & Rozen Neroli, Grapefruit, Vetiver Hair Mask"
++  },
++  "gc002093": {
++    "en": "Zielinski & Rozen Oakmoss & Amber Shower Gel"
++  },
++  "gc002094": {
++    "en": "Zielinski & Rozen 717 Shower Gel"
++  },
++  "gc002096": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Shower Gel"
++  },
++  "gc002097": {
++    "en": "Zielinski & Rozen Bergamot, Neroli, Orange Shower Gel"
++  },
++  "gc002098": {
++    "en": "Zielinski & Rozen Vanilla Blend Shower Gel"
++  },
++  "gc002099": {
++    "en": "Zielinski & Rozen Ilang-Ilang, Vetiver, Musk Shower Gel"
++  },
++  "parent-0303": {
++    "en": "Zielinski & Rozen Cedarwood, Sandalwood, Amber, Patchouli Shower Gel"
++  },
++  "gc002102": {
++    "en": "Zielinski & Rozen Leather, Sandalwood, Amber Shower Gel"
++  },
++  "gc002106": {
++    "en": "Zielinski & Rozen Patchouli, Jasmine, Lemon Shower Gel"
++  },
++  "gc002108": {
++    "en": "Zielinski & Rozen Black Vetiver, Amber Shower Gel"
++  },
++  "gc002092": {
++    "en": "Zielinski & Rozen Apple, Lotus Solid Soap"
++  },
++  "gc002128": {
++    "en": "Zielinski & Rozen Tobacco, Vetiver, Amber Liquid Soap"
++  },
++  "gc002130": {
++    "en": "Zielinski & Rozen Black Vetiver, Amber Liquid Soap"
++  },
++  "gc002133": {
++    "en": "Zielinski & Rozen Rosewood, Sandalwood, Cedarwood Liquid Soap"
++  },
++  "gc002184": {
++    "en": "Zielinski & Rozen 717 Solid Soap"
++  },
++  "gc002187": {
++    "en": "Zielinski & Rozen Orange & Jasmine Solid Soap"
++  },
++  "gc002188": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Solid Soap"
++  },
++  "gc002189": {
++    "en": "Zielinski & Rozen Vetiver, Lemon, Bergamot Solid Soap"
++  },
++  "gc002190": {
++    "en": "Zielinski & Rozen Oakmoss & Amber Solid Soap"
++  },
++  "gc002191": {
++    "en": "Zielinski & Rozen Ginger, Patchouli, Black Pepper, Aloysia Solid Soap"
++  },
++  "gc002193": {
++    "en": "Zielinski & Rozen Leather, Sandalwood, Amber Solid Soap"
++  },
++  "gc002194": {
++    "en": "Zielinski & Rozen Lemongrass & Vetiver, Amber Solid Soap"
++  },
++  "gc002195": {
++    "en": "Zielinski & Rozen Musk Solid Soap"
++  },
++  "gc002196": {
++    "en": "Zielinski & Rozen Neroli, Grapefruit, Vetiver Solid Soap"
++  },
++  "gc002197": {
++    "en": "Zielinski & Rozen Orchid, Vanilla, Amber Solid Soap"
++  },
++  "gc002198": {
++    "en": "Zielinski & Rozen Rosewood, Sandalwood, Cedarwood Solid Soap"
++  },
++  "gc002199": {
++    "en": "Zielinski & Rozen Patchouli, Jasmine, Lemon Solid Soap"
++  },
++  "gc002200": {
++    "en": "Zielinski & Rozen Rose, Jasmine, Narcissus Solid Soap"
++  },
++  "gc002201": {
++    "en": "Zielinski & Rozen Tobacco, Vetiver, Amber Solid Soap"
++  },
++  "parent-0305": {
++    "en": "Zielinski & Rozen Black Vetiver, Amber Solid Soap"
++  },
++  "parent-0306": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Solid Soap"
++  },
++  "gc002178": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Body Scrub"
++  },
++  "gc002179": {
++    "en": "Zielinski & Rozen Cedarwood, Sandalwood, Amber, Patchouli Body Scrub"
++  },
++  "gc002180": {
++    "en": "Zielinski & Rozen Peach, Passion fruit, Musk Body Scrub"
++  },
++  "gc002182": {
++    "en": "Zielinski & Rozen Black Vanilla Body Scrub"
++  },
++  "gc002183": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Body Scrub"
++  },
++  "gc002153": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Body Cream"
++  },
++  "gc002154": {
++    "en": "Zielinski & Rozen Vanilla Blend Body Cream"
++  },
++  "gc002155": {
++    "en": "Zielinski & Rozen Rosemary, Lemon, Neroli Body Cream"
++  },
++  "gc002156": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Body Cream"
++  },
++  "gc002161": {
++    "en": "Zielinski & Rozen Patchouli, Jasmine, Lemon Body Cream"
++  },
++  "gc002162": {
++    "en": "Zielinski & Rozen Tobacco, Vetiver, Amber Body Cream"
++  },
++  "gc002163": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Body Cream"
++  },
++  "gc002167": {
++    "en": "Zielinski & Rozen Black Pepper, Amber, Neroli Body Oil"
++  },
++  "gc002140": {
++    "en": "Zielinski & Rozen 717 Hand Cream"
++  },
++  "gc002143": {
++    "en": "Zielinski & Rozen Orange, Jasmine, Vanilla Hand Cream"
++  },
++  "gc002144": {
++    "en": "Zielinski & Rozen Vanilla, Amber, Lavender Hand Cream"
++  },
++  "gc002145": {
++    "en": "Zielinski & Rozen Vanilla Blend Hand Cream"
++  },
++  "gc002146": {
++    "en": "Zielinski & Rozen Vetiver, Lemon, Bergamot Hand Cream"
++  },
++  "gc002148": {
++    "en": "Zielinski & Rozen Cedarwood, Sandalwood, Amber, Patchouli Hand Cream"
++  },
++  "gc002149": {
++    "en": "Zielinski & Rozen Musk Hand Cream"
++  },
++  "gc002150": {
++    "en": "Zielinski & Rozen Orchid, Vanilla, Amber Hand Cream"
++  },
++  "gc002151": {
++    "en": "Zielinski & Rozen Rosemary, Lemon, Neroli Hand Cream"
++  },
++  "gc002152": {
++    "en": "Zielinski & Rozen Tobacco, Vetiver, Amber Hand Cream"
++  },
++  "gc000962": {
++    "en": "Farmstay Avocado Premium Pore Deep Cleansing Foam"
++  },
++  "gc004249": {
++    "en": "Farmstay Green Tea Seed Pure Cleansing Foam"
++  },
++  "gc004250": {
++    "en": "Farmstay Snail Pure Cleansing Foam"
++  },
++  "gc000943": {
++    "en": "Farmstay Aloe Visible Difference Fresh Toner"
++  },
++  "gc000944": {
++    "en": "Farmstay Milk Visible Difference White Toner"
++  },
++  "gc000952": {
++    "en": "Farmstay Grain Premium White Toner",
++    "ru": "Тонер с ростками пшеницы"
++  },
++  "gc000964": {
++    "en": "Farmstay Snail Visible Difference Moisture Toner"
++  },
++  "gc000968": {
++    "en": "Farmstay It's Real Escargot Gel Mist",
++    "ru": "Успокаивающий спрей с муцином"
++  },
++  "gc004959": {
++    "en": "Farmstay Green Tea Seed Premium Moisture Toner"
++  },
++  "gc005080": {
++    "en": "Farmstay Collagen Water Full Moist Cream Toner"
++  },
++  "gc000913": {
++    "en": "Farmstay Hyaluronic Acid 100 Ampoule",
++    "ru": "Гиалуроновая сыворотка"
++  },
++  "gc000923": {
++    "en": "Farmstay DR-V8 Ampoule Solution Hyaluronic Acid",
++    "ru": "Гиалуроновая сыворотка"
++  },
++  "gc000924": {
++    "en": "Farmstay DR-V8 Ampoule Solution Collagen",
++    "ru": "Сыворотка с коллагеном"
++  },
++  "gc000925": {
++    "en": "Farmstay DR-V8 Ampoule Solution Black Snail",
++    "ru": "Сыворотка с муцином улитки"
++  },
++  "gc000926": {
++    "en": "Farmstay DR-V8 Ampoule Solution Flower Cell",
++    "ru": "Цветочная сыворотка"
++  },
++  "gc000927": {
++    "en": "Farmstay DR-V8 Ampoule Solution Caviar",
++    "ru": "Сыворотка с экстрактом икры"
++  },
++  "gc000928": {
++    "en": "Farmstay Grape Stem Cell Whitening Ampoule",
++    "ru": "Сыворотка с фитоклетками"
++  },
++  "gc000951": {
++    "en": "Farmstay Cica Farm Revitalizing Cream Ampoule",
++    "ru": "Восстанавливающий крем с центеллой"
++  },
++  "gc002563": {
++    "en": "Farmstay Cica Farm Revitalizing Rolling Eye Serum"
++  },
++  "gc003277": {
++    "en": "Farmstay Black Snail Premium Rolling Eye Serum"
++  },
++  "gc000949": {
++    "en": "Farmstay Avocado Premium Pore Cream"
++  },
++  "gc000950": {
++    "en": "Farmstay Hyaluronic Acid Premium Balancing Cream",
++    "ru": "Балансирующий гиалуроновый крем"
++  },
++  "gc000953": {
++    "en": "Farmstay Hyaluronic 5 Water Drop Cream",
++    "ru": "Суперувлажняющий гиалуроновый крем"
++  },
++  "gc000954": {
++    "en": "Farmstay Aloe Visible Difference Moisture Cream",
++    "ru": "Увлажняющий крем с алоэ"
++  },
++  "gc000958": {
++    "en": "Farmstay Collagen Super Aqua Cream"
++  },
++  "gc000959": {
++    "en": "Farmstay Green Tea Seed Moisture Cream",
++    "ru": "Крем с зелёным чаем"
++  },
++  "gc000965": {
++    "en": "Farmstay Hyaluronic Acid Water Barrier Cream",
++    "ru": "Защитный гиалуроновый крем"
++  },
++  "gc002585": {
++    "en": "Farmstay Cica Farm Active Conditioning Balm"
++  },
++  "gc003128": {
++    "en": "Farmstay Pomegranate Visible Difference Moisture Cream"
++  },
++  "gc003179": {
++    "en": "Farmstay Snail Visible Difference Moisture Cream"
++  },
++  "gc004498": {
++    "en": "Farmstay Escargot Noblesse Intensive Cream"
++  },
++  "gc005062": {
++    "en": "Farmstay Collagen Water Full Moist Cream Ampoule"
++  },
++  "gc000906": {
++    "en": "Farmstay 24K Gold Snail Peel Off Pack",
++    "ru": "Маска с золотом и муцином"
++  },
++  "gc000907": {
++    "en": "Farmstay Hyaluronic Acid Every Night Sleeping Pack",
++    "ru": "Гиалуроновая ночная маска"
++  },
++  "gc000908": {
++    "en": "Farmstay Ceramide Every Night Sleeping Pack"
++  },
++  "gc000909": {
++    "en": "Farmstay Collagen Every Night Sleeping Pack"
++  },
++  "gc000929": {
++    "en": "Farmstay Real Avocado Essence Mask"
++  },
++  "gc000930": {
++    "en": "Farmstay Real Aloe Vera Essence Mask"
++  },
++  "gc000931": {
++    "en": "Farmstay Real Bamboo Essence Mask"
++  },
++  "gc000932": {
++    "en": "Farmstay Real Blueberry Essence Mask"
++  },
++  "gc000933": {
++    "en": "Farmstay Real Calamansi Essence Mask"
++  },
++  "gc000934": {
++    "en": "Farmstay Real Coconut Essence Mask"
++  },
++  "gc000935": {
++    "en": "Farmstay Real Mango Essence Mask"
++  },
++  "gc000936": {
++    "en": "Farmstay Real Shea Butter Essence Mask"
++  },
++  "gc000938": {
++    "en": "Farmstay Real Olive Essence Mask"
++  },
++  "gc000939": {
++    "en": "Farmstay Real Peach Essence Mask"
++  },
++  "gc000940": {
++    "en": "Farmstay Real Tomato Essence Mask"
++  },
++  "gc000941": {
++    "en": "Farmstay Real Oatmeal Essence Mask"
++  },
++  "gc000942": {
++    "en": "Farmstay Real Tea Tree Essence Mask",
++    "ru": "Маска с чайным деревом"
++  },
++  "gc002561": {
++    "en": "Farmstay Cica Farm Night Repair Sleeping Mask"
++  },
++  "gc000910": {
++    "en": "Farmstay Real Avocado Deep Clear Peeling Gel"
++  },
++  "gc000911": {
++    "en": "Farmstay Dr-V8 Vitamin Brightening Peeling Gel"
++  },
++  "gc000912": {
++    "en": "Farmstay Real Green Tea Deep Clear Peeling Gel",
++    "ru": "Пилинг с зелёным чаем"
++  },
++  "gc000960": {
++    "en": "Farmstay Collagen Water Full Moist Peeling Gel",
++    "ru": "Отшелушивающий гель с коллагеном"
++  },
++  "gc003021": {
++    "en": "Farmstay Collagen Water Full Moist Peeling Gel"
++  },
++  "gc003161": {
++    "en": "Farmstay Real Coconut All-in-One Cream"
++  },
++  "gc003162": {
++    "en": "Farmstay Real Peach All-in-One Cream"
++  },
++  "gc000955": {
++    "en": "Farmstay Tropical Fruits Hand Cream Avocado & Shea Butter"
++  },
++  "gc000956": {
++    "en": "Farmstay Tropical Fruits Hand Cream Coconut & Shea Butter",
++    "ru": "Крем с кокосом и ши"
++  },
++  "gc000957": {
++    "en": "Farmstay Tropical Fruits Hand Cream Mango & Shea Butter"
++  },
++  "gc001337": {
++    "en": "Levrana Eyebrow and Eyelash Gel"
++  },
++  "gc001372": {
++    "en": "Levrana Eyebrow and Eyelash Oil"
++  },
++  "gc002359": {
++    "en": "Levrana Honey Lip Balm"
++  },
++  "gc002360": {
++    "en": "Levrana Bur-marigold Lip Balm"
++  },
++  "gc003428": {
++    "en": "Levrana Lemon Restoring Cuticle Oil Pen"
++  },
++  "gc001344": {
++    "en": "Levrana Antibacterial Face Cleansing Gel with Rye Ferments",
++    "ru": "Антибактериальный гель для умывания"
++  },
++  "gc001345": {
++    "en": "Levrana Mattifying Face Cleansing Gel with Blue Clay",
++    "ru": "Матирующий гель с глиной"
++  },
++  "gc001346": {
++    "en": "Levrana Toning Face Cleansing Gel with Lemongrass",
++    "ru": "Тонизирующий гель с лемонграссом"
++  },
++  "gc001347": {
++    "en": "Levrana Tea Tree Hydrophilic Face Cleansing Gel",
++    "ru": "Гидрофильный гель с чайным деревом"
++  },
++  "gc004211": {
++    "en": "Levrana AQUA Face Cleansing Foam with Hyaluronic Acid"
++  },
++  "gc001334": {
++    "en": "Levrana Cornflower Hydrosol",
++    "ru": "Гидролат василька для лица"
++  },
++  "gc001335": {
++    "en": "Levrana Rose Hydrosol",
++    "ru": "Гидролат розы для лица"
++  },
++  "gc001392": {
++    "en": "Levrana Toner for Oily Skin"
++  },
++  "gc001393": {
++    "en": "Levrana Toner for Normal Skin"
++  },
++  "gc001394": {
++    "en": "Levrana Toner for Dry Skin"
++  },
++  "gc002700": {
++    "en": "Levrana Cedar Nut Shell Hydrosol"
++  },
++  "gc004980": {
++    "en": "Levrana Toner for Dry Skin"
++  },
++  "gc001385": {
++    "en": "Levrana Vitamin P Face Serum"
++  },
++  "gc001386": {
++    "en": "Levrana Vitamin C Brightening Face Serum"
++  },
++  "gc001388": {
++    "en": "Levrana Regenerating Face Serum for Skin Cell Renewal"
++  },
++  "gc001389": {
++    "en": "Levrana Toning Face Serum"
++  },
++  "gc001364": {
++    "en": "Levrana Cornflower Regenerating Face Cream"
++  },
++  "gc001365": {
++    "en": "Levrana Pomegranate Nourishing Face Cream"
++  },
++  "gc001366": {
++    "en": "Levrana Lingonberry Day Face Cream"
++  },
++  "gc001367": {
++    "en": "Levrana Cranberry Anti-Aging Face Cream"
++  },
++  "gc001368": {
++    "en": "Levrana Citronella Skin Care Cream"
++  },
++  "gc001369": {
++    "en": "Levrana Bilberry Night Face Cream"
++  },
++  "gc001370": {
++    "en": "Levrana Bur-marigold Diaper Cream"
++  },
++  "gc001371": {
++    "en": "Levrana Tea Tree Healing Cream"
++  },
++  "gc001359": {
++    "en": "Levrana Aloe Vera Vitamin-Enriched Eye Cream",
++    "ru": "Крем для век с алоэ"
++  },
++  "gc001360": {
++    "en": "Levrana Cornflower Regenerating Eye Cream"
++  },
++  "gc001361": {
++    "en": "Levrana Pomegranate Nourishing Eye Cream"
++  },
++  "gc001362": {
++    "en": "Levrana Raspberry Toning Eye Cream"
++  },
++  "gc003355": {
++    "en": "Levrana Restoring Gel Face Mask"
++  },
++  "gc003356": {
++    "en": "Levrana Acid Gel Face Mask"
++  },
++  "gc003357": {
++    "en": "Levrana Rejuvenating Gel Face Mask"
++  },
++  "gc003358": {
++    "en": "Levrana Cleansing Gel Face Mask"
++  },
++  "gc003359": {
++    "en": "Levrana \"Everything Is Purple to Me\" Anti-Inflammatory Face Mask"
++  },
++  "gc003360": {
++    "en": "Levrana \"Innocent\" Antioxidant Face Mask"
++  },
++  "gc003361": {
++    "en": "Levrana \"Cucumber Fresh\" Moisturizing Face Mask"
++  },
++  "gc001395": {
++    "en": "Levrana Bur-marigold Tear-Free Shampoo"
++  },
++  "parent-0287": {
++    "en": "Levrana Sage Hair Conditioner Spray"
++  },
++  "gc004273": {
++    "en": "Levrana Cooling Scalp Peeling"
++  },
++  "gc004280": {
++    "en": "Levrana Deep Cleansing Scalp Peeling Scrub"
++  },
++  "gc001381": {
++    "en": "Levrana Heat Protection Hair Spray with Organic Argan Oil"
++  },
++  "gc001340": {
++    "en": "Levrana Bur-marigold Shower Gel"
++  },
++  "gc002631": {
++    "en": "Levrana Ylang-Ylang Shower Gel"
++  },
++  "gc001373": {
++    "en": "Levrana Neem Natural Handmade Soap"
++  },
++  "gc001374": {
++    "en": "Levrana Sage Natural Handmade Soap"
++  },
++  "gc003532": {
++    "en": "Levrana Cornflower Natural Soap"
++  },
++  "gc003533": {
++    "en": "Levrana Africa Natural Handmade Soap"
++  },
++  "gc004646": {
++    "en": "Levrana Lychee and Pepper Anti-Cellulite Body Scrub"
++  },
++  "gc004647": {
++    "en": "Levrana Honey and Ginger Firming Body Scrub"
++  },
++  "gc004648": {
++    "en": "Levrana Wild Mango Toning Body Scrub"
++  },
++  "gc002389": {
++    "en": "Levrana Eucalyptus Balm"
++  },
++  "gc001349": {
++    "en": "Levrana Aloe Vera Deodorant"
++  },
++  "gc001350": {
++    "en": "Levrana Bergamot Deodorant"
++  },
++  "gc001351": {
++    "en": "Levrana Citrus Freshness Deodorant"
++  },
++  "gc001342": {
++    "en": "Levrana Intimate Hygiene Gel"
++  },
++  "gc001352": {
++    "en": "Levrana Bur-marigold Children’s Intimate Hygiene Foam",
++    "ru": "Детская интимная пенка"
++  },
++  "gc004209": {
++    "en": "Levrana Bur-marigold Intimate Hygiene Foam"
++  },
++  "gc001353": {
++    "en": "Levrana Antimicrobial Toothpaste with Lavender and Magnolia",
++    "ru": "Зубная паста с лавандой"
++  },
++  "gc001354": {
++    "en": "Levrana Little Orange Children’s Gel Toothpaste",
++    "ru": "Детская гелевая зубная паста"
++  },
++  "gc001355": {
++    "en": "Levrana Gentle Whitening Toothpaste",
++    "ru": "Отбеливающая зубная паста"
++  },
++  "gc001356": {
++    "en": "Levrana Detox Black Toothpaste"
++  },
++  "gc001357": {
++    "en": "Levrana Fresh Breath Toothpaste"
++  },
++  "gc001358": {
++    "en": "Levrana Gum Strengthening Toothpaste"
++  },
++  "gc001375": {
++    "en": "Levrana Antimicrobial Mouthwash"
++  },
++  "gc001376": {
++    "en": "Levrana Detox Mouthwash"
++  },
++  "gc000654": {
++    "en": "Dolce Milk Lip gloss Hanna Banana"
++  },
++  "gc000655": {
++    "en": "Dolce Milk Lip gloss Really airy raspberry"
++  },
++  "gc000656": {
++    "en": "Dolce Milk Lip gloss Fairy Berries"
++  },
++  "gc002447": {
++    "en": "Dolce Milk Lip gloss Go-go Mango"
++  },
++  "gc000653": {
++    "en": "Dolce Milk Lip balm Fairy berries"
++  },
++  "gc002350": {
++    "en": "Dolce Milk Lip balm Merry miss wild strawberry"
++  },
++  "gc002351": {
++    "en": "Dolce Milk Lip balm Hanna Banana"
++  },
++  "gc003468": {
++    "en": "Dolce Milk Fragrance body and hair mist Milky stars MANGO FUNDANGO"
++  },
++  "gc003469": {
++    "en": "Dolce Milk Fragrance body and hair mist Milky stars PLUM MADAME"
++  },
++  "gc005246": {
++    "en": "Dolce Milk Volumising shampoo Vanilla from Manila"
++  },
++  "gc005247": {
++    "en": "Dolce Milk Shampoo for colored hair Merry miss wild strawberry"
++  },
++  "gc005248": {
++    "en": "Dolce Milk Prebiotic shampoo for hair health Teeny-tiny apple"
++  },
++  "gc005249": {
++    "en": "Dolce Milk Extreme moisture shampoo Hanna Banana"
++  },
++  "gc005261": {
++    "en": "Dolce Milk Nutrition and recovery shampoo Shaking shoko-choco"
++  },
++  "gc003027": {
++    "en": "Dolce Milk Extreme moisturising conditioner Hanna Banana"
++  },
++  "gc003031": {
++    "en": "Dolce Milk Nutrition and recovery conditioner Shaking shoko-choco"
++  },
++  "gc003040": {
++    "en": "Dolce Milk Volumising conditioner Vanilla from Manila"
++  },
++  "gc003342": {
++    "en": "Dolce Milk Volumising mask Vanilla from Manila"
++  },
++  "gc003343": {
++    "en": "Dolce Milk Nutrition and recovery mask Shaking shoko-choco"
++  },
++  "gc002622": {
++    "en": "Dolce Milk Shower gel Go-go Mango"
++  },
++  "gc002623": {
++    "en": "Dolce Milk Shower gel Merry Miss Wild Strawberry"
++  },
++  "gc002624": {
++    "en": "Dolce Milk Shower gel Shaking Shoco-Choco"
++  },
++  "gc002625": {
++    "en": "Dolce Milk Shower gel Hanna Banana"
++  },
++  "gc002626": {
++    "en": "Dolce Milk Shower gel Really Airy Raspberry"
++  },
++  "gc002627": {
++    "en": "Dolce Milk Shower gel Fairy Berries"
++  },
++  "gc002673": {
++    "en": "Dolce Milk Shower gel scrub Go-go Mango"
++  },
++  "gc002674": {
++    "en": "Dolce Milk Shower gel scrub Merry miss wild strawberry"
++  },
++  "gc002675": {
++    "en": "Dolce Milk Shower gel scrub Shaking shoko-choco"
++  },
++  "gc002676": {
++    "en": "Dolce Milk Shower gel scrub Hanna Banana"
++  },
++  "gc002677": {
++    "en": "Dolce Milk Shower gel scrub Really airy raspberry"
++  },
++  "gc002678": {
++    "en": "Dolce Milk Smoothie shower gel FOREST REST"
++  },
++  "gc002679": {
++    "en": "Dolce Milk Smoothie shower gel SUNNY GARDEN"
++  },
++  "gc002735": {
++    "en": "Dolce Milk Pink Shower Sponge"
++  },
++  "gc002736": {
++    "en": "Dolce Milk Lilac Shower Sponge"
++  },
++  "gc000658": {
++    "en": "Dolce Milk Shiny bath salt SUNNY GARDEN"
++  },
++  "gc004202": {
++    "en": "Dolce Milk Double bubble foam FOREST REST"
++  },
++  "gc004693": {
++    "en": "Dolce Milk Shiny bath salt FOREST REST"
++  },
++  "gc003314": {
++    "en": "Dolce Milk Fragrance body lotion Milky stars ROSE APPLAUSE"
++  },
++  "gc003429": {
++    "en": "Dolce Milk Body butter Vanilla from Manila"
++  },
++  "gc003495": {
++    "en": "Dolce Milk Body milk Vanilla from Manila"
++  },
++  "gc003496": {
++    "en": "Dolce Milk Body milk Go-go Mango"
++  },
++  "gc003498": {
++    "en": "Dolce Milk Body milk Shaking Shoco-Choco"
++  },
++  "gc003499": {
++    "en": "Dolce Milk Body milk Fairy Berries"
++  },
++  "gc002815": {
++    "en": "Dolce Milk Liquid soap Merry Miss Wild Strawberry"
++  },
++  "gc002816": {
++    "en": "Dolce Milk Hey You, Dream Passion Fruit Liquid Hand Soap"
++  },
++  "gc003138": {
++    "en": "Dolce Milk Hand cream Go-go Mango"
++  },
++  "gc003139": {
++    "en": "Dolce Milk Hand cream Merry Miss Wild Strawberry"
++  },
++  "gc003140": {
++    "en": "Dolce Milk Hand cream My Sweetie Green Tea"
++  },
++  "gc003141": {
++    "en": "Dolce Milk Hand cream Shaking Shoko-Choco"
++  },
++  "gc003142": {
++    "en": "Dolce Milk Hand cream Vanilla from Manila"
++  },
++  "gc003143": {
++    "en": "Dolce Milk Hand cream Hanna Banana"
++  },
++  "gc003144": {
++    "en": "Dolce Milk Hand cream Fairy Berries"
++  },
++  "gc002307": {
++    "en": "Angiopharm Moisturizing Lip Gloss"
++  },
++  "parent-0196": {
++    "en": "Angiopharm Silk Amino Acids Cleansing Gel"
++  },
++  "gc002255": {
++    "en": "Angiopharm Silk Amino Acids Cleansing Gel"
++  },
++  "gc002256": {
++    "en": "Angiopharm Silk Amino Acids Cleansing Gel"
++  },
++  "parent-0197": {
++    "en": "Angiopharm Lactic Acid Cleansing Gel"
++  },
++  "gc002294": {
++    "en": "Angiopharm Cleansing Foam"
++  },
++  "parent-0198": {
++    "en": "Angiopharm Cleansing Milk"
++  },
++  "gc000024": {
++    "en": "Angiopharm Cleansing Mousse"
++  },
++  "gc000019": {
++    "en": "Angiopharm Micellar Water"
++  },
++  "gc002242": {
++    "en": "Angiopharm Spray Aloe-Chitosan"
++  },
++  "parent-0209": {
++    "en": "Angiopharm Active Tonic for Sensitive Facial Skin"
++  },
++  "parent-0210": {
++    "en": "Angiopharm Balancing Tonic"
++  },
++  "gc002281": {
++    "en": "Angiopharm Lymphatic Drainage Lotion"
++  },
++  "gc002282": {
++    "en": "Angiopharm Lymphatic Drainage Lotion"
++  },
++  "gc002287": {
++    "en": "Angiopharm Anti Age Tonic"
++  },
++  "parent-0211": {
++    "en": "Angiopharm Whitening Tonic"
++  },
++  "gc002299": {
++    "en": "Angiopharm Salicylic Toner 2%"
++  },
++  "parent-0212": {
++    "en": "Angiopharm Salicylic Tonic"
++  },
++  "gc002246": {
++    "en": "Angiopharm Anti Couperose Serum"
++  },
++  "gc000004": {
++    "en": "Angiopharm Antioxidant Defense Serum"
++  },
++  "gc002251": {
++    "en": "Angiopharm DNA Repair Serum"
++  },
++  "gc002260": {
++    "en": "Angiopharm Detox Serum"
++  },
++  "gc000010": {
++    "en": "Angiopharm Drainage Serum"
++  },
++  "gc000018": {
++    "en": "Angiopharm Lifting Serum"
++  },
++  "parent-0218": {
++    "en": "Angiopharm Multipeptide Anti Aging Serum"
++  },
++  "gc002302": {
++    "en": "Angiopharm Vitamin C Serum 10%"
++  },
++  "gc002303": {
++    "en": "Angiopharm Niacinamide Serum"
++  },
++  "gc002306": {
++    "en": "Angiopharm Moisturizing Serum"
++  },
++  "parent-0227": {
++    "en": "Angiopharm Azelaine Soft Cream"
++  },
++  "gc002247": {
++    "en": "Angiopharm Anti Couperose Cream"
++  },
++  "gc000006": {
++    "en": "Angiopharm Antioxidant Vitamin Cream"
++  },
++  "gc002252": {
++    "en": "Angiopharm Ceramide Repair Cream"
++  },
++  "gc000011": {
++    "en": "Angiopharm Oily&Combination Skin Cream"
++  },
++  "gc000012": {
++    "en": "Angiopharm Mature Skin Cream"
++  },
++  "gc002267": {
++    "en": "Angiopharm Sensitive Skin Cream"
++  },
++  "gc002270": {
++    "en": "Angiopharm Azelaine Cream 20%"
++  },
++  "gc002271": {
++    "en": "Angiopharm Azelaine Cream 20%"
++  },
++  "gc002272": {
++    "en": "Angiopharm Bakuchiol Cream"
++  },
++  "parent-0229": {
++    "en": "Angiopharm Cream–Comfort Omega 3–6–9"
++  },
++  "parent-0230": {
++    "en": "Angiopharm Lamellar Cream for Combination Skin"
++  },
++  "parent-0231": {
++    "en": "Angiopharm Lymphatic Drainage Cream"
++  },
++  "gc000017": {
++    "en": "Angiopharm Lifting Cream"
++  },
++  "gc002285": {
++    "en": "Angiopharm Multipeptide Anti Aging Cream"
++  },
++  "gc002288": {
++    "en": "Angiopharm Whitening Cream"
++  },
++  "parent-0232": {
++    "en": "Angiopharm Moisturizing Cream"
++  },
++  "gc000003": {
++    "en": "Angiopharm Active Anti Acne Emulsion"
++  },
++  "gc002259": {
++    "en": "Angiopharm Cold Hydrogenation Gel"
++  },
++  "gc002273": {
++    "en": "Angiopharm Anti Acne Cream Gel"
++  },
++  "parent-0238": {
++    "en": "Angiopharm Light Moisturizing Fluid"
++  },
++  "gc002278": {
++    "en": "Angiopharm Eye Light Cream"
++  },
++  "gc002286": {
++    "en": "Angiopharm Eye Multipeptide Anti Aging Cream"
++  },
++  "gc000005": {
++    "en": "Angiopharm Antioxidant Vitamin Mask"
++  },
++  "gc002250": {
++    "en": "Angiopharm Sensitive Skin Mask"
++  },
++  "gc000009": {
++    "en": "Angiopharm Drainage Mask"
++  },
++  "gc002261": {
++    "en": "Angiopharm Correcting Cream-Mask"
++  },
++  "parent-0243": {
++    "en": "Angiopharm Anti Aging Mask"
++  },
++  "parent-0244": {
++    "en": "Angiopharm Cleansing Mask"
++  },
++  "gc000025": {
++    "en": "Angiopharm Moisturizing Mask"
++  },
++  "gc002310": {
++    "en": "Angiopharm Anti Couperose Mask"
++  },
++  "gc002311": {
++    "en": "Angiopharm Enzyme Powder Wash"
++  },
++  "gc002274": {
++    "en": "Angiopharm Refining Skin Polish"
++  },
++  "gc002296": {
++    "en": "Angiopharm Cleansing Micropeeling Cream"
++  },
++  "gc002297": {
++    "en": "Angiopharm Weekend Peeling"
++  },
++  "gc002298": {
++    "en": "Angiopharm Salicylic Peeling 15%"
++  },
++  "gc002659": {
++    "en": "Angiopharm Lactic Acid Cleansing Gel"
++  },
++  "gc002300": {
++    "en": "Angiopharm Sunscreen Matrix Cream SPF30"
++  },
++  "gc002301": {
++    "en": "Angiopharm Sunscreen Matrix Cream SPF50"
++  },
++  "parent-0324": {
++    "en": "Angiopharm Antioxidant Moisturizing Lotion"
++  },
++  "gc005173": {
++    "ru": "Крем с ресвератролом"
++  },
++  "gc001774": {
++    "ru": "Увлажняющий крем с SPF"
++  },
++  "gc004334": {
++    "ru": "Сыворотка с ретинолом"
++  },
++  "parent-0215": {
++    "ru": "Капсульный мист с ПДРН"
++  },
++  "gc002539": {
++    "ru": "Матирующая пенка с киви"
++  },
++  "gc000847": {
++    "ru": "Матирующая база под макияж"
++  },
++  "gc001795": {
++    "ru": "Выравнивающий крем-праймер"
++  },
++  "gc002046": {
++    "ru": "Шампунь-праймер для волос"
++  },
++  "gc001408": {
++    "ru": "Маска для блеска волос"
++  },
++  "gc001561": {
++    "ru": "Флюид для рук"
++  },
++  "gc001870": {
++    "ru": "Набор для тела 62"
++  },
++  "gc002707": {
++    "ru": "Гидрофильное масло"
++  },
++  "gc002671": {
++    "ru": "Гель-пенка с янтарной кислотой"
++  },
++  "gc003755": {
++    "ru": "Осветляющие пэды с TXA"
++  },
++  "gc003984": {
++    "ru": "Кислотные пэды с хауттюйнией"
++  },
++  "gc000771": {
++    "ru": "Увлажняющий тоник для лица",
++    "en": "Ecolab Moisturizing Facial Toner for Dry and Sensitive Skin"
++  },
++  "gc000773": {
++    "ru": "Балансирующий шампунь для волос",
++    "en": "Ecolab Balancing Shampoo for Oily Hair"
++  },
++  "gc000774": {
++    "ru": "Восстанавливающий шампунь для волос",
++    "en": "Ecolab Repairing Shampoo for Damaged and Color-Treated Hair"
++  },
++  "gc000775": {
++    "ru": "Питательный шампунь для волос",
++    "en": "Ecolab Nourishing Shampoo for Weak Hair and Split Ends"
++  },
++  "gc000776": {
++    "ru": "Шампунь для чувствительной кожи",
++    "en": "Ecolab Gentle Care Shampoo for Sensitive Scalp"
++  },
++  "gc000777": {
++    "ru": "Очищающий шампунь-скраб"
++  },
++  "gc000778": {
++    "ru": "Антицеллюлитное массажное масло"
++  },
++  "gc000790": {
++    "ru": "Солнцезащитный крем с муцином"
++  },
++  "gc000791": {
++    "ru": "Сыворотка с кислотами"
++  },
++  "gc000792": {
++    "ru": "Успокаивающий гель с муцином"
++  },
++  "gc000794": {
++    "ru": "Глиняно-пузырьковая маска"
++  },
++  "gc000795": {
++    "ru": "Маска с ласточкиным гнездом"
++  },
++  "gc000796": {
++    "ru": "Гиалуроновая сыворотка 97%"
++  },
++  "gc000801": {
++    "ru": "Сыворотка с фактором роста"
++  },
++  "gc000803": {
++    "ru": "Тональный крем с коллагеном"
++  },
++  "gc000808": {
++    "ru": "Стойкий тональный крем"
++  },
++  "gc000811": {
++    "ru": "Золотая маска-плёнка"
++  },
++  "gc000817": {
++    "ru": "Карандаш для бровей"
++  },
++  "gc000818": {
++    "ru": "Карандаш для бровей"
++  },
++  "gc000819": {
++    "ru": "Карандаш для бровей"
++  },
++  "gc000820": {
++    "ru": "Крем для ровного тона"
++  },
++  "gc000821": {
++    "ru": "Омолаживающий крем с розой"
++  },
++  "gc000822": {
++    "ru": "Гиалуроновый крем против морщин"
++  },
++  "gc000823": {
++    "ru": "Гель с алоэ"
++  },
++  "gc000824": {
++    "ru": "Питательная крем-маска для рук"
++  },
++  "gc000826": {
++    "ru": "Очищающая мицеллярная пенка"
++  },
++  "gc000831": {
++    "ru": "Бальзам для сухой кожи"
++  },
++  "gc000833": {
++    "ru": "Масло для волос"
++  },
++  "gc000835": {
++    "ru": "Защитный крем для рук"
++  },
++  "gc000836": {
++    "ru": "Увлажняющий крем для рук"
++  },
++  "gc000837": {
++    "ru": "Питательный крем для рук"
++  },
++  "gc000846": {
++    "ru": "Очищающая мицеллярная вода"
++  },
++  "gc000848": {
++    "ru": "База против покраснений"
++  },
++  "gc000849": {
++    "ru": "Разглаживающая база под макияж"
++  },
++  "gc000850": {
++    "ru": "Сияющая база под макияж"
++  },
++  "gc000851": {
++    "ru": "Защитный кондиционер"
++  },
++  "gc000868": {
++    "ru": "Средство для удаления кутикулы"
++  },
++  "gc000870": {
++    "ru": "Блеск для объёма губ"
++  },
++  "gc000871": {
++    "ru": "Успокаивающая пенка для умывания"
++  },
++  "gc000872": {
++    "ru": "Увлажняющая мицеллярная вода"
++  },
++  "gc000875": {
++    "ru": "Крем-маска против мозолей"
++  },
++  "gc000876": {
++    "ru": "Крем-маска для сухих рук"
++  },
++  "gc000880": {
++    "ru": "Бальзам для сухих губ"
++  },
++  "gc000883": {
++    "ru": "Восстанавливающий крем с оливой"
++  },
++  "gc000884": {
++    "ru": "Питательный крем-бальзам"
++  },
++  "gc000885": {
++    "ru": "Карандаш для бровей"
++  },
++  "gc000888": {
++    "ru": "Кокосовая пенка для умывания"
++  },
++  "gc000889": {
++    "ru": "Отбеливающий крем для лица"
++  },
++  "gc000890": {
++    "ru": "Крем для чувствительной кожи"
++  },
++  "gc000892": {
++    "ru": "Регенерирующий увлажняющий крем"
++  },
++  "gc000896": {
++    "ru": "Увлажняющий матирующий гель"
++  },
++  "gc000897": {
++    "ru": "Антибактериальный тоник"
++  },
++  "gc000916": {
++    "ru": "Витаминная сыворотка"
++  },
++  "gc000918": {
++    "ru": "Сыворотка с зелёным чаем"
++  },
++  "gc000919": {
++    "ru": "Сыворотка с керамидами"
++  },
++  "gc000921": {
++    "ru": "Сыворотка с муцином улитки"
++  },
++  "gc000922": {
++    "ru": "Сыворотка с чёрным жемчугом"
++  },
++  "gc000947": {
++    "ru": "Крем с муцином и пантенолом"
++  },
++  "gc000963": {
++    "ru": "Гиалуроновый скраб с коллагеном"
++  },
++  "gc000966": {
++    "ru": "Увлажняющий гиалуроновый крем"
++  },
++  "gc000969": {
++    "ru": "Апельсиновые палочки"
++  },
++  "gc000977": {
++    "ru": "Спонж для умывания"
++  },
++  "gc000980": {
++    "ru": "Апельсиновый мицеллярный гель"
++  },
++  "gc000984": {
++    "ru": "Лаймовая мицеллярная вода"
++  },
++  "gc000991": {
++    "ru": "Энзимный пилинг"
++  },
++  "gc000992": {
++    "ru": "Сыворотка против пигментации"
++  },
++  "gc000997": {
++    "ru": "Матирующий BB-крем с SPF"
++  },
++  "gc001019": {
++    "ru": "Пенка с полынью"
++  },
++  "gc001020": {
++    "ru": "Пенка с черникой и асаи"
++  },
++  "gc001021": {
++    "ru": "Пенка с лимоном и каламанси"
++  },
++  "gc001022": {
++    "ru": "Успокаивающий кокосовый гель"
++  },
++  "gc001036": {
++    "ru": "Молочко с мятой и ванилью"
++  },
++  "gc001047": {
++    "ru": "Гранатовое молочко для тела"
++  },
++  "gc001055": {
++    "ru": "Увлажняющий гель"
++  },
++  "gc001059": {
++    "ru": "Успокаивающий бальзам для лица"
++  },
++  "gc001060": {
++    "ru": "Солнцезащитный крем с тоном"
++  },
++  "gc001072": {
++    "ru": "Ухаживающий тональный тинт"
++  },
++  "gc001077": {
++    "ru": "Фиолетово-сиреневая щётка"
++  },
++  "gc001083": {
++    "ru": "Сиренево-фиолетовая щётка"
++  },
++  "gc001095": {
++    "ru": "Фиолетовый гребень для волос"
++  },
++  "gc001096": {
++    "ru": "Светло-розовая круглая щётка"
++  },
++  "gc001097": {
++    "ru": "Чёрно-фиолетовая круглая щётка"
++  },
++  "gc001103": {
++    "ru": "Оранжево-фиолетовая щётка"
++  },
++  "gc001111": {
++    "ru": "Патчи с чаем каркаде"
++  },
++  "gc001113": {
++    "ru": "Диффузор с фиалкой"
++  },
++  "gc001118": {
++    "ru": "Мыло для рук с маракуйей"
++  },
++  "gc001119": {
++    "ru": "Мыло с чёрным перцем"
++  },
++  "gc001120": {
++    "ru": "Крем для тела и волос"
++  },
++  "gc001121": {
++    "ru": "Крем с ветивером"
++  },
++  "gc001122": {
++    "ru": "Крем с ежевикой"
++  },
++  "gc001123": {
++    "ru": "Крем с ирисом"
++  },
++  "gc001124": {
++    "ru": "Крем с пачули"
++  },
++  "gc001125": {
++    "ru": "Крем с чёрным перцем"
++  },
++  "gc001126": {
++    "ru": "Крем-баттер с вишней"
++  },
++  "gc001127": {
++    "ru": "Крем-баттер с ирисом"
++  },
++  "gc001128": {
++    "ru": "Крем-баттер с корицей"
++  },
++  "gc001129": {
++    "ru": "Крем-баттер с османтусом"
++  },
++  "gc001130": {
++    "ru": "Крем-баттер с табаком"
++  },
++  "gc001132": {
++    "ru": "Крем-спрей с фиалкой"
++  },
++  "gc001133": {
++    "ru": "Крем-спрей с апельсином"
++  },
++  "gc001134": {
++    "ru": "Крем-спрей с ежевикой"
++  },
++  "gc001135": {
++    "ru": "Крем-спрей с мускусом"
++  },
++  "gc001136": {
++    "ru": "Крем-спрей с пачули"
++  },
++  "gc001137": {
++    "ru": "Крем-спрей с табаком"
++  },
++  "gc001138": {
++    "ru": "Маска с ежевикой"
++  },
++  "gc001139": {
++    "ru": "Маска с табаком"
++  },
++  "gc001140": {
++    "ru": "Маска с чёрным перцем"
++  },
++  "gc001141": {
++    "ru": "Мист с фиалкой"
++  },
++  "gc001142": {
++    "ru": "Мист с маракуйей"
++  },
++  "gc001143": {
++    "ru": "Разглаживающий крем с фиалкой"
++  },
++  "gc001144": {
++    "ru": "Разглаживающий крем с амброй"
++  },
++  "gc001145": {
++    "ru": "Разглаживающий крем с апельсином"
++  },
++  "gc001146": {
++    "ru": "Разглаживающий крем с ванилью"
++  },
++  "gc001147": {
++    "ru": "Разглаживающий крем с кашмераном"
++  },
++  "gc001148": {
++    "ru": "Разглаживающий крем с табаком"
++  },
++  "gc001149": {
++    "ru": "Скраб с табаком"
++  },
++  "gc001150": {
++    "ru": "Скраб с чёрным перцем"
++  },
++  "gc001153": {
++    "ru": "Солнцезащитный крем с муцином"
++  },
++  "gc001154": {
++    "ru": "Солнцезащитный крем"
++  },
++  "gc001155": {
++    "ru": "Маска с хауттюйнией"
++  },
++  "gc001156": {
++    "ru": "Освежающая маска с шиповником"
++  },
++  "gc001160": {
++    "ru": "Маска с листьями периллы"
++  },
++  "gc001206": {
++    "ru": "Гиалуроновый крем для лица"
++  },
++  "gc001291": {
++    "ru": "Омолаживающий бальзам"
++  },
++  "gc001299": {
++    "ru": "Парфюмерный лосьон-спрей"
++  },
++  "gc001327": {
++    "ru": "Средство для кожи головы"
++  },
++  "gc001328": {
++    "ru": "Сыворотка со скваланом"
++  },
++  "gc001343": {
++    "ru": "Антибактериальный гель для умывания"
++  },
++  "gc000727": {
++    "en": "Ecolab Deep Cleansing Facial Wash Gel for Problematic and Oily Skin"
++  },
++  "gc000728": {
++    "en": "Ecolab Moisturizing Facial Wash Gel for Dry and Sensitive Skin"
++  },
++  "gc000769": {
++    "en": "Ecolab Deep Cleansing Facial Toner for Problematic and Oily Skin"
++  },
++  "gc000770": {
++    "en": "Ecolab Rejuvenating Facial Toner"
++  },
++  "gc000737": {
++    "en": "Ecolab Children's Daily Care Cream"
++  },
++  "gc000738": {
++    "en": "Ecolab Diaper Cream"
++  },
++  "gc000747": {
++    "en": "Ecolab Children's Cream Soap"
++  },
++  "gc000729": {
++    "en": "Ecolab Children's 2-in-1 Tear-Free Shampoo-Gel"
++  },
++  "gc000772": {
++    "en": "Ecolab Children's Tear-Free Shampoo"
++  },
++  "gc000718": {
++    "en": "Ecolab Balancing Hair Balm for Oily Hair"
++  },
++  "gc000719": {
++    "en": "Ecolab Strengthening Hair Balm for Volume and Growth"
++  },
++  "gc000720": {
++    "en": "Ecolab Repairing Hair Balm for Damaged and Color-Treated Hair"
++  },
++  "gc000721": {
++    "en": "Ecolab Nourishing Hair Balm for Weak Hair and Split Ends"
++  },
++  "gc000722": {
++    "en": "Ecolab Gentle Care Hair Balm for Sensitive Scalp"
++  },
++  "gc000768": {
++    "en": "Ecolab Heat Protection Hair Styling and Repair Treatment"
++  },
++  "gc000723": {
++    "en": "Ecolab Velvety Skin Shower Gel"
++  },
++  "gc000724": {
++    "en": "Ecolab Invigorating Shower Gel"
++  },
++  "gc000725": {
++    "en": "Ecolab Vitamins Shower Gel"
++  },
++  "gc000726": {
++    "en": "Ecolab Freshness and Skin Radiance Shower Gel"
++  },
++  "gc000748": {
++    "en": "Ecolab Rejuvenating Foaming Shower Oil"
++  },
++  "gc000749": {
++    "en": "Ecolab Relaxing Foaming Shower Oil"
++  },
++  "gc000750": {
++    "en": "Ecolab Moisturizing Foaming Shower Oil"
++  },
++  "gc002634": {
++    "en": "Ecolab Energy Shower Gel"
++  },
++  "gc000756": {
++    "en": "Ecolab Golden Body and Hair Soap"
++  },
++  "gc000757": {
++    "en": "Ecolab Black Body and Hair Soap"
++  },
++  "gc000766": {
++    "en": "Ecolab Relaxing Bath Salt"
++  },
++  "gc000767": {
++    "en": "Ecolab Moisturizing Bath Salt"
++  },
++  "gc000759": {
++    "en": "Ecolab Anti-Cellulite Salt Body Scrub"
++  },
++  "gc000760": {
++    "en": "Ecolab Detox Sugar Body Scrub"
++  },
++  "gc000761": {
++    "en": "Ecolab Lifting Salt Body Scrub"
++  },
++  "gc000762": {
++    "en": "Ecolab Rejuvenating Sugar Body Scrub"
++  },
++  "gc000763": {
++    "en": "Ecolab Warming Sugar Body Scrub"
++  },
++  "gc000764": {
++    "en": "Ecolab Smoothness and Tone Salt Body Scrub"
++  },
++  "gc000765": {
++    "en": "Ecolab Coffee and Mustard Body Scrub"
++  },
++  "gc000752": {
++    "en": "Ecolab Velvety Skin Body Milk"
++  },
++  "gc000753": {
++    "en": "Ecolab Vitamins for Skin Body Milk"
++  },
++  "gc000754": {
++    "en": "Ecolab Freshness and Skin Radiance Body Milk"
++  },
++  "gc000743": {
++    "en": "Ecolab Vitamins for Skin Body Butter"
++  },
++  "gc000744": {
++    "en": "Ecolab Nourishing Body Butter"
++  },
++  "gc000745": {
++    "en": "Ecolab Toning Body Butter"
++  },
++  "gc000746": {
++    "en": "Ecolab Moisturizing Body Butter"
++  },
++  "gc000741": {
++    "en": "Ecolab Nourishing and Rejuvenating Hand Cream"
++  },
++  "gc000742": {
++    "en": "Ecolab Moisturizing and Softening Hand Cream"
++  },
++  "gc000739": {
++    "en": "Ecolab Antibacterial Effect Foot Cream"
++  },
++  "gc000740": {
++    "en": "Ecolab Softening Foot Cream"
++  },
++  "gc000733": {
++    "en": "Ecolab Bio Roll-On Deodorant for Sensitive Skin"
++  },
++  "gc000734": {
++    "en": "Ecolab Maximum Protection Bio Roll-On Deodorant"
++  },
++  "gc000735": {
++    "en": "Ecolab Gentleness and Comfort Bio Roll-On Deodorant"
++  },
++  "gc000736": {
++    "en": "Ecolab Refreshing Bio Roll-On Deodorant"
++  },
++  "gc000755": {
++    "en": "Ecolab Children's Bathing Mousse"
++  }
++}
+diff --git a/data/hidden-products.json b/data/hidden-products.json
+new file mode 100644
+index 0000000..720180f
+--- /dev/null
++++ b/data/hidden-products.json
+@@ -0,0 +1,8 @@
++[
++  "gc000805",
++  "gc004847",
++  "gc004849",
++  "gc004850",
++  "gc003460",
++  "gc003463"
++]

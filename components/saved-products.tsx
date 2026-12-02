@@ -9,10 +9,11 @@ import type {SavedProduct} from '@/lib/shop-state';
 import {useShop} from './store-shell';
 import VariantProductCard from './variant-product-card';
 import styles from './variant-product-card.module.css';
+import {isProductVisible} from '@/lib/product-visibility';
 
 // Callers paginate saved references first: at most 24 families fit one API page.
 export function useSavedProducts(entries:SavedProduct[],ready=true){
- const ids=[...new Set(entries.map(savedProductId).filter(id=>/^[a-z0-9-]+$/.test(id)))].join(',');
+ const ids=[...new Set(entries.map(savedProductId).filter(id=>isProductVisible(id)&&/^[a-z0-9-]+$/.test(id)))].join(',');
  const [attempt,setAttempt]=useState(0);
  const request=ids+'#'+attempt;
  const [result,setResult]=useState<{request:string;products:Product[];error:boolean}|null>(null);
@@ -31,6 +32,7 @@ export function useSavedProducts(entries:SavedProduct[],ready=true){
 
 export function SavedProductCard({entry,product,removable=false}:{entry:SavedProduct;product?:Product;removable?:boolean}){
  const {removeFavorite,ready}=useShop();
+ if(!isProductVisible(savedProductId(entry)))return null;
  const variant=resolveSavedVariant(entry,product);
  if(product&&variant)return <VariantProductCard product={product} variant={variant}/>;
  const legacy=typeof entry==='string';

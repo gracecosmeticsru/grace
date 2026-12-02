@@ -17,9 +17,10 @@ import nodes from '@/data/navigation.json';
 import type {Product,Variant} from '@/lib/catalog-types';
 import {collectionMeta} from '@/lib/collection-meta';
 import {Flower2,Diamond,Gift,Play,Tag} from 'lucide-react';
-import {shopKeys,loadShopState,readStringList,saveStoredValue,removeStoredValue,addBagLine,updateBagQuantity,toggleVariantFavorite,sameSavedProduct,consumeOrderedItems} from '@/lib/shop-state';
+import {shopKeys,loadShopState,readStringList,saveStoredValue,removeStoredValue,addBagLine,updateBagQuantity,toggleVariantFavorite,sameSavedProduct,consumeOrderedItems,savedProductId} from '@/lib/shop-state';
 import type {BagLine,SavedProduct} from '@/lib/shop-state';
-import {demoInventory,purchaseQuantityLimit} from '@/lib/demo-inventory';
+import {purchaseQuantityLimit} from '@/lib/demo-inventory';
+import {isProductVisible} from '@/lib/product-visibility';
 
 type ShopContext={favorites:SavedProduct[];toggleFavorite:(p:Product,v:Variant)=>void;removeFavorite:(entry:SavedProduct)=>void;bag:BagLine[];addToBag:(p:Product,v:Variant)=>void;changeQuantity:(id:string,q:number)=>void;consumeOrder:(items:Parameters<typeof consumeOrderedItems>[1])=>void;ready:boolean};
 const Shop=createContext<ShopContext>({favorites:[],toggleFavorite:()=>{},removeFavorite:()=>{},bag:[],addToBag:()=>{},changeQuantity:()=>{},consumeOrder:()=>{},ready:false});
@@ -49,12 +50,13 @@ export default function StoreShell({children}:{children:React.ReactNode}){
  useEffect(()=>{setMenu(false);setHomeCatalogOpen(false);setMobileSearchOpen(false);},[pathname]);
  const toggleFavorite=(product:Product,variant:Variant)=>{if(ready)setFavorites(f=>toggleVariantFavorite(f,product,variant));};
  const removeFavorite=(entry:SavedProduct)=>{if(ready)setFavorites(f=>f.filter(item=>!sameSavedProduct(item,entry)));};
- const addToBag=(product:Product,variant:Variant)=>{if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info(demoInventory.enabled?'Тестовый остаток этого варианта — 1 шт. Она уже в корзине.':'Достигнуто максимальное количество.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
+ const addToBag=(product:Product,variant:Variant)=>{if(!isProductVisible(product.id)){toast.info('Товар скрыт с витрины и недоступен для добавления.');return;}if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info('Достигнуто максимальное количество этого варианта.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
  const changeQuantity=(id:string,q:number)=>setBag(b=>updateBagQuantity(b,id,q,purchaseQuantityLimit));
  const consumeOrder=(items:Parameters<typeof consumeOrderedItems>[1])=>setBag(current=>consumeOrderedItems(current,items));
  // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only history must not change the server or first hydration render.
  useEffect(()=>{setRecent(readStringList(shopKeys.searches,5));},[]);
  const rememberSearch=()=>{const q=query.trim();if(q)saveStoredValue(shopKeys.searches,[q,...recent.filter(x=>x!==q)].slice(0,5));};
+ const visibleFavoriteCount=favorites.filter(entry=>isProductVisible(savedProductId(entry))).length;
  const activeRoot=roots.find(r=>r.path===active)!;
  const groups=nodes.filter(n=>n.parent===active);
  return <Shop.Provider value={{favorites,toggleFavorite,removeFavorite,bag,addToBag,changeQuantity,consumeOrder,ready}}>
@@ -73,7 +75,7 @@ export default function StoreShell({children}:{children:React.ReactNode}){
      </div>
      <div className="header-actions">
       {isHome&&<><a href={'tel:'+storeDetails.phone} className={mobileHeader.action} aria-label="Позвонить в Grace"><Phone size={18}/></a><button type="button" className={mobileHeader.action} ref={searchOpener} aria-label={mobileSearchOpen?'Закрыть поиск':'Открыть поиск'} aria-expanded={mobileSearchOpen} aria-controls="homepage-header-search" onClick={toggleMobileSearch}>{mobileSearchOpen?<X size={18}/>:<Search size={18}/>}</button><button type="button" className={mobileHeader.action} aria-label="Личный кабинет" aria-haspopup="dialog" aria-expanded={accountOpen} onClick={openAccount}><UserRound size={18}/></button></>}
-      <Link href="/favorites" className="header-action" aria-label={'Избранное, '+favorites.length}><span className="count-icon"><Heart size={25}/>{favorites.length>0&&<b>{favorites.length}</b>}</span><span>Избранное</span></Link>
+      <Link href="/favorites" className="header-action" aria-label={'Избранное, '+visibleFavoriteCount}><span className="count-icon"><Heart size={25}/>{visibleFavoriteCount>0&&<b>{visibleFavoriteCount}</b>}</span><span>Избранное</span></Link>
       <Link href="/bag" className={'header-action '+(isHome?mobileHeader.bag:'')} aria-label={'Корзина, '+bag.reduce((a,b)=>a+b.quantity,0)}><span className="count-icon"><ShoppingBag size={25}/>{bag.length>0&&<b>{bag.reduce((a,b)=>a+b.quantity,0)}</b>}</span><span>Корзина</span></Link>
       <a href="https://www.instagram.com/grace_cosmetics.ru/" target="_blank" rel="noreferrer" className="header-action header-help" aria-label="Помощь — связаться с Grace"><MessageCircle size={25}/><span>Помощь</span></a>
      </div>

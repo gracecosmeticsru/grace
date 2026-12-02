@@ -1,0 +1,1772 @@
+{
+  "schemaVersion": 1,
+  "brand": "Ecolab",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Only missing English card names from the fixed 57-record Ecolab backlog. Existing Russian strings and all source catalogue/runtime fields are unchanged.",
+  "method": "Exact product-type and named-line verification against a legacy EO Laboratorie catalogue and individual retailer pages. English is a precise translation of the externally verified Russian label, not claimed to be an official English title. No fuzzy-only acceptance.",
+  "brandEvidence": {
+    "legacyOfficialUrl": "https://ec-l.ru/",
+    "observedRedirect": "https://greencos.shop/catalog/eo-laboratorie/",
+    "method": "direct_http_redirect",
+    "brandStoreSitemap": "https://greencos.shop/sitemap-iblock-18.xml",
+    "observedCurrentBrandProductUrls": 59,
+    "retailerAliasSource": "https://www.krasotkapro.ru/catalog/shampuni/ecolab_shampun_dlya_volos_berezhnyy_ukhod_250_ml/",
+    "note": "Ecolab is the preserved Grace brand. Sources use EcoLab / ECO / EO Laboratorie for this cosmetic range; the unrelated industrial Ecolab brand is excluded."
+  },
+  "evidenceLimitations": [
+    "Current brand-store sitemap contains 59 EO Laboratorie product URLs, mostly newer ranges. Two matching old names have current official Russian product pages. New similar formulas or series were not substituted.",
+    "Legacy catalogue is hosted by a retailer, not on a manufacturer domain. Product labels and codes were read from its search-indexed text. A 13,264,463-byte application/pdf file was fetched successfully and retained locally; no visual PDF reading or packaging comparison is claimed.",
+    "Manufacturer codes and source sizes are retained only as source-label evidence; they were not matched to Grace or 1C SKUs. English translation does not certify current availability, formula or commercial variant."
+  ],
+  "summary": {
+    "total": 57,
+    "reviewed": 57,
+    "verified": 55,
+    "pending": 2,
+    "missingEnFilled": 55,
+    "missingRuFilled": 0,
+    "translatedVerifiedRussian": 55,
+    "officialRussianBrandStore": 2,
+    "retailerHostedCatalogue": 43,
+    "retailerOrPharmacyPage": 10
+  },
+  "records": [
+    {
+      "productId": "gc000727",
+      "originalName": "Гель для умывания Глубокое очищение для проблемной жирной кожи Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Deep Cleansing Facial Wash Gel for Problematic and Oily Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "EcoLab Гель для умывания Глубокое очищение, для проблемной и жирной кожи, 150 мл",
+      "sourceUrl": "https://uteka.ru/product/ecolab-gel-dlya-umyvaniya-glubokoe-ochishhenie-404366/",
+      "sourceTitle": "EcoLab Гель для умывания Глубокое очищение, для проблемной и жирной кожи, 150 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "EcoLab Гель для умывания Глубокое очищение, для проблемной и жирной кожи, 150 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000728",
+      "originalName": "Гель для умывания увлажняющий для сухой и чувствительной кожи Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing Facial Wash Gel for Dry and Sensitive Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "EcoLab Гель для умывания увлажняющий, для сухой и чувствительной кожи, 150 мл",
+      "sourceUrl": "https://uteka.ru/product/ecolab-gel-dlya-umyvaniya-uvlazhnyayushhiy-407009/",
+      "sourceTitle": "EcoLab Гель для умывания увлажняющий, для сухой и чувствительной кожи, 150 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "EcoLab Гель для умывания увлажняющий, для сухой и чувствительной кожи, 150 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000769",
+      "originalName": "Тоник для лица глубокое очищение для проблемной и жирной кож Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Deep Cleansing Facial Toner for Problematic and Oily Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Тоник для лица \"Глубокое очищение\" для проблемной и жирной кожи",
+      "sourceUrl": "https://www.eco-life.kg/products/tonik-dlya-licza-glubokoe-ochishhenie-dlya-problemnoj-i-zhirnoj-kozhi",
+      "sourceTitle": "Тоник для лица \"Глубокое очищение\" для проблемной и жирной кожи",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для лица \"Глубокое очищение\" для проблемной и жирной кожи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000770",
+      "originalName": "Тоник для лица омолаживающий Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Rejuvenating Facial Toner"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ТОНИК ДЛЯ ЛИЦА ОМОЛАЖИВАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=7",
+      "sourceTitle": "ТОНИК ДЛЯ ЛИЦА ОМОЛАЖИВАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 7,
+      "sourceManufacturerCode": "213503",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ТОНИК ДЛЯ ЛИЦА ОМОЛАЖИВАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000771",
+      "originalName": "Тоник для лица увлажняющий для сухой и чувствительной кожи Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing Facial Toner for Dry and Sensitive Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Тоник «Увлажняющий» для сухой и чувствительной кожи Ecolab (200 мл)",
+      "sourceUrl": "https://zazacosmetics.ru/brands/ecolab/uhod_za_litsom/toniki/tonik_uvlazhnyayushchiy_dlya_sukhoy_i_chuvstvitelnoy_kozhi/",
+      "sourceTitle": "Тоник «Увлажняющий» для сухой и чувствительной кожи Ecolab (200 мл)",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник «Увлажняющий» для сухой и чувствительной кожи Ecolab (200 мл)",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000737",
+      "originalName": "Крем детский ежедневный уход Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Children's Daily Care Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детский крем ежедневный уход",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceTitle": "Детский крем ежедневный уход",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 10,
+      "sourceManufacturerCode": "227006",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детский крем ежедневный уход",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000738",
+      "originalName": "Крем детский под подгузник Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Diaper Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детский крем под подгузник",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceTitle": "Детский крем под подгузник",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 10,
+      "sourceManufacturerCode": "227007",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детский крем под подгузник",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000747",
+      "originalName": "Крем-мыло детское Ecolab 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Children's Cream Soap"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детское крем-мыло",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceTitle": "Детское крем-мыло",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 10,
+      "sourceManufacturerCode": "227003",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детское крем-мыло",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000729",
+      "originalName": "Гель-шампунь детский 2 в 1 без слез 250 Ecolab",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Children's 2-in-1 Tear-Free Shampoo-Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детский гель-шампунь 2 в 1 без слез",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceTitle": "Детский гель-шампунь 2 в 1 без слез",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 10,
+      "sourceManufacturerCode": "227002",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детский гель-шампунь 2 в 1 без слез",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc000772",
+      "originalName": "Шампунь детский без слез Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Children's Tear-Free Shampoo"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детский шампунь без слез 1+ Ecolab (250 мл)",
+      "sourceUrl": "https://zazacosmetics.ru/brands/ecolab/detskaya-seriya/kupanie/detskiy_shampun_1-_bez_slez/",
+      "sourceTitle": "Детский шампунь без слез 1+ Ecolab (250 мл)",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детский шампунь без слез 1+ Ecolab (250 мл)",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000773",
+      "originalName": "Шампунь для жирных волос балансирующий Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Balancing Shampoo for Oily Hair"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ШАМПУНЬ БАЛАНСИРУЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "ШАМПУНЬ БАЛАНСИРУЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211105",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ ЖИРНЫХ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ШАМПУНЬ БАЛАНСИРУЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000774",
+      "originalName": "Шампунь для поврежденных и окрашенных волос восстанавливающий Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Repairing Shampoo for Damaged and Color-Treated Hair"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ШАМПУНЬ ВОССТАНАВЛИВАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "ШАМПУНЬ ВОССТАНАВЛИВАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211102",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ ПОВРЕЖДЕННЫХ И ОКРАШЕННЫХ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ШАМПУНЬ ВОССТАНАВЛИВАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000775",
+      "originalName": "Шампунь для слабых и секущихся волос питательный Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Nourishing Shampoo for Weak Hair and Split Ends"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ШАМПУНЬ ПИТАТЕЛЬНЫЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "ШАМПУНЬ ПИТАТЕЛЬНЫЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211103",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ СЛАБЫХ И СЕКУЩИХСЯ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ШАМПУНЬ ПИТАТЕЛЬНЫЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000776",
+      "originalName": "Шампунь для чувствительной кожи головы бережный уход Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Gentle Care Shampoo for Sensitive Scalp"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "EcoLab, Шампунь для волос «Бережный уход», 250 мл",
+      "sourceUrl": "https://www.krasotkapro.ru/catalog/shampuni/ecolab_shampun_dlya_volos_berezhnyy_ukhod_250_ml/",
+      "sourceTitle": "EcoLab, Шампунь для волос «Бережный уход», 250 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "EcoLab, Шампунь для волос «Бережный уход», 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "sourceQualifier": "Очищающее средство для чувствительной кожи головы."
+    },
+    {
+      "productId": "gc000718",
+      "originalName": "Бальзам для жирных волос Балансирующий Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Balancing Hair Balm for Oily Hair"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БАЛЬЗАМ БАЛАНСИРУЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "БАЛЬЗАМ БАЛАНСИРУЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211205",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ ЖИРНЫХ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БАЛЬЗАМ БАЛАНСИРУЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000719",
+      "originalName": "Бальзам для объема и роста волос Укрепляющий Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Strengthening Hair Balm for Volume and Growth"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БАЛЬЗАМ УКРЕПЛЯЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "БАЛЬЗАМ УКРЕПЛЯЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211201",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ ОБЪЕМА И РОСТА ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БАЛЬЗАМ УКРЕПЛЯЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000720",
+      "originalName": "Бальзам для поврежденных и окрашенных волос Восстанавливающий Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Repairing Hair Balm for Damaged and Color-Treated Hair"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БАЛЬЗАМ ВОССТАНАВЛИВАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "БАЛЬЗАМ ВОССТАНАВЛИВАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211202",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ ПОВРЕЖДЕННЫХ И ОКРАШЕННЫХ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БАЛЬЗАМ ВОССТАНАВЛИВАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000721",
+      "originalName": "Бальзам для слабых и секущихся волос Питательный Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Nourishing Hair Balm for Weak Hair and Split Ends"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БАЛЬЗАМ ПИТАТЕЛЬНЫЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "БАЛЬЗАМ ПИТАТЕЛЬНЫЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211203",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "sourceQualifier": "ДЛЯ СЛАБЫХ И СЕКУЩИХСЯ ВОЛОС",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БАЛЬЗАМ ПИТАТЕЛЬНЫЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000722",
+      "originalName": "Бальзам для чувствительной кожи головы бережный уход Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Gentle Care Hair Balm for Sensitive Scalp"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Бальзам для волос на основе масла оливы и алоэ вера «Бережный уход» Ecolab",
+      "sourceUrl": "https://www.beautybox.uz/product/balzam-dlya-volos-na-osnove-masla-olivy-i-aloe-vera-berezhnyj-uhod-ecolab/",
+      "sourceTitle": "Бальзам для волос на основе масла оливы и алоэ вера «Бережный уход» Ecolab",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Бальзам для волос на основе масла оливы и алоэ вера «Бережный уход» Ecolab",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "sourceQualifier": "Бальзам бренда EO Laboratorie предназначен для бережного и мягкого ухода за волосами и чувствительной кожей головы."
+    },
+    {
+      "productId": "gc000768",
+      "originalName": "Термозащита для волос Ecolab 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Heat Protection Hair Styling and Repair Treatment"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СРЕДСТВО ДЛЯ УКЛАДКИ И ВОССТАНОВЛЕНИЯ ВОЛОС ТЕРМОЗАЩИТНОЕ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=3",
+      "sourceTitle": "СРЕДСТВО ДЛЯ УКЛАДКИ И ВОССТАНОВЛЕНИЯ ВОЛОС ТЕРМОЗАЩИТНОЕ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 3,
+      "sourceManufacturerCode": "211502",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СРЕДСТВО ДЛЯ УКЛАДКИ И ВОССТАНОВЛЕНИЯ ВОЛОС ТЕРМОЗАЩИТНОЕ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000723",
+      "originalName": "Гель для душа Бархатная кожа Ecolab 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Velvety Skin Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Гель для душа БАРХАТНАЯ КОЖА, 350 мл",
+      "sourceUrl": "https://greencos.shop/catalog/geli_i_masla_dlya_dusha/el_gel_dlya_dusha_barkhatnaya_kozha_350_ml_m/",
+      "sourceTitle": "Гель для душа БАРХАТНАЯ КОЖА, 350 мл",
+      "sourceKind": "official_russian_brand_store",
+      "sourceMethod": "direct_http_html",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/official-0.html",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для душа БАРХАТНАЯ КОЖА, 350 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "350мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000724",
+      "originalName": "Гель для душа Бодрость Ecolab 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Invigorating Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ГЕЛЬ ДЛЯ ДУША БОДРОСТЬ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ГЕЛЬ ДЛЯ ДУША БОДРОСТЬ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212102",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ГЕЛЬ ДЛЯ ДУША БОДРОСТЬ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "350мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000725",
+      "originalName": "Гель для душа Витамины Ecolab 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Vitamins Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Ecolab Гель для душа Витамины",
+      "sourceUrl": "https://zazacosmetics.ru/brands/ecolab/ecolab-gel-dlya-dusha-vitaminy/",
+      "sourceTitle": "Ecolab Гель для душа Витамины",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ecolab Гель для душа Витамины",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "350мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000726",
+      "originalName": "Гель для душа Свежесть и Сияние кожи Ecolab 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Freshness and Skin Radiance Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ГЕЛЬ ДЛЯ ДУША СВЕЖЕСТЬ И СИЯНИЕ КОЖИ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ГЕЛЬ ДЛЯ ДУША СВЕЖЕСТЬ И СИЯНИЕ КОЖИ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212104",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ГЕЛЬ ДЛЯ ДУША СВЕЖЕСТЬ И СИЯНИЕ КОЖИ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "350мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000748",
+      "originalName": "Масло для душа пенящееся омололжение Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Rejuvenating Foaming Shower Oil"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША ОМОЛОЖЕНИЕ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША ОМОЛОЖЕНИЕ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212301",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "normalizationNote": "Grace source has the spelling омололжение. Only the missing English name uses the verified product label; the raw name and existing Russian field remain unchanged.",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША ОМОЛОЖЕНИЕ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000749",
+      "originalName": "Масло для душа пенящееся Расслабление Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Relaxing Foaming Shower Oil"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША РАССЛАБЛЕНИЕ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША РАССЛАБЛЕНИЕ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212303",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША РАССЛАБЛЕНИЕ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000750",
+      "originalName": "Масло для душа пенящееся Увлажнение Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing Foaming Shower Oil"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША УВЛАЖНЕНИЕ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША УВЛАЖНЕНИЕ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212305",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ПЕНЯЩЕЕСЯ МАСЛО ДЛЯ ДУША УВЛАЖНЕНИЕ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000751",
+      "originalName": "Масло для душа пенящееся Ecolab 250 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The source says only foaming shower oil, 250 ml. The legacy catalogue has five different oils of that type and size: Nutrition, Rejuvenation, Relaxation, Moisturizing and Restoration. There is no image or identifying code in Grace. Cannot choose Nutrition or Restoration by elimination from neighbouring rows.",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "candidateNames": [
+        "Пенящееся масло для душа Питание",
+        "Пенящееся масло для душа Омоложение",
+        "Пенящееся масло для душа Расслабление",
+        "Пенящееся масло для душа Увлажнение",
+        "Пенящееся масло для душа Восстановление"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "No distinguishing name, manufacturer code, barcode or image in the Grace record; internal GC ID and neighbouring rows are not identity evidence."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc002634",
+      "originalName": "Гель для душа Эколаб Энергия Ecolab 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Energy Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ГЕЛЬ ДЛЯ ДУША ЭНЕРГИЯ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "ГЕЛЬ ДЛЯ ДУША ЭНЕРГИЯ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212105",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ГЕЛЬ ДЛЯ ДУША ЭНЕРГИЯ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "350мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000756",
+      "originalName": "Мыло для тела и волос Золотое Ecolab 450 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Golden Body and Hair Soap"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ЗОЛОТОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "ЗОЛОТОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "216301",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЗОЛОТОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "450 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000757",
+      "originalName": "Мыло для тела и волос Черное Ecolab 450 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Black Body and Hair Soap"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "ЧЕРНОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "ЧЕРНОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "216303",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРНОЕ МЫЛО ДЛЯ ТЕЛА И ВОЛОС",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "450 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000766",
+      "originalName": "Соль для ванны релаксирующая средство для ванны Ecolab 400 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Relaxing Bath Salt"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СОЛЬ ДЛЯ ВАНН РЕЛАКСИРУЮЩАЯ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "СОЛЬ ДЛЯ ВАНН РЕЛАКСИРУЮЩАЯ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "216203",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СОЛЬ ДЛЯ ВАНН РЕЛАКСИРУЮЩАЯ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "400 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000767",
+      "originalName": "Соль для ванны увлажняющая средство для ванны Ecolab 400 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing Bath Salt"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СОЛЬ ДЛЯ ВАНН УВЛАЖНЯЮЩАЯ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "СОЛЬ ДЛЯ ВАНН УВЛАЖНЯЮЩАЯ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "216205",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СОЛЬ ДЛЯ ВАНН УВЛАЖНЯЮЩАЯ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "400 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000759",
+      "originalName": "Скраб для тела антицеллюлитный Ecolab 300 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Anti-Cellulite Salt Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА АНТИЦЕЛЛЮЛИТНЫЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА АНТИЦЕЛЛЮЛИТНЫЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212404",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА АНТИЦЕЛЛЮЛИТНЫЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "300 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000760",
+      "originalName": "Скраб для тела детокс Ecolab 250 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Detox Sugar Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ДЕТОКС",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ДЕТОКС",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212401",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ДЕТОКС",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000761",
+      "originalName": "Скраб для тела лифтинг Ecolab 300 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Lifting Salt Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ЛИФТИНГ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ЛИФТИНГ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212405",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ЛИФТИНГ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "300 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000762",
+      "originalName": "Скраб для тела омолаживающий Ecolab 250 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Rejuvenating Sugar Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ОМОЛАЖИВАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ОМОЛАЖИВАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212402",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА ОМОЛАЖИВАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000763",
+      "originalName": "Скраб для тела разогревающий Ecolab 250 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Warming Sugar Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА РАЗОГРЕВАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА РАЗОГРЕВАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212403",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "САХАРНЫЙ СКРАБ ДЛЯ ТЕЛА РАЗОГРЕВАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000764",
+      "originalName": "Скраб для тела Тонус и Гладкость кожи Ecolab 300 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Smoothness and Tone Salt Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ГЛАДКОСТЬ И ТОНУС",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=4",
+      "sourceTitle": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ГЛАДКОСТЬ И ТОНУС",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 4,
+      "sourceManufacturerCode": "212406",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "normalizationNote": "Grace has the same two defining terms in reverse order (Тонус и Гладкость кожи). The product type and named subline match; this is not a match to another scent or formula.",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "СОЛЕВОЙ СКРАБ ДЛЯ ТЕЛА ГЛАДКОСТЬ И ТОНУС",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "300г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000765",
+      "originalName": "Скраб для тела кофе и горчица Ecolab 200 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Coffee and Mustard Body Scrub"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Скраб для тела КОФЕ & ГОРЧИЦА",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "Скраб для тела КОФЕ & ГОРЧИЦА",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "216605",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Скраб для тела КОФЕ & ГОРЧИЦА",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "200 г"
+        }
+      ]
+    },
+    {
+      "productId": "gc000752",
+      "originalName": "Молочко для тела Бархатная кожа крем или лосьон для тела Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Velvety Skin Body Milk"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Молочко для тела БАРХАТНАЯ КОЖА, 250 мл",
+      "sourceUrl": "https://greencos.shop/catalog/molochko_i_losony_dlya_tela/el_molochko_dlya_tela_barkhatnaya_kozha_250_ml_m/",
+      "sourceTitle": "Молочко для тела БАРХАТНАЯ КОЖА, 250 мл",
+      "sourceKind": "official_russian_brand_store",
+      "sourceMethod": "direct_http_html",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/official-1.html",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Молочко для тела БАРХАТНАЯ КОЖА, 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000753",
+      "originalName": "Молочко для тела Витамины крем или лосьон для тела Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Vitamins for Skin Body Milk"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Молочко для тела ВИТАМИНЫ ДЛЯ КОЖИ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "Молочко для тела ВИТАМИНЫ ДЛЯ КОЖИ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212203",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Молочко для тела ВИТАМИНЫ ДЛЯ КОЖИ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000754",
+      "originalName": "Молочко для тела Свежесть крем или лосьон для тела Ecolab 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Freshness and Skin Radiance Body Milk"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Молочко для тела Ecolab Свежесть и сияние кожи 250 мл",
+      "sourceUrl": "https://megamarket.ru/catalog/details/ecolab-molochko-dlya-tela-svezhest-i-siyanie-kozhi-ekolab-250-ml-100024448780/",
+      "sourceTitle": "Молочко для тела Ecolab Свежесть и сияние кожи 250 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Молочко для тела Ecolab Свежесть и сияние кожи 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "250мл"
+        }
+      ],
+      "corroboratingSourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceManufacturerCode": "212204",
+      "identityNote": "Grace abbreviates the named milk to Свежесть. The legacy catalogue identifies the same milk as Свежесть и сияние кожи, distinct from Бархатная кожа and Витамины для кожи; the separate retailer product page confirms the expanded label and type. No formula or variant match is asserted."
+    },
+    {
+      "productId": "gc000743",
+      "originalName": "Крем-баттер для тела витамины для кожи Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Vitamins for Skin Body Butter"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ВИТАМИНЫ ДЛЯ КОЖИ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ВИТАМИНЫ ДЛЯ КОЖИ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212601",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ВИТАМИНЫ ДЛЯ КОЖИ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000744",
+      "originalName": "Крем-баттер для тела питательный Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Nourishing Body Butter"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ПИТАТЕЛЬНЫЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ПИТАТЕЛЬНЫЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212602",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА ПИТАТЕЛЬНЫЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000745",
+      "originalName": "Крем-баттер для тела тонизирующий Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Toning Body Butter"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Ecolab крем-баттер д/тела тонизирующий косметический крем 150 мл №1",
+      "sourceUrl": "https://009.xn--p1ai/product/ecolab_krem-batter_dtela_toniziruyuschiy_kosmeticheskiy_krem_150_ml_n1",
+      "sourceTitle": "Ecolab крем-баттер д/тела тонизирующий косметический крем 150 мл №1",
+      "sourceKind": "pharmacy_aggregator_product_page",
+      "sourceMethod": "web_search_product_page",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence-2.json; index-evidence-3.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ecolab крем-баттер д/тела тонизирующий косметический крем 150 мл №1",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityNote": "Preserves the verified legacy Тонизирующий name. The later catalogue uses Интенсивное восстановление for a similar butter; no rename or formula equivalence is inferred."
+    },
+    {
+      "productId": "gc000746",
+      "originalName": "Крем-баттер для тела увлажняющий Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing Body Butter"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА УВЛАЖНЯЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА УВЛАЖНЯЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212604",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ-БАТТЕР ДЛЯ ТЕЛА УВЛАЖНЯЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000741",
+      "originalName": "Крем для рук питает и омолаживает Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Nourishing and Rejuvenating Hand Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ ДЛЯ РУК ПИТАЕТ И ОМОЛАЖИВАЕТ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=6",
+      "sourceTitle": "КРЕМ ДЛЯ РУК ПИТАЕТ И ОМОЛАЖИВАЕТ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 6,
+      "sourceManufacturerCode": "214201",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ ДЛЯ РУК ПИТАЕТ И ОМОЛАЖИВАЕТ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000742",
+      "originalName": "Крем для рук увлажняет и смягчает Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Moisturizing and Softening Hand Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для рук УВЛАЖНЯЕТ И СМЯГЧАЕТ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=6",
+      "sourceTitle": "Крем для рук УВЛАЖНЯЕТ И СМЯГЧАЕТ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 6,
+      "sourceManufacturerCode": "214202",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для рук УВЛАЖНЯЕТ И СМЯГЧАЕТ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000739",
+      "originalName": "Крем для ног антибактериальный Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Antibacterial Effect Foot Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ ДЛЯ НОГ АНТИБАКТЕРИАЛЬНЫЙ ЭФФЕКТ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=6",
+      "sourceTitle": "КРЕМ ДЛЯ НОГ АНТИБАКТЕРИАЛЬНЫЙ ЭФФЕКТ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 6,
+      "sourceManufacturerCode": "215101",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ ДЛЯ НОГ АНТИБАКТЕРИАЛЬНЫЙ ЭФФЕКТ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000740",
+      "originalName": "Крем для ног для смягчающий Ecolab 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Softening Foot Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "КРЕМ ДЛЯ НОГ СМЯГЧАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=6",
+      "sourceTitle": "КРЕМ ДЛЯ НОГ СМЯГЧАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 6,
+      "sourceManufacturerCode": "215102",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ ДЛЯ НОГ СМЯГЧАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000733",
+      "originalName": "Дезодорант-шарик-Био для тела для чувствительной кожи Ecolab 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Bio Roll-On Deodorant for Sensitive Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ДЛЯ ЧУВСТВИТЕЛЬНОЙ КОЖИ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ДЛЯ ЧУВСТВИТЕЛЬНОЙ КОЖИ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212704",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ДЛЯ ЧУВСТВИТЕЛЬНОЙ КОЖИ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000734",
+      "originalName": "Дезодорант-шарик-Био для тела Максимальная защита Ecolab 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Maximum Protection Bio Roll-On Deodorant"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА МАКСИМАЛЬНАЯ ЗАЩИТА",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА МАКСИМАЛЬНАЯ ЗАЩИТА",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212707",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА МАКСИМАЛЬНАЯ ЗАЩИТА",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000735",
+      "originalName": "Дезодорант-шарик-Био для тела Нежность и Комфорт Ecolab 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Gentleness and Comfort Bio Roll-On Deodorant"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА НЕЖНОСТЬ И КОМФОРТ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА НЕЖНОСТЬ И КОМФОРТ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212705",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА НЕЖНОСТЬ И КОМФОРТ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000736",
+      "originalName": "Дезодорант-шарик-Био для тела Освежающий Ecolab 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Refreshing Bio Roll-On Deodorant"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ОСВЕЖАЮЩИЙ",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=5",
+      "sourceTitle": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ОСВЕЖАЮЩИЙ",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 5,
+      "sourceManufacturerCode": "212706",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "БИО ДЕЗОДОРАНТ ДЛЯ ТЕЛА ОСВЕЖАЮЩИЙ",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000755",
+      "originalName": "Мусс для купания детский средство для детского ухода Ecolab 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolab Children's Bathing Mousse"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детский мусс для купания",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceTitle": "Детский мусс для купания",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "sourceCatalogue": "EO Laboratorie / Cafe de Beaute / Cafemimi legacy catalogue hosted by Elena Cosmetic; not a current manufacturer-domain source",
+      "sourcePage": 10,
+      "sourceManufacturerCode": "227001",
+      "evidenceSnapshot": ".unlazy/b05-ecolab/index-evidence.json; index-evidence-2.json",
+      "identityBasis": {
+        "brand": "Ecolab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детский мусс для купания",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The product name, type and named subline are verified. No SKU, stock, formula, packaging, production edition or commercial variant match is asserted. Source sizes and manufacturer codes are evidence labels only."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc000758",
+      "originalName": "Средство для детского ухода Ecolab 250 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The source says only children care product, 250 ml and does not specify even its product type. The legacy children range includes shampoo, 2-in-1 shampoo-gel and bath foam at 250 ml. No image or identifying code supports choosing bath foam merely because other child products already exist in Grace.",
+      "sourceUrl": "https://elena-cosmetic.ru/f/katalog_obshchiy_eo_lab_kafe_krasotycafemimi.pdf#page=10",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "candidateNames": [
+        "Детский шампунь без слез",
+        "Детский гель-шампунь 2 в 1 без слез",
+        "Детская пена для ванн без слез"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "No distinguishing name, manufacturer code, barcode or image in the Grace record; internal GC ID and neighbouring rows are not identity evidence."
+      },
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:13:24.865Z"
+}

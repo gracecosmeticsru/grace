@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
+const hidden=JSON.parse(readFileSync(new URL('../data/hidden-products.json',import.meta.url),'utf8'));
+const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8')).filter(product=>!hidden.includes(product.id));
 const base=process.env.GRACE_BASE_URL||'http://127.0.0.1:5173';
 async function catalog(params){
   const response=await fetch(base+'/api/catalog?'+new URLSearchParams(params),{signal:AbortSignal.timeout(30000)});
   assert.equal(response.status,200);
   return response.json();
 }
-test('all 501 saved product IDs remain reachable through the real paginated API',async()=>{
+test('all 501 visible saved product IDs remain reachable through the real paginated API',async()=>{
   const ids=products.slice(0,501).map(p=>p.id);
   const first=await catalog({ids:ids.join(',')});
   assert.equal(first.total,501);

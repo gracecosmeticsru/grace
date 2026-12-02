@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-02T21:02:30.931Z",
+  "scope": "A12 formatter only; A13 semantic-shortcopy/exact fit pending",
+  "sourceHashes": {
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "tests/brand-card-title.test.mjs": "5fb8edf8515e93ccd2011b4187f986b88840a773c3b2518acf7b2c319eb18f54"
+  },
+  "formatterTests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "staticCensus": {
+    "at": "2026-12-02T21:00:26.068Z",
+    "kind": "A12 formatter static census, not A13 rendered fit",
+    "checkedVariants": 6083,
+    "failures": [],
+    "copyCount": 369,
+    "copySha256": "6d80262c33a4b76a1d45a0d1d282036ed27a1d84578fad45636f493040adcb0f"
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "typecheck": "PASS",
+  "liveSample": {
+    "viewport": 428,
+    "products": [
+      "gc002705",
+      "gc003374",
+      "perf-0139",
+      "gc005173"
+    ],
+    "result": "visible measurements absent; full original aria/title preserved"
+  },
+  "longRuEstimate": {
+    "products": 1843,
+    "variants": 2029,
+    "copySnapshotCount": 369,
+    "method": "Browser font canvas word-wrap estimate at actual minimum home/catalog widths; not final exact DOM gate"
+  },
+  "independentQa": "NOT RUN for new A12/A13",
+  "ownerAccepted": false
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "row": {
+    "id": "perf-0139",
+    "variant": "perf-0139-aaa8b000",
+    "ru": "Пряная парфюмерная вода",
+    "en": "Tom Ford tobacco vanille",
+    "font": "500 11px / 18.7px \"Grace Cards Montserrat\", Arial, sans-serif",
+    "display": "flow-root",
+    "width": 137.5,
+    "height": 37.390625,
+    "scrollHeight": 37,
+    "lines": 2
+  },
+  "reason": "First attempt observed unstyled inline span (scrollHeight0/lineHeight24). Recheck waits for loaded card module CSS and actual font."
+}

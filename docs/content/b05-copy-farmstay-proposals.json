@@ -1,0 +1,1206 @@
+{
+  "schemaVersion": 1,
+  "brand": "Farm Stay",
+  "scope": "Only missingEN fields in fixed67-record FarmStay inventory; no rawproduct/variant/name/price/photo changes.",
+  "sourceCompany": {
+    "name": "Myungin Cosmetics Co., Ltd.",
+    "businessRegistration": "209-81-45923",
+    "brandSource": "https://myungincos.com/farmstay/",
+    "confirmation": "Same legal company and registration number on manufacturer brand page and English storefront footer."
+  },
+  "reviewedAt": "2026-12-02T20:54:59.799Z",
+  "summary": {
+    "reviewed": 67,
+    "verified": 60,
+    "pending": 7,
+    "officialBacked": 31,
+    "retailerBacked": 29
+  },
+  "records": [
+    {
+      "productId": "gc000962",
+      "originalName": "Пенка с экстрактом авокадо очищающая Farm Stay 180 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Avocado Premium Pore Deep Cleansing Foam"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-avocado-premium-pore-deep-cleansing-foam/263/category/52/display/1/",
+      "officialTitle": "Farmstay Avocado Premium Pore Deep Cleansing Foam",
+      "officialProductId": "263",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc004249",
+      "originalName": "Пенка для умывания с экстрактом зеленого чая Farm Stay 180 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Green Tea Seed Pure Cleansing Foam"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.scent.ru/catalog/farm_stay_penka_ochishchayushchaya_s_ekstraktom_zelenogo_chaya_180ml-326090/",
+      "sourceTitle": "Пенка очищающая с экстрактом зеленого чая Green Tea Seed Pure Cleansing Foam 180мл",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "180мл"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc004250",
+      "originalName": "Пенка для умывания с экстрактом муцина улитки Farm Stay 180 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Snail Pure Cleansing Foam"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-snail-pure-cleansing-foam/684/category/52/display/1/",
+      "officialTitle": "Farmstay Snail Pure Cleansing Foam",
+      "officialProductId": "684",
+      "identityBasis": "Snail Pure Cleansing Foam 180ml, not the manufacturer Snail Moisture Cleansing Foam 100ml or Black Snail line.",
+      "sourceSizes": [
+        "180ml in retailer title"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged.",
+      "method": "Direct HTTP200 official manufacturer catalogue; legal company and registration matched.",
+      "checkedAt": "2026-12-02T20:51:40.034Z",
+      "corroboratingSourceUrl": "https://www.walmart.ca/en/ip/Farm-stay-Pure-Cleansing-Foam-Snail-180ml/6T5PPCN748P0"
+    },
+    {
+      "productId": "gc003471",
+      "originalName": "Мицеллярная вода мицеллярное средство Farm Stay 500 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The original name omits the micellar-water line/ingredient. Aloe and Snail 500ml products both exist; choosing one would invent identity.",
+      "candidateSourceUrls": [
+        "https://kontakt.az/ru/miselyar-su-farmstay-pure-natural-snail-500-ml-8809426958474-ru"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc000943",
+      "originalName": "Тонер с алое Farm Stay 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Aloe Visible Difference Fresh Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.unboxshop.ru/catalog/for_face/toners/farmstay-aloe-visible-difference-fresh-toner.html",
+      "sourceTitle": "FarmStay Тонер для лица с алоэ Aloe visible difference fresh toner",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000944",
+      "originalName": "Тонер с молочком Farm Stay 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Milk Visible Difference White Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://anong.com.np/shop/farmstay-mlk-tnr-farmstay-milk-visible-difference-white-toner-350ml-14440",
+      "sourceTitle": "Farmstay Milk Visible Difference White Toner 350ML",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "350ML"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000952",
+      "originalName": "Выравнивающий тонер с экстрактом ростков пшеницы Farm Stay 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Grain Premium White Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=4450333",
+      "sourceTitle": "FarmStay Тонер для лица с маслом ростков пшеницы Grain Premium White Toner",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000964",
+      "originalName": "Тонер увлажняющий с муцином улитки Farm Stay 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Snail Visible Difference Moisture Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceUrl": "https://unniebeauty.cl/marcas/farm-stay/price/desc.category-gallery",
+      "sourceTitle": "Snail Visible Difference Moisture Toner (FarmStay) - 350ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "350ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000968",
+      "originalName": "Успокаивающий спрей с муцином улитки Farm Stay 120 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay It's Real Escargot Gel Mist"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.gosupps.com/farmstay-it-s-real-escargot-gel-mist-120-ml.html",
+      "sourceTitle": "Farmstay It's Real Escargot Gel Mist 120 ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "120 ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc004959",
+      "originalName": "Тонер увлажняющий с семенами зеленого чая Farm Stay 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Green Tea Seed Premium Moisture Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://maskshop.ru/catalog/farm-stay-green-tea-seed-premium-moisture-toner/",
+      "sourceTitle": "Farm Stay Green Tea Seed Premium Moisture Toner",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc005080",
+      "originalName": "Увлажняющий крем-тонер с коллагеном Farm Stay 210 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Water Full Moist Cream Toner"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceUrl": "https://anbkorea2017.cafe24.com/shop5/category/farmstay/110/?cate_no=110&sort_method=5",
+      "sourceTitle": "Farmstay Collagen Water Full Moist Cream Toner 210 ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "210 ml"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc005178",
+      "originalName": "Успокаивающий мист для лица с экстрактом алоэвера Farm Stay",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Aloe mist is insufficient to distinguish La Ferme Aloe Vera Moisture Soothing Mist from It's Real Gel Mist Aloe. No line/size/image identity is available in this record.",
+      "candidateSourceUrls": [
+        "https://lacosmetique.com.au/products/aloevera-moisture-soothing-mist-120ml"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc000913",
+      "originalName": "Сыворотка 100% ГИАЛУРОНОВАЯ КИСЛОТА Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Hyaluronic Acid 100 Ampoule"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-hyaluronic-acid-100-ampoule/815/category/52/display/1/",
+      "officialTitle": "Farmstay Hyaluronic Acid 100 Ampoule",
+      "officialProductId": "815",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000923",
+      "originalName": "Ампульная сыворотка с гиалуроновой кислотой Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay DR-V8 Ampoule Solution Hyaluronic Acid"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://inestrade.ru/farmstay-dr-v8-ampoule-solution-hyaluronic-acid-30ml/",
+      "sourceTitle": "FarmStay DR-V8 Ampoule Solution Hyaluronic Acid, 30ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "30ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000924",
+      "originalName": "Ампульная сыворотка с коллагеном Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay DR-V8 Ampoule Solution Collagen"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://inestrade.ru/farmstay-dr-v8-ampoule-solution-collagen-30ml/",
+      "sourceTitle": "FarmStay DR-V8 Ampoule Solution Collagen, 30ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "30ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000925",
+      "originalName": "Ампульная сыворотка с муцином улитки Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay DR-V8 Ampoule Solution Black Snail"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://empresskorea.com/product/farmstay-dr-v8-ampoule-solution-black-snail-30ml/",
+      "sourceTitle": "FARMSTAY DR-V8 AMPOULE SOLUTION BLACK SNAIL 30ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "30ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000926",
+      "originalName": "Ампульная сыворотка с цветочным экстрактом Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay DR-V8 Ampoule Solution Flower Cell"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://inestrade.ru/farmstay-dr-v8-ampoule-solution-flower-cell-30ml/",
+      "sourceTitle": "FarmStay DR-V8 Ampoule Solution Flower Cell, 30ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "30ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000927",
+      "originalName": "Ампульная сыворотка с экстрактом икры Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay DR-V8 Ampoule Solution Caviar"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://inestrade.ru/farmstay-dr-v8-ampoule-solution-caviar-30ml/",
+      "sourceTitle": "FarmStay DR-V8 Ampoule Solution Caviar, 30ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "30ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000928",
+      "originalName": "Сыворотка с фито-стволовыми клетками Farm Stay 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Grape Stem Cell Whitening Ampoule"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-grape-stem-cell-whitening-ampoule/424/category/52/display/1/",
+      "officialTitle": "Farmstay Grape Stem Cell Whitening Ampoule",
+      "officialProductId": "424",
+      "identityBasis": "Official Grape Stem Cell Whitening Ampoule corroborated by bilingual retailer title Сыворотка ампульная с фито-стволовыми клетками винограда.",
+      "sourceSizes": [
+        "30ml in retailer title"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged.",
+      "method": "Direct HTTP200 official manufacturer catalogue; legal company and registration matched.",
+      "checkedAt": "2026-12-02T20:51:40.034Z",
+      "corroboratingSourceUrl": "https://goldapple.by/99730300006-grape-stem-cell-whitening-ampule"
+    },
+    {
+      "productId": "gc000951",
+      "originalName": "Восстанавливающий ампульный крем для лица с центеллой Farm Stay 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Cica Farm Revitalizing Cream Ampoule"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-cica-farm-revitalizing-cream-ampoule/492/category/52/display/1/",
+      "officialTitle": "Farmstay Cica Farm Revitalizing Cream Ampoule",
+      "officialProductId": "492",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc002563",
+      "originalName": "Восстанавливающая сыворотка для кожи вокруг глаз с центеллой азиатской и мадекассосидом Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Cica Farm Revitalizing Rolling Eye Serum"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-cica-farm-revitalizing-rolling-eye-serum/500/category/52/display/1/",
+      "officialTitle": "Farmstay Cica Farm Revitalizing Rolling Eye Serum",
+      "officialProductId": "500",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc003277",
+      "originalName": "Лёгкая антивозрастная сыворотка-роллер для кожи вокруг глаз с муцином улитки Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Black Snail Premium Rolling Eye Serum"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-black-snail-premium-rolling-eye-serum/493/category/52/display/1/",
+      "officialTitle": "Farmstay Black Snail Premium Rolling Eye Serum",
+      "officialProductId": "493",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000949",
+      "originalName": "Антивозрастной крем с авокадо Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Avocado Premium Pore Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://skincareplus.gr/product/farmstay-avocado-premium-pore-cream-100ml/",
+      "sourceTitle": "FARMSTAY Avocado Premium Pore Cream 100ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000950",
+      "originalName": "Балансирующий крем с гиалуроновой кислотой Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Hyaluronic Acid Premium Balancing Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.beautyamora.com.au/farm-stay-hyaluronic-acid-premium-balancing-cream-100g26038.html",
+      "sourceTitle": "Farm Stay Hyaluronic Acid Premium Balancing Cream 100g",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "100g"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000953",
+      "originalName": "Крем для лица суперувлажняющий с гиалуроновым комплексом Farm Stay 80 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Hyaluronic 5 Water Drop Cream"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-hyaluronic-5-water-drop-cream/390/category/52/display/1/",
+      "officialTitle": "Farmstay Hyaluronic 5 Water Drop Cream",
+      "officialProductId": "390",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000954",
+      "originalName": "Крем для лица увлажняющий с экстрактом алоэ Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Aloe Visible Difference Moisture Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.beautyamora.com.au/farm-stay-visible-difference-moisture-cream-aloe-100ml25971.html",
+      "sourceTitle": "Farm Stay Visible Difference Moisture Cream Aloe 100ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000958",
+      "originalName": "Крем с коллагеном суперувлажняющий Farm Stay 80 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Super Aqua Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://beautybar.ge/en/products/farmstay-collagen-super-aqua-cream",
+      "sourceTitle": "Farmstay Collagen Super Aqua Cream 80 ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "80 ml"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000959",
+      "originalName": "Крем увлажняющий с семенами зеленого чая Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Green Tea Seed Moisture Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://goldapple.ru/19000006418-green-tea-seed-moisture-cream",
+      "sourceTitle": "Farm Stay Увлажняющий крем с семенами зеленого чая Green Tea Seed Moisture Cream 100 мл",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "100 мл"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000965",
+      "originalName": "Увлажняющий защитный крем с гиалуроновой кислотой Farm Stay 80 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Hyaluronic Acid Water Barrier Cream"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-hyaluronic-acid-water-barrier-cream/821/category/52/display/1/",
+      "officialTitle": "Farmstay Hyaluronic Acid Water Barrier Cream",
+      "officialProductId": "821",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000966",
+      "originalName": "Увлажняющий крем на основе гиалуроновой кислоты Farm Stay 100 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic hyaluronic-acid face cream100ml does not distinguish Super Aqua Cream from Premium Balancing Cream. The latter already has its separate explicit balancing Grace record.",
+      "candidateSourceUrls": [
+        "https://inestrade.ru/farmstay-hyaluronic-acid-super-aqua-cream-100ml/"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc002585",
+      "originalName": "Восстанавливающий крем-бальзам для кожи лица с центеллой азиатской и мадекасоссидом Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Cica Farm Active Conditioning Balm"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://2kshop.ru/uhod-za-licom/krem-dlya-lica/krem-balzam-s-tsentelloj-aziatskoj-farmstay-cica-farm-active-conditioning-balm/",
+      "sourceTitle": "Крем-бальзам с центеллой азиатской FarmStay Cica Farm Active Conditioning Balm",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc003128",
+      "originalName": "Крем для лица с экстрактом граната Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Pomegranate Visible Difference Moisture Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://ooptom.ru/catalog/originalnaya_koreyskaya_kosmetika/dlya_litsa/krem_dlya_litsa_farmstay_pomegranate_visible_difference_moisture_cream.html",
+      "sourceTitle": "Крем для лица Farmstay Pomegranate Visible Difference Moisture Cream",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc003179",
+      "originalName": "Крем увлажняющий с муцином улитки для лица Farm Stay 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Snail Visible Difference Moisture Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://inestrade.ru/farmstay-snail-visible-difference-moisture-cream-100g/",
+      "sourceTitle": "Крем для лица с улиточным муцином, 100 г FarmStay Snail Visible Difference Moisture Cream, 100g",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "100g"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc004498",
+      "originalName": "Регенерирующий крем с муцином улитки для ухода за зрелой кожей Farm Stay 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Escargot Noblesse Intensive Cream"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-escargot-noblesse-intensive-cream/275/category/52/display/1/",
+      "sourceTitle": "FarmStay Escargot Noblesse Intensive Cream Антивозрастной крем для лица с муцином королевской улитки, 50 г",
+      "identityBasis": "Official product name plus exact retailer description Регенерирующий крем с муцином улитки для ухода за зрелой кожей; other Snail creams not substituted.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Official current catalogue plus exact Russian retailer description.",
+      "checkedAt": "2026-12-02T20:53:10.188Z",
+      "corroboratingSourceUrl": "https://shop.patch-opt.ru/farmstay-escargot-noblesse-intensive-cream-antivozrastnoy-krem-dlya-litsa-s-mutsinom-korolevskoy-ulitki-50-g/",
+      "corroboratingSourceTitle": "FarmStay Escargot Noblesse Intensive Cream Антивозрастной крем для лица с муцином королевской улитки, 50 г",
+      "officialTitle": "Farmstay Escargot Noblesse Intensive Cream",
+      "officialProductId": "275"
+    },
+    {
+      "productId": "gc005062",
+      "originalName": "Увлажняющий крем для лица с коллагеном Farm Stay 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Water Full Moist Cream Ampoule"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-collagen-water-full-moist-cream-ampoule-250ml/329/category/52/display/1/",
+      "officialTitle": "Farmstay Collagen Water Full Moist Cream Ampoule 250ml",
+      "officialProductId": "329",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [
+        "250ml"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000906",
+      "originalName": "Маска-пленка с золотом и муцином улитки Farm Stay 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay 24K Gold Snail Peel Off Pack"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceUrl": "https://2kshop.ru/farmstay/",
+      "sourceTitle": "Маска-плёнка с коллоидным золотом FarmStay 24K Gold Snail Peel Off Pack",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000907",
+      "originalName": "Ночная маска с гиалуроновой кислотой Farm Stay 120 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Hyaluronic Acid Every Night Sleeping Pack"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-hyaluronic-acid-every-night-sleeping-pack/816/category/52/display/1/",
+      "officialTitle": "Farmstay Hyaluronic Acid Every Night Sleeping Pack",
+      "officialProductId": "816",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000908",
+      "originalName": "Ночная маска с керамидами Farm Stay 120 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Ceramide Every Night Sleeping Pack"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://atami-jap.ru/katalog/uhod_za_litsom/shag_7_maski/nochnye/maska_dlya_litsa_nochnaya_s_keramidami_ceramide_every_night_sleeping_pack_120ml",
+      "sourceTitle": "Маска для лица ночная с керамидами Ceramide Every Night Sleeping Pack, 120мл",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "120мл"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000909",
+      "originalName": "Ночная маска с коллагеном Farm Stay 120 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Every Night Sleeping Pack"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-collagen-every-night-sleeping-pack/312/category/52/display/1/",
+      "officialTitle": "Farmstay Collagen Every Night Sleeping Pack",
+      "officialProductId": "312",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000929",
+      "originalName": "Тканевая маска с авокадо Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Avocado Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-avocado-essence-mask-10-piece-set/852/category/52/display/1/",
+      "officialTitle": "Farmstay Real Avocado Essence Mask 10-Piece Set",
+      "officialProductId": "852",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000930",
+      "originalName": "Тканевая маска с алоэ Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Aloe Vera Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-aloe-vera-essence-mask-10-piece-set/853/category/52/display/1/",
+      "officialTitle": "Farmstay Real Aloe Vera Essence Mask 10-Piece Set",
+      "officialProductId": "853",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000931",
+      "originalName": "Тканевая маска с бамбуком Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Bamboo Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-bamboo-essence-mask-10-piece-set/842/category/52/display/1/",
+      "officialTitle": "Farmstay Real Bamboo Essence Mask 10-Piece Set",
+      "officialProductId": "842",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000932",
+      "originalName": "Тканевая маска с голубикой Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Blueberry Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-blueberry-essence-mask-10-pieces/846/category/52/display/1/",
+      "officialTitle": "Farmstay Real Blueberry Essence Mask (10 Pieces)",
+      "officialProductId": "846",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000933",
+      "originalName": "Тканевая маска с каламанси Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Calamansi Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-calamansi-essence-mask-10-piece-set/840/category/52/display/1/",
+      "officialTitle": "Farmstay Real Calamansi Essence Mask 10-Piece Set",
+      "officialProductId": "840",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000934",
+      "originalName": "Тканевая маска с кокосом Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Coconut Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-coconut-essence-mask-10-piece-set/856/category/52/display/1/",
+      "officialTitle": "Farmstay Real Coconut Essence Mask 10-Piece Set",
+      "officialProductId": "856",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000935",
+      "originalName": "Тканевая маска с манго Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Mango Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-mango-essence-mask-10-piece-set/845/category/52/display/1/",
+      "officialTitle": "Farmstay Real Mango Essence Mask 10-Piece Set",
+      "officialProductId": "845",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000936",
+      "originalName": "Тканевая маска с маслом ши Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Shea Butter Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-shea-butter-essence-mask-10-piece-set/847/category/52/display/1/",
+      "officialTitle": "Farmstay Real Shea Butter Essence Mask 10-Piece Set",
+      "officialProductId": "847",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000937",
+      "originalName": "Тканевая маска с медом Farm Stay",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic honey sheet mask does not establish whether the item is specifically Real Manuka Honey Essence Mask; the Manuka qualifier must not be added by assumption.",
+      "candidateSourceUrls": [
+        "https://myungin75.cafe24.com/shop2/product/farmstay-real-manuka-honey-essence-mask-10-piece-set/844/category/52/display/1/"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc000938",
+      "originalName": "Тканевая маска с оливой Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Olive Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-olive-essence-mask-10-piece-set/855/category/52/display/1/",
+      "officialTitle": "Farmstay Real Olive Essence Mask 10-Piece Set",
+      "officialProductId": "855",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000939",
+      "originalName": "Тканевая маска с персиком Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Peach Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-peach-essence-mask-10-piece-set/859/category/52/display/1/",
+      "officialTitle": "Farmstay Real Peach Essence Mask 10-Piece Set",
+      "officialProductId": "859",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000940",
+      "originalName": "Тканевая маска с томатом Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Tomato Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-tomato-essence-mask-10-piece-set/857/category/52/display/1/",
+      "officialTitle": "Farmstay Real Tomato Essence Mask 10-Piece Set",
+      "officialProductId": "857",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000941",
+      "originalName": "Тканевая маска с экстрактом овса Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Oatmeal Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-oatmeal-essence-mask-10-pieces/854/category/52/display/1/",
+      "officialTitle": "Farmstay Real Oatmeal Essence Mask (10 Pieces)",
+      "officialProductId": "854",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000942",
+      "originalName": "Тканевая маска с экстрактом чайного дерева Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Tea Tree Essence Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-real-tea-tree-essence-mask-10-piece-set/858/category/52/display/1/",
+      "officialTitle": "Farmstay Real Tea Tree Essence Mask 10-Piece Set",
+      "officialProductId": "858",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc002561",
+      "originalName": "Восстанавливающая ночная маска с центеллой азиатской Farm Stay",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Cica Farm Night Repair Sleeping Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-cica-farm-night-repair-sleeping-mask-1box-20ea/807/category/52/display/1/",
+      "officialTitle": "Farmstay Cica Farm Night Repair Sleeping Mask 1box (20ea)",
+      "officialProductId": "807",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc005032",
+      "originalName": "Увлажняющая ночная коллагеновая маска Farm Stay",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic collagen night mask without pack/line is compatible with Every Night Sleeping Pack and Water Full Moist Sleeping Mask sachets. Exact edition not established.",
+      "candidateSourceUrls": [
+        "https://myungin75.cafe24.com/shop2/product/farmstay-collagen-water-full-moist-sleeping-mask-1box-20-pieces/318/category/52/display/1/"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc000910",
+      "originalName": "Пилинг-скатка с авокадо Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Avocado Deep Clear Peeling Gel"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://unboxshop.ru/catalog/for_face/clean_skin/farmstay-real-avocado-deep-clear-peeling-gel.html",
+      "sourceTitle": "FarmStay Пилинг-скатка с авокадо Real avocado deep clear peeling gel",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z",
+      "corroboratingOfficialUrl": "https://en.fscos.com/product/11-farmstay-real-avocado-deep-clear-peeling-gel/388/"
+    },
+    {
+      "productId": "gc000911",
+      "originalName": "Пилинг-скатка с витаминами Farm Stay 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Dr-V8 Vitamin Brightening Peeling Gel"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://www.beautyamora.com.au/farm-stay-dr-v8-vitamin-brightening-peeling-gel-150ml39259.html",
+      "sourceTitle": "Farm Stay Dr-V8 Vitamin Brightening Peeling Gel 150ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [
+        "150ml"
+      ],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000912",
+      "originalName": "Пиоинг-скатка с зеленый чай пилинг для лица Farm Stay 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Green Tea Deep Clear Peeling Gel"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://unboxshop.ru/catalog/for_face/clean_skin/farmstay-real-green-tea-deep-clear-peeling-gel.html",
+      "sourceTitle": "FarmStay Пилинг-скатка с зелёным чаем Real green tea deep clear peeling gel",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually compared with the source title. Name identity only; no SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Original catalogue units are not corrected.",
+      "method": "Web search/open indexed seller product page; not represented as a manufacturer source.",
+      "checkedAt": "2026-12-02T20:53:10.188Z"
+    },
+    {
+      "productId": "gc000960",
+      "originalName": "Отшелушивающий гель увлажняющий с коллагеном Farm Stay 180 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Water Full Moist Peeling Gel"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-collagen-water-full-moist-peeling-gel/346/category/52/display/1/",
+      "officialTitle": "Farmstay Collagen Water Full Moist Peeling Gel",
+      "officialProductId": "346",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc003021",
+      "originalName": "Коллагеновый пилинг-скатка Farmstay 180 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Collagen Water Full Moist Peeling Gel"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://myungin75.cafe24.com/shop2/product/farmstay-collagen-water-full-moist-peeling-gel/346/category/52/display/1/",
+      "officialTitle": "Farmstay Collagen Water Full Moist Peeling Gel",
+      "officialProductId": "346",
+      "identityBasis": "Manually matched brand,product type and named ingredient/line; shared display name only. No SKU or formula acceptance.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; Grace sizes/variants unchanged. Pack counts omitted from display title.",
+      "method": "Direct HTTP200 current official English catalogue; legal company and registration match manufacturer brand site.",
+      "checkedAt": "2026-12-02T20:43:31.143Z"
+    },
+    {
+      "productId": "gc000963",
+      "originalName": "Скраб для лица с гиалуроновой кислотой коллагеном пирамидка Farm Stay",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The original mentions both hyaluronic acid and collagen. The official catalogue has distinct Baking Powder Hyaluronic Acid Pore Scrub and Baking Powder Collagen Pore Scrub products; do not merge identities.",
+      "candidateSourceUrls": [
+        "https://myungin75.cafe24.com/shop2/product/list.html?cate_no=52"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc004683",
+      "originalName": "Солнцезащитный крем с гиалуроновой кислотой Farm Stay",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic hyaluronic-acid sunscreen lacks exact line: Aqua Sun Cream, UV Shield Sun Block Cream and Water Tone Up Sun Cream are distinct manufacturer products.",
+      "candidateSourceUrls": [
+        "https://myungin75.cafe24.com/shop2/product/list.html?cate_no=52"
+      ],
+      "reasonType": "ambiguous_name_identity"
+    },
+    {
+      "productId": "gc003161",
+      "originalName": "Крем многофункциональный с кокосом Farm Stay 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Coconut All-in-One Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://2kshop.ru/uhod-za-licom/krem-dlya-lica/farmstay-real-coconut-all-in-one-cream-mnogofunktsionalnyj-krem-s-kokosom/",
+      "sourceTitle": "FarmStay Real Coconut All-in-one Cream Многофункциональный крем с кокосом",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc003162",
+      "originalName": "Крем многофункциональный с экстрактом персика Farm Stay 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Real Peach All-in-One Cream"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceUrl": "https://2kshop.ru/category/krem-farmstay/",
+      "sourceTitle": "Крем для тела с экстрактом персика FarmStay Real Peach All-in-one Cream 300ml",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [
+        "300ml"
+      ],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000955",
+      "originalName": "Крем для рук с авокадо и маслом ши Farm Stay 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Tropical Fruits Hand Cream Avocado & Shea Butter"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer_product_page",
+      "sourceUrl": "https://unboxshop.ru/catalog/for_body/for_hands/farmstay-tropical-fruit-hand-cream-avocado-shea-butter.html",
+      "sourceTitle": "FarmStay Tropical fruit hand cream avocado & shea butter",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web search/open indexed product page; primary current catalogue lacks the exact legacy line.",
+      "checkedAt": "2026-12-02T20:51:40.034Z"
+    },
+    {
+      "productId": "gc000956",
+      "originalName": "Крем для рук с кокосом и маслом ши Farm Stay 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Tropical Fruits Hand Cream Coconut & Shea Butter"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer_indexed_page",
+      "sourceUrl": "https://en.fscos.com/product/farmstay-tropical-fruits-hand-cream-mango-shea-butter/355/",
+      "sourceTitle": "Farmstay Tropical Fruits Hand Cream Coconut & Shea Butter",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web open indexed manufacturer page: Mango main product and Coconut explicit related-product label/link. Direct HTTP of old domain returned404; not presented as liveHTTP200.",
+      "checkedAt": "2026-12-02T20:51:40.034Z",
+      "manufacturerIdentity": "Myungin Cosmetics Co.,Ltd., registration209-81-45923 matches manufacturer."
+    },
+    {
+      "productId": "gc000957",
+      "originalName": "Крем для рук с манго и маслом ши Farm Stay 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Farmstay Tropical Fruits Hand Cream Mango & Shea Butter"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer_indexed_page",
+      "sourceUrl": "https://en.fscos.com/product/farmstay-tropical-fruits-hand-cream-mango-shea-butter/355/",
+      "sourceTitle": "Farmstay Tropical Fruits Hand Cream Mango & Shea Butter",
+      "identityBasis": "Brand, product type and distinctive ingredient/line manually matched against the linked seller page. Name identity only; seller is not represented as manufacturer.",
+      "sourceSizes": [],
+      "sizeScope": "Name identity only; exact SKU/pack size/formula acceptance not asserted. Grace variants unchanged.",
+      "method": "Web open indexed manufacturer page: Mango main product and Coconut explicit related-product label/link. Direct HTTP of old domain returned404; not presented as liveHTTP200.",
+      "checkedAt": "2026-12-02T20:51:40.034Z",
+      "manufacturerIdentity": "Myungin Cosmetics Co.,Ltd., registration209-81-45923 matches manufacturer."
+    }
+  ],
+  "reviewNotes": [
+    "All sixty originalName→EN pairs manually read; only missing EN fields changed.",
+    "Two malformed plural pack-count suffixes were caught and corrected in proposal before any runtime merge.",
+    "Seven ambiguous product identities remain pending with concrete alternatives; no generic brand translations substituted.",
+    "Official indexed legacy en.fscos.com pages are explicitly distinguished from live HTTP200 manufacturer catalogue.",
+    "Name identity only. Existing product/variant IDs, raw names, quantities, units, prices, imagery and stock are unchanged."
+  ]
+}

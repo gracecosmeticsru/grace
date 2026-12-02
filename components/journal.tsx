@@ -7,6 +7,7 @@ import collectionPhotos from '@/docs/step05a-photo-sources.json';
 import VariantProductCard from './variant-product-card';
 import JournalStrip from './journal-strip';
 import styles from './journal.module.css';
+import {isProductVisible} from '@/lib/product-visibility';
 
 export const articlePreviews=[{slug:'autumn-skincare',title:autumnEditorial.title,subtitle:autumnEditorial.subtitle,cover:autumnEditorial.cover,coverAlt:'Осенний ритуал ухода в тёплых оттенках',kicker:'СЕЗОННЫЙ УХОД'},...bodyArticles];
 export const journalBrandNames=['Celimax','Anua','Dr. Althea','Charlotte Tilbury','Dior','Rare Beauty','Haus Labs'];
@@ -25,5 +26,5 @@ export function HomeJournal(){return <>
  </section>
  </>;}
 export function ArticleProducts({items=autumnProductVariants}:{items?:ReadonlyArray<{productId:string;variantId:string}>}){return <div className="product-grid">
- {items.map(({productId,variantId})=>{const product=getProduct(productId),variant=product?.variants.find(item=>item.id===variantId);if(!product||!variant)throw new Error('Invalid article product variant: '+productId+'/'+variantId);const photo=collectionPhotos.find(item=>item.productId===productId&&item.variantId===variantId);const illustrated=photo?{...product,image:'/'+photo.publicPath.replace(/^public\//,'')}:product;return <VariantProductCard key={variant.id} product={illustrated} variant={variant}/>;})}
+ {items.filter(({productId})=>isProductVisible(productId)).map(({productId,variantId})=>{const product=getProduct(productId),variant=product?.variants.find(item=>item.id===variantId);if(!product||!variant)throw new Error('Invalid article product variant: '+productId+'/'+variantId);const photo=collectionPhotos.find(item=>item.productId===productId&&item.variantId===variantId);const illustrated=photo?{...product,image:'/'+photo.publicPath.replace(/^public\//,'')}:product;return <VariantProductCard key={variant.id} product={illustrated} variant={variant}/>;})}
  </div>;}

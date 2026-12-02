@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T21:15:14.908Z",
+  "status": "DATA_FROZEN_FOR_INTERMEDIATE_REVIEW",
+  "A9": {
+    "verified": 544,
+    "activePending": 1197,
+    "hidden": 6,
+    "initial": 1747
+  },
+  "A13": {
+    "reviewed": 226,
+    "changed": 221,
+    "unchanged": 5,
+    "initialEstimateProducts": 1843,
+    "overlapWithMissingInventory": 141,
+    "missingFieldVerified": 544,
+    "initialEstimateRemaining": 1617
+  },
+  "mapEntries": 682,
+  "hashes": {
+    "data/product-card-copy.json": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+    "docs/content/b05-card-copy-sources.json": "6afaab810cfde2e8bd9bfb4a8de85af70d599921a1f88e64ad516124f436693a",
+    "docs/content/b05-card-copy-inventory.json": "6f158bb2b69946fe295a502799ccc919be58dfbff0d9cf291f2bc04c767f2e3c",
+    "docs/content/b05-ru-shortcopy-ledger.json": "02f493e7a8b797708a94c72ce417a42c255db598b5609440041e8dd146772585",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "englishEvidenceMismatch": []
+}

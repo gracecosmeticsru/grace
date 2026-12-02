@@ -1,0 +1,2024 @@
+{
+  "schemaVersion": 1,
+  "brand": "Levrana",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Only missing EN fields from the fixed 69-product inventory batch. Existing RU and catalog data unchanged.",
+  "method": "Manual exact product type and distinctive Russian name verification against official product pages where available; legacy names use explicitly marked retailer sources. English names are translations, not claimed official English labels. No fuzzy verification and no SKU matching.",
+  "summary": {
+    "total": 69,
+    "reviewed": 69,
+    "verified": 69,
+    "pending": 0,
+    "officialBacked": 35,
+    "retailerBacked": 34
+  },
+  "records": [
+    {
+      "productId": "gc001337",
+      "originalName": "Гель для бровей и ресниц Levrana 7 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Eyebrow and Eyelash Gel"
+      },
+      "ruOriginal": "Гель для бровей и ресниц, 7 мл (Levrana)",
+      "sourceUrl": "https://www.ecomix.club/product/gel-dlya-brovey-i-resnits-7-ml-levrana",
+      "sourceTitle": "Гель для бровей и ресниц, 7 мл (Levrana)",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "7 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для бровей и ресниц, 7 мл (Levrana)",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.188Z"
+    },
+    {
+      "productId": "gc001372",
+      "originalName": "Масло для бровей и ресниц Levrana 7 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Eyebrow and Eyelash Oil"
+      },
+      "ruOriginal": "Масло для бровей и ресниц",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/maslo-dlya-brovey-i-resnits/",
+      "sourceTitle": "Масло для бровей и ресниц",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Масло для бровей и ресниц - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/37.html",
+      "graceSizes": [
+        {
+          "label": "7 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Масло для бровей и ресниц",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc002359",
+      "originalName": "Бальзам для губ Медовый Levrana 10 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Honey Lip Balm"
+      },
+      "ruOriginal": "Бальзам для губ Levrana Медовый",
+      "sourceUrl": "https://megamarket.ru/catalog/details/balzam-dlya-gub-levrana-medovyy-100023385146/",
+      "sourceTitle": "Бальзам для губ Levrana Медовый",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "10 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Бальзам для губ Levrana Медовый",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc002360",
+      "originalName": "Бальзам для губ Череда Levrana 10 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Lip Balm"
+      },
+      "ruOriginal": "Бальзам для губ Levrana Череда 10 мл",
+      "sourceUrl": "https://megamarket.ru/catalog/details/balzam-dlya-gub-levrana-chereda-10-ml-100023619899/",
+      "sourceTitle": "Бальзам для губ Levrana Череда 10 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "10 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Бальзам для губ Levrana Череда 10 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc003428",
+      "originalName": "Масло-карандаш для кутикулы натуральное восстанавливающее Лимон Levrana 2,5 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Lemon Restoring Cuticle Oil Pen"
+      },
+      "ruOriginal": "LEVRANA Натуральное восстанавливающее масло для кутикулы «Лимон», 2,5 мл",
+      "sourceUrl": "https://zdorlav.com/product/naturalnoe-vosstanavlivayushhee-maslo-dlya-kutikuly-limon/",
+      "sourceTitle": "LEVRANA Натуральное восстанавливающее масло для кутикулы «Лимон», 2,5 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "identityNote": "The application instructions explicitly say to turn the pencil clockwise and apply with its brush; the pen format is verified.",
+      "graceSizes": [
+        {
+          "label": "2,5 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "LEVRANA Натуральное восстанавливающее масло для кутикулы «Лимон», 2,5 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001344",
+      "originalName": "Гель для умывания Антибактериальный с ферментами ржи Levrana 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Antibacterial Face Cleansing Gel with Rye Ferments"
+      },
+      "ruOriginal": "Гель для умывания «Антибактериальный» с ферментами ржи",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gel-dlya-umyvaniya-antibakterialnyy-s-fermentami-rzhi-200-ml/",
+      "sourceTitle": "Гель для умывания REFINE, 200 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Гель для умывания REFINE, 200 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/104.html",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания «Антибактериальный» с ферментами ржи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001345",
+      "originalName": "Гель для умывания Матирующий с голубой глиной Levrana 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Mattifying Face Cleansing Gel with Blue Clay"
+      },
+      "ruOriginal": "Гель для умывания Матирующий с голубой глиной, 200мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/sredstva-dlya-umyvaniya/gel-dlya-umyvaniya-matiruyushchiy-s-goluboy-glinoy-200ml/",
+      "sourceTitle": "Гель для умывания Матирующий с голубой глиной, 200мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Гель для умывания Матирующий с голубой глиной, 200мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/105.html",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания Матирующий с голубой глиной, 200мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001346",
+      "originalName": "Гель для умывания Тонизирующий с лемонграссом Levrana 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toning Face Cleansing Gel with Lemongrass"
+      },
+      "ruOriginal": "Гель для умывания «Тонизирующий» с лемонграссом",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gel-dlya-umyvaniya-toniziruyushchiy-s-lemongrassom-200-ml/",
+      "sourceTitle": "Гель для умывания TONUS, 200 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Гель для умывания TONUS, 200 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/177.html",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания «Тонизирующий» с лемонграссом",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001347",
+      "originalName": "Гель для умывания Чайное Дерево гидрофильный Levrana 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Tea Tree Hydrophilic Face Cleansing Gel"
+      },
+      "ruOriginal": "Гель для умывания LEVRANA гидрофильный Чайное дерево EC (150мл)",
+      "sourceUrl": "https://xn--e1aahcoefmckx0e3b1c.xn--p1ai/store/naturalnaya-kosmetika_1/levrana/uhod-dlya-lica/gel-dlya-umyvaniya-chaynoe-derevo-gidrofilnyy-150ml-tm-levran/",
+      "sourceTitle": "Гель для умывания LEVRANA гидрофильный Чайное дерево EC (150мл)",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания LEVRANA гидрофильный Чайное дерево EC (150мл)",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc004211",
+      "originalName": "Пенка для умывания \"Aqua\" с гиалуроновой кислотой мини, 60 мл, Levrana",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana AQUA Face Cleansing Foam with Hyaluronic Acid"
+      },
+      "ruOriginal": "Пенка для умывания AQUA с гиалуроновой кислотой, 150 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/penka-dlya-umyvaniya-aqua-s-gialuronovoy-kislotoy-150-ml/",
+      "sourceTitle": "Пенка для умывания AQUA с гиалуроновой кислотой, 150 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Пенка для умывания AQUA с гиалуроновой кислотой, 150 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/107.html",
+      "graceSizes": [
+        {
+          "label": "60 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Пенка для умывания AQUA с гиалуроновой кислотой, 150 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001334",
+      "originalName": "Натуральный гидролат Василька тонер для лица Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cornflower Hydrosol"
+      },
+      "ruOriginal": "Гидролат Василька",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gidrolat-vasilka-/",
+      "sourceTitle": "Гидролат Василька",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Гидролат Василька - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/124.html",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гидролат Василька",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.189Z"
+    },
+    {
+      "productId": "gc001335",
+      "originalName": "Натуральный гидролат Розы тонер для лица Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Rose Hydrosol"
+      },
+      "ruOriginal": "Гидролат Розы, Levrana, 100 мл",
+      "sourceUrl": "https://rozhdalen.ru/catalog/krasota_i_zdorove/dlya_litsa/tonizirovanie/1912/",
+      "sourceTitle": "Гидролат Розы, Levrana, 100 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гидролат Розы, Levrana, 100 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001392",
+      "originalName": "Тоник для жирной кожи Levrana 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toner for Oily Skin"
+      },
+      "ruOriginal": "Тоник для жирной кожи",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/tonizirovanie/tonik-dlya-zhirnoy-kozhi/",
+      "sourceTitle": "Тоник для жирной кожи",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Тоник для жирной кожи - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/110.html",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для жирной кожи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001393",
+      "originalName": "Тоник для нормальной кожи Levrana 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toner for Normal Skin"
+      },
+      "ruOriginal": "Тоник для нормальной кожи",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/tonik-dlya-normalnoy-kozhi/",
+      "sourceTitle": "Тоник для нормальной кожи",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Тоник для нормальной кожи - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/109.html",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для нормальной кожи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001394",
+      "originalName": "Тоник для сухой кожи Levrana 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toner for Dry Skin"
+      },
+      "ruOriginal": "Тоник для сухой кожи",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/tonizirovanie/tonik-dlya-sukhoy-kozhi/",
+      "sourceTitle": "Тоник для сухой кожи",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Тоник для сухой кожи - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/111.html",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для сухой кожи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc002700",
+      "originalName": "Гидролат Кедровой скорлупы тонер для лица Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cedar Nut Shell Hydrosol"
+      },
+      "ruOriginal": "Гидролат \"Кедровая скорлупа\" Levrana",
+      "sourceUrl": "https://ecopolza.kz/ru/tovar/gidrolat-kedrovaya-skorlupa-levrana",
+      "sourceTitle": "Гидролат \"Кедровая скорлупа\" Levrana",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гидролат \"Кедровая скорлупа\" Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc004980",
+      "originalName": "Тоник для лица для сухой кожи Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toner for Dry Skin"
+      },
+      "ruOriginal": "Тоник для сухой кожи",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/tonizirovanie/tonik-dlya-sukhoy-kozhi/",
+      "sourceTitle": "Тоник для сухой кожи",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Тоник для сухой кожи - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/111.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для сухой кожи",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001385",
+      "originalName": "Сыворотка для лица Витамин Р Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Vitamin P Face Serum"
+      },
+      "ruOriginal": "Сыворотка для лица Витамин P, 30 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/syvorotki1/syvorotka-dlya-litsa-vitamin-p-30-ml/",
+      "sourceTitle": "Сыворотка для лица Витамин P, 30 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Сыворотка для лица Витамин P, 30 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/118.html",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Сыворотка для лица Витамин P, 30 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001386",
+      "originalName": "Сыворотка для лица Витамин С отбеливающая Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Vitamin C Brightening Face Serum"
+      },
+      "ruOriginal": "Levrana Сыворотка для лица Витамин С отбеливающая 30 мл 1 шт",
+      "sourceUrl": "https://www.eapteka.ru/goods/id327204/",
+      "sourceTitle": "Levrana Сыворотка для лица Витамин С отбеливающая 30 мл 1 шт",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Сыворотка для лица Витамин С отбеливающая 30 мл 1 шт",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001388",
+      "originalName": "Сыворотка для лица Регенерирующая обновление кожных клеток Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Regenerating Face Serum for Skin Cell Renewal"
+      },
+      "ruOriginal": "Levrana Сыворотка для лица Регенерирующая, обновление кожных клеток, 30 мл, 1 шт.",
+      "sourceUrl": "https://uteka.ru/product/levrana-syvorotka-dlya-lica-regeneriruyushhaya-380276/",
+      "sourceTitle": "Levrana Сыворотка для лица Регенерирующая, обновление кожных клеток, 30 мл, 1 шт.",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Сыворотка для лица Регенерирующая, обновление кожных клеток, 30 мл, 1 шт.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001389",
+      "originalName": "Сыворотка для лица Тонизирующая Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Toning Face Serum"
+      },
+      "ruOriginal": "Сыворотка для лица LEVRANA тонизирующая 30 мл",
+      "sourceUrl": "https://www.podrygka.ru/catalog/ukhod/litso/syvorotki/212964-syvorotka-dlya-litsa-levrana-toniziruyushchaya-30-ml/",
+      "sourceTitle": "Сыворотка для лица LEVRANA тонизирующая 30 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Сыворотка для лица LEVRANA тонизирующая 30 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001364",
+      "originalName": "Крем для лица Василек регенерирующий Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cornflower Regenerating Face Cream"
+      },
+      "ruOriginal": "Крем для лица Василёк, регенерирующий",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/kremy-dlya-litsa/vasilyek-regeneriruyushchiy-krem-dlya-litsa/",
+      "sourceTitle": "Крем для лица Василёк, регенерирующий",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для лица Василёк, регенерирующий - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/15.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для лица Василёк, регенерирующий",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001365",
+      "originalName": "Крем для лица Гранат питательный Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Pomegranate Nourishing Face Cream"
+      },
+      "ruOriginal": "Крем для лица Гранат, питательный",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/kremy-dlya-litsa/granat-pitatelnyy-krem-dlya-litsa/",
+      "sourceTitle": "Крем для лица Гранат, питательный",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для лица Гранат, питательный - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/16.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для лица Гранат, питательный",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001366",
+      "originalName": "Крем для лица дневной Брусника Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Lingonberry Day Face Cream"
+      },
+      "ruOriginal": "Дневной крем для лица Брусника, ANTI-AGE",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/kremy-dlya-litsa/dnevnoy-krem-dlya-litsa-brusnika-anti-age/",
+      "sourceTitle": "Дневной крем для лица Брусника, ANTI-AGE",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Дневной крем для лица Брусника, ANTI-AGE - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/9.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дневной крем для лица Брусника, ANTI-AGE",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001367",
+      "originalName": "Крем для лица Клюква антивозрастной Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cranberry Anti-Aging Face Cream"
+      },
+      "ruOriginal": "Крем для лица Клюква, антивозрастной",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/kremy-dlya-litsa/klyukva-antivozrastnoy-krem-dlya-litsa/",
+      "sourceTitle": "Крем для лица Клюква, антивозрастной",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "web_open_product_page",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для лица Клюква, антивозрастной",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001368",
+      "originalName": "Крем для ухода за кожей Цитронелла Levrana",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Citronella Skin Care Cream"
+      },
+      "ruOriginal": "Крем для ухода за кожей \"Цитронелла\" Levrana",
+      "sourceUrl": "https://ecopolza.kz/ru/tovar/krem-dlya-uxoda-za-kozhej-citronella-levrana",
+      "sourceTitle": "Крем для ухода за кожей \"Цитронелла\" Levrana",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для ухода за кожей \"Цитронелла\" Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001369",
+      "originalName": "Крем ночной для лица Черника Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bilberry Night Face Cream"
+      },
+      "ruOriginal": "Ночной крем для лица Черника, ANTI-AGE",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-litsa/kremy-dlya-litsa/nochnoy-krem-dlya-litsa-chernika-anti-age/",
+      "sourceTitle": "Ночной крем для лица Черника, ANTI-AGE",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Ночной крем для лица Черника, ANTI-AGE - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/10.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ночной крем для лица Черника, ANTI-AGE",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001370",
+      "originalName": "Крем под подгузник Череда Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Diaper Cream"
+      },
+      "ruOriginal": "ЧЕРЕДА Крем под подгузник",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-tela/uvlazhnenie-i-pitanie/chereda-krem-pod-podguznik/",
+      "sourceTitle": "ЧЕРЕДА Крем под подгузник",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Крем под подгузник - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/367.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Крем под подгузник",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001371",
+      "originalName": "Крем Чайное Дерево Для всей семьи заживляющий от укусов комаров Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Tea Tree Healing Cream"
+      },
+      "ruOriginal": "Заживляющий крем Чайное дерево",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/zazhivlyayushchiy-krem-chaynoe-derevo/",
+      "sourceTitle": "Заживляющий крем Чайное дерево",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Заживляющий крем Чайное дерево - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/185.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Заживляющий крем Чайное дерево",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001359",
+      "originalName": "Крем для век Алоэ Вера витаминизирующий Levrana 15 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Aloe Vera Vitamin-Enriched Eye Cream"
+      },
+      "ruOriginal": "Крем для век Алоэ вера, витаминизирующий",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/krem-dlya-vek-aloe-vera-vitaminiziruyushchiy/",
+      "sourceTitle": "Крем для век Алоэ вера, витаминизирующий",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для век Алоэ вера, витаминизирующий - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/25.html",
+      "graceSizes": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для век Алоэ вера, витаминизирующий",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001360",
+      "originalName": "Крем для век Василек регенерирующий Levrana 15 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cornflower Regenerating Eye Cream"
+      },
+      "ruOriginal": "Крем для век Василек, регенерирующий",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/krem-dlya-vek-vasilek-regeneriruyushchiy/",
+      "sourceTitle": "Крем для век Василек, регенерирующий",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для век Василек, регенерирующий - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/22.html",
+      "graceSizes": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для век Василек, регенерирующий",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001361",
+      "originalName": "Крем для век Гранат питательный Levrana 15 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Pomegranate Nourishing Eye Cream"
+      },
+      "ruOriginal": "Крем для век Гранат, питательный",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/krem-dlya-vek-granat-pitatelnyy/",
+      "sourceTitle": "Крем для век Гранат, питательный",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для век Гранат, питательный - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/24.html",
+      "graceSizes": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для век Гранат, питательный",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.190Z"
+    },
+    {
+      "productId": "gc001362",
+      "originalName": "Крем для век Малина тонизирующий Levrana 15 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Raspberry Toning Eye Cream"
+      },
+      "ruOriginal": "Крем для век Малина, тонизирующий",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/krem-dlya-vek-malina-toniziruyushchiy/",
+      "sourceTitle": "Крем для век Малина, тонизирующий",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Крем для век Малина, тонизирующий - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/17.html",
+      "graceSizes": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для век Малина, тонизирующий",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003355",
+      "originalName": "Маска для лица гелевая Восстанавливающая Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Restoring Gel Face Mask"
+      },
+      "ruOriginal": "Маска гелевая для лица \"Восстанавливающая\" Levrana 100 мл",
+      "sourceUrl": "https://megamarket.ru/catalog/details/maska-gelevaya-dlya-lica-vosstanavlivayushaya-levrana-100-ml-600002196583/",
+      "sourceTitle": "Маска гелевая для лица \"Восстанавливающая\" Levrana 100 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Маска гелевая для лица \"Восстанавливающая\" Levrana 100 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003356",
+      "originalName": "Маска для лица гелевая Кислотная Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Acid Gel Face Mask"
+      },
+      "ruOriginal": "Маска для лица гелевая Кислотная «Levrana», 100мл",
+      "sourceUrl": "https://shop.soyka.ru/product/maska-dlya-litsa-gelevaya-kislotnaya-levrana-100ml/",
+      "sourceTitle": "Маска для лица гелевая Кислотная «Levrana», 100мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Маска для лица гелевая Кислотная «Levrana», 100мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003357",
+      "originalName": "Маска для лица гелевая Омолаживающая Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Rejuvenating Gel Face Mask"
+      },
+      "ruOriginal": "Levrana Гелевая маска для лица Омолаживающая 100 мл",
+      "sourceUrl": "https://saybol.kz/ru/product/gelevaya-maska-dlya-lica-omolazhivayushchaya-100-ml",
+      "sourceTitle": "Levrana Гелевая маска для лица Омолаживающая 100 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Гелевая маска для лица Омолаживающая 100 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003358",
+      "originalName": "Маска для лица гелевая Очищающая Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cleansing Gel Face Mask"
+      },
+      "ruOriginal": "Маска гелевая для лица \"Очищающая\" Levrana 100 мл",
+      "sourceUrl": "https://megamarket.ru/catalog/details/maska-gelevaya-dlya-lica-ochishayushaya-levrana-100-ml-600002196588/",
+      "sourceTitle": "Маска гелевая для лица \"Очищающая\" Levrana 100 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Маска гелевая для лица \"Очищающая\" Levrana 100 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003359",
+      "originalName": "Маска для лица Мне все фиолетово Противовоспалительная Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana \"Everything Is Purple to Me\" Anti-Inflammatory Face Mask"
+      },
+      "ruOriginal": "Levrana Маска для лица \"Мне всё фиолетово\", противовоспалительная, 30 мл",
+      "sourceUrl": "https://goldapple.ru/19000018819-mne-vse-fioletovo",
+      "sourceTitle": "Levrana Маска для лица противовоспалительная Мне всё фиолетово 30 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "translationNote": "The Russian marketing title is translated literally, preserving its purple wordplay; this is not claimed to be an official English name.",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Маска для лица \"Мне всё фиолетово\", противовоспалительная, 30 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z",
+      "corroboratingSourceUrl": "https://amanda-beauty.ru/collection/maski"
+    },
+    {
+      "productId": "gc003360",
+      "originalName": "Маска для лица Невинная Антиоксидантная Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana \"Innocent\" Antioxidant Face Mask"
+      },
+      "ruOriginal": "Антиоксидантная маска для лица Levrana \"Невинная\" 30мл",
+      "sourceUrl": "https://www.r-ulybka.ru/catalog/goods/antioksidantnaia-maska-dlia-litsa-levrana-nevinnaia-30ml-3132762/",
+      "sourceTitle": "Антиоксидантная маска для лица Levrana \"Невинная\" 30мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антиоксидантная маска для лица Levrana \"Невинная\" 30мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc003361",
+      "originalName": "Маска для лица Огуречный фреш Увлажняющая Levrana 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana \"Cucumber Fresh\" Moisturizing Face Mask"
+      },
+      "ruOriginal": "Levrana Маска для лица \"Огуречный фреш\" увлажняющая 30мл",
+      "sourceUrl": "https://red-nails.ru/category/vendors/levrana/?page=3",
+      "sourceTitle": "Levrana Маска для лица \"Огуречный фреш\" увлажняющая 30мл",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceMethod": "web_search_catalog_listing",
+      "limitation": "Indexed catalogue snapshot contains the exact product name; current pagination may move it.",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Маска для лица \"Огуречный фреш\" увлажняющая 30мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc001395",
+      "originalName": "Шампунь Череда без слёз Levrana 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Tear-Free Shampoo"
+      },
+      "ruOriginal": "ЧЕРЕДА Детский шампунь без слез, 250 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-volos/shampuni1/chereda-detskiy-shampun-bez-slez-250-ml/",
+      "sourceTitle": "ЧЕРЕДА Детский шампунь без слез, 250 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Детский шампунь без слез, 250 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/393.html",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Детский шампунь без слез, 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "parent-0287",
+      "originalName": "Спрей-кондиционер для волос Шалфей Levrana",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Sage Hair Conditioner Spray"
+      },
+      "ruOriginal": "Levrana Спрей-кондиционер для волос «Шалфей»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=1251860",
+      "sourceTitle": "Levrana Спрей-кондиционер для волос «Шалфей»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        },
+        {
+          "label": "200 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Спрей-кондиционер для волос «Шалфей»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc004273",
+      "originalName": "Пилинг для кожи головы Охлаждающий Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cooling Scalp Peeling"
+      },
+      "ruOriginal": "Levrana Пилинг для кожи головы охлаждающий",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2142403",
+      "sourceTitle": "Levrana Пилинг для кожи головы охлаждающий",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Пилинг для кожи головы охлаждающий",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc004280",
+      "originalName": "Пилинг-скраб для глубокого очищения кожи головы Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Deep Cleansing Scalp Peeling Scrub"
+      },
+      "ruOriginal": "Levrana Пилинг-скраб для глубокого очищения кожи головы",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2142408",
+      "sourceTitle": "Levrana Пилинг-скраб для глубокого очищения кожи головы",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Пилинг-скраб для глубокого очищения кожи головы",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc001381",
+      "originalName": "Спрей-термозащита для волос с органическим маслом арганы Levrana",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Heat Protection Hair Spray with Organic Argan Oil"
+      },
+      "ruOriginal": "Спрей-термозащита для волос с органическим маслом арганы",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-volos/sprei-i-nesmyvaemyy-ukhod1/sprey-termozashchita-dlya-volos-s-organicheskim-maslom-argany/",
+      "sourceTitle": "Спрей-термозащита для волос с органическим маслом арганы",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Спрей-термозащита для волос с органическим маслом арганы - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/412.html",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Спрей-термозащита для волос с органическим маслом арганы",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.191Z"
+    },
+    {
+      "productId": "gc001340",
+      "originalName": "Гель для душа Череда Levrana 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Shower Gel"
+      },
+      "ruOriginal": "ЧЕРЕДА Детский гель для душа 2 в 1, 250 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-tela/geli-dlya-dusha/chereda-detskiy-gel-dlya-dusha-2-v-1-250-ml/",
+      "sourceTitle": "ЧЕРЕДА Детский гель для душа 2 в 1, 250 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Детский гель для душа 2 в 1, 250 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/312.html",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Детский гель для душа 2 в 1, 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc002631",
+      "originalName": "Гель для душа Иланг-иланг Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Ylang-Ylang Shower Gel"
+      },
+      "ruOriginal": "Levrana Гель для душа «Иланг-Иланг»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=1251774",
+      "sourceTitle": "Levrana Гель для душа «Иланг-Иланг»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Гель для душа «Иланг-Иланг»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc001373",
+      "originalName": "Натуральное мыло ручной работы Ним Levrana 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Neem Natural Handmade Soap"
+      },
+      "ruOriginal": "Натуральное мыло ручной работы НИМ /100гр/ТМ Levrana",
+      "sourceUrl": "https://vedma-room.ru/catalog/brand/levrana",
+      "sourceTitle": "Натуральное мыло ручной работы НИМ /100гр/ТМ Levrana",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceMethod": "web_search_catalog_listing",
+      "graceSizes": [
+        {
+          "label": "100 г"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Натуральное мыло ручной работы НИМ /100гр/ТМ Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc001374",
+      "originalName": "Натуральное мыло ручной работы Шалфей Levrana 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Sage Natural Handmade Soap"
+      },
+      "ruOriginal": "Мыло Levrana натуральное ручной работы Шалфей 100 г",
+      "sourceUrl": "https://www.technodom.kz/p/mihlo-levrana-naturaljhnoe-ruchnoy-rabotih-shalfey-100-g-af_4603721331239",
+      "sourceTitle": "Мыло Levrana натуральное ручной работы Шалфей 100 г",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 г"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Мыло Levrana натуральное ручной работы Шалфей 100 г",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc003532",
+      "originalName": "Мыло натуральное Василек Levrana 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Cornflower Natural Soap"
+      },
+      "ruOriginal": "Натуральное мыло ручной работы Василек, Levrana, 100 г",
+      "sourceUrl": "https://rozhdalen.ru/catalog/krasota_i_zdorove/dlya_tela/mylo/446/",
+      "sourceTitle": "Натуральное мыло ручной работы Василек, Levrana, 100 г",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 г"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Натуральное мыло ручной работы Василек, Levrana, 100 г",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc003533",
+      "originalName": "Мыло ручной работы Африка Натуральное Levrana 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Africa Natural Handmade Soap"
+      },
+      "ruOriginal": "Levrana Мыло натуральное ручной работы «Африка»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=1250825",
+      "sourceTitle": "Levrana Мыло натуральное ручной работы «Африка»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "100 г"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Мыло натуральное ручной работы «Африка»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc004646",
+      "originalName": "Скраб для тела Личи и перец Антицеллюлитный Levrana 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Lychee and Pepper Anti-Cellulite Body Scrub"
+      },
+      "ruOriginal": "Levrana Скраб для тела антицеллюлитный «Личи и перец»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2120528",
+      "sourceTitle": "Levrana Скраб для тела антицеллюлитный «Личи и перец»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Скраб для тела антицеллюлитный «Личи и перец»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc004647",
+      "originalName": "Скраб для тела Мед и имбирь Подтягивающий Levrana 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Honey and Ginger Firming Body Scrub"
+      },
+      "ruOriginal": "Levrana Скраб для тела подтягивающий «Мед и имбирь»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2120525",
+      "sourceTitle": "Levrana Скраб для тела подтягивающий «Мед и имбирь»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Скраб для тела подтягивающий «Мед и имбирь»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc004648",
+      "originalName": "Скраб для тела тонизирующий Дикое манго Levrana 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Wild Mango Toning Body Scrub"
+      },
+      "ruOriginal": "Levrana Скраб для тела тонизирующий «Дикое манго»",
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2120535",
+      "sourceTitle": "Levrana Скраб для тела тонизирующий «Дикое манго»",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Скраб для тела тонизирующий «Дикое манго»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc002389",
+      "originalName": "Бальзам для тела с эвкалиптом Levrana 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Eucalyptus Balm"
+      },
+      "ruOriginal": "Бальзам с эвкалиптом - растительный комплекс LEVRANA 100 мл",
+      "sourceUrl": "https://www.ecostoria.ru/newest/2020-07-25",
+      "sourceTitle": "Бальзам с эвкалиптом - растительный комплекс LEVRANA 100 мл",
+      "sourceKind": "retailer_catalog_listing",
+      "sourceMethod": "web_search_catalog_listing",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Бальзам с эвкалиптом - растительный комплекс LEVRANA 100 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc001349",
+      "originalName": "Дезодорант Алоэ Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Aloe Vera Deodorant"
+      },
+      "ruOriginal": "Дезодорант Алоэ Вера, 50 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-tela/dezodoranty/dezodorant-aloe-vera-50-ml/",
+      "sourceTitle": "Дезодорант Алоэ Вера, 50 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Дезодорант Алоэ Вера, 50 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/326.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дезодорант Алоэ Вера, 50 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.192Z"
+    },
+    {
+      "productId": "gc001350",
+      "originalName": "Дезодорант Бергамот Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bergamot Deodorant"
+      },
+      "ruOriginal": "Дезодорант натуральный \"Бергамот\" Levrana",
+      "sourceUrl": "https://ecopolza.kz/ru/tovar/dezodorant-naturalnyj-bergamot-levrana",
+      "sourceTitle": "Дезодорант натуральный \"Бергамот\" Levrana",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дезодорант натуральный \"Бергамот\" Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001351",
+      "originalName": "Дезодорант Цитрусовая свежесть Levrana 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Citrus Freshness Deodorant"
+      },
+      "ruOriginal": "Дезодорант Цитрусовая свежесть, 50 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-tela/dezodoranty/dezodorant-tsitrusovaya-svezhest-50-ml/",
+      "sourceTitle": "Дезодорант Цитрусовая свежесть, 50 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Дезодорант Цитрусовая свежесть, 50 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/329.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дезодорант Цитрусовая свежесть, 50 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001342",
+      "originalName": "Гель для интимной гигиены Levrana 250 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Intimate Hygiene Gel"
+      },
+      "ruOriginal": "Гель для интимной гигиены, 250 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-tela/sredstva-dlya-intimnoy-gigieny/gel-dlya-intimnoy-gigieny-250-ml/",
+      "sourceTitle": "Гель для интимной гигиены, 250 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Гель для интимной гигиены, 250 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/349.html",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для интимной гигиены, 250 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001352",
+      "originalName": "Детская пенка для интимной гигиены Череда Levrana 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Children’s Intimate Hygiene Foam"
+      },
+      "ruOriginal": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-detey/chereda-0/chereda-detskaya-penka-dlya-intimnoy-gigieny-150-ml/",
+      "sourceTitle": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/356.html",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc004209",
+      "originalName": "Пенка для интимной гигиены Череда Levrana 60 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Bur-marigold Intimate Hygiene Foam"
+      },
+      "ruOriginal": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/dlya-detey/chereda-0/chereda-detskaya-penka-dlya-intimnoy-gigieny-150-ml/",
+      "sourceTitle": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/356.html",
+      "graceSizes": [
+        {
+          "label": "60 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Детская пенка для интимной гигиены, 150 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001353",
+      "originalName": "Зубная паста Антимикробная с лавандой и магнолией Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Antimicrobial Toothpaste with Lavender and Magnolia"
+      },
+      "ruOriginal": "Зубная паста \"Антимикробная\", с лавандой и магнолией Levrana",
+      "sourceUrl": "https://ecopolza.kz/ru/tovar/zubnaya-pasta-antimikrobnaya-s-lavandoj-i-magnoliej-levrana",
+      "sourceTitle": "Зубная паста \"Антимикробная\", с лавандой и магнолией Levrana",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Зубная паста \"Антимикробная\", с лавандой и магнолией Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001354",
+      "originalName": "Levrana Зубная паста Апельсинка гелевая детская, 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Little Orange Children’s Gel Toothpaste"
+      },
+      "ruOriginal": "ЧЕРЕДА Детская зубная паста гелевая, Апельсинка",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/chereda-detskaya-zubnaya-pasta-gelevaya-apelsinka/",
+      "sourceTitle": "ЧЕРЕДА Детская зубная паста гелевая, Апельсинка",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "ЧЕРЕДА Детская зубная паста гелевая, Апельсинка - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/39.html",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "ЧЕРЕДА Детская зубная паста гелевая, Апельсинка",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001355",
+      "originalName": "Зубная паста Бережное отбеливание Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Gentle Whitening Toothpaste"
+      },
+      "ruOriginal": "Зубная паста «Бережное отбеливание»",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gigiena-polosti-rta/zubnaya-pasta-berezhnoe-otbelivanie/",
+      "sourceTitle": "Зубная паста Отбеливание",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Зубная паста Отбеливание - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/420.html",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Зубная паста «Бережное отбеливание»",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001356",
+      "originalName": "Зубная паста Детокс черная 75 м Levrana",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Detox Black Toothpaste"
+      },
+      "ruOriginal": "Levrana Зубная паста детокс, черная 75мл",
+      "sourceUrl": "https://saybol.kz/ru/product/zubnaya-pasta-detoks-chernaya-75ml",
+      "sourceTitle": "Levrana Зубная паста детокс, черная 75мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Levrana Зубная паста детокс, черная 75мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.193Z"
+    },
+    {
+      "productId": "gc001357",
+      "originalName": "Зубная паста Свежесть дыхания Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Fresh Breath Toothpaste"
+      },
+      "ruOriginal": "Зубная паста Свежесть дыхания",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gigiena-polosti-rta/zubnaya-pasta-svezhest-dykhaniya/",
+      "sourceTitle": "Зубная паста Свежесть дыхания",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Зубная паста Свежесть дыхания - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/29.html",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Зубная паста Свежесть дыхания",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.194Z"
+    },
+    {
+      "productId": "gc001358",
+      "originalName": "Зубная паста Укрепление десен Levrana 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Gum Strengthening Toothpaste"
+      },
+      "ruOriginal": "Зубная паста для укрепления дёсен",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gigiena-polosti-rta/zubnaya-pasta-ukreplenie-desen/",
+      "sourceTitle": "Зубная паста Защита десен",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Зубная паста Защита десен - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/421.html",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Зубная паста для укрепления дёсен",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.194Z"
+    },
+    {
+      "productId": "gc001375",
+      "originalName": "Ополаскиватель для полости рта Антимикробный Levrana 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Antimicrobial Mouthwash"
+      },
+      "ruOriginal": "Ополаскиватель для полости рта Антимикробный",
+      "sourceUrl": "https://levrana.ru/catalog/kosmetika/gigiena-polosti-rta/opolaskivatel-dlya-polosti-rta-antimikrobnyy/",
+      "sourceTitle": "Ополаскиватель для полости рта Антимикробный",
+      "sourceKind": "official_russian_page",
+      "sourceMethod": "direct_http_html",
+      "pageTitle": "Ополаскиватель для полости рта Антимикробный - купить в интернет-магазине Levrana",
+      "sourceSnapshot": ".unlazy/b05-levrana/424.html",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ополаскиватель для полости рта Антимикробный",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.194Z"
+    },
+    {
+      "productId": "gc001376",
+      "originalName": "Ополаскиватель для полости рта Детокс Levrana 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Levrana Detox Mouthwash"
+      },
+      "ruOriginal": "Ополаскиватель для полости рта \"Детокс\" Levrana",
+      "sourceUrl": "https://ecopolza.kz/ru/tovar/opolaskivatel-dlya-polosti-rta-detoks-levrana",
+      "sourceTitle": "Ополаскиватель для полости рта \"Детокс\" Levrana",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Levrana",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ополаскиватель для полости рта \"Детокс\" Levrana",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Product type and distinctive Russian name verified; exact SKU, volume, packaging and formula equivalence are not asserted."
+      },
+      "provenance": "translated_verified_russian",
+      "reviewedAt": "2026-12-02T20:48:18.194Z"
+    }
+  ]
+}

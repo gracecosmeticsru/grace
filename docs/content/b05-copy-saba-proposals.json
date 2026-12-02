@@ -1,0 +1,3327 @@
+{
+  "schemaVersion": 1,
+  "brand": "La Sultane de Saba",
+  "snapshotSource": "https://www.lasultanedesaba.com/en/products.json?limit=250",
+  "snapshotRetrievedAt": "2026-12-02T20:28:00.302Z",
+  "scope": "Only missing RU/EN fields from frozen1747 inventory. Name_identity_only; rawcatalog,variants,volumes,SKU,photos,prices and1C untouched. Existing complete names are not rewritten.",
+  "summary": {
+    "reviewed": 127,
+    "verified": 116,
+    "pending": 11
+  },
+  "records": [
+    {
+      "productId": "gc000077",
+      "originalName": "50 мл La Sultane de Saba ББ-крем невесты",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba BB Rose Brides Cream"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/bb-brides-day-cream/",
+      "officialTitle": "BB Rose Brides Cream",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "supportingUrl": "https://www.lasultanedesaba.co.uk/product/rose-face-set/",
+      "supportingEvidence": "Official Rose Face Set specifically includes 50ml BB Brides Cream.",
+      "checkedAt": "2026-12-02T20:31:22.955Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "parent-0022",
+      "originalName": "Крем невесты La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba BB Rose Brides Cream"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/bb-brides-day-cream/",
+      "officialTitle": "BB Rose Brides Cream",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "graceSizes": [
+        "100 мл",
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "supportingUrl": "https://www.lasultanedesaba.co.uk/product/rose-face-set/",
+      "supportingEvidence": "Official Rose Face Set specifically includes 50ml BB Brides Cream.",
+      "checkedAt": "2026-12-02T20:31:22.956Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "gc000085",
+      "originalName": "Мицеллярная вода мицеллярное средство La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Micellar Water"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/micellar-water/",
+      "officialTitle": "Micellar Water",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.956Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "parent-0206",
+      "originalName": "Элексир-мист для лица La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Brides Elixir - Face Toning Water"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/brides-elixir-face-toning-water/",
+      "officialTitle": "Brides Elixir - Face Toning Water",
+      "sourceSizes": [
+        "200ml"
+      ],
+      "graceSizes": [
+        "50 мл",
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.956Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "gc000071",
+      "originalName": "Крем для лица с арганом La Sultane de Saba 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Argan Face Cream — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-visage-a-l-argan-fleur-d-oranger",
+      "officialTitle": "Argan Face Cream | Orange Blossom",
+      "officialFrenchTitle": "Crème Visage à l’Argan | Fleur d’Oranger",
+      "officialProductId": 4165773066275,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000543"
+      ],
+      "graceSizes": [
+        "100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.956Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000075",
+      "originalName": "50 мл La Sultane de Saba Бальзам ночной для лица",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Night face balm has no line/fragrance; bothRose andCedar/Patchouli are real products.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc000081",
+      "originalName": "50 мл La Sultane de Saba Крем для лица",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic face cream has no line; several official creams exist.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001291",
+      "originalName": "Ночной омолаживающий бальзам La Sultane de Saba 100 г",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Night anti-age balm lacks line/fragrance; cannot distinguishRose fromGold/Cedar/Patchouli.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "parent-0240",
+      "originalName": "Лечебная маска для лица с медом La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Healing Honey Rose & Ginger Face Mask"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/healing-honey-face-mask/",
+      "officialTitle": "Healing Honey Rose & Ginger Face Mask",
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sourceSku": [
+        "3700448605672"
+      ],
+      "identityBasis": "Official regional product title confirms the product type and line. No source g/ml equivalence or variant modification is inferred.",
+      "method": "Current web extraction of official regional product page; page title and product facts checked.",
+      "supportingUrl": "https://www.lasultanedesaba.com/en/products/masque-reparateur-rose",
+      "supportingEvidence": "UK title explicitly confirms the honey face mask; Grace50ml/100g remain untouched.",
+      "graceSizes": [
+        "50 мл",
+        "100 г"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc000084",
+      "originalName": "50 мл La Sultane de Saba Маска-глина Рассул",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Rassoul Lava Clay"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/rassoul-lava-clay/",
+      "officialTitle": "Rassoul Lava Clay",
+      "sourceSizes": [
+        "300g"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "gc001259",
+      "originalName": "Маска Рассул для лица и тела La Sultane de Saba 300 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Rassoul Lava Clay"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/rassoul-lava-clay/",
+      "officialTitle": "Rassoul Lava Clay",
+      "sourceSizes": [
+        "300g"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Official UK product page opened with web tool."
+    },
+    {
+      "productId": "gc001277",
+      "originalName": "Минеральная очищающая маска для лица La Sultane de Saba 100 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Purifying Mineral Mud Mask — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/masque-purifiant-a-la-boue-minerale-rose",
+      "officialTitle": "Purifying Mineral Mud Mask | Rose",
+      "officialFrenchTitle": "Masque Purifiant à la Boue Minérale | Rose",
+      "officialProductId": 4165766217763,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR001520"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001319",
+      "originalName": "La Sultane de Saba Скраб для лица Роза 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Rose & Carrot Face Scrub"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/rose-carrot-face-scrub/",
+      "officialTitle": "Rose & Carrot Face Scrub",
+      "sourceSizes": [
+        "100g"
+      ],
+      "sourceSku": [
+        "3700448604194"
+      ],
+      "identityBasis": "Official regional product title confirms the product type and line. No source g/ml equivalence or variant modification is inferred.",
+      "method": "Current web extraction of official regional product page; page title and product facts checked.",
+      "supportingUrl": "https://www.lasultanedesaba.com/en/products/nos-produits-visage-sucre-de-gommage-a-la-carotte-et-a-la-rose-rose",
+      "supportingEvidence": "French manufacturer title/URL confirms face sugar scrub with rose/carrot; UK title explicitly distinguishes it from body scrubs.",
+      "graceSizes": [
+        "100 мл"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001294",
+      "originalName": "La Sultane de Saba Парфюм Аюрведа 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Eau de Parfum — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-eaux-de-parfum-eau-de-parfum-ayurvedique-ambre-vanille-patchouli",
+      "officialTitle": "Eau de Parfum | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Eau de Parfum | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778800675,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000583"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0085",
+      "originalName": "La Sultane de Saba Brume Ayurvédique",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Hydrating Perfumed Mist | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778210851,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR0004839"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0088",
+      "originalName": "La Sultane de Saba Brume Thé Vert Gingembre",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-the-vert-gingembre",
+      "officialTitle": "Hydrating Fragrance Mist | Green Tea Ginger",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Thé Vert Gingembre",
+      "officialProductId": 4165775786019,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR002605"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0087",
+      "originalName": "La Sultane de Saba Brume Jasmin et Fleurs Tropicales",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-jasmin-fleurs-tropicales",
+      "officialTitle": "Hydrating Fragrance Mist | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4165766479907,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR000299"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001299",
+      "originalName": "Парфюмерный лосьон-спрей Муск амбра La Sultane de Saba 200 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+      "graceSizes": [
+        "200 мл"
+      ],
+      "rejectedCandidateUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-ambre-musc-santal",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001292",
+      "originalName": "La Sultane de Saba Парфюм Апельсиновые цветки 10 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Eau de Parfum — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-eaux-de-parfum-eau-de-parfum-fleur-doranger",
+      "officialTitle": "Eau de Parfum | Orange Blossom",
+      "officialFrenchTitle": "Eau de Parfum | Fleur d’Oranger",
+      "officialProductId": 4165778898979,
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sourceSku": [
+        "AR000587"
+      ],
+      "graceSizes": [
+        "10 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.957Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001295",
+      "originalName": "La Sultane de Saba Парфюм Аюрведе 10 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Eau de Parfum — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-eaux-de-parfum-eau-de-parfum-ayurvedique-ambre-vanille-patchouli",
+      "officialTitle": "Eau de Parfum | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Eau de Parfum | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778800675,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000583"
+      ],
+      "graceSizes": [
+        "10 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0076",
+      "originalName": "La Sultane de Saba Udaipur — Musc Encens Vanille",
+      "decision": "verified",
+      "copy": {
+        "ru": "Восточная парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/perfume-4",
+      "officialTitle": "Eau de Parfum | Musk Incense Vanilla",
+      "officialFrenchTitle": "Eau de Parfum | Musc Encens Vanille",
+      "officialProductId": 4165774671907,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000590"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0077",
+      "originalName": "La Sultane de Saba Route des Délices — Fleur d'Oranger",
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочная парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-eaux-de-parfum-eau-de-parfum-fleur-doranger",
+      "officialTitle": "Eau de Parfum | Orange Blossom",
+      "officialFrenchTitle": "Eau de Parfum | Fleur d’Oranger",
+      "officialProductId": 4165778898979,
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sourceSku": [
+        "AR000587"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0078",
+      "originalName": "La Sultane de Saba Malaisie — Jasmin et Fleurs Tropicales",
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочная парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-eaux-de-parfum-eau-de-parfum-jasmin-et-fleurs-tropicales",
+      "officialTitle": "Eau de Parfum | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Eau de Parfum | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4165775622179,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000588"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0079",
+      "originalName": "La Sultane de Saba Bois de Oud",
+      "decision": "verified",
+      "copy": {
+        "ru": "Древесная парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/eau-de-parfum-bois-de-oud",
+      "officialTitle": "Eau de Parfum | Oud Wood",
+      "officialFrenchTitle": "Eau de Parfum | Bois de Oud",
+      "officialProductId": 4177927274531,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000584"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0080",
+      "originalName": "La Sultane de Saba Taj Palace",
+      "decision": "verified",
+      "copy": {
+        "ru": "Восточная парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/perfume-musc-encens-rose",
+      "officialTitle": "Eau de Parfum | Musk Incense Rose",
+      "officialFrenchTitle": "Eau de Parfum | Musc Encens Rose",
+      "officialProductId": 4604976103459,
+      "sourceSizes": [
+        "100ml"
+      ],
+      "sourceSku": [
+        "AR002702"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0081",
+      "originalName": "La Sultane de Saba Thé Vert Gingembre",
+      "decision": "verified",
+      "copy": {
+        "ru": "Свежая парфюмерная вода"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/perfume-2",
+      "officialTitle": "Eau de Parfum | Green Tea Ginger",
+      "officialFrenchTitle": "Eau de Parfum | Thé Vert Gingembre",
+      "officialProductId": 4165776474147,
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "sourceSku": [
+        "AR000589"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 100 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0083",
+      "originalName": "La Sultane de Saba Brume Ambre Musc Santal",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-ambre-musc-santal",
+      "officialTitle": "Moisturizing Fragrance Mist | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Ambre Musc Santal",
+      "officialProductId": 4173807091747,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR0004833"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0084",
+      "originalName": "La Sultane de Saba Brume Fleur d'Oranger",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-fleur-d-oranger",
+      "officialTitle": "Hydrating Fragrance Mist | Orange Blossom",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Fleur d’Oranger",
+      "officialProductId": 4165777358883,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR0005085"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0086",
+      "originalName": "La Sultane de Saba Brume Musc Encens Vanille",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-musc-encens-vanille",
+      "officialTitle": "Hydrating Fragrance Mist | Musk Incense Vanilla",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Musc Encens Vanille",
+      "officialProductId": 4176085844003,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR000300"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0089",
+      "originalName": "La Sultane de Saba Brume Rose",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-rose",
+      "officialTitle": "Hydrating Fragrance Mist | Rose",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Rose",
+      "officialProductId": 9299952140615,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR0004732"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0090",
+      "originalName": "La Sultane de Saba Brume Taj Palace",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-musc-encens-rose",
+      "officialTitle": "Hydrating Fragrance Mist | Rose Incense Musk",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Musc Encens Rose",
+      "officialProductId": 6948679385267,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR003525"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "perf-0091",
+      "originalName": "La Sultane de Saba Brume Lotus et Fleur de Frangipanier",
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированный спрей для тела"
+      },
+      "provenance": "localized_official_description",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/brume-parfumee-hydratante-lotus-fleur-de-frangipanier",
+      "officialTitle": "Hydrating Fragrance Mist | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Brume Parfumée Hydratante | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4165766283299,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR000296"
+      ],
+      "graceSizes": [
+        "5 мл",
+        "10 мл",
+        "20 мл",
+        "30 мл",
+        "Флакон 200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "parent-0257",
+      "originalName": "Свеча Амбра Ваниль и Пачули La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Ambient Candle — Ayurvedic Oriental"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-dambiance-ayurvedique-oriental",
+      "officialTitle": "Ambient Candle | Ayurvedic Oriental",
+      "officialFrenchTitle": "Bougie d'Ambiance | Ayurvédique Oriental",
+      "officialProductId": 6179588178099,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR000194"
+      ],
+      "graceSizes": [
+        "165 г",
+        "200 г"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.958Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001312",
+      "originalName": "Свеча Зеленый чай Имбирь La Sultane de Saba 165 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Scented Candle — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-d-ambiance-the-vert-gingembre",
+      "officialTitle": "Scented Candle | Green Tea Ginger",
+      "officialFrenchTitle": "Bougie d’Ambiance | Thé Vert Gingembre",
+      "officialProductId": 4174482636835,
+      "sourceSizes": [
+        "165g"
+      ],
+      "sourceSku": [
+        "AR003519"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "parent-0258",
+      "originalName": "Свеча Мускус Амбра и Сантал La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Scented Candle — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-d-ambiance-200g-ambre-musc-santal",
+      "officialTitle": "Scented Candle 200g | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Bougie d’Ambiance 200g | Ambre Musc Santal",
+      "officialProductId": 10215968571719,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR000189"
+      ],
+      "graceSizes": [
+        "165 г",
+        "200 г"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001315",
+      "originalName": "Свеча Мускус ладан ваниль для тела La Sultane de Saba 165 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Ambience Candle — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-d-ambiance-musc-encens-vanille",
+      "officialTitle": "Ambience Candle | Musk Incense Vanilla",
+      "officialFrenchTitle": "Bougie d’Ambiance | Musc Encens Vanille",
+      "officialProductId": 4176096002083,
+      "sourceSizes": [
+        "165g"
+      ],
+      "sourceSku": [
+        "AR000185"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001316",
+      "originalName": "Свеча Путешесвие по Бали La Sultane de Saba 165 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Ambient Candle — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-d-ambiance-lotus-fleur-de-frangipanier",
+      "officialTitle": "Ambient Candle | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Bougie d’Ambiance | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4175902801955,
+      "sourceSizes": [
+        "165g"
+      ],
+      "sourceSku": [
+        "AR003200"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001317",
+      "originalName": "Свеча Роза La Sultane de Saba 165 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Scented Candle — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/bougie-d-ambiance-rose",
+      "officialTitle": "Scented Candle | Rose",
+      "officialFrenchTitle": "Bougie d’Ambiance | Rose",
+      "officialProductId": 8832769163591,
+      "sourceSizes": [
+        "165 g"
+      ],
+      "sourceSku": [
+        "AR0004536"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001318",
+      "originalName": "Свеча Цветы апельсина La Sultane de Saba 165 г",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Orange Blossom Candle"
+      },
+      "provenance": "official_english",
+      "sourceKind": "official_regional_brand_store",
+      "sourceUrl": "https://www.lasultanedesaba.co.uk/product/orange-blossom-candle/",
+      "officialTitle": "Orange Blossom Candle",
+      "sourceSizes": [],
+      "sourceSku": [
+        "3700448601643"
+      ],
+      "identityBasis": "Official regional product title confirms the product type and line. No source g/ml equivalence or variant modification is inferred.",
+      "method": "Current web extraction of official regional product page; page title and product facts checked.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc000078",
+      "originalName": "50 мл La Sultane de Saba Гель для душа Муск, Амбра",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "rejectedCandidateUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-ambre-musc-santal",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001223",
+      "originalName": "Гель для душа Зеленый чай и имбирь La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-the-vert-gingembre",
+      "officialTitle": "Shower Cream | Green Tea Ginger",
+      "officialFrenchTitle": "Crème de Douche | Thé Vert Gingembre",
+      "officialProductId": 4174442168355,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR0004516"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001224",
+      "originalName": "Гель для душа Малайзия La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Jasmine & Tropical Flowers"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-jasmin-fleurs-tropicales",
+      "officialTitle": "Shower Cream | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Crème de Douche | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4175785820195,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR0004459"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001225",
+      "originalName": "La Sultane De Saba Гель для душа Муск, Амбра 50 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "rejectedCandidateUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-ambre-musc-santal",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001226",
+      "originalName": "Гель для душа Муск амбра и сандал La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-ambre-musc-santal",
+      "officialTitle": "Shower Cream | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Crème de Douche | Ambre Musc Santal",
+      "officialProductId": 4173921091619,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR003980"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001227",
+      "originalName": "Гель для душа Роза La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-rose-1",
+      "officialTitle": "Shower Cream | Rose",
+      "officialFrenchTitle": "Crème de Douche | Rose",
+      "officialProductId": 8829463560519,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR0004539"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001228",
+      "originalName": "Гель для душа Тадж-Палас La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Musk Incense Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-musc-encens-rose",
+      "officialTitle": "Shower Cream | Musk Incense Rose",
+      "officialFrenchTitle": "Crème de Douche | Musc Encens Rose",
+      "officialProductId": 9891272458567,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR0004895"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.959Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001229",
+      "originalName": "Гель для душа Цветы апельсина La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-fleur-d-oranger",
+      "officialTitle": "Shower Cream | Orange Blossom",
+      "officialFrenchTitle": "Crème de Douche | Fleur d’Oranger",
+      "officialProductId": 4165777195043,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR003975"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001230",
+      "originalName": "Гель для душаЛотос и Франжипани La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shower Cream — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-de-douche-lotus-fleur-de-frangipanier",
+      "officialTitle": "Shower Cream | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Crème de Douche | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4165766774819,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR003446"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000087",
+      "originalName": "Протеиновый скраб для тела Зеленый чай Имбирь La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Silk Protein Scrub — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-aux-proteines-de-soie-the-vert-gingembre",
+      "officialTitle": "Silk Protein Scrub | Green Tea Ginger",
+      "officialFrenchTitle": "Gommage aux Protéines de Soie | Thé Vert Gingembre",
+      "officialProductId": 4165775917091,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR001220"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000088",
+      "originalName": "50 мл La Sultane de Saba Эксфолиант для тела Малайзия",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Wax — Jasmine & Tropical Flowers"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/cire-d-exfoliation-jasmin-fleurs-tropicales",
+      "officialTitle": "Exfoliating Wax | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Cire d’Exfoliation | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4175763996707,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR003991"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001232",
+      "originalName": "Гоммаж для тела La Sultane de Saba Путешествие по Бали 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Lulur Scrub — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-lulur-lotus-fleur-de-frangipanier",
+      "officialTitle": "Lulur Scrub | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Gommage Lulur | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4175897952291,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR000984"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001233",
+      "originalName": "Гоммаж для тела Солевой Аюрведа скраб или пилинг для тела La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Salts — Oriental Ayurvedic, Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/sels-de-gommage-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Exfoliating Salts | Oriental Ayurvedic, Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Sels de Gommage | Ayurvédique Oriental, Ambre Vanille Patchouli",
+      "officialProductId": 4165778341923,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR002795"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.960Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001287",
+      "originalName": "Набор для тела скраб масло баттер Амбра Ваниль и Пачули La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/trousse-de-voyage-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Travel Kit | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Trousse de Voyage | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165777489955,
+      "sourceSizes": [
+        "scrub100ml",
+        "oil50ml",
+        "butter100ml"
+      ],
+      "sourceSku": [
+        "3700448603340"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingSourceKind": "retailer",
+      "supportingUrl": "https://cosmari.com.ua/ru/nabir-dlya-tila-ayurveda-la-sultane-de-saba-senteur-ayurvedi",
+      "supportingEvidence": "Indexed retailer page confirms scrub100ml+bodyoil50ml+sheabutter100ml, scentAmber/Vanilla/Patchouli; distinguishes this set from mist/scrub/oil. Direct web open unavailable; indexed full text inspected.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001302",
+      "originalName": "Протеиновый скраб для тела Амбра Ваниль и Пачули La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Silk Protein Scrub — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-aux-proteines-de-soie-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Silk Protein Scrub | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Gommage aux Protéines de Soie | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165777850403,
+      "sourceSizes": [
+        "200 g"
+      ],
+      "sourceSku": [
+        "AR002718"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001303",
+      "originalName": "Протеиновый скраб для тела Апельсиновые цветки La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Silk Protein Scrub — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-aux-proteines-de-soie-fleur-d-oranger",
+      "officialTitle": "Silk Protein Scrub | Orange Blossom",
+      "officialFrenchTitle": "Gommage aux Protéines de Soie | Fleur d’Oranger",
+      "officialProductId": 4165776769059,
+      "sourceSizes": [
+        "200 g"
+      ],
+      "sourceSku": [
+        "AR001219"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001304",
+      "originalName": "Протеиновый скраб для тела Мускус Амбра и Сантал La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Silk Protein Scrub — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-aux-proteines-de-soie-ambre-musc-santal",
+      "officialTitle": "Silk Protein Scrub | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Gommage aux Protéines de Soie | Ambre Musc Santal",
+      "officialProductId": 4165768282147,
+      "sourceSizes": [
+        "200 g"
+      ],
+      "sourceSku": [
+        "AR003257"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001305",
+      "originalName": "Протеиновый скраб для тела Мускус Ладан и Роза La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Silk Protein Scrub — Musk Incense Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gommage-aux-proteines-de-soie-musc-encens-rose",
+      "officialTitle": "Silk Protein Scrub | Musk Incense Rose",
+      "officialFrenchTitle": "Gommage aux Protéines de Soie | Musc Encens Rose",
+      "officialProductId": 4626568609827,
+      "sourceSizes": [
+        "200 g"
+      ],
+      "sourceSku": [
+        "AR002758"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001308",
+      "originalName": "Сахарный гоммаж для тела Роза скраб или пилинг для тела La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Sugar — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/sucre-de-gommage-rose",
+      "officialTitle": "Exfoliating Sugar | Rose",
+      "officialFrenchTitle": "Sucre de Gommage | Rose",
+      "officialProductId": 6671635054771,
+      "sourceSizes": [
+        "300 ml"
+      ],
+      "sourceSku": [
+        "AR002892"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001309",
+      "originalName": "Сахарный гоммаж для тела La Sultane de Saba Мускус, ладан, ваниль 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Sugar Scrub — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/sucre-de-gommage-musc-encens-vanille",
+      "officialTitle": "Exfoliating Sugar Scrub | Musk Incense Vanilla",
+      "officialFrenchTitle": "Sucre de Gommage | Musc Encens Vanille",
+      "officialProductId": 4176078405667,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR002717"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001320",
+      "originalName": "Скраб для тела Апельсиновые цветки La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Salts — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/sels-de-gommage-fleur-d-oranger",
+      "officialTitle": "Exfoliating Salts | Orange Blossom",
+      "officialFrenchTitle": "Sels de Gommage | Fleur d’Oranger",
+      "officialProductId": 4165776834595,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR003295"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001321",
+      "originalName": "Эксфолиант для Зеленый чай Имбирь La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Exfoliating Salts — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/sels-de-gommage-the-vert-gingembre",
+      "officialTitle": "Exfoliating Salts | Green Tea Ginger",
+      "officialFrenchTitle": "Sels de Gommage | Thé Vert Gingembre",
+      "officialProductId": 4165775982627,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR002882"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc003601",
+      "originalName": "Набор для тела Аюрведа мист гоммаж масло La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Ayurvedic Body Care Set — Mist, Scrub & Oil"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceKind": "retailer",
+      "sourceUrl": "https://liblab.store/product/nabor-dlya-tela-ayurveda-mistgommazhmaslo-la-sultane-de-saba/",
+      "officialTitle": "Набор для тела Аюрведа (Мист+Гоммаж+Масло) La Sultane de Saba",
+      "ruOriginal": "Набор для тела Аюрведа (Мист+Гоммаж+Масло)",
+      "sourceSizes": [
+        "oil50ml",
+        "mist50ml",
+        "silk scrub100ml"
+      ],
+      "identityBasis": "Exact three-component set named in Grace and retailer title/body. This is distinguished from the scrub/oil/butter set; no composition is silently substituted.",
+      "method": "Current web extraction of retailer product page, including exact title and all three contents.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc000083",
+      "originalName": "50 мл La Sultane de Saba Лосьон для тела",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic body lotion has no scent; official catalogue hasmultiple scents.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001209",
+      "originalName": "Бальзам для тела Амбра Ваниль и Пачули La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Melting Balm — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/baume-fondant-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Melting Balm | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Baume Fondant | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4572274819107,
+      "sourceSizes": [
+        "300ml"
+      ],
+      "sourceSku": [
+        "AR003003"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.961Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001210",
+      "originalName": "Бальзам для тела Роза La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Majestic Balm — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/baume-majestueux-rose",
+      "officialTitle": "Majestic Balm | Rose",
+      "officialFrenchTitle": "Baume Majestueux | Rose",
+      "officialProductId": 6671622045875,
+      "sourceSizes": [
+        "300 ml"
+      ],
+      "sourceSku": [
+        "AR002694"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001246",
+      "originalName": "Лосьон для тела Алоэ вера и Цветы тиаре La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Aloe Vera and Tiare Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-produits-corps-lait-corporel-fleur-de-tiare-et-aloe-vera",
+      "officialTitle": "Body Lotion | Aloe Vera and Tiare Flower",
+      "officialFrenchTitle": "Lait Corporel | Aloe Vera et fleur de Tiaré",
+      "officialProductId": 4165775130659,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR002852"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "parent-0321",
+      "originalName": "Лосьон для тела Амбра Ваниль и Пачули La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Milk — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Body Milk | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Lait Corporel | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778702371,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR003820"
+      ],
+      "graceSizes": [
+        "200 мл",
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001250",
+      "originalName": "Лосьон для тела Зеленый чай Имбирь La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/nos-produits-corps-creme-hydratante-pour-les-mains-the-vert-gingembre",
+      "officialTitle": "Body Lotion | Green Tea Ginger",
+      "officialFrenchTitle": "Lait Corporel | Thé Vert Gingembre",
+      "officialProductId": 4165776212003,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR001458"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001251",
+      "originalName": "Лосьон для тела Лотос и Франжипани La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-lotus-fleur-de-frangipanier",
+      "officialTitle": "Body Lotion | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Lait Corporel | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4165774802979,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR002661"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001252",
+      "originalName": "Лосьон для тела Лукум La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Turkish Delight"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-loukoum",
+      "officialTitle": "Body Lotion | Turkish Delight",
+      "officialFrenchTitle": "Lait Corporel | Loukoum",
+      "officialProductId": 8371165626695,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR001399"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001253",
+      "originalName": "Лосьон для тела Малайзия La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Jasmine & Tropical Flowers"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-jasmin-fleurs-tropicales",
+      "officialTitle": "Body Lotion | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Lait Corporel | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4175741681699,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR003715"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001254",
+      "originalName": "Лосьон для тела Монои La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion Monoi"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "retailer",
+      "sourceUrl": "https://milfey-shop.ru/la-sultane-de-saba-body-lotion-monoi",
+      "officialTitle": "Body Lotion Monoi",
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "3700448601971"
+      ],
+      "supportingUrl": "https://lasultanedesaba.ru/catalog/produkty-dlya-tela/4069/",
+      "supportingEvidence": "Official Russian distributor confirms the product name Молочко увлажняющее — Монои; retailer supplies the matching English name and200ml.",
+      "identityBasis": "Exact brand,body lotion andMonoi product identity. Retailer evidence is explicitly distinguished from primary manufacturer evidence.",
+      "method": "Current web extraction of retailer product page and official distributor product page.",
+      "graceSizes": [
+        "200мл"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001255",
+      "originalName": "Лосьон для тела Муск амбра и сандал La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-ambre-musc-santal",
+      "officialTitle": "Body Lotion | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Lait Corporel | Ambre Musc Santal",
+      "officialProductId": 4165768740899,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR001392"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001256",
+      "originalName": "Лосьон для тела Мускус Ладан и Роза La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Lotion — Musk Incense Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-musc-encens-rose",
+      "officialTitle": "Body Lotion | Musk Incense Rose",
+      "officialFrenchTitle": "Lait Corporel | Musc Encens Rose",
+      "officialProductId": 4626568183843,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR002799"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001257",
+      "originalName": "Лосьон для тела Мускус Ладан Ваниль La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Milk — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-musc-encens-vanille",
+      "officialTitle": "Body Milk | Musk Incense Vanilla",
+      "officialFrenchTitle": "Lait Corporel | Musc Encens Vanille",
+      "officialProductId": 4165769855011,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR001459"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001258",
+      "originalName": "Лосьон для тела Цветы апельсина La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Body Milk — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/lait-corporel-fleur-d-oranger",
+      "officialTitle": "Body Milk | Orange Blossom",
+      "officialFrenchTitle": "Lait Corporel | Fleur d’Oranger",
+      "officialProductId": 4165776965667,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR001397"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000076",
+      "originalName": "50 мл La Sultane de Saba Баттер для тела Зеленый чай и Имбирь",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-the-vert-gingembre",
+      "officialTitle": "Shea Butter | Green Tea Ginger",
+      "officialFrenchTitle": "Beurre de Karité | Thé Vert Gingembre",
+      "officialProductId": 4165776048163,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000145"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.962Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001211",
+      "originalName": "Баттер для тела La Sultane de Saba Амбра, ваниль и пачули 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Shea Butter | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Beurre de Karité | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778636835,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000136"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001212",
+      "originalName": "Баттер для тела Апельсиновые цветки баттер для тела La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-fleur-d-oranger",
+      "officialTitle": "Shea Butter | Orange Blossom",
+      "officialFrenchTitle": "Beurre de Karité | Fleur d’Oranger",
+      "officialProductId": 4165776932899,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000141"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001213",
+      "originalName": "Баттер для тела La Sultane de Saba Зелёный чай и имбирь 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-the-vert-gingembre",
+      "officialTitle": "Shea Butter | Green Tea Ginger",
+      "officialFrenchTitle": "Beurre de Karité | Thé Vert Gingembre",
+      "officialProductId": 4165776048163,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000145"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001214",
+      "originalName": "Баттер для тела Малайзия баттер для тела La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Jasmine & Tropical Flowers"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-jasmin-fleurs-tropicales",
+      "officialTitle": "Shea Butter | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Beurre de Karité | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4175751053347,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR000142"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001215",
+      "originalName": "Баттер для тела La Sultane de Saba Мускус, амбра и сандал 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-ambre-musc-santal",
+      "officialTitle": "Shea Butter | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Beurre de Karité | Ambre Musc Santal",
+      "officialProductId": 4173697187875,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR003781"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001216",
+      "originalName": "Баттер для тела La Sultane de Saba Мускус, ладан и ваниль 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-musc-encens-vanille",
+      "officialTitle": "Shea Butter | Musk Incense Vanilla",
+      "officialFrenchTitle": "Beurre de Karité | Musc Encens Vanille",
+      "officialProductId": 4165778931747,
+      "sourceSizes": [
+        "300g"
+      ],
+      "sourceSku": [
+        "AR003866"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001217",
+      "originalName": "Баттер для тела La Sultane de Saba Путешествие по Бали 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-lotus-fleur-de-frangipanier",
+      "officialTitle": "Shea Butter | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Beurre de Karité | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4165768413219,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000137"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001218",
+      "originalName": "Баттер для тела Турецкий лукум баттер для тела La Sultane de Saba 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Turkish Delight"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-loukoum",
+      "officialTitle": "Shea Butter | Turkish Delight",
+      "officialFrenchTitle": "Beurre de Karité | Loukoum",
+      "officialProductId": 8360689140039,
+      "sourceSizes": [
+        "300ml"
+      ],
+      "sourceSku": [
+        "AR002760"
+      ],
+      "graceSizes": [
+        "300 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001219",
+      "originalName": "La Sultane de Saba Баттер карите для тела Зеленый чай и Имбирь (300ml)",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Shea Butter — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beurre-de-karite-the-vert-gingembre",
+      "officialTitle": "Shea Butter | Green Tea Ginger",
+      "officialFrenchTitle": "Beurre de Karité | Thé Vert Gingembre",
+      "officialProductId": 4165776048163,
+      "sourceSizes": [
+        "300 g"
+      ],
+      "sourceSku": [
+        "AR000145"
+      ],
+      "graceSizes": [
+        "300мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001260",
+      "originalName": "Масло для тела Зеленый чай и Имбирь La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-the-vert-gingembre",
+      "officialTitle": "Beauty Oil | Green Tea Ginger",
+      "officialFrenchTitle": "Huile de Beauté | Thé Vert Gingembre",
+      "officialProductId": 7825572626647,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004371"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001261",
+      "originalName": "Масло для тела и волос Амбра Ваниль и Пачули La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Beauty Oil | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Huile de Beauté | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 7664145400023,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004355"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001262",
+      "originalName": "Масло для тела и волос Роза La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-rose",
+      "officialTitle": "Beauty Oil | Rose",
+      "officialFrenchTitle": "Huile de Beauté | Rose",
+      "officialProductId": 7664156704983,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004374"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001263",
+      "originalName": "Масло для тела и волос Турецкий лукум La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Turkish Delight"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-loukoum",
+      "officialTitle": "Beauty Oil | Turkish Delight",
+      "officialFrenchTitle": "Huile de Beauté | Loukoum",
+      "officialProductId": 8371160285511,
+      "sourceSizes": [
+        "200ml"
+      ],
+      "sourceSku": [
+        "AR004375"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001264",
+      "originalName": "Масло для тела Лотос и Франжипани La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-lotus-fleur-de-frangipanier",
+      "officialTitle": "Beauty Oil | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Huile de Beauté | Lotus & Fleur de Frangipanier",
+      "officialProductId": 7664149201111,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004378"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.963Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001265",
+      "originalName": "Масло для тела мини Амбра Ваниль и Пачули La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/ayurvedic-beauty-oil-limited-edition",
+      "officialTitle": "Beauty Oil 50ml | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Huile de Beauté 50ml | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4471344365603,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR001290"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001266",
+      "originalName": "Масло для тела мини Амбра Муск и Сандал La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-ambre-musc-santal",
+      "officialTitle": "Beauty Oil | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Huile de Beauté | Ambre Musc Santal",
+      "officialProductId": 7664141762775,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004356"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001267",
+      "originalName": "Масло для тела мини Апельсиновые цветки La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-fleur-d-oranger",
+      "officialTitle": "Beauty Oil | Orange Blossom",
+      "officialFrenchTitle": "Huile de Beauté | Fleur d’Oranger",
+      "officialProductId": 7664155492567,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004376"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001268",
+      "originalName": "Масло для тела мини Зеленый чай и Имбирь La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-the-vert-gingembre",
+      "officialTitle": "Beauty Oil | Green Tea Ginger",
+      "officialFrenchTitle": "Huile de Beauté | Thé Vert Gingembre",
+      "officialProductId": 7825572626647,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004371"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001269",
+      "originalName": "Масло для тела мини Муск ладан и ваниль La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-musc-encens-vanille",
+      "officialTitle": "Beauty Oil | Musk Incense Vanilla",
+      "officialFrenchTitle": "Huile de Beauté | Musc Encens Vanille",
+      "officialProductId": 7664154181847,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004370"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001270",
+      "originalName": "Масло для тела мини Путешесвие на Острава La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil  — Aloe Vera and Tiare Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beauty-oil-aloe-vera-and-tiare-flower-fragrance-50ml",
+      "officialTitle": "Beauty Oil 50ml | Aloe Vera and Tiare Flower",
+      "officialFrenchTitle": "Huile de Beauté 50ml | Aloe Vera et Fleur de tiaré",
+      "officialProductId": 9222108184903,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR001299"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingUrl": "https://lasultanedesaba.ru/landings/puteshestvie-na-ostrova/",
+      "supportingEvidence": "Official Journey toIslands collection identifies Tiare/AloeVera; matching50ml body oil is also explicitly described in the retailer Islands set.",
+      "secondaryUrl": "https://www.strigishop.ru/brend/la-sultane-de-saba/dlya-tela/la-sultane-de-saba-nabor-dlya-tela-puteshestvie-na-ostrova",
+      "graceSizes": [
+        "50мл"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001271",
+      "originalName": "Масло для тела мини Путешествие на острава La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil  — Aloe Vera and Tiare Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/beauty-oil-aloe-vera-and-tiare-flower-fragrance-50ml",
+      "officialTitle": "Beauty Oil 50ml | Aloe Vera and Tiare Flower",
+      "officialFrenchTitle": "Huile de Beauté 50ml | Aloe Vera et Fleur de tiaré",
+      "officialProductId": 9222108184903,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR001299"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingUrl": "https://lasultanedesaba.ru/landings/puteshestvie-na-ostrova/",
+      "supportingEvidence": "Official Journey toIslands collection identifies Tiare/AloeVera; matching50ml body oil is also explicitly described in the retailer Islands set.",
+      "secondaryUrl": "https://www.strigishop.ru/brend/la-sultane-de-saba/dlya-tela/la-sultane-de-saba-nabor-dlya-tela-puteshestvie-na-ostrova",
+      "graceSizes": [
+        "50мл"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001272",
+      "originalName": "Масло для тела мини Путешествие по Бали La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-lotus-fleur-de-frangipanier",
+      "officialTitle": "Beauty Oil | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Huile de Beauté | Lotus & Fleur de Frangipanier",
+      "officialProductId": 7664149201111,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004378"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001273",
+      "originalName": "Масло для тела мини Роза La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Rose"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-rose",
+      "officialTitle": "Beauty Oil | Rose",
+      "officialFrenchTitle": "Huile de Beauté | Rose",
+      "officialProductId": 7664156704983,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004374"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001274",
+      "originalName": "Масло для тела мини Тадж-Палас La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Rose Incense Musk"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-musc-encens-rose",
+      "officialTitle": "Beauty Oil | Rose Incense Musk",
+      "officialFrenchTitle": "Huile de Beauté | Musc Encens Rose",
+      "officialProductId": 7664152543447,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004372"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001275",
+      "originalName": "Масло для тела Мускус Ладан и Роза La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Rose Incense Musk"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-musc-encens-rose",
+      "officialTitle": "Beauty Oil | Rose Incense Musk",
+      "officialFrenchTitle": "Huile de Beauté | Musc Encens Rose",
+      "officialProductId": 7664152543447,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004372"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001276",
+      "originalName": "Масло для тела Мускус ладан ваниль для тела La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Beauty Oil — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/huile-de-beaute-musc-encens-vanille",
+      "officialTitle": "Beauty Oil | Musk Incense Vanilla",
+      "officialFrenchTitle": "Huile de Beauté | Musc Encens Vanille",
+      "officialProductId": 7664154181847,
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "sourceSku": [
+        "AR004370"
+      ],
+      "graceSizes": [
+        "200мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001238",
+      "originalName": "Жидкое мыло для рук Аюрведа La Sultane de Saba 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Hand Wash Cream — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-lavante-mains-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Hand Wash Cream | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Crème Lavante Mains | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 10031796552007,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR0004831"
+      ],
+      "graceSizes": [
+        "200 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001239",
+      "originalName": "Крем для рук Амбра Ваниль и Пачули La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-mains-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Moisturizing Hand Cream | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Crème Hydratante Mains | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165778047011,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR002608"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.964Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001240",
+      "originalName": "Крем для рук Жасмин Тропические цветы La Sultane de Saba 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Jasmine & Tropical Flowers"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-pour-les-mains-jasmin-fleurs-tropicales",
+      "officialTitle": "Moisturizing Hand Cream | Jasmine & Tropical Flowers",
+      "officialFrenchTitle": "Crème Hydratante pour les Mains | Jasmin & Fleurs Tropicales",
+      "officialProductId": 4165767233571,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR003207"
+      ],
+      "graceSizes": [
+        "30мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001241",
+      "originalName": "Крем для рук Зеленый чай Имбирь La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-mains-the-vert-gingembre",
+      "officialTitle": "Moisturizing Hand Cream | Green Tea Ginger",
+      "officialFrenchTitle": "Crème Hydratante Mains | Thé Vert Gingembre",
+      "officialProductId": 4165775687715,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR000536"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001242",
+      "originalName": "Крем для рук Мускус ладан ваниль для тела La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-pour-les-mains-musc-encens-vanille",
+      "officialTitle": "Moisturizing Hand Cream | Musk Incense Vanilla",
+      "officialFrenchTitle": "Crème Hydratante pour les Mains | Musc Encens Vanille",
+      "officialProductId": 4176091611171,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR000537"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001243",
+      "originalName": "Крем для рук Тадж-Палас La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Rose Incense Musk"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-pour-les-mains-musc-encens-rose",
+      "officialTitle": "Moisturizing Hand Cream | Rose Incense Musk",
+      "officialFrenchTitle": "Crème Hydratante pour les Mains | Musc Encens Rose",
+      "officialProductId": 9891218948423,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR003408"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001244",
+      "originalName": "Крем для рук Цветы апельсина La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Moisturizing Hand Cream — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-mains-fleur-d-oranger-1",
+      "officialTitle": "Moisturizing Hand Cream | Orange Blossom",
+      "officialFrenchTitle": "Crème Hydratante Mains | Fleur d’Oranger",
+      "officialProductId": 4165777227811,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR000535"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001323",
+      "originalName": "Крем для рук Муск амбра и сандал La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Hand Moisturizer — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/creme-hydratante-pour-les-mains-ambre-musc-santal",
+      "officialTitle": "Hand Moisturizer | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Crème Hydratante pour les Mains | Ambre Musc Santal",
+      "officialProductId": 4173817282595,
+      "sourceSizes": [
+        "50ml"
+      ],
+      "sourceSku": [
+        "AR000534"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000079",
+      "originalName": "Дезодорант для тела Апельсиновые цветки La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Deodorant — Orange Blossom"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/deodorant-fleur-d-oranger",
+      "officialTitle": "Deodorant | Orange Blossom",
+      "officialFrenchTitle": "Déodorant | Fleur d’Oranger",
+      "officialProductId": 4165777096739,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR000730"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc000080",
+      "originalName": "Дезодорант для тела Муск Ваниль50 мл La Sultane de Saba",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+      "graceSizes": [
+        "50 мл"
+      ],
+      "rejectedCandidateUrl": "https://www.lasultanedesaba.com/en/products/deodorant-musc-encens-vanille",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001234",
+      "originalName": "Дезодорант Амбра Ваниль и Пачули La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Deodorant — Oriental Ayurvedic - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/deodorant-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Deodorant | Oriental Ayurvedic - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Déodorant | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 4165777948707,
+      "sourceSizes": [
+        "50 ml"
+      ],
+      "sourceSku": [
+        "AR000728"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001235",
+      "originalName": "Дезодорант для тела Зеленый чай и Имбирь La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Deodorant — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/deodorant-the-vert-gingembre",
+      "officialTitle": "Deodorant | Green Tea Ginger",
+      "officialFrenchTitle": "Déodorant | Thé Vert Gingembre",
+      "officialProductId": 4174452162595,
+      "sourceSizes": [
+        "50ml"
+      ],
+      "sourceSku": [
+        "AR003246"
+      ],
+      "graceSizes": [
+        "50мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.965Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001236",
+      "originalName": "Дезодорант Мускус Амбра и Сантал La Sultane de Saba 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Deodorant — Amber Musk Sandalwood"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/deodorant-ambre-musc-santal",
+      "officialTitle": "Deodorant | Amber Musk Sandalwood",
+      "officialFrenchTitle": "Déodorant | Ambre Musc Santal",
+      "officialProductId": 4173927415843,
+      "sourceSizes": [
+        "50ml"
+      ],
+      "sourceSku": [
+        "AR000727"
+      ],
+      "graceSizes": [
+        "50 мл"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.966Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001278",
+      "originalName": "La Sultane de Saba Миниатюры 8 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Miniatures8ml does not identify product type, fragrance orset composition.",
+      "graceSizes": [
+        "8 мл"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001284",
+      "originalName": "Набор Путешествие в Индию La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Musk Incense Vanilla"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/trousse-de-voyage-musc-encens-vanille",
+      "officialTitle": "Travel Kit | Musk Incense Vanilla",
+      "officialFrenchTitle": "Trousse de Voyage | Musc Encens Vanille",
+      "officialProductId": 4176098689059,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR000408"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingUrl": "https://lasultanedesaba.ru/catalog/nabory/3802/",
+      "supportingEvidence": "Official RU distributor explicitly binds Journey toIndia toMusk/Incense/Vanilla. Named set identity verified; source contents100/50/50ml are recorded only, no Grace contents changed.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001285",
+      "originalName": "Набор Путешествие на Бали La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Lotus & Frangipani Flower"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/trousse-de-voyage-lotus-fleur-de-frangipanier",
+      "officialTitle": "Travel Kit | Lotus & Frangipani Flower",
+      "officialFrenchTitle": "Trousse de Voyage | Lotus & Fleur de Frangipanier",
+      "officialProductId": 4175908339747,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR002647"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingUrl": "https://lasultanedesaba.ru/catalog/nabory/3804/",
+      "supportingEvidence": "Official RU distributor names the normal Journey toBali set; its separate with-mist edition was not substituted. No new contents appear in display name.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001286",
+      "originalName": "Набор Церемония хаммама La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Hammam Ritual"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/rituels-du-hammam-rituel-du-hammam",
+      "officialTitle": "Travel Kit | Hammam Ritual",
+      "officialFrenchTitle": "Trousse de voyage | Rituel du Hammam",
+      "officialProductId": 4165776506915,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR002551"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001288",
+      "originalName": "Набор для тела Зелёный чай и имбирь La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Green Tea Ginger"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/trousse-de-voyage-the-vert-gingembre",
+      "officialTitle": "Travel Kit | Green Tea Ginger",
+      "officialFrenchTitle": "Trousse de Voyage | Thé Vert Gingembre",
+      "officialProductId": 10215853064519,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR000411"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001289",
+      "originalName": "Набор для тела Тадж-Палас La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Travel Kit — Rose Incense Musk"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/trousse-de-soin-corps-musc-encens-rose",
+      "officialTitle": "Travel Kit | Rose Incense Musk",
+      "officialFrenchTitle": "Trousse de Voyage | Musc Encens Rose",
+      "officialProductId": 7473184768215,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR003568"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingUrl": "https://lasultanedesaba.ru/catalog/nabory/3808/",
+      "supportingEvidence": "Official distributor explicitly binds Journey toTajPalace toMusk/Incense/Rose.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001290",
+      "originalName": "Набор хамам-аюрведа La Sultane de Saba",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Hammam-Ayurveda combination does not uniquelyidentify set; plainHammam andAyurvedic sets are separate.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc002213",
+      "originalName": "Адвент-календарь Путешествие за пределы чувств набор для тела La Sultane de Saba",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Advent calendar edition/year not identified; same general journey wording spansdifferent editions.",
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc003570",
+      "originalName": "Набор ароматов Аюрведе 50+ La Sultane de Saba 10 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Eau de Parfum Gift Set — Ayurvedic Oriental - Amber Vanilla Patchouli"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/coffret-eau-de-parfum-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialTitle": "Eau de Parfum Gift Set | Ayurvedic Oriental - Amber Vanilla Patchouli",
+      "officialFrenchTitle": "Coffret Eau de Parfum | Ayurvédique Oriental - Ambre Vanille Patchouli",
+      "officialProductId": 6963179356339,
+      "sourceSizes": [
+        "50ml+10ml"
+      ],
+      "sourceSku": [
+        "AR000415"
+      ],
+      "identityBasis": "Exact named product type and fragrance/collection; this is display name verification, not packaging, stock, price or formula acceptance.",
+      "method": "Direct HTTP200 official localized product feed; FR/EN joined on immutable product ID.",
+      "supportingSourceKind": "retailer",
+      "supportingUrl": "https://jetbeauty.ru/catalog/kategorii/nabory/",
+      "supportingEvidence": "Indexed retailer category identifies Ayurvedic perfume set50+10; secondary specific product confirms50ml eau deparfum plus10ml vaporizer. No claim that both contain different scents.",
+      "secondaryUrl": "https://misoshop.com.ua/ru/product-nabor-dukhov-ayurveda-la-sultane-de-saba-senteur-ayurvdique-oriental-ambre-vanille-patchouli/",
+      "graceSizes": [
+        "10мл"
+      ],
+      "verificationScope": "name_identity_only; source sizes are separate evidence and Grace variants are unchanged",
+      "checkedAt": "2026-12-02T20:38:41.094Z"
+    },
+    {
+      "productId": "gc001306",
+      "originalName": "Рукавичка Кесса банный аксессуар La Sultane de Saba",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Kessa Glove — Hammam Ritual"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gant-de-kessa-rituel-du-hammam",
+      "officialTitle": "Kessa Glove | Hammam Ritual",
+      "officialFrenchTitle": "Gant de Kessa | Rituel du Hammam",
+      "officialProductId": 4165769396259,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR000969"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.966Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    },
+    {
+      "productId": "gc001307",
+      "originalName": "La Sultane de Saba Рукавичка Кесса без упаковки",
+      "decision": "verified",
+      "copy": {
+        "en": "La Sultane de Saba Kessa Glove — Hammam Ritual"
+      },
+      "provenance": "official_english",
+      "sourceKind": "brand_manufacturer",
+      "sourceUrl": "https://www.lasultanedesaba.com/en/products/gant-de-kessa-rituel-du-hammam",
+      "officialTitle": "Kessa Glove | Hammam Ritual",
+      "officialFrenchTitle": "Gant de Kessa | Rituel du Hammam",
+      "officialProductId": 4165769396259,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "sourceSku": [
+        "AR000969"
+      ],
+      "graceSizes": [
+        "Стандарт"
+      ],
+      "identityBasis": "Manually selected exact product type and named fragrance/line from the official catalogue; this verifies the shared display product name, not stock, formulation or every package size.",
+      "sizeScope": "Grace variant labels/volumes are preserved unchanged. Source sizes are recorded independently; no inferred conversion between g and ml, no pack-level acceptance.",
+      "checkedAt": "2026-12-02T20:31:22.966Z",
+      "method": "Direct HTTP200 official localized product feed; FR/EN records joined by same immutable product ID."
+    }
+  ],
+  "reviewedAt": "2026-12-02T20:38:41.094Z"
+}

@@ -1,0 +1,146 @@
+{
+  "at": "2026-12-02T21:18:23.544Z",
+  "base": "3100a6cd8ace6b71e99cdd64d03f3091ec67d8ac",
+  "preview": "http://127.0.0.1:5194/",
+  "runtime": "INTERMEDIATE_REVIEWED_MILESTONE_NOT_OWNER_ACCEPTED",
+  "sourceHashes": {
+    ".github/workflows/checks.yml": "185de357d4964fa28465026119ffc6948480469d9c4fb1715161aa6f80f707ff",
+    "components/guest-checkout.tsx": "a90a8c22ee4fddfec849859822fc756903749d319dc48ce17f9dcaf558c62355",
+    "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+    "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+    "components/personal-pages.tsx": "5cb2d441ab8aca8cd1d8dda7a084ed4180fcd0cc7074e230dc3524c0165749d8",
+    "components/product-detail.tsx": "f0760821cf68ded12aa927bb2485158ae35642744aef99a8b8372f5b44f76aa3",
+    "components/saved-products.tsx": "ee58f19993ca4d1a545c142aee719552dd29ca1104f620d1045548ed96f7db21",
+    "components/store-shell.tsx": "6407da9132630b3cf91bb9acd647508bc737b4a9fcceb43ba40f71ac31a4ed7b",
+    "components/storefront.tsx": "09506064e6d3962524c8d90912f95c3e0c6034e879d682c1d26892b2048552c5",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "tests/brand-card-title.test.mjs": "5fb8edf8515e93ccd2011b4187f986b88840a773c3b2518acf7b2c319eb18f54",
+    "tests/catalog-api.test.mjs": "5e648fbd1f95ef00d277d97371c252c195eee8c38b30bf39f2ad2ab050c8c1bf",
+    "tests/catalog-variants.test.mjs": "f7cda1e60a5f5565e18f6b34a7c21d3e48483e8347150b2cb0088b3c629eabb0",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/product-card-copy.json": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "checks": {
+    "logic": {
+      "status": "PASS",
+      "count": 32,
+      "command": "node --experimental-strip-types --test tests/brand-card-title.test.mjs tests/variant-cards.test.mjs tests/shop-state.test.mjs tests/catalog-variants.test.mjs",
+      "scope": "Historical32 scoped tests before A12 plus latest10 formatter tests independently repeated by coordinator; no new tests run in this fixation."
+    },
+    "static": {
+      "status": "PASS",
+      "lintErrors": 0,
+      "existingImageWarnings": 4,
+      "typecheck": "PASS",
+      "protectedDiff": "empty",
+      "scope": "Latest A12 scoped lint/tsc previously PASS; runtime untouched by this documentation fixation."
+    },
+    "http": {
+      "status": "PASS",
+      "hiddenProducts": 6,
+      "apiTotal": 0,
+      "directPdp": 404,
+      "pricedControl": "gc002705"
+    },
+    "orderBoundary": {
+      "status": "PASS",
+      "tests": 2,
+      "scope": "isolated Miniflare fixtures only; missing lookup rejects new order, saved receipt replay survives lookup=null and restart; client retry flow unchanged"
+    },
+    "alignment": {
+      "status": "PASS_WITH_SCOPE_LIMIT",
+      "scope": "Prior stable shared zones plus current26home/54variant×8viewport evidence with CSS-ready recheck; all-catalog A13 remains open.",
+      "evidence": "b05-root/root-home-dom-summary.json"
+    },
+    "rollback": {
+      "status": "PASS",
+      "command": "git apply --reverse --check docs/b05-reels-product-cards.patch",
+      "applied": false,
+      "scope": "Current CI/runtime/test/presentation-data patch at frozen544/221;682 mapentries, reverse--check only."
+    },
+    "ciRegistration": {
+      "status": "PASS",
+      "scope": "YAML parsed; exactly one test-list line added; all listed test paths exist; command flags and TAP output retained",
+      "githubRun": "NOT RUN - uncommitted change"
+    },
+    "independentQa": {
+      "status": "PASS",
+      "stableChecks": 258,
+      "targetedA11CopyChecks": 77,
+      "evidence": "b05-independent-qa.json",
+      "scope": "Separate scoped passes, not a full240-language audit or owner acceptance."
+    },
+    "coordinatorReview": {
+      "status": "PASS",
+      "basis": "Coordinator reported independent32test rerun, runtime diff review and four official Zielinski alias-family spot checks; not a full240 factual audit.",
+      "sourceContentCompleteness": "1501 active candidates are an unresearched queue, not declared impossible."
+    },
+    "A12": {
+      "formatterTests": 10,
+      "status": "PASS",
+      "rootReelsStates": 40,
+      "widths": [
+        320,
+        428,
+        761,
+        1440
+      ],
+      "scope": "Measured-volume removal and identity retention; no real orders."
+    },
+    "A13Homepage": {
+      "status": "PASS_WITH_CSS_READY_RECHECK",
+      "products": 26,
+      "variants": 54,
+      "cases": 432,
+      "firstPass": 431,
+      "recheckedPass": 1,
+      "evidence": "b05-root/root-home-dom-summary.json"
+    },
+    "A13AllCatalog": {
+      "status": "NOT RUN",
+      "shortened": 221,
+      "reviewedUnchanged": 5,
+      "canvasOnlyOther": 200,
+      "initialEstimate": 1843
+    }
+  },
+  "content": {
+    "A9": {
+      "verified": 544,
+      "activePending": 1197,
+      "hidden": 6,
+      "initial": 1747
+    },
+    "A13": {
+      "reviewed": 226,
+      "changed": 221,
+      "unchanged": 5,
+      "initialEstimateProducts": 1843,
+      "overlapWithMissingInventory": 141,
+      "missingFieldVerified": 544,
+      "initialEstimateRemaining": 1617
+    },
+    "mapEntries": 682,
+    "sha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+    "fullCoverage": "IN_PROGRESS",
+    "countScope": "Separate counters; map entry count is not A9 verified or A13 changed total."
+  },
+  "remaining": [
+    "A9:1197 research candidates remain",
+    "A13:all-catalog semanticshortcopy and exact DOM fit remain open; initial estimate1843, reviewed226",
+    "Owner acceptance B05",
+    "Commit/push and exact GitHub run verification"
+  ],
+  "limits": [
+    "Physical Safari not checked; owner acceptance pending",
+    "Initial428/1440PNG remain pre-A9 layout proof",
+    "221shortened is not221DOMverified;26families/54variants inspected in real DOM",
+    "No live orders or Cloudflare publication"
+  ],
+  "previousSelfCheckAt": "2026-12-02T20:35:29.201Z",
+  "milestoneEvidence": "b05-intermediate-milestone.json"
+}

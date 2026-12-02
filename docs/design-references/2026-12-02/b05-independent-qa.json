@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-12-02T20:49:22.227Z",
+  "base": "3100a6cd8ace6b71e99cdd64d03f3091ec67d8ac",
+  "preview": "http://127.0.0.1:5194/",
+  "verdict": "INTERIM_TECHNICAL_PASS_OWNER_PENDING",
+  "stable": {
+    "at": "2026-12-02T20:22:19.760Z",
+    "status": "STABLE_TECHNICAL_PASS_WITH_PENDING_SCOPE",
+    "summary": {
+      "checks": 258,
+      "failed": [],
+      "pageStates": 32,
+      "interactionChecks": 42
+    },
+    "widths": [
+      320,
+      390,
+      428,
+      600,
+      760,
+      761,
+      1440,
+      1920
+    ],
+    "requirements": {
+      "A1": "PASS rendered demo wording removed in representative lists/PDP/bag/checkout; quantity rules intact. Neutral limit-toast wording reviewed in source; duplicate click prevented by disabled UI, no forced internal handler.",
+      "A2": "PASS presentation and variant/accessibility preservation; full bilingual coverage is separately PENDING A9.",
+      "A3": "PASS compact buy and favorite geometry, glyph-only hover, keyboard toggle, buy and quantity limit.",
+      "A4": "PASS image frame/background/aspect and source unchanged. Removed1px border increases inner img box2px; explicit note, no outer resizing.",
+      "A5": "PASS mobile Reels CTA/controls, native touch and keyboard; desktop/other rails and empty-state links preserved.",
+      "A6": "PASS independent rendered/interaction evidence on requested widths and routes; physical Safari NOT RUN; developer static tests not counted as our browser evidence.",
+      "A7": "Preview isolated5194 against5193; no QA runtime edits. Commit/rollback/repository documentation owned by core, outside this gate.",
+      "A8": "OWNER ACCEPTANCE PENDING",
+      "A9": "CONTENT COVERAGE PENDING, missing bilingual content is not accepted as complete fallback",
+      "A10": "PASS real unmodified cards contain1/1,1/2,2/1,2/2 line examples with fixed aligned RU/EN zones",
+      "A11": "NEW SCOPE PENDING visibility guard, not tested here"
+    },
+    "sourceHashes": {
+      "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "data/navigation.json": "af37f567979c7317d236ae3cb2b54703300c9686fef0ec88de2954d57eed363c",
+      "lib/demo-inventory.ts": "17bbdaa5dfa60a5e4a39fcb6c9c08e570889fc2d972fd3da709885fa71db77b8",
+      "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+      "lib/shop-state.ts": "555c9c4b1d9f47540c8c5c5615f8465e68096c95897bf11afa33d88a0178d9b1",
+      "lib/pricing.ts": "26b15368c88507b9161a34f22a93ea784484d144f6a693217c3a2f7bb0b15615",
+      "lib/product-media.ts": "552c56552bc35def16bcbddae3a6fcfeaebf37629121d9f57c937427f5b8e7e6",
+      "components/variant-product-card.tsx": "722f05540e43441b1bd7f10f05267f80698e33006941eaf8a4d38cb729b71953",
+      "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+      "lib/brand-card-title.ts": "6fcaf75dd7e9292f8ebbe3ab3878b339ba234de86ddb1338be969c03b5c1b41e",
+      "components/storefront.tsx": "c736057df66a862b926102aee7f6b661d7cb12ba83803aa8b9cddab8e3e6bdeb",
+      "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+      "components/product-rail.tsx": "67dcabb3d1cca1a9bf03f1ccd51330f61de6353ce1ceebe9c2a9ee0d8c4dcfd7",
+      "components/store-shell.tsx": "f1e377f3dd3297409158b4cec2aca78ac04585e4867b147b14270d118f1c241b"
+    },
+    "scopeBoundary": "This report predates A11 guard and future A9 content. Do not treat it as final acceptance or silently reuse affected visibility results.",
+    "reportSha256": "19206431c86210e254d3fa3d5c73269a182d37b703d26ffbc755fbb954a335a1"
+  },
+  "visibilityAndCopy": {
+    "at": "2026-12-02T20:44:27.584Z",
+    "status": "TARGETED_A11_AND_COPY_PASS",
+    "summary": {
+      "checks": 77,
+      "passed": 77,
+      "failed": []
+    },
+    "apiEnumeration": {
+      "pages": 189,
+      "total": 4520,
+      "products": 4520,
+      "variants": 6083,
+      "lastPage": 8,
+      "idDigest": "02df86257740ce38f626faf73cf36aa41d51dd27ed80194d0109208a04233f0e"
+    },
+    "hidden": [
+      {
+        "id": "gc000805",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      },
+      {
+        "id": "gc004847",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      },
+      {
+        "id": "gc004849",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      },
+      {
+        "id": "gc004850",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      },
+      {
+        "id": "gc003460",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      },
+      {
+        "id": "gc003463",
+        "idsTotal": 0,
+        "searchHidden": [],
+        "pdpStatus": 404
+      }
+    ],
+    "copyDomGroups": [
+      {
+        "group": "original22",
+        "count": 22,
+        "ids": [
+          "gc000622",
+          "parent-0012",
+          "parent-0060",
+          "gc003036",
+          "parent-0173",
+          "gc000616",
+          "gc001932",
+          "gc000016",
+          "gc002705",
+          "gc000137",
+          "gc002344",
+          "gc003513",
+          "gc004968",
+          "perf-0001",
+          "perf-0011",
+          "perf-0029",
+          "perf-0041",
+          "perf-0072",
+          "perf-0082",
+          "perf-0139",
+          "gc003033",
+          "gc001867"
+        ]
+      },
+      {
+        "group": "new240samples",
+        "count": 6,
+        "ids": [
+          "gc000077",
+          "parent-0022",
+          "gc000085",
+          "perf-0166",
+          "perf-0163",
+          "perf-0158"
+        ]
+      }
+    ],
+    "storage": "Only isolated synthetic browser fixtures; raw favorites, viewed and bag values deliberately omitted from this tracked summary.",
+    "review": {
+      "newPurchase": "Catalog getProduct excludes reviewed IDs; stale addToBag guards before addBagLine; existing server lookup rejects absent product. No live order requests executed.",
+      "recovery": "GuestCheckout check() body byte-identical to baseline after newline normalisation; order-client/service/runtime/shop-state unchanged. Server idempotent replay occurs before current product lookup. New warning does not disable retry or receipt recovery.",
+      "storage": "API exact set; favorites filtered before count/slice; recent filtered before12. All6 hidden snapshots+visible control remain in bag and checkout, no hidden PDP anchors, warning and active submit verified."
+    },
+    "sourceHashes": {
+      "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+      "data/product-card-copy.json": "76b3b033e62f9a2686b33ae39dc45c226807b8a0ed384fb5b82c7118a0de6731",
+      "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+      "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+      "lib/brand-card-title.ts": "199c1587bd5303d994559c1d4e5e613a671e1ff97ffcc75663218fa992e9d767",
+      "lib/shop-state.ts": "555c9c4b1d9f47540c8c5c5615f8465e68096c95897bf11afa33d88a0178d9b1",
+      "lib/order-client.ts": "6d3a4f2fecbb87b7579ddfb612c4e43a37686761e8a79e9be2d6dc063d64ed94",
+      "lib/order-service.ts": "63b7ee219c5dba01e9f63182e22feb5f27aa5a04535d003bc84beb28d686a675",
+      "lib/order-runtime.ts": "e1e0c2c838f5edab8ae71de9edc1517883fb10784b1b7ec19c9858909615bece",
+      "components/store-shell.tsx": "6407da9132630b3cf91bb9acd647508bc737b4a9fcceb43ba40f71ac31a4ed7b",
+      "components/storefront.tsx": "09506064e6d3962524c8d90912f95c3e0c6034e879d682c1d26892b2048552c5",
+      "components/personal-pages.tsx": "5cb2d441ab8aca8cd1d8dda7a084ed4180fcd0cc7074e230dc3524c0165749d8",
+      "components/guest-checkout.tsx": "a90a8c22ee4fddfec849859822fc756903749d319dc48ce17f9dcaf558c62355",
+      "components/saved-products.tsx": "ee58f19993ca4d1a545c142aee719552dd29ca1104f620d1045548ed96f7db21",
+      "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+      "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b"
+    },
+    "original22Sha256": "9d7b342d60147a67c91f1039c45bca5d0c19c4254d4f9144d447d80e78e70686",
+    "scopeTransition": "Only product-card-copy.json changed22 to240 during initial run, authorised reviewed package. All runtime hashes stayed unchanged. Original22 reconstructed byte-exact SHA verified; remaining copy checks completed against240 frozen snapshot.",
+    "reportSha256": "e8276b991cf4bbdbfb730ec139a82957dcc7da64da0e56a87bbd6bfabddb85de",
+    "notRun": [
+      "New real order, external notification or live uncertain-submission replay (explicitly excluded); developer32tests/2Miniflare reported separately, not counted as our independent runtime evidence.",
+      "Dynamic React-context stale addToBag callback invocation; guard independently reviewed in source, hidden cards not exposed in UI.",
+      "Complete240 source-language factual audit; six new rendered samples plus all22original rendered cases checked, package-source review belongs to content agents.",
+      "FullA9 coverage still pending (1501activePending per content agent, not independently inventoried here).",
+      "Physical devices/Safari; owner visual acceptance not implied."
+    ]
+  },
+  "contentSnapshot": {
+    "sha256": "76b3b033e62f9a2686b33ae39dc45c226807b8a0ed384fb5b82c7118a0de6731",
+    "verifiedOverrides": 240,
+    "activePending": 1501,
+    "hiddenReviewed": 6,
+    "factualSourceReview": "Delegated content packages and coordinator review; QA rendered22 original +6 new examples, not a complete240 source-language audit.",
+    "fullCoverage": "IN_PROGRESS"
+  },
+  "allCurrentQaSourceHashesMatch": true,
+  "noNewTestRun": true,
+  "ownerAccepted": false
+}

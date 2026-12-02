@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "at": "2026-12-02T21:18:23.544Z",
+  "status": "INTERMEDIATE_REVIEWED_MILESTONE_NOT_OWNER_ACCEPTED",
+  "base": "3100a6cd8ace6b71e99cdd64d03f3091ec67d8ac",
+  "preview": "http://127.0.0.1:5194/",
+  "content": {
+    "at": "2026-12-02T21:15:14.908Z",
+    "status": "DATA_FROZEN_FOR_INTERMEDIATE_REVIEW",
+    "A9": {
+      "verified": 544,
+      "activePending": 1197,
+      "hidden": 6,
+      "initial": 1747
+    },
+    "A13": {
+      "reviewed": 226,
+      "changed": 221,
+      "unchanged": 5,
+      "initialEstimateProducts": 1843,
+      "overlapWithMissingInventory": 141,
+      "missingFieldVerified": 544,
+      "initialEstimateRemaining": 1617
+    },
+    "mapEntries": 682,
+    "hashes": {
+      "data/product-card-copy.json": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+      "docs/content/b05-card-copy-sources.json": "6afaab810cfde2e8bd9bfb4a8de85af70d599921a1f88e64ad516124f436693a",
+      "docs/content/b05-card-copy-inventory.json": "6f158bb2b69946fe295a502799ccc919be58dfbff0d9cf291f2bc04c767f2e3c",
+      "docs/content/b05-ru-shortcopy-ledger.json": "02f493e7a8b797708a94c72ce417a42c255db598b5609440041e8dd146772585",
+      "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+    },
+    "englishEvidenceMismatch": []
+  },
+  "sourceHashes": {
+    ".github/workflows/checks.yml": "185de357d4964fa28465026119ffc6948480469d9c4fb1715161aa6f80f707ff",
+    "components/guest-checkout.tsx": "a90a8c22ee4fddfec849859822fc756903749d319dc48ce17f9dcaf558c62355",
+    "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+    "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+    "components/personal-pages.tsx": "5cb2d441ab8aca8cd1d8dda7a084ed4180fcd0cc7074e230dc3524c0165749d8",
+    "components/product-detail.tsx": "f0760821cf68ded12aa927bb2485158ae35642744aef99a8b8372f5b44f76aa3",
+    "components/saved-products.tsx": "ee58f19993ca4d1a545c142aee719552dd29ca1104f620d1045548ed96f7db21",
+    "components/store-shell.tsx": "6407da9132630b3cf91bb9acd647508bc737b4a9fcceb43ba40f71ac31a4ed7b",
+    "components/storefront.tsx": "09506064e6d3962524c8d90912f95c3e0c6034e879d682c1d26892b2048552c5",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "tests/brand-card-title.test.mjs": "5fb8edf8515e93ccd2011b4187f986b88840a773c3b2518acf7b2c319eb18f54",
+    "tests/catalog-api.test.mjs": "5e648fbd1f95ef00d277d97371c252c195eee8c38b30bf39f2ad2ab050c8c1bf",
+    "tests/catalog-variants.test.mjs": "f7cda1e60a5f5565e18f6b34a7c21d3e48483e8347150b2cb0088b3c629eabb0",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/product-card-copy.json": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "proofs": {
+    "root-home-dom.json": {
+      "path": "b05-root/root-home-dom.json",
+      "sha256": "9d202aaa2d0a2810562e8e2b950402197b1d9b8384b2a006350ca5f9e7b5e5d5"
+    },
+    "root-home-dom-recheck.json": {
+      "path": "b05-root/root-home-dom-recheck.json",
+      "sha256": "7391153d07b7b350229b7065a0c4c6619ca42b66f23189ce2fe10b6709fdac07"
+    },
+    "root-home-dom-summary.json": {
+      "path": "b05-root/root-home-dom-summary.json",
+      "sha256": "76616a890fcf1d932777bf0b1e88826d60d51993f499fb37aaa22aaea4df61cc"
+    },
+    "root-volume-dom.json": {
+      "path": "b05-root/root-volume-dom.json",
+      "sha256": "b2f969dc1b5682f5152ed610379229c5f638993013d8a3045cd53c753da7df27"
+    },
+    "frozen-544-221.json": {
+      "path": "b05-root/frozen-544-221.json",
+      "sha256": "faa77b1654d4fc0682e709637d8e62c3bce73b014fc2b21490a3b2122678af8a"
+    }
+  },
+  "verification": {
+    "priorIndependent": {
+      "stable": 258,
+      "A11Copy": 77,
+      "scope": "Earlier scoped snapshots retained in b05-independent-qa.json; not full current682 copy acceptance."
+    },
+    "A12": {
+      "formatterTests": 10,
+      "status": "PASS",
+      "rootReelsStates": 40,
+      "widths": [
+        320,
+        428,
+        761,
+        1440
+      ],
+      "scope": "Measured-volume removal and identity retention; no real orders."
+    },
+    "A13Homepage": {
+      "at": "2026-12-02T21:16:16.138Z",
+      "status": "PASS_WITH_CSS_READY_RECHECK",
+      "products": 26,
+      "variants": 54,
+      "totalViewportCases": 432,
+      "widths": [
+        320,
+        390,
+        428,
+        600,
+        760,
+        761,
+        1440,
+        1920
+      ],
+      "firstPass": 431,
+      "recheckedPass": 1,
+      "originalEvidence": "root-home-dom.json",
+      "retryEvidence": "root-home-dom-recheck.json",
+      "harnessCorrection": "First attempt observed unstyled inline span (scrollHeight0/lineHeight24). Recheck waits for loaded card module CSS and actual font.",
+      "changedRenderedCopySinceRun": [],
+      "currentMapSha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+      "scope": "26 homepage families/54 variants on real catalog routes,8 widths.431 initial pass plus1 CSS/font-ready recheck. Not all221 changed RU or1843 estimated long candidates.",
+      "limits": [
+        "Live browser widths only, physical Safari not checked.",
+        "Current map grew through Ecolab; every testedRU/ENpair compared with current formatter and remains identical."
+      ]
+    },
+    "A13Other200": {
+      "status": "CANVAS_PASS_ONLY",
+      "count": 200,
+      "scope": "Actual loaded Montserrat fit estimates; independent full DOM not run."
+    },
+    "rollback": {
+      "status": "PASS",
+      "command": "git apply --reverse --check docs/b05-reels-product-cards.patch",
+      "applied": false,
+      "scope": "CI/runtime/tests/presentation data at frozen544/221 snapshot"
+    },
+    "repeatedTests": false
+  },
+  "open": [
+    "A9:1197 research candidates remain",
+    "A13:all-catalog semanticshortcopy and exact DOM fit remain open; initial estimate1843, reviewed226",
+    "Owner acceptance B05",
+    "Commit/push and exact GitHub run verification"
+  ],
+  "boundaries": [
+    "B01–B04 accepted and untouched",
+    "B05 only; logo and later blocks excluded",
+    "Source catalog/variants/prices/inventory/order history unchanged",
+    "No physical Safari claim",
+    "EN per-product sources and RU shortening ledger remain separate",
+    "Unfinished RU batch01 proposals excluded from milestone"
+  ]
+}

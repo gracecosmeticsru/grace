@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": 1,
+  "brand": "Dolce Milk",
+  "scope": "Only missing EN for fixed59-record inventory; exact raw names/IDs/variants remain unchanged.",
+  "reviewedAt": "2026-12-02T21:05:50.714Z",
+  "sourceFeed": {
+    "url": [
+      "https://letoile.ae/collections/brand-dolce-milk/products.json?limit=250&page=1",
+      "https://letoile.ae/collections/brand-dolce-milk/products.json?limit=250&page=2"
+    ],
+    "productCount": 375,
+    "method": "Read-only HTTP200 public retailer collection; English descriptions are not represented as a manufacturer source."
+  },
+  "records": [
+    {
+      "productId": "gc000654",
+      "originalName": "Блеск для губ Ханна Банана Dolce Milk 6 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip gloss Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-lip-gloss-hanna-banana-6-ml-clor49063",
+      "sourceTitle": "Lip gloss Hanna Banana 6 ml",
+      "sourceProductCode": "CLOR49063",
+      "sourceProductId": 9651703152885,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "6 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc000655",
+      "originalName": "Блеск для губ Ягода-малина Dolce Milk 6 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip gloss Really airy raspberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-lip-gloss-really-airy-raspberry-6-ml-clor49065",
+      "sourceTitle": "Lip gloss Really airy raspberry 6 ml",
+      "sourceProductCode": "CLOR49065",
+      "sourceProductId": 9658847690997,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "6 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc000656",
+      "originalName": "Блеск для губ Ягодный бум Dolce Milk 6 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip gloss Fairy Berries"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-lip-gloss-fairy-berrie-6-ml-clor49068",
+      "sourceTitle": "Lip gloss Fairy Berries 6 ml",
+      "sourceProductCode": "CLOR49068",
+      "sourceProductId": 9652663353589,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "6 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-set-naborov-316/183200105",
+        "basis": "Indexed LETU set contents explicitly pair Fairy Berries / Ягодный бум.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002447",
+      "originalName": "Блеск для губ Гоу-гоу Манго Dolce Milk 6 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip gloss Go-go Mango"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce_milk_lip_gloss_gogo_mango_6_ml_clor49069",
+      "sourceTitle": "Lip gloss Go-go Mango 6 ml",
+      "sourceProductCode": "CLOR49069",
+      "sourceProductId": 9712292921589,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "6 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc000653",
+      "originalName": "Бальзам для губ Ягодный бум Dolce Milk 4 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip balm Fairy berries"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce_milk_lip_balm_fairy_berries_4_g_clor51871",
+      "sourceTitle": "Lip balm <Fairy berries> 4 g",
+      "sourceProductCode": "CLOR51871",
+      "sourceProductId": 9711523463413,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "4 g"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-set-naborov-316/183200105",
+        "basis": "Indexed LETU set contents explicitly pair Fairy Berries / Ягодный бум.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002350",
+      "originalName": "Бальзам для губ Мисс Клубничный компромисс Dolce Milk 4 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip balm Merry miss wild strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-lip-balm-merry-miss-wild-strawberry-4-g-clor51870",
+      "sourceTitle": "Lip balm <Merry miss wild strawberry> 4 g",
+      "sourceProductCode": "CLOR51870",
+      "sourceProductId": 9653319598325,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "4 g"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002351",
+      "originalName": "Бальзам для губ Ханна Банана Dolce Milk 4 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lip balm Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-lip-balm-hanna-banana-4-g-clor51867",
+      "sourceTitle": "Lip balm <Hanna Banana> 4 g",
+      "sourceProductCode": "CLOR51867",
+      "sourceProductId": 9651483640053,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "4 g"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003467",
+      "originalName": "Мист-шиммер для тела и волос Лагуна личи Dolce Milk 100 мл",
+      "decision": "pending",
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-fragrance-mist-milky-stars-lychee-beach-100-ml-clor20934",
+      "sourceTitle": "Fragrance body and hair mist  Milky stars «LYCHEE BEACH», 100 ml",
+      "sourceProductCode": "CLOR20934",
+      "sourceProductId": 9654042427637,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "candidateCopy": {
+        "en": "Dolce Milk Fragrance body and hair mist Milky stars LYCHEE BEACH"
+      },
+      "reason": "Russian Lychee Lagoon label could not be tied conclusively to the English Lychee Beach campaign. A similarly scented current mist is insufficient evidence for the alias."
+    },
+    {
+      "productId": "gc003468",
+      "originalName": "Мист-шиммер для тела и волос Манго фанданго Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Fragrance body and hair mist Milky stars MANGO FUNDANGO"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-fragrance-mist-milky-stars-mango-fundango-100-ml-clor20932",
+      "sourceTitle": "Fragrance body and hair mist  Milky stars MANGO FUNDANGO, 100 ml",
+      "sourceProductCode": "CLOR20932",
+      "sourceProductId": 9651282706677,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-333-milky-stars/180200145",
+        "basis": "Indexed exact Russian Milky Stars Манго Фанданго mist; source says100ml while Grace200ml remains untouched.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003469",
+      "originalName": "Мист-шиммер для тела и волос Слива супердива Dolce Milk 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Fragrance body and hair mist Milky stars PLUM MADAME"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-fragrance-mist-milky-stars-plum-madame-100-ml-clor20931",
+      "sourceTitle": "Fragrance body and hair mist  Milky stars PLUM MADAME, fl 100 ml",
+      "sourceProductCode": "CLOR20931",
+      "sourceProductId": 9651643678965,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "100 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://colorlon.ru/catalog/product/mist-dlya-tela-i-volos-dolce-milk-milky-stars-plum-madame-100-ml",
+        "basis": "Retailer description explicitly says PLUM MADAME — СЛИВА СУПЕРДИВА.",
+        "method": "web_open_retailer_page"
+      }
+    },
+    {
+      "productId": "gc005246",
+      "originalName": "Шампунь для объема волос Ванила-Манила Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Volumising shampoo Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shampoo-for-hair-colume-vanilla-from-manila-350-ml-clor49032",
+      "sourceTitle": "Volumising shampoo Vanilla from Manila 350 ml",
+      "sourceProductCode": "CLOR49032",
+      "sourceProductId": 9657674629365,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc005247",
+      "originalName": "Шампунь Мисс Клубничный Компромисс Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shampoo for colored hair Merry miss wild strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shampoo-for-colored-hair-merry-miss-wild-strawberry-350-ml-clor49037",
+      "sourceTitle": "Shampoo for colored hair Merry miss wild strawberry 350 ml",
+      "sourceProductCode": "CLOR49037",
+      "sourceProductId": 9658799423733,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR49037 DOLCE MILK (ДОЛЬЧЕ МИЛК) Шампунь для окрашенных волос <<Мисс \"Клубничный компромисс\">> 350 мл фл.\r",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc005248",
+      "originalName": "Шампунь Мисс Райские Яблочки Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Prebiotic shampoo for hair health Teeny-tiny apple"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shampoo-with-prebiotic-for-healthy-hair-teeny-tiny-apple-350-ml-clor49038",
+      "sourceTitle": "Prebiotic shampoo for hair health Teeny-tiny apple 350 ml",
+      "sourceProductCode": "CLOR49038",
+      "sourceProductId": 9652646314229,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-s-prebiotikom-dlya-zdorovya-volos-raiskie-yablochki/87400065/sku/101700081",
+        "basis": "Exact Russian prebiotic hair health shampoo source code CLOR49038 matches source English Teeny Tiny Apple.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc005249",
+      "originalName": "Шампунь Ханна Банана Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Extreme moisture shampoo Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-extreme-moisturizing-shampoo-hanna-banana-350-ml-clor49031",
+      "sourceTitle": "Extreme moisture shampoo Hanna Banana 350 ml",
+      "sourceProductCode": "CLOR49031",
+      "sourceProductId": 9651117195509,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc005261",
+      "originalName": "Шампунь для волос Мулатка-шоколадка Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Nutrition and recovery shampoo Shaking shoko-choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shampoo-nutrition-and-restoration-shaking-shoko-choco-350-ml-clor49033",
+      "sourceTitle": "Nutrition and recovery shampoo Shaking shoko-choco 350 ml",
+      "sourceProductCode": "CLOR49033",
+      "sourceProductId": 9652716896501,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003027",
+      "originalName": "Кондиционер Ханна Банана Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Extreme moisturising conditioner Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-extreme-moisturizing-conditioner-hanna-banana-350-ml-clor49041",
+      "sourceTitle": "Extreme moisturising conditioner Hanna Banana 350 ml",
+      "sourceProductCode": "CLOR49041",
+      "sourceProductId": 9651216679157,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003031",
+      "originalName": "Кондиционер для волос Мулатка-шоколадка Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Nutrition and recovery conditioner Shaking shoko-choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-conditioner-nutrition-and-restoration-shaking-shoko-choco-350-ml-clor49043",
+      "sourceTitle": "Nutrition and recovery conditioner Shaking shoko-choco 350 ml",
+      "sourceProductCode": "CLOR49043",
+      "sourceProductId": 9651184763125,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003040",
+      "originalName": "Кондиционер для объема волос Ванила-Манила Dolce Milk 350 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Volumising conditioner Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-volumizing-hair-conditioner-vanilla-from-manila-350-ml-clor49042",
+      "sourceTitle": "Volumising conditioner Vanilla from Manila 350 ml",
+      "sourceProductCode": "CLOR49042",
+      "sourceProductId": 9650813698293,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "350 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003342",
+      "originalName": "Маска для волос Ванила-Манила Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Volumising mask Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-mask-for-hair-volume-vanilla-from-manila-200-ml-clor20590",
+      "sourceTitle": "Volumising mask Vanilla from Manila 200 ml",
+      "sourceProductCode": "CLOR20590",
+      "sourceProductId": 9651883147509,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003343",
+      "originalName": "Маска для волос Мулатка-шоколадка Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Nutrition and recovery mask Shaking shoko-choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hair-mask-nutrition-and-restoration-shaking-shoko-choco-200-ml-clor20591",
+      "sourceTitle": "Nutrition and recovery mask Shaking shoko-choco 200 ml",
+      "sourceProductCode": "CLOR20591",
+      "sourceProductId": 9650672206069,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002622",
+      "originalName": "Гель для душа Гоу-гоу манго Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Go-go Mango"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-go-go-mango-460-ml-clor20097",
+      "sourceTitle": "Shower gel <Go-go Mango> 460 ml",
+      "sourceProductCode": "CLOR20097",
+      "sourceProductId": 9657587630325,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002623",
+      "originalName": "Гель для душа Мисс Клубничный компромисс Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Merry Miss Wild Strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-merry-miss-wild-strawberry-460-ml-clor20085",
+      "sourceTitle": "Shower gel <Merry Miss Wild Strawberry> 460 ml",
+      "sourceProductCode": "CLOR20085",
+      "sourceProductId": 9651599573237,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002624",
+      "originalName": "Гель для душа Мулатка-шоколадка Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Shaking Shoco-Choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-shaking-shoko-choco-460-ml-clor20088",
+      "sourceTitle": "Shower gel <Shaking Shoco-Choco> 460 ml",
+      "sourceProductCode": "CLOR20088",
+      "sourceProductId": 9658791592181,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002625",
+      "originalName": "Гель для душа Ханна банана Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-hanna-banana-460-ml-clor20082",
+      "sourceTitle": "Shower gel <Hanna Banana> 460 ml",
+      "sourceProductCode": "CLOR20082",
+      "sourceProductId": 9654056878325,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002626",
+      "originalName": "Гель для душа Ягода-малина Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Really Airy Raspberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-really-airy-raspberry-460-ml-clor20103",
+      "sourceTitle": "Shower gel <Really Airy Raspberry> 460 ml",
+      "sourceProductCode": "CLOR20103",
+      "sourceProductId": 9651036815605,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002627",
+      "originalName": "Гель для душа Ягодный бум Dolce Milk 460 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel Fairy Berries"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-fairy-berries-460-ml-clor20094",
+      "sourceTitle": "Shower gel <Fairy Berries> 460 ml",
+      "sourceProductCode": "CLOR20094",
+      "sourceProductId": 9650944409845,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "460 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-set-naborov-316/183200105",
+        "basis": "Indexed LETU set contents explicitly pair Fairy Berries / Ягодный бум.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002673",
+      "originalName": "Гель-скраб для душа Гоу-гоу Манго Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel scrub Go-go Mango"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-scrub-go-go-mango-400-ml-clor49417",
+      "sourceTitle": "Shower gel scrub <Go-go Mango> 400 ml",
+      "sourceProductCode": "CLOR49417",
+      "sourceProductId": 9654052946165,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002674",
+      "originalName": "Гель-скраб для душа Мисс Клубничный компромисс Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel scrub Merry miss wild strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-scrub-merry-miss-wild-strawberry-400-ml-clor49422",
+      "sourceTitle": "Shower gel scrub <Merry miss wild strawberry> 400 ml",
+      "sourceProductCode": "CLOR49422",
+      "sourceProductId": 9653682340085,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002675",
+      "originalName": "Гель-скраб для душа Мулатка-шоколадка Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel scrub Shaking shoko-choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-scrub-shaking-shoko-choco-400-ml-clor49415",
+      "sourceTitle": "Shower gel scrub <Shaking shoko-choco> 400 ml",
+      "sourceProductCode": "CLOR49415",
+      "sourceProductId": 9652811071733,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002676",
+      "originalName": "Гель-скраб для душа Ханна Банана Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel scrub Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-scrub-hanna-banana-400-ml-clor49416",
+      "sourceTitle": "Shower gel scrub <Hanna Banana> 400 ml",
+      "sourceProductCode": "CLOR49416",
+      "sourceProductId": 9650862326005,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002677",
+      "originalName": "Гель-скраб для душа Ягода-малина Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shower gel scrub Really airy raspberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-scrub-really-airy-raspberry-400-ml-clor49424",
+      "sourceTitle": "Shower gel scrub <Really airy raspberry> 400 ml",
+      "sourceProductCode": "CLOR49424",
+      "sourceProductId": 9651319242997,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002678",
+      "originalName": "Гель-смузи для душа Лесные ягоды Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Smoothie shower gel FOREST REST"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-gel-smoothie-forest-rest-400-ml-clor20336",
+      "sourceTitle": "Smoothie shower gel FOREST REST, 400 ml",
+      "sourceProductCode": "CLOR20336",
+      "sourceProductId": 9655457448181,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002679",
+      "originalName": "Гель-смузи для душа Санни Гарден абрикос и персик Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Smoothie shower gel SUNNY GARDEN"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shower-smoothie-gel-sunny-garden-400-ml-clor20338",
+      "sourceTitle": "Smoothie shower gel SUNNY GARDEN, 400 ml",
+      "sourceProductCode": "CLOR20338",
+      "sourceProductId": 9651624444149,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002733",
+      "originalName": "Губка для душа желтая средство для душа Dolce Milk",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace says only yellow shower sponge. Sources include a massage sponge and a mesh sponge; exact model is not identifiable from this label."
+    },
+    {
+      "productId": "gc002734",
+      "originalName": "Губка для душа малиновая средство для душа Dolce Milk",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Grace says raspberry shower sponge. A set heading uses raspberry while its own contents text says pink; this contradiction is not sufficient identity evidence."
+    },
+    {
+      "productId": "gc002735",
+      "originalName": "Губка для душа розовая средство для душа Dolce Milk",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Pink Shower Sponge"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Губка для душа DOLCE MILK розовая",
+      "sourceTitle": "Губка для душа DOLCE MILK розовая",
+      "sourceUrl": "https://megamarket.ru/catalog/sredstva-dlya-ochisheniya-kozhi-tela/brand-dolce-milk/page-7/",
+      "sourceKind": "retailer_catalog_listing",
+      "method": "Web opened retailer catalog exact product title/type/color.",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Exact source Russian type and colour/flavour; English is an authorized literal translation, not a claimed official English label.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc002736",
+      "originalName": "Губка для душа сиреневая средство для душа Dolce Milk",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Lilac Shower Sponge"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Губка для душа DOLCE MILK сиреневая",
+      "sourceTitle": "Губка для душа DOLCE MILK сиреневая",
+      "sourceUrl": "https://megamarket.ru/catalog/details/gubka-dlya-dusha-dolce-milk-sirenevaya-600009430107/",
+      "sourceKind": "retailer_product_page",
+      "method": "Web search indexed exact retailer product title; direct extraction yielded no readable body.",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Exact source Russian type and colour/flavour; English is an authorized literal translation, not a claimed official English label.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000658",
+      "originalName": "Соль для ванны с ароматом абрикоса и персика Dolce Milk Санни Гарден 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shiny bath salt SUNNY GARDEN"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shiny-bath-salt-sunny-garden-400-ml-clor20344",
+      "sourceTitle": "Shiny bath salt SUNNY GARDEN, 400 ml",
+      "sourceProductCode": "CLOR20344",
+      "sourceProductId": 9650715328757,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc004202",
+      "originalName": "Двухфазная пена для ванны с ароматом лесных ягод Dolce Milk Форест Рест 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Double bubble foam FOREST REST"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-double-bubble-foam-forest-rest-wild-berries-smoothie-400-ml-clor20507",
+      "sourceTitle": "Double bubble foam FOREST REST, 400 ml",
+      "sourceProductCode": "CLOR20507",
+      "sourceProductId": 9653297086709,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc004693",
+      "originalName": "Соль для ванны Лесные ягоды средство для ванны Dolce Milk 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Shiny bath salt FOREST REST"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-shiny-bath-salt-forest-rest-400-ml-clor20342",
+      "sourceTitle": "Shiny bath salt FOREST REST, 400 ml",
+      "sourceProductCode": "CLOR20342",
+      "sourceProductId": 9651483279605,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "400 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003314",
+      "originalName": "Лосьон для тела Фруктовая роза Каира Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Fragrance body lotion Milky stars ROSE APPLAUSE"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-fragrance-body-lotion-milky-stars-rose-applause-200-ml-clor20945",
+      "sourceTitle": "Fragrance body lotion Milky stars ROSE APPLAUSE, 200 ml",
+      "sourceProductCode": "CLOR20945",
+      "sourceProductId": 9652950860021,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/12new_oct24.pdf",
+      "russianSourceExcerpt": "CLOR20945 DOLCE MILK (ДОЛЬЧЕ МИЛК) Уход за телом Парфюмированный лосьон для тела Milky stars \"ФРУКТОВАЯ РОЗА КАИРА\" 200 мл"
+    },
+    {
+      "productId": "gc003429",
+      "originalName": "Масло-крем для тела Ванила-Манила Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Body butter Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce_milk_body_butter_vanilla_from_manila_200_ml_clor20041",
+      "sourceTitle": "Body butter <Vanilla from Manila> 200 ml",
+      "sourceProductCode": "CLOR20041",
+      "sourceProductId": 9712292298997,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003495",
+      "originalName": "Молочко для тела Ванила-Манила крем или лосьон для тела Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Body milk Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-body-milk-vanilla-from-manila-200-ml-clor20140",
+      "sourceTitle": "Body milk <Vanilla from Manila> 200 ml",
+      "sourceProductCode": "CLOR20140",
+      "sourceProductId": 9651483345141,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003496",
+      "originalName": "Молочко для тела Гоу-гоу Манго крем или лосьон для тела Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Body milk Go-go Mango"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-body-milk-go-go-mango-200-ml-clor20146",
+      "sourceTitle": "Body milk <Go-go Mango> 200 ml",
+      "sourceProductCode": "CLOR20146",
+      "sourceProductId": 9652810711285,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR20146 DOLCE MILK (ДОЛЬЧЕ МИЛК) Молочко для тела <Гоу-гоу Манго> 200 мл туба\r"
+    },
+    {
+      "productId": "gc003497",
+      "originalName": "Крем или лосьон для тела Dolce Milk 200 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Existing label says cream or body lotion without a fragrance/line. Multiple current named products fit; no exact identity."
+    },
+    {
+      "productId": "gc003498",
+      "originalName": "Молочко для тела Мулатка-шоколадка крем или лосьон для тела Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Body milk Shaking Shoco-Choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-body-milk-shaking-shoko-choco-200-ml-clor20148",
+      "sourceTitle": "Body milk <Shaking Shoco-Choco> 200 ml",
+      "sourceProductCode": "CLOR20148",
+      "sourceProductId": 9666529951989,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR20148 DOLCE MILK (ДОЛЬЧЕ МИЛК) Молочко для тела <Мулатка-шоколадка> 200 мл туба\r",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-konditsioner-pitanie-i-vosstanovlenie-mulatka-shokoladka/87400062/sku/101700078",
+        "basis": "Exact Russian conditioner source code CLOR49043 matches source English Shaking Shoko Choco; body milk additionally corroborated by LETU SKU_excep.pdf CLOR20148.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003499",
+      "originalName": "Молочко для тела Ягодный бум крем или лосьон для тела Dolce Milk 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Body milk Fairy Berries"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-body-milk-fairy-berries-200-ml-clor20145",
+      "sourceTitle": "Body milk <Fairy Berries> 200 ml",
+      "sourceProductCode": "CLOR20145",
+      "sourceProductId": 9653296955637,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "200 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR20145 DOLCE MILK (ДОЛЬЧЕ МИЛК) Молочко для тела <Ягодный бум> 200 мл туба\r",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-set-naborov-316/183200105",
+        "basis": "Indexed LETU set contents explicitly pair Fairy Berries / Ягодный бум.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc002815",
+      "originalName": "Жидкое мыло для рук Клубничный Коипромисс Dolce Milk 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Liquid soap Merry Miss Wild Strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-liquid-soap-merry-miss-wild-strawberry-300-ml-clor20083",
+      "sourceTitle": "Liquid soap <Merry Miss Wild Strawberry> 300 ml",
+      "sourceProductCode": "CLOR20083",
+      "sourceProductId": 9654056943861,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "300 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc002816",
+      "originalName": "Жидкое мыло для рук Маракуйя Мечты Dolce Milk 300 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hey You, Dream Passion Fruit Liquid Hand Soap"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Жидкое мыло DOLCE MILK Эй ты, маракуйя мечты 300 мл",
+      "sourceTitle": "Жидкое мыло DOLCE MILK Эй ты, маракуйя мечты 300 мл",
+      "sourceUrl": "https://megamarket.ru/catalog/sredstva-dlya-ochisheniya-kozhi-tela/brand-dolce-milk/page-5/",
+      "sourceKind": "retailer_catalog_listing",
+      "method": "Web opened retailer catalog exact product title/type/color.",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Exact source Russian type and colour/flavour; English is an authorized literal translation, not a claimed official English label.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc003138",
+      "originalName": "Крем для рук Гоу-гоу манго Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Go-go Mango"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-go-go-mango-75-ml-clor48358",
+      "sourceTitle": "Hand cream <Go-go Mango> 75 ml",
+      "sourceProductCode": "CLOR48358",
+      "sourceProductId": 9653988884725,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR48358 DOLCE MILK (ДОЛЬЧЕ МИЛК) Крем для рук <Гоу-гоу манго> 75 мл туба\r"
+    },
+    {
+      "productId": "gc003139",
+      "originalName": "Крем для рук Мисс Клубничный компромисс Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Merry Miss Wild Strawberry"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-merry-miss-wild-strawberry-75-ml-clor48356",
+      "sourceTitle": "Hand cream <Merry Miss Wild Strawberry> 75 ml",
+      "sourceProductCode": "CLOR48356",
+      "sourceProductId": 9650796626165,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianSourceUrl": "https://www.letu.ru/common/img/uploaded/files/SKU_excep.pdf",
+      "russianSourceExcerpt": "CLOR48356 DOLCE MILK (ДОЛЬЧЕ МИЛК) Крем для рук <Мисс \"Клубничный компромисс\"> 75 мл туб.\r",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-nabor-223/121900315",
+        "basis": "Indexed LETU set contents explicitly pair Really Airy Raspberry / Ягода-малина and Merry Miss Wild Strawberry / Мисс Клубничный компромисс.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003140",
+      "originalName": "Крем для рук Мой Сладкий Зеленый Чай Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream My Sweetie Green Tea"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-my-sweetie-green-tea-75-ml-clor20136",
+      "sourceTitle": "Hand cream <My Sweetie Green Tea> 75 ml",
+      "sourceProductCode": "CLOR20136",
+      "sourceProductId": 9666530083061,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003141",
+      "originalName": "Крем для рук Мулатка Шоколодка Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Shaking Shoko-Choco"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-shaking-shoco-choco-75-ml-clor48360",
+      "sourceTitle": "Hand cream <Shaking Shoko-Choco> 75 ml",
+      "sourceProductCode": "CLOR48360",
+      "sourceProductId": 9666530115829,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003142",
+      "originalName": "Крем для рук увлажняющий Ванила-Манила Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Vanilla from Manila"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-vanilla-from-manila-75-ml-clor20139",
+      "sourceTitle": "Hand cream <Vanilla from Manila> 75 ml",
+      "sourceProductCode": "CLOR20139",
+      "sourceProductId": 9666530148597,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-shampun-dlya-obem-volos-vanila-manila/87400059/sku/101700075",
+        "basis": "Exact Russian volumising shampoo label and corresponding source English Vanilla from Manila line.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc003143",
+      "originalName": "Крем для рук Ханна Банана Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Hanna Banana"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-hanna-banana-75-ml-clor48355",
+      "sourceTitle": "Hand cream <Hanna Banana> 75 ml",
+      "sourceProductCode": "CLOR48355",
+      "sourceProductId": 9651076235509,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z"
+    },
+    {
+      "productId": "gc003144",
+      "originalName": "Крем для рук Ягодный бум Dolce Milk 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Dolce Milk Hand cream Fairy Berries"
+      },
+      "provenance": "retailer_english",
+      "sourceKind": "brand_retailer_english_catalogue",
+      "sourceUrl": "https://letoile.ae/products/dolce-milk-hand-cream-fairy-berries-75-ml-clor48357",
+      "sourceTitle": "Hand cream <Fairy Berries> 75 ml",
+      "sourceProductCode": "CLOR48357",
+      "sourceProductId": 9666530050293,
+      "sourceSnapshot": ".unlazy/b05-dolcemilk/letoile-en-feed.json",
+      "sourceSizes": [
+        "75 ml"
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "brand": "Dolce Milk",
+        "typeAndFlavour": "Manually matched the existing Russian product type and named flavour/line to the LETOILE English product. Product names only; not a new Grace SKU/size mapping.",
+        "sizeStatus": "size_not_verified"
+      },
+      "method": "Direct HTTP200 public LETOILE UAE brand collection feed, English product name; source product URL recorded.",
+      "checkedAt": "2026-12-02T20:56:57.553Z",
+      "russianAliasEvidence": {
+        "url": "https://www.letu.ru/product/dolce-milk-set-naborov-316/183200105",
+        "basis": "Indexed LETU set contents explicitly pair Fairy Berries / Ягодный бум.",
+        "method": "web_search_indexed_retailer_page"
+      }
+    },
+    {
+      "productId": "gc004325",
+      "originalName": "Подарочный набор Красный-прекрасный апельсин Dolce Milk",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Gift set Orange Reddy Go has no set number or contents in the existing label; multiple editions cannot be distinguished."
+    },
+    {
+      "productId": "gc004326",
+      "originalName": "Подарочный набор Ханна Банана Dolce Milk",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Gift set Hanna Banana has no set number or contents in the existing label; multiple editions cannot be distinguished."
+    },
+    {
+      "productId": "gc003515",
+      "originalName": "Банный аксессуар Dolce Milk",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Generic bath accessory does not identify a product type/model."
+    }
+  ],
+  "summary": {
+    "reviewed": 59,
+    "verified": 52,
+    "pending": 7
+  },
+  "reviewNotes": [
+    "All59 original names and proposed English labels manually compared. Only missing English fields eligible.",
+    "Retailer source labels and source-language aliases are not manufacturer/formula/variant verification.",
+    "Ambiguous Lychee alias, generic bath accessory/body lotion, two unnumbered gift sets, yellow and raspberry sponge models remain pending."
+  ]
+}

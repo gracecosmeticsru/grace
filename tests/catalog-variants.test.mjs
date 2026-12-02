@@ -3,18 +3,26 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import ts from 'typescript';
+import {reviewCatalogVariant} from '../lib/friend-orders.ts';
+import {loadShopState,readSavedProducts,savedProductId,shopKeys} from '../lib/shop-state.ts';
 
-// Execute the production module with the existing TypeScript compiler; resolve only its JSON aliases.
+// Execute production catalog and visibility modules with the existing compiler and JSON data.
 const require=createRequire(new URL('../lib/catalog.ts',import.meta.url));
 const source=readFileSync(new URL('../lib/catalog.ts',import.meta.url),'utf8');
 const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}});
+const visibility={};
+const visibilitySource=ts.transpileModule(readFileSync(new URL('../lib/product-visibility.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,esModuleInterop:true}});
+new Function('require','exports',visibilitySource.outputText)(id=>require('../'+id.slice(2)),visibility);
 const catalog={};
 new Function('require','exports',compiled.outputText)(id=>{
+  if(id==='./product-visibility')return visibility;
   assert.ok(id.startsWith('@/data/')&&id.endsWith('.json'),'Unexpected catalog runtime dependency: '+id);
   return require('../'+id.slice(2));
 },catalog);
 const {queryCatalog,queryVariantCatalog,variantNavigation,variantBrands}=catalog;
-const products=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
+const sourceProducts=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
+const hidden=JSON.parse(readFileSync(new URL('../data/hidden-products.json',import.meta.url),'utf8'));
+const products=sourceProducts.filter(p=>!hidden.includes(p.id));
 const rows=products.flatMap(product=>product.variants.map(variant=>({product,variant})));
 const ids=items=>items.map(item=>item.variant.id);
 function all(filters={}){
@@ -24,13 +32,13 @@ function all(filters={}){
 }
 const anua=products.find(p=>p.id==='parent-0215');
 
-test('all pages contain every source variant exactly once, including unpriced and uncategorized rows',()=>{
+test('all pages contain every visible source variant exactly once, including unpriced and uncategorized rows',()=>{
   const first=queryVariantCatalog(),last=queryVariantCatalog({page:999});
   assert.equal(first.total,rows.length);
-  assert.equal(first.total,6089);
+  assert.equal(first.total,6089-hidden.reduce((n,id)=>n+sourceProducts.find(p=>p.id===id).variants.length,0));
   assert.equal(first.pages,Math.ceil(rows.length/24));
   assert.equal(first.pages,254);
-  assert.equal(last.items.length,17);
+  assert.equal(last.items.length,rows.length%24||24);
   const found=all(),seen=ids(found);
   assert.equal(new Set(seen).size,rows.length);
   assert.deepEqual(new Set(seen),new Set(ids(rows)));
@@ -99,14 +107,16 @@ test('sorts keep stable source variant order and the established default brand r
   }
 });
 
-test('category and brand presentation counts agree with variant queries and do not alter family counts',()=>{
+test('category and brand presentation counts agree with visible variant and family queries',()=>{
   for(const node of variantNavigation)assert.equal(node.count,queryVariantCatalog({path:node.path}).total,node.path);
   for(const brand of variantBrands)assert.equal(brand.count,queryVariantCatalog({brand:brand.name}).total,brand.name);
   assert.equal(variantBrands.find(b=>b.name==='Anua').count,29);
   const originalBrands=JSON.parse(readFileSync(new URL('../data/brands.json',import.meta.url),'utf8'));
   const originalNavigation=JSON.parse(readFileSync(new URL('../data/navigation.json',import.meta.url),'utf8'));
-  assert.deepEqual(catalog.brands,originalBrands);
-  assert.deepEqual(catalog.navigation,originalNavigation);
+  assert.deepEqual(catalog.brands.map(brand=>({...brand,count:0})),originalBrands.map(brand=>({...brand,count:0})));
+  for(const brand of catalog.brands)assert.equal(brand.count,queryCatalog({brand:brand.name}).total);
+  assert.deepEqual(catalog.navigation.map(node=>({...node,count:0})),originalNavigation.map(node=>({...node,count:0})));
+  for(const node of catalog.navigation)assert.equal(node.count,queryCatalog({path:node.path}).total);
   const result=queryVariantCatalog({q:anua.name,brand:'not-a-brand',type:'shade'});
   assert.equal(result.total,0);
   assert.equal(result.brands.find(b=>b.name==='Anua').count,2,'Facets remain available before brand/type filters');
@@ -125,11 +135,47 @@ test('legacy family query keeps the existing API shape, ID selection and family 
   const result=queryCatalog();
   assert.deepEqual(Object.keys(result).sort(),['brands','page','pages','products','total']);
   assert.equal(result.total,products.length);
-  assert.equal(result.total,4526);
+  assert.equal(result.total,4526-hidden.length);
   assert.equal(result.pages,Math.ceil(products.length/24));
   const selected=queryCatalog({ids:[anua.id,anua.id],page:999});
   assert.deepEqual([selected.total,selected.page,selected.pages],[1,1,1]);
   assert.deepEqual(selected.products.map(p=>p.id),[anua.id]);
   assert.equal(queryCatalog({q:'GC005056'}).products[0].id,anua.id);
   assert.deepEqual(queryCatalog({q:'GC005056'}).products[0].variants,anua.variants);
+});
+
+
+test('only the six reviewed IDs are hidden at public lookup and order review boundaries',()=>{
+  assert.equal(hidden.length,6);assert.equal(new Set(hidden).size,6);
+  assert.equal(sourceProducts.length,4526);
+  assert.deepEqual(new Set(catalog.products.map(p=>p.id)),new Set(products.map(p=>p.id)));
+  for(const id of hidden){
+    const source=sourceProducts.find(p=>p.id===id);assert.ok(source);
+    assert.equal(visibility.isProductVisible(id),false);
+    assert.equal(visibility.isProductVisible(id.toUpperCase()),false);
+    assert.equal(catalog.getProduct(id),undefined);
+    assert.equal(queryCatalog({ids:[id]}).total,0);
+    assert.equal(queryVariantCatalog({ids:[id]}).total,0);
+    assert.equal(reviewCatalogVariant(catalog.getProduct(id),source.variants[0].id,1),null);
+  }
+  const control=products.find(p=>p.variants.some(v=>v.price>0));
+  const variant=control.variants.find(v=>v.price>0);
+  assert.ok(visibility.isProductVisible(control.id));
+  assert.deepEqual(catalog.getProduct(control.id).variants,control.variants);
+  assert.equal(queryCatalog({ids:[...hidden,control.id],page:99}).total,1);
+  assert.equal(reviewCatalogVariant(catalog.getProduct(control.id),variant.id,1).unitPriceKopecks,Math.round(variant.price*100));
+});
+
+test('visibility is a display filter; hidden saved references and existing bag are never deleted on load',()=>{
+  const product=sourceProducts.find(p=>p.id===hidden[0]),variant=product.variants[0],control=products[0];
+  const saved=[product.id,{productId:product.id,variantId:variant.id},{productId:control.id,variantId:control.variants[0].id}];
+  const bag=[{product,variant,quantity:1}];
+  const values={[shopKeys.favorites]:JSON.stringify(saved),[shopKeys.viewed]:JSON.stringify(saved),[shopKeys.bag]:JSON.stringify(bag)};
+  const initial=JSON.stringify(values),writes=[];
+  const storage=()=>({getItem:key=>values[key]??null,setItem:(...args)=>writes.push(args),removeItem:(...args)=>writes.push(args)});
+  const state=loadShopState(storage);
+  assert.deepEqual(state.bag,bag);assert.deepEqual(state.favorites,saved);
+  assert.deepEqual(state.favorites.filter(entry=>visibility.isProductVisible(savedProductId(entry))),saved.slice(2));
+  assert.deepEqual(readSavedProducts(shopKeys.viewed,undefined,storage).filter(entry=>visibility.isProductVisible(savedProductId(entry))).slice(0,12),saved.slice(2));
+  assert.equal(JSON.stringify(values),initial);assert.deepEqual(writes,[]);
 });

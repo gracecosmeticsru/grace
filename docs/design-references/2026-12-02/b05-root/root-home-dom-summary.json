@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T21:16:16.138Z",
+  "status": "PASS_WITH_CSS_READY_RECHECK",
+  "products": 26,
+  "variants": 54,
+  "totalViewportCases": 432,
+  "widths": [
+    320,
+    390,
+    428,
+    600,
+    760,
+    761,
+    1440,
+    1920
+  ],
+  "firstPass": 431,
+  "recheckedPass": 1,
+  "originalEvidence": "root-home-dom.json",
+  "retryEvidence": "root-home-dom-recheck.json",
+  "harnessCorrection": "First attempt observed unstyled inline span (scrollHeight0/lineHeight24). Recheck waits for loaded card module CSS and actual font.",
+  "changedRenderedCopySinceRun": [],
+  "currentMapSha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+  "scope": "26 reviewed homepage product families through real catalog routes,54 actual variants. Not all1843 long-RU candidates.",
+  "limits": [
+    "Live browser widths only, physical Safari not checked.",
+    "Current map grew through Ecolab; every testedRU/ENpair compared with current formatter and remains identical."
+  ]
+}

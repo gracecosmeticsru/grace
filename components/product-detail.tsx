@@ -9,7 +9,7 @@ import {ProductImage} from './product-card';
 import VariantProductCard from './variant-product-card';
 import type {Product,NavNode,VariantCatalogItem} from '@/lib/catalog-types';
 import {formatPrice,hasPrice} from '@/lib/pricing';
-import {purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
+import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
 import {productMedia} from '@/lib/product-media';
 import {resolveProductVariant,variantProductName} from '@/lib/variant-product';
 import type {ProductContent} from '@/lib/product-content';
@@ -45,7 +45,7 @@ export default function ProductDetail({product:p,related,trail,initialVariantId,
     {p.brand&&<p className={styles.brand}>{p.brand}</p>}
     <h1 className={styles.title}>{variant?variantProductName(p,variant):p.name}</h1>
     <div className={styles.price}><strong>{variant?formatPrice(variant.price):'Выберите вариант'}</strong></div>
-    <p className={styles.stock}>{stockNotice}</p>
+    {!demoInventory.enabled&&<p className={styles.stock}>{stockNotice}</p>}
     {needsChoice&&<p className={styles.choice} role="status">В старой записи вариант не сохранён. Выберите нужный объём или оттенок.</p>}
     <div className={styles.variantHeading}><span>{isShade?'Оттенок':p.decant||p.variants.some(v=>v.type==='Объём')?'Объём':'Вариант'}{variant&&<>: <strong>{variant.label}</strong></>}</span>{p.variants.length>1&&<span>{p.variants.length} на выбор</span>}</div>
     <RadioGroup className={styles.options} value={variant?.id||''} onValueChange={selectVariant} aria-label={isShade?'Выберите оттенок':'Выберите вариант товара'}>{p.variants.map(v=><label key={v.id} className={styles.option+(variant?.id===v.id?' '+styles.selected:'')}><RadioGroupItem value={v.id} className="sr-only"/><span>{v.label}</span></label>)}</RadioGroup>

@@ -85,6 +85,7 @@ jobs:
       - name: Safe regression tests
         run: |
           node --experimental-strip-types --test --test-reporter=tap --test-concurrency=1 \
+            tests/brand-card-title.test.mjs \
             tests/catalog-variants.test.mjs \
             tests/cdek-list-state.test.mjs \
             tests/cdek-service.test.mjs \

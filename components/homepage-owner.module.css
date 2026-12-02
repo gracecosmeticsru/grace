@@ -1,5 +1,13 @@
 .viewAll:global(.button){display:none}
+.reelsMobileViewAll{display:none}
 .anuaLayout{display:contents}
+@media(max-width:760px){
+ .reels :global(.section-heading){position:relative;align-items:flex-start;min-height:0;margin-bottom:15px;padding:8px 104px 15px 0}
+ .reels :global(.section-heading) h2{max-width:none;margin:0;font:500 22.4px/25.2224px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:normal;color:#333}
+ .reelsMobileViewAll{display:block;position:absolute;top:20px;right:0;font:400 10.08px/13.104px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;color:#707070;text-decoration:none}
+ .reelsMobileViewAll::after{content:'';position:absolute;inset:-6px 0}
+ .reels :global(.rail-controls){display:none}
+}
 @media(min-width:761px){
  .reels :global(.section-heading){padding-right:260px!important}
  .viewAll:global(.button){display:inline-flex;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}

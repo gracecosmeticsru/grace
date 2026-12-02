@@ -1,0 +1,3764 @@
+{
+  "schemaVersion": 1,
+  "brand": "Angiopharm",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Only missing EN fields from the fixed 68-product inventory batch. Existing RU and catalog data unchanged.",
+  "method": "Exact Russian product identity checked against official pages; English headings verified in indexed official 2025/2026 PDF and linked through manufacturer family codes where possible. Legacy sources are explicit. Codes bridge source language labels only, not Grace/1C SKUs. No formulas, volumes, prices or stock are imported.",
+  "evidenceLimitations": [
+    "Official English PDF is available in the search index but its old live URL returns HTTP 404; indexed excerpts are stored locally for review. A complete live PDF was not downloaded or visually rendered.",
+    "Existing Grace type/volume/shade/ID data are not changed. Product-family title verification is not commercial-variant matching.",
+    "Two exact Russian legacy names are translated because a corresponding verified official English heading was not found."
+  ],
+  "summary": {
+    "total": 68,
+    "reviewed": 68,
+    "verified": 68,
+    "pending": 0,
+    "officialEnglish": 65,
+    "officialEnglishLegacy": 1,
+    "translatedVerifiedRussian": 2
+  },
+  "records": [
+    {
+      "productId": "gc002307",
+      "originalName": "Увлажняющий блеск для губ Angiopharm 4 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Moisturizing Lip Gloss"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=59",
+      "officialTitle": "MOISTURIZING LIP GLOSS",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Увлажняющий блеск для губ",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/image/domashniy-uhod-angiopharm.pdf#page=43",
+          "title": "Увлажняющий блеск для губ",
+          "sourceKind": "official_russian_catalog",
+          "method": "web_search_indexed_pdf",
+          "manufacturerCode": "MS10"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=59",
+          "title": "MOISTURIZING LIP GLOSS",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 59,
+          "manufacturerCodes": [
+            "MS10"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Увлажняющий блеск для губ",
+        "manufacturerFamilyCodes": [
+          "MS10"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Legacy 4 ml product confirmed as MS10. Current colored 10 ml LC07 page was inspected and is not used as the identity source; no shade is added.",
+      "graceSizes": [
+        {
+          "label": "4 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.388Z"
+    },
+    {
+      "productId": "parent-0196",
+      "originalName": "Гель для умывания с аминокислотами шелка Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Silk Amino Acids Cleansing Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+      "officialTitle": "SILK AMINO ACIDS CLEANSING GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель для умывания с аминокислотами шелка, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_dlya_umyvaniya_s_aminokislotami_shelka/",
+          "title": "Гель для умывания с аминокислотами шелка, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL23",
+          "snapshot": ".unlazy/b05-angiopharm/8.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+          "title": "SILK AMINO ACIDS CLEANSING GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 17,
+          "manufacturerCodes": [
+            "CL06",
+            "CL23",
+            "CL07",
+            "MV03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания с аминокислотами шелка, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL06",
+          "CL23",
+          "CL07",
+          "MV03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002255",
+      "originalName": "Гель для умывания с аминокислотами щелка Angiopharm 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Silk Amino Acids Cleansing Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+      "officialTitle": "SILK AMINO ACIDS CLEANSING GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель для умывания с аминокислотами шелка, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_dlya_umyvaniya_s_aminokislotami_shelka/",
+          "title": "Гель для умывания с аминокислотами шелка, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL23",
+          "snapshot": ".unlazy/b05-angiopharm/8.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+          "title": "SILK AMINO ACIDS CLEANSING GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 17,
+          "manufacturerCodes": [
+            "CL06",
+            "CL23",
+            "CL07",
+            "MV03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания с аминокислотами шелка, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL06",
+          "CL23",
+          "CL07",
+          "MV03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "typographicNormalization": {
+        "originalToken": "щелка",
+        "verifiedToken": "шелка",
+        "note": "Obvious single-letter typo resolved against the complete distinctive name (cleansing gel with silk amino acids), with 150 ml and 400 ml explicitly listed in the English catalogue. Raw Grace name and RU remain unchanged."
+      },
+      "graceSizes": [
+        {
+          "label": "150мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002256",
+      "originalName": "Ангиофарм Гель для умывания с аминокислотами щелка 400 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Silk Amino Acids Cleansing Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+      "officialTitle": "SILK AMINO ACIDS CLEANSING GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель для умывания с аминокислотами шелка, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_dlya_umyvaniya_s_aminokislotami_shelka/",
+          "title": "Гель для умывания с аминокислотами шелка, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL23",
+          "snapshot": ".unlazy/b05-angiopharm/8.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+          "title": "SILK AMINO ACIDS CLEANSING GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 17,
+          "manufacturerCodes": [
+            "CL06",
+            "CL23",
+            "CL07",
+            "MV03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания с аминокислотами шелка, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL06",
+          "CL23",
+          "CL07",
+          "MV03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "typographicNormalization": {
+        "originalToken": "щелка",
+        "verifiedToken": "шелка",
+        "note": "Obvious single-letter typo resolved against the complete distinctive name (cleansing gel with silk amino acids), with 150 ml and 400 ml explicitly listed in the English catalogue. Raw Grace name and RU remain unchanged."
+      },
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0197",
+      "originalName": "Гель для умывания с молочной кислотой Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lactic Acid Cleansing Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+      "officialTitle": "LACTIC ACID CLEANSING GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель для умывания с молочной кислотой, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_dlya_umyvaniya_s_molochnoy_kislotoy/",
+          "title": "Гель для умывания с молочной кислотой, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL09",
+          "snapshot": ".unlazy/b05-angiopharm/7.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+          "title": "LACTIC ACID CLEANSING GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 18,
+          "manufacturerCodes": [
+            "CL08",
+            "CL09",
+            "CL10"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания с молочной кислотой, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL08",
+          "CL09",
+          "CL10"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        },
+        {
+          "label": "200 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002294",
+      "originalName": "Очищающая пенка с аминокислотами Angiopharm 160 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cleansing Foam"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=19",
+      "officialTitle": "CLEANSING FOAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Очищающая пенка с аминокислотами, 160 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/ochishchayushchaya_penka_s_aminokislotami/",
+          "title": "Очищающая пенка с аминокислотами, 160 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL14",
+          "snapshot": ".unlazy/b05-angiopharm/10.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=19",
+          "title": "CLEANSING FOAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 19,
+          "manufacturerCodes": [
+            "CL14"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Очищающая пенка с аминокислотами, 160 мл",
+        "manufacturerFamilyCodes": [
+          "CL14"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "160 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0198",
+      "originalName": "Очищающее молочко средство для умывания Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cleansing Milk"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+      "officialTitle": "CLEANSING MILK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Очищающее молочко, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/ochishchayushchee_molochko/",
+          "title": "Очищающее молочко, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL11",
+          "snapshot": ".unlazy/b05-angiopharm/11.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+          "title": "CLEANSING MILK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 18,
+          "manufacturerCodes": [
+            "CL11",
+            "CL12"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Очищающее молочко, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL11",
+          "CL12"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc000024",
+      "originalName": "Очищающий мусс средство для умывания Angiopharm 150 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cleansing Mousse"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=19",
+      "officialTitle": "CLEANSING MOUSSE",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Очищающий мусс для лица, 150 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/ochishchayushchiy_muss_dlya_litsa/",
+          "title": "Очищающий мусс для лица, 150 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL13",
+          "snapshot": ".unlazy/b05-angiopharm/12.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=19",
+          "title": "CLEANSING MOUSSE",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 19,
+          "manufacturerCodes": [
+            "CL13"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Очищающий мусс для лица, 150 мл",
+        "manufacturerFamilyCodes": [
+          "CL13"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc000019",
+      "originalName": "Мицеллярная вода с маслом арганы Angiopharm 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Micellar Water"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+      "officialTitle": "MICELLAR WATER",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Мицеллярная вода с маслом арганы, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/mitsellyarnaya_voda_s_maslom_argany/",
+          "title": "Мицеллярная вода с маслом арганы, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL04",
+          "snapshot": ".unlazy/b05-angiopharm/5.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=17",
+          "title": "MICELLAR WATER",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 17,
+          "manufacturerCodes": [
+            "CL04",
+            "CL05"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Мицеллярная вода с маслом арганы, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL04",
+          "CL05"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Argan oil is explicitly present in the official English product entry and Russian product title; official English heading is Micellar Water.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002242",
+      "originalName": "Активирующий спрей алое-хитозан Angiopharm 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Spray Aloe-Chitosan"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=15",
+      "officialTitle": "SPRAY ALOE-CHITOSAN",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Активирующий спрей алоэ-хитозан,100 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/aktiviruyushchiy_sprey_aloe_khitozan/",
+          "title": "Активирующий спрей алоэ-хитозан,100 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AV03",
+          "snapshot": ".unlazy/b05-angiopharm/32.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=15",
+          "title": "SPRAY ALOE-CHITOSAN",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 15,
+          "manufacturerCodes": [
+            "AV03",
+            "AV04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Активирующий спрей алоэ-хитозан,100 мл",
+        "manufacturerFamilyCodes": [
+          "AV03",
+          "AV04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0209",
+      "originalName": "Активный тоник для чувствительной кожи лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Active Tonic for Sensitive Facial Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Ангиофарм Активный тоник для чувствительной кожи лица, 400 мл",
+      "sourceUrl": "https://t-cosmetics.com/catalog/chuvstvitelnaya_kozha/47748/",
+      "sourceTitle": "Ангиофарм Активный тоник для чувствительной кожи лица, 400 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_product_page",
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ангиофарм Активный тоник для чувствительной кожи лица, 400 мл",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The exact legacy Russian name is externally verified and translated. No current replacement, formula, package or SKU is inferred."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "400 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0210",
+      "originalName": "Балансирующий тоник с аминокислотами Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Balancing Tonic"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=56",
+      "officialTitle": "BALANCING TONIC",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Балансирующий тоник с аминокислотами ANGIOPHARM BALANCING TONIC",
+      "sources": [
+        {
+          "url": "https://perviyonline.ru/catalog/tonizirovanie_2/balansiruyushchiy_tonik_s_aminokislotami_angiopharm/",
+          "title": "Балансирующий тоник с аминокислотами ANGIOPHARM BALANCING TONIC",
+          "sourceKind": "retailer_product_page",
+          "method": "web_search_product_page",
+          "manufacturerCode": "MS01"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=56",
+          "title": "BALANCING TONIC",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 56,
+          "manufacturerCodes": [
+            "MS01",
+            "MS02",
+            "MV47"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Балансирующий тоник с аминокислотами ANGIOPHARM BALANCING TONIC",
+        "manufacturerFamilyCodes": [
+          "MS01",
+          "MS02",
+          "MV47"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Legacy MS01 is verified independently. The current AA21 Biome Balance Tonic is not used as a substitute.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002281",
+      "originalName": "Лосьон лимфодренаж для лица Angiopharm 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lymphatic Drainage Lotion"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+      "officialTitle": "LYMPHATIC DRAINAGE LOTION",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Лосьон лимфодренаж для лица, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/loson_limfodrenazh_dlya_litsa/",
+          "title": "Лосьон лимфодренаж для лица, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "DR01",
+          "snapshot": ".unlazy/b05-angiopharm/23.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+          "title": "LYMPHATIC DRAINAGE LOTION",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 32,
+          "manufacturerCodes": [
+            "DR01",
+            "DR02",
+            "MV18"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Лосьон лимфодренаж для лица, 200 мл",
+        "manufacturerFamilyCodes": [
+          "DR01",
+          "DR02",
+          "MV18"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002282",
+      "originalName": "Лосьон лимфодренажный для лица Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lymphatic Drainage Lotion"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+      "officialTitle": "LYMPHATIC DRAINAGE LOTION",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Лосьон лимфодренаж для лица, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/loson_limfodrenazh_dlya_litsa/",
+          "title": "Лосьон лимфодренаж для лица, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "DR01",
+          "snapshot": ".unlazy/b05-angiopharm/23.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+          "title": "LYMPHATIC DRAINAGE LOTION",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 32,
+          "manufacturerCodes": [
+            "DR01",
+            "DR02",
+            "MV18"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Лосьон лимфодренаж для лица, 200 мл",
+        "manufacturerFamilyCodes": [
+          "DR01",
+          "DR02",
+          "MV18"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002287",
+      "originalName": "Омолаживающий тоник Angiopharm 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Age Tonic"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=24",
+      "officialTitle": "ANTI AGE TONIC",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Омолаживающий тоник, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/omolazhivayushchiy_tonik/",
+          "title": "Омолаживающий тоник, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG01",
+          "snapshot": ".unlazy/b05-angiopharm/24.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=24",
+          "title": "ANTI AGE TONIC",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 24,
+          "manufacturerCodes": [
+            "AG01"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Омолаживающий тоник, 200 мл",
+        "manufacturerFamilyCodes": [
+          "AG01"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0211",
+      "originalName": "Осветляющий тоник для лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Whitening Tonic"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=36",
+      "officialTitle": "WHITENING TONIC",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Осветляющий тоник для лица, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/osvetlyayushchiy_tonik_dlya_litsa/",
+          "title": "Осветляющий тоник для лица, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "WH01",
+          "snapshot": ".unlazy/b05-angiopharm/240.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=36",
+          "title": "WHITENING TONIC",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 36,
+          "manufacturerCodes": [
+            "WH01"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Осветляющий тоник для лица, 200 мл",
+        "manufacturerFamilyCodes": [
+          "WH01"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Legacy WH01 title is used; current RR02 Brightening Tonic NEW is not substituted.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "gc002299",
+      "originalName": "Салициловый тонер 2 Angiopharm 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Salicylic Toner 2%"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=46",
+      "officialTitle": "SALICYLIC TONER",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Салициловый тонер 2%, 100 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/salitsilovyy_toner_2/",
+          "title": "Салициловый тонер 2%, 100 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA02",
+          "snapshot": ".unlazy/b05-angiopharm/120.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=46",
+          "title": "SALICYLIC TONER",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 46,
+          "manufacturerCodes": [
+            "AA02"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Салициловый тонер 2%, 100 мл",
+        "manufacturerFamilyCodes": [
+          "AA02"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "displayName": "Salicylic Toner 2%",
+      "concentrationEvidence": "2% salicylic acid appears in both the official Russian page title and English catalogue entry. Added as a distinguishing qualifier.",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.390Z"
+    },
+    {
+      "productId": "parent-0212",
+      "originalName": "Тоник для проблемной кожи с салициловой кислотой Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Salicylic Tonic"
+      },
+      "provenance": "official_english_legacy",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=46",
+      "officialTitle": "SALICYLIC TONIC",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Тоник для проблемной кожи, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/tonik_dlya_problemnoy_kozhi/",
+          "title": "Тоник для проблемной кожи, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MV60",
+          "snapshot": ".unlazy/b05-angiopharm/28.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=46",
+          "title": "SALICYLIC TONIC",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 46,
+          "manufacturerCodes": [
+            "AA12",
+            "AA01",
+            "MV60",
+            "MV37"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Тоник для проблемной кожи, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AA12",
+          "AA01",
+          "MV60",
+          "MV37"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "aliasVerified": true,
+      "currentOfficialTitle": "ANTI ACNE TONIC",
+      "aliasSourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=46",
+      "identityNote": "The English catalogue explicitly links SALICYLIC TONIC to ANTI ACNE TONIC and states the formula has not changed. The legacy name is retained; no formula data are added.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002246",
+      "originalName": "Антикуперозная сыворотка для лица Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Couperose Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=42",
+      "officialTitle": "ANTI COUPEROSE SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антикуперозная сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antikuperoznaya_syvorotka/",
+          "title": "Антикуперозная сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AC02",
+          "snapshot": ".unlazy/b05-angiopharm/47.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=42",
+          "title": "ANTI COUPEROSE SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 42,
+          "manufacturerCodes": [
+            "AC02"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антикуперозная сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AC02"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000004",
+      "originalName": "Антиоксидантная защитная сыворотка Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Antioxidant Defense Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=60",
+      "officialTitle": "ANTIOXIDANT DEFENSE SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антиоксидантная защитная сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antioksidantnaya_zashchitnaya_syvorotka/",
+          "title": "Антиоксидантная защитная сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AO03",
+          "snapshot": ".unlazy/b05-angiopharm/238.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=60",
+          "title": "ANTIOXIDANT DEFENSE SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 60,
+          "manufacturerCodes": [
+            "AO03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антиоксидантная защитная сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AO03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002251",
+      "originalName": "Восстанавливающая сыворотка с ПДРН Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm DNA Repair Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=26",
+      "officialTitle": "DNA REPAIR SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Восстанавливающая сыворотка с ПДРН, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/vosstanavlivayushchaya_syvorotka_s_pdrn/",
+          "title": "Восстанавливающая сыворотка с ПДРН, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG04",
+          "snapshot": ".unlazy/b05-angiopharm/43.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=26",
+          "title": "DNA REPAIR SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 26,
+          "manufacturerCodes": [
+            "AG04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Восстанавливающая сыворотка с ПДРН, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AG04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002260",
+      "originalName": "Детокс-сыворотка Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Detox Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=36",
+      "officialTitle": "DETOX SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Детокс сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/detoks_syvorotka/",
+          "title": "Детокс сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "WH02",
+          "snapshot": ".unlazy/b05-angiopharm/61.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=36",
+          "title": "DETOX SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 36,
+          "manufacturerCodes": [
+            "WH02"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Детокс сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "WH02"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000010",
+      "originalName": "Дренажная сыворотка Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Drainage Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+      "officialTitle": "DRAINAGE SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Дренажная сыворотка, 5 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/drenazhnaya_syvorotka/",
+          "title": "Дренажная сыворотка, 5 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MV19",
+          "snapshot": ".unlazy/b05-angiopharm/44.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=32",
+          "title": "DRAINAGE SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 32,
+          "manufacturerCodes": [
+            "DR03",
+            "MV19"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дренажная сыворотка, 5 мл",
+        "manufacturerFamilyCodes": [
+          "DR03",
+          "MV19"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000018",
+      "originalName": "Лифтинг сыворотка Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lifting Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=25",
+      "officialTitle": "LIFTING SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Лифтинг сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/lifting_syvorotka/",
+          "title": "Лифтинг сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG03",
+          "snapshot": ".unlazy/b05-angiopharm/37.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=25",
+          "title": "LIFTING SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 25,
+          "manufacturerCodes": [
+            "AG03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Лифтинг сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AG03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "parent-0218",
+      "originalName": "Мультипептидная омолаживающая сыворотка для лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Multipeptide Anti Aging Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=25",
+      "officialTitle": "MULTIPEPTIDE ANTI AGING SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Мультипептидная омолаживающая сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/multipeptidnaya_omolazhivayushchaya_syvorotka/",
+          "title": "Мультипептидная омолаживающая сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG02",
+          "snapshot": ".unlazy/b05-angiopharm/41.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=25",
+          "title": "MULTIPEPTIDE ANTI AGING SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 25,
+          "manufacturerCodes": [
+            "AG02"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Мультипептидная омолаживающая сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AG02"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "5 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002302",
+      "originalName": "Сыворотка с витамином С 10 Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Vitamin C Serum 10%"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=61",
+      "officialTitle": "VITAMIN C SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Сыворотка с витамином С, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/syvorotka_s_vitaminom_s/",
+          "title": "Сыворотка с витамином С, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AO04",
+          "snapshot": ".unlazy/b05-angiopharm/55.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=61",
+          "title": "VITAMIN C SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 61,
+          "manufacturerCodes": [
+            "AO04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Сыворотка с витамином С, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AO04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "displayName": "Vitamin C Serum 10%",
+      "concentrationEvidence": "The official English entry explicitly gives Vitamin C (3-O Ethyl Ascorbic Acid) 10%; this confirms the distinguishing 10 in the Grace name.",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002303",
+      "originalName": "Ангиофарм Сыворотка с ниацинамидом 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Niacinamide Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=47",
+      "officialTitle": "NIACINAMIDE SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Сыворотка с ниацинамидом, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/syvorotka_s_niatsinamidom/",
+          "title": "Сыворотка с ниацинамидом, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA04",
+          "snapshot": ".unlazy/b05-angiopharm/48.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=47",
+          "title": "NIACINAMIDE SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 47,
+          "manufacturerCodes": [
+            "AA04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Сыворотка с ниацинамидом, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AA04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002306",
+      "originalName": "Увлажняющая сыворотка Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Moisturizing Serum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=57",
+      "officialTitle": "MOISTURIZING SERUM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Увлажняющая сыворотка, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/uvlazhnyayushchaya_syvorotka/",
+          "title": "Увлажняющая сыворотка, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MS03",
+          "snapshot": ".unlazy/b05-angiopharm/52.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=57",
+          "title": "MOISTURIZING SERUM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 57,
+          "manufacturerCodes": [
+            "MS03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Увлажняющая сыворотка, 30 мл",
+        "manufacturerFamilyCodes": [
+          "MS03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "parent-0227",
+      "originalName": "Азелаиновый крем для чувствительной кожи Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Azelaine Soft Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=44",
+      "officialTitle": "AZELAINE SOFT CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Азелаиновый крем для чувствительной кожи (10%), 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/azelainovyy_krem_dlya_chuvstvitelnoy_kozhi_10_/",
+          "title": "Азелаиновый крем для чувствительной кожи (10%), 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "SE04",
+          "snapshot": ".unlazy/b05-angiopharm/82.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=44",
+          "title": "AZELAINE SOFT CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 44,
+          "manufacturerCodes": [
+            "SE04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Азелаиновый крем для чувствительной кожи (10%), 50 мл",
+        "manufacturerFamilyCodes": [
+          "SE04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Sensitive-skin azelaic cream is SE04 with 10% azelaic acid, distinct from AA09 Azelaine Cream 20%.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        },
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002247",
+      "originalName": "Антикуперозный крем Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Couperose Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=43",
+      "officialTitle": "ANTI COUPEROSE CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антикуперозный крем, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antikuperoznyy_krem/",
+          "title": "Антикуперозный крем, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AC03",
+          "snapshot": ".unlazy/b05-angiopharm/79.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=43",
+          "title": "ANTI COUPEROSE CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 43,
+          "manufacturerCodes": [
+            "AC03",
+            "AC04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антикуперозный крем, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AC03",
+          "AC04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000006",
+      "originalName": "Антиоксидантный крем с витамином А С Е Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Antioxidant Vitamin Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=61",
+      "officialTitle": "ANTIOXIDANT VITAMIN CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антиоксидантный крем с витаминами А,Е,C (NEW), 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antioksidantnyy_krem_s_vitaminami_a_e_c_new/",
+          "title": "Антиоксидантный крем с витаминами А,Е,C (NEW), 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AO07",
+          "snapshot": ".unlazy/b05-angiopharm/75.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=61",
+          "title": "ANTIOXIDANT VITAMIN CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 61,
+          "manufacturerCodes": [
+            "AO07",
+            "AO05"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антиоксидантный крем с витаминами А,Е,C (NEW), 50 мл",
+        "manufacturerFamilyCodes": [
+          "AO07",
+          "AO05"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "editionLimitation": "The catalogue lists AO07 (AO05). Only the shared product name is used. Whether the Grace stock has the old or new formula is not verified; no ingredients or NEW qualifier are imported.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002252",
+      "originalName": "Восстанавливающий крем с церамидами Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Ceramide Repair Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=53",
+      "officialTitle": "CERAMIDE REPAIR CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Восстанавливающий крем с церамидами, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/vosstanavlivayushchiy_krem_s_tseramidami/",
+          "title": "Восстанавливающий крем с церамидами, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CT05",
+          "snapshot": ".unlazy/b05-angiopharm/81.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=53",
+          "title": "CERAMIDE REPAIR CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 53,
+          "manufacturerCodes": [
+            "CT05"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Восстанавливающий крем с церамидами, 50 мл",
+        "manufacturerFamilyCodes": [
+          "CT05"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000011",
+      "originalName": "Крем для жирной и комбинированной кожи Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Oily&Combination Skin Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=49",
+      "officialTitle": "OILY&COMBINATION SKIN CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем для жирной и комбинированной кожи, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_dlya_zhirnoy_i_kombinirovannoy_kozhi/",
+          "title": "Крем для жирной и комбинированной кожи, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA08",
+          "snapshot": ".unlazy/b05-angiopharm/100.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=49",
+          "title": "OILY&COMBINATION SKIN CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 49,
+          "manufacturerCodes": [
+            "AA08"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для жирной и комбинированной кожи, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AA08"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc000012",
+      "originalName": "Крем для зрелой кожи Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Mature Skin Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=27",
+      "officialTitle": "MATURE SKIN CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем для зрелой кожи, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_dlya_zreloy_kozhi/",
+          "title": "Крем для зрелой кожи, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG07",
+          "snapshot": ".unlazy/b05-angiopharm/68.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=27",
+          "title": "MATURE SKIN CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 27,
+          "manufacturerCodes": [
+            "AG18",
+            "AG07"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для зрелой кожи, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AG18",
+          "AG07"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "editionLimitation": "The English catalogue explicitly notes a formula change starting Q1 2026 and lists AG18 (AG07). The shared product name is confirmed for both; formula and edition of Grace stock are not identified.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002267",
+      "originalName": "Крем для чувствительной кожи лица Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Sensitive Skin Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=44",
+      "officialTitle": "SENSITIVE SKIN CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем для чувствительной кожи, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_dlya_chuvstvitelnoy_kozhi/",
+          "title": "Крем для чувствительной кожи, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "SE03",
+          "snapshot": ".unlazy/b05-angiopharm/96.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=44",
+          "title": "SENSITIVE SKIN CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 44,
+          "manufacturerCodes": [
+            "SE03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем для чувствительной кожи, 50 мл",
+        "manufacturerFamilyCodes": [
+          "SE03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Legacy SE03 source used; current SE09 NEW formula is not substituted.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002270",
+      "originalName": "Крем с азелаиновой кислотой 20 Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Azelaine Cream 20%"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+      "officialTitle": "AZELAINE CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем с азелаиновой кислотой 20%, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_s_azelainovoy_kislotoy_20/",
+          "title": "Крем с азелаиновой кислотой 20%, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA09",
+          "snapshot": ".unlazy/b05-angiopharm/53.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+          "title": "AZELAINE CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 48,
+          "manufacturerCodes": [
+            "AA09",
+            "MV41"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем с азелаиновой кислотой 20%, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AA09",
+          "MV41"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "displayName": "Azelaine Cream 20%",
+      "concentrationEvidence": "20% azelaic acid is explicit in the Russian title and English product entry.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002271",
+      "originalName": "Крем с азелаиновой кислотой Angiopharm 7 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Azelaine Cream 20%"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+      "officialTitle": "AZELAINE CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "КРЕМ С АЗЕЛАИНОВОЙ КИСЛОТОЙ, 7 МЛ",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/katalog/angiofarm?product_id=376",
+          "title": "КРЕМ С АЗЕЛАИНОВОЙ КИСЛОТОЙ, 7 МЛ",
+          "sourceKind": "official_russian_page",
+          "method": "web_search_indexed_legacy_product_page",
+          "manufacturerCode": "MV41"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+          "title": "AZELAINE CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 48,
+          "manufacturerCodes": [
+            "AA09",
+            "MV41"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "КРЕМ С АЗЕЛАИНОВОЙ КИСЛОТОЙ, 7 МЛ",
+        "manufacturerFamilyCodes": [
+          "AA09",
+          "MV41"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "displayName": "Azelaine Cream 20%",
+      "concentrationEvidence": "The exact official legacy 7 ml product MV41 explicitly says 20% azelaic acid. This distinguishes it from SE04 10% sensitive-skin cream.",
+      "graceSizes": [
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "gc002272",
+      "originalName": "Крем с бакучиолом Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Bakuchiol Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=40",
+      "officialTitle": "BAKUCHIOL CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем с бакучиолом, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_s_bakuchiolom/",
+          "title": "Крем с бакучиолом, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "RS08",
+          "snapshot": ".unlazy/b05-angiopharm/91.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=40",
+          "title": "BAKUCHIOL CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 40,
+          "manufacturerCodes": [
+            "RS08"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем с бакучиолом, 50 мл",
+        "manufacturerFamilyCodes": [
+          "RS08"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "parent-0229",
+      "originalName": "Крем-комфорт с комплексом омега-3 6 9 Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cream–Comfort Omega 3–6–9"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=52",
+      "officialTitle": "CREAM–COMFORT OMEGA 3–6–9",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем-комфорт с комплексом омега 3-6-9, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_komfort_s_kompleksom_omega_3_6_9/",
+          "title": "Крем-комфорт с комплексом омега 3-6-9, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CT02",
+          "snapshot": ".unlazy/b05-angiopharm/73.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=52",
+          "title": "CREAM–COMFORT OMEGA 3–6–9",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 52,
+          "manufacturerCodes": [
+            "CT02",
+            "CT03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем-комфорт с комплексом омега 3-6-9, 50 мл",
+        "manufacturerFamilyCodes": [
+          "CT02",
+          "CT03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        },
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.391Z"
+    },
+    {
+      "productId": "parent-0230",
+      "originalName": "Ламеллярный крем для комбинированной кожи Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lamellar Cream for Combination Skin"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=52",
+      "officialTitle": "LAMELLAR CREAM FOR COMBINATION SKIN",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Ламеллярный крем для комбинированной кожи, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/lamellyarnyy_krem_dlya_kombinirovannoy_kozhi/",
+          "title": "Ламеллярный крем для комбинированной кожи, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CT01",
+          "snapshot": ".unlazy/b05-angiopharm/92.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=52",
+          "title": "LAMELLAR CREAM FOR COMBINATION SKIN",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 52,
+          "manufacturerCodes": [
+            "CT01"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Ламеллярный крем для комбинированной кожи, 50 мл",
+        "manufacturerFamilyCodes": [
+          "CT01"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        },
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "parent-0231",
+      "originalName": "Лимфодренажный крем для лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lymphatic Drainage Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=33",
+      "officialTitle": "LYMPHATIC DRAINAGE CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Лимфодренажный крем для лица, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/limfodrenazhnyy_krem_dlya_litsa/",
+          "title": "Лимфодренажный крем для лица, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "DR04",
+          "snapshot": ".unlazy/b05-angiopharm/71.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=33",
+          "title": "LYMPHATIC DRAINAGE CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 33,
+          "manufacturerCodes": [
+            "DR04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF.",
+          "titleOriginal": "LYMPHATIC DRAINAGE СREAM"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Лимфодренажный крем для лица, 50 мл",
+        "manufacturerFamilyCodes": [
+          "DR04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        },
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z",
+      "officialTitleOriginal": "LYMPHATIC DRAINAGE СREAM",
+      "normalizationNote": "The official English catalog p33 spells СREAM with Cyrillic С (U+0421). This visually identical letter is normalized to Latin C in officialTitle and display copy. Source DR04/MV20 identifies the same lymphatic drainage cream."
+    },
+    {
+      "productId": "gc000017",
+      "originalName": "Лифтинг крем Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lifting Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=28",
+      "officialTitle": "LIFTING CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Лифтинг крем, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/lifting_krem/",
+          "title": "Лифтинг крем, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG09",
+          "snapshot": ".unlazy/b05-angiopharm/72.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=28",
+          "title": "LIFTING CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 28,
+          "manufacturerCodes": [
+            "AG09"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Лифтинг крем, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AG09"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002285",
+      "originalName": "Мультипептидный омолаживающий крем для лица Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Multipeptide Anti Aging Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=26",
+      "officialTitle": "MULTIPEPTIDE ANTI AGING CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Мультипептидный омолаживающий крем, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/multipeptidnyy_omolazhivayushchiy_krem/",
+          "title": "Мультипептидный омолаживающий крем, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG05",
+          "snapshot": ".unlazy/b05-angiopharm/65.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=26",
+          "title": "MULTIPEPTIDE ANTI AGING CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 26,
+          "manufacturerCodes": [
+            "AG05",
+            "AG06"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Мультипептидный омолаживающий крем, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AG05",
+          "AG06"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002288",
+      "originalName": "Осветляющий крем для лица Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Whitening Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=37",
+      "officialTitle": "WHITENING CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Осветляющий крем для лица, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/osvetlyayushchiy_krem_dlya_litsa/",
+          "title": "Осветляющий крем для лица, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "WH03",
+          "snapshot": ".unlazy/b05-angiopharm/99.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=37",
+          "title": "WHITENING CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 37,
+          "manufacturerCodes": [
+            "WH03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Осветляющий крем для лица, 50 мл",
+        "manufacturerFamilyCodes": [
+          "WH03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "parent-0232",
+      "originalName": "Увлажняющий крем для лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Moisturizing Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=58",
+      "officialTitle": "MOISTURIZING CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Увлажняющий крем, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/uvlazhnyayushchiy_krem/",
+          "title": "Увлажняющий крем, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MS06",
+          "snapshot": ".unlazy/b05-angiopharm/85.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=58",
+          "title": "MOISTURIZING CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 58,
+          "manufacturerCodes": [
+            "MS06",
+            "MS07"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Увлажняющий крем, 50 мл",
+        "manufacturerFamilyCodes": [
+          "MS06",
+          "MS07"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        },
+        {
+          "label": "7 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc000003",
+      "originalName": "Активная эмульсия для проблемной кожи Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Active Anti Acne Emulsion"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+      "officialTitle": "ACTIVE ANTI ACNE EMULSION",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Активная эмульсия для проблемной кожи, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/aktivnaya_emulsiya_dlya_problemnoy_kozhi/",
+          "title": "Активная эмульсия для проблемной кожи, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA05",
+          "snapshot": ".unlazy/b05-angiopharm/59.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=48",
+          "title": "ACTIVE ANTI ACNE EMULSION",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 48,
+          "manufacturerCodes": [
+            "AA05"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Активная эмульсия для проблемной кожи, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AA05"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002259",
+      "originalName": "Гель для холодного гидрирования Angiopharm 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cold Hydrogenation Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=22",
+      "officialTitle": "COLD HYDROGENATION GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель холодного гидрирования, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_kholodnogo_gidrirovaniya/",
+          "title": "Гель холодного гидрирования, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL19",
+          "snapshot": ".unlazy/b05-angiopharm/20.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=22",
+          "title": "COLD HYDROGENATION GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 22,
+          "manufacturerCodes": [
+            "CL19"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель холодного гидрирования, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL19"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "normalizationNote": "The manufacturer heading is COLD НYDROGENATION GEL; the visually identical Cyrillic Н was normalized to Latin H. The wording Hydrogenation is preserved from the official English label.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002273",
+      "originalName": "Крем-гель для проблемной кожи Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Acne Cream Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=49",
+      "officialTitle": "ANTI ACNE CREAM GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем-гель для проблемной кожи лица, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_gel_dlya_problemnoy_kozhi_litsa/",
+          "title": "Крем-гель для проблемной кожи лица, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AA07",
+          "snapshot": ".unlazy/b05-angiopharm/98.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=49",
+          "title": "ANTI ACNE CREAM GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 49,
+          "manufacturerCodes": [
+            "AA06",
+            "AA07"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем-гель для проблемной кожи лица, 200 мл",
+        "manufacturerFamilyCodes": [
+          "AA06",
+          "AA07"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "parent-0238",
+      "originalName": "Легкий увлажняющий флюид эмульсия или гель для лица Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Light Moisturizing Fluid"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=57",
+      "officialTitle": "LIGHT MOISTURIZING FLUID",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Легкий увлажняющий флюид, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/legkiy_uvlazhnyayushchiy_flyuid/",
+          "title": "Легкий увлажняющий флюид, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MS04",
+          "snapshot": ".unlazy/b05-angiopharm/97.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=57",
+          "title": "LIGHT MOISTURIZING FLUID",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 57,
+          "manufacturerCodes": [
+            "MS04",
+            "MS05"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Легкий увлажняющий флюид, 50 мл",
+        "manufacturerFamilyCodes": [
+          "MS04",
+          "MS05"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002278",
+      "originalName": "Легкий крем для кожи вокруг глаз Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Eye Light Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=30",
+      "officialTitle": "EYE LIGHT CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Легкий крем для кожи вокруг глаз, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/legkiy_krem_dlya_kozhi_vokrug_glaz/",
+          "title": "Легкий крем для кожи вокруг глаз, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG13",
+          "snapshot": ".unlazy/b05-angiopharm/101.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=30",
+          "title": "EYE LIGHT CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 30,
+          "manufacturerCodes": [
+            "AG13"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Легкий крем для кожи вокруг глаз, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AG13"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002286",
+      "originalName": "Мультипептидный омолаживающий крем для области вокруг глаз Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Eye Multipeptide Anti Aging Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=29",
+      "officialTitle": "EYE MULTIPEPTIDE ANTI AGING CREAM",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Мультипептидный омолаживающий крем для кожи вокруг глаз, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/multipeptidnyy_omolazhivayushchiy_krem_dlya_kozhi_vokrug_glaz/",
+          "title": "Мультипептидный омолаживающий крем для кожи вокруг глаз, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG12",
+          "snapshot": ".unlazy/b05-angiopharm/69.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=29",
+          "title": "EYE MULTIPEPTIDE ANTI AGING CREAM",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 29,
+          "manufacturerCodes": [
+            "AG12"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Мультипептидный омолаживающий крем для кожи вокруг глаз, 30 мл",
+        "manufacturerFamilyCodes": [
+          "AG12"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc000005",
+      "originalName": "Антиоксидантная маска с витамином А С Е Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Antioxidant Vitamin Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=62",
+      "officialTitle": "ANTIOXIDANT VITAMIN MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антиоксидантная маска с витаминами А,Е,С, 75 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antioksidantnaya_maska_s_vitaminami_a_e_s/",
+          "title": "Антиоксидантная маска с витаминами А,Е,С, 75 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AO06",
+          "snapshot": ".unlazy/b05-angiopharm/137.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=62",
+          "title": "ANTIOXIDANT VITAMIN MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 62,
+          "manufacturerCodes": [
+            "AO06"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антиоксидантная маска с витаминами А,Е,С, 75 мл",
+        "manufacturerFamilyCodes": [
+          "AO06"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002250",
+      "originalName": "Восстанавливающая маска для чувствительной кожи Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Sensitive Skin Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=45",
+      "officialTitle": "SENSITIVE SKIN MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Восстанавливающая маска для чувствительной кожи, 75 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/vosstanavlivayushchaya_maska_dlya_chuvstvitelnoy_kozhi/",
+          "title": "Восстанавливающая маска для чувствительной кожи, 75 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "SE05",
+          "snapshot": ".unlazy/b05-angiopharm/140.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=45",
+          "title": "SENSITIVE SKIN MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 45,
+          "manufacturerCodes": [
+            "SE05",
+            "SE06"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Восстанавливающая маска для чувствительной кожи, 75 мл",
+        "manufacturerFamilyCodes": [
+          "SE05",
+          "SE06"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc000009",
+      "originalName": "Дренажная маска Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Drainage Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=33",
+      "officialTitle": "DRAINAGE MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Дренажная маска, 7 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/drenazhnaya_maska/",
+          "title": "Дренажная маска, 7 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MV21",
+          "snapshot": ".unlazy/b05-angiopharm/136.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=33",
+          "title": "DRAINAGE MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 33,
+          "manufacturerCodes": [
+            "DR05",
+            "DR06",
+            "MV21"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Дренажная маска, 7 мл",
+        "manufacturerFamilyCodes": [
+          "DR05",
+          "DR06",
+          "MV21"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002261",
+      "originalName": "Корректирующая крем-маска Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Correcting Cream-Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=37",
+      "officialTitle": "CORRECTING CREAM-MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Корректирующая крем-маска",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/image/domashniy-uhod-angiopharm.pdf#page=22",
+          "title": "Корректирующая крем-маска",
+          "sourceKind": "official_russian_catalog",
+          "method": "web_search_indexed_pdf",
+          "manufacturerCode": "WH04"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=37",
+          "title": "CORRECTING CREAM-MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 37,
+          "manufacturerCodes": [
+            "WH04"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Корректирующая крем-маска",
+        "manufacturerFamilyCodes": [
+          "WH04"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "parent-0243",
+      "originalName": "Омолаживающая маска Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Aging Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=30",
+      "officialTitle": "ANTI AGING MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Омолаживающая маска, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/omolazhivayushchaya_maska/",
+          "title": "Омолаживающая маска, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "AG15",
+          "snapshot": ".unlazy/b05-angiopharm/141.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=30",
+          "title": "ANTI AGING MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 30,
+          "manufacturerCodes": [
+            "AG14",
+            "AG15"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Омолаживающая маска, 200 мл",
+        "manufacturerFamilyCodes": [
+          "AG14",
+          "AG15"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "7 мл"
+        },
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "parent-0244",
+      "originalName": "Очищающая маска для проблемной кожи Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cleansing Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=50",
+      "officialTitle": "CLEANSING MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Angiopharm Очищающая маска для проблемной кожи, 75 мл",
+      "sources": [
+        {
+          "url": "https://www.gclinic.ru/tovary-internet-magazina/angiopharm/angiopharm-cleasing-mask-75ml",
+          "title": "Angiopharm Очищающая маска для проблемной кожи, 75 мл",
+          "sourceKind": "retailer_product_page",
+          "method": "web_search_product_page",
+          "manufacturerCode": "AA10"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=50",
+          "title": "CLEANSING MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 50,
+          "manufacturerCodes": [
+            "AA10",
+            "AA11"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Angiopharm Очищающая маска для проблемной кожи, 75 мл",
+        "manufacturerFamilyCodes": [
+          "AA10",
+          "AA11"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "Legacy AA10/AA11 product is verified. Current AA18 Cleansing Mask page is not used as the identity source.",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "7 мл"
+        },
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc000025",
+      "originalName": "Увлажняющая маска Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Moisturizing Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=58",
+      "officialTitle": "MOISTURIZING MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Увлажняющая маска, 75 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/uvlazhnyayushchaya_maska/",
+          "title": "Увлажняющая маска, 75 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MS08",
+          "snapshot": ".unlazy/b05-angiopharm/143.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=58",
+          "title": "MOISTURIZING MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 58,
+          "manufacturerCodes": [
+            "MS08",
+            "MS09"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Увлажняющая маска, 75 мл",
+        "manufacturerFamilyCodes": [
+          "MS08",
+          "MS09"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002310",
+      "originalName": "Успокаивающая антикуперозная маска Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Anti Couperose Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=43",
+      "officialTitle": "ANTI COUPEROSE MASK",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Успокаивающая антикуперозная маска, 7 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/uspokaivayushchaya_antikuperoznaya_maska/",
+          "title": "Успокаивающая антикуперозная маска, 7 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MV32",
+          "snapshot": ".unlazy/b05-angiopharm/138.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=43",
+          "title": "ANTI COUPEROSE MASK",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 43,
+          "manufacturerCodes": [
+            "AC05",
+            "AC06",
+            "MV32"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Успокаивающая антикуперозная маска, 7 мл",
+        "manufacturerFamilyCodes": [
+          "AC05",
+          "AC06",
+          "MV32"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002311",
+      "originalName": "Энзимная очищающая пудра Angiopharm 40 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Enzyme Powder Wash"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=20",
+      "officialTitle": "ENZYME POWDER WASH",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Энзимная очищающая пудра, 40 г",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/enzimnaya_ochishchayushchaya_pudra/",
+          "title": "Энзимная очищающая пудра, 40 г",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL15",
+          "snapshot": ".unlazy/b05-angiopharm/18.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=20",
+          "title": "ENZYME POWDER WASH",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 20,
+          "manufacturerCodes": [
+            "CL15"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Энзимная очищающая пудра, 40 г",
+        "manufacturerFamilyCodes": [
+          "CL15"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "sizeLimitation": "Manufacturer labels 40 g whereas Grace says 40 ml. This is recorded as a source discrepancy and not corrected; only the product name is verified.",
+      "graceSizes": [
+        {
+          "label": "40 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.392Z"
+    },
+    {
+      "productId": "gc002274",
+      "originalName": "Крем-гоммаж с полирующим эффектом Angiopharm 75 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Refining Skin Polish"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=20",
+      "officialTitle": "REFINING SKIN POLISH",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Крем-гоммаж с полирующим эффектом, 75 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/krem_gommazh_s_poliruyushchim_effektom/",
+          "title": "Крем-гоммаж с полирующим эффектом, 75 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL16",
+          "snapshot": ".unlazy/b05-angiopharm/16.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=20",
+          "title": "REFINING SKIN POLISH",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 20,
+          "manufacturerCodes": [
+            "CL16"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Крем-гоммаж с полирующим эффектом, 75 мл",
+        "manufacturerFamilyCodes": [
+          "CL16"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002296",
+      "originalName": "Очищающий крем микропилинг Angiopharm 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Cleansing Micropeeling Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Очищающий крем микропилинг pH 3.8-4.3",
+      "sourceUrl": "https://0370.ru/doctors/kosmetolog/angiopharm/",
+      "sourceTitle": "Очищающий крем микропилинг pH 3.8-4.3",
+      "sourceKind": "clinic_catalog_listing",
+      "sourceMethod": "web_search_catalog_listing",
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Очищающий крем микропилинг pH 3.8-4.3",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The exact legacy Russian name is externally verified and translated. No current replacement, formula, package or SKU is inferred."
+      },
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002297",
+      "originalName": "Пилинг выходного дня Angiopharm 15 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Weekend Peeling"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=66",
+      "officialTitle": "WEEKEND PEELING pH 3.0–3.5",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Пилинг выходного дня, 15 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/piling_vykhodnogo_dnya/",
+          "title": "Пилинг выходного дня, 15 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "PL02",
+          "snapshot": ".unlazy/b05-angiopharm/119.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=66",
+          "title": "WEEKEND PEELING",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 66,
+          "manufacturerCodes": [
+            "PL02",
+            "PL03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Пилинг выходного дня, 15 мл",
+        "manufacturerFamilyCodes": [
+          "PL02",
+          "PL03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "The product name is taken from the official heading. pH is a catalogue characteristic and is not added to the Grace name.",
+      "graceSizes": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002298",
+      "originalName": "Салициловый пилинг 15 Angiopharm 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Salicylic Peeling 15%"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=71",
+      "officialTitle": "SALICYLIC PEELING 15%",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Пилинг салициловый, 15%, 30 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/piling_salitsilovyy_15/",
+          "title": "Пилинг салициловый, 15%, 30 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "PL13",
+          "snapshot": ".unlazy/b05-angiopharm/126.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=71",
+          "title": "SALICYLIC PEELING 15%",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 71,
+          "manufacturerCodes": [
+            "PL13"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Пилинг салициловый, 15%, 30 мл",
+        "manufacturerFamilyCodes": [
+          "PL13"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002659",
+      "originalName": "Гель с молочной кислотой Angiopharm 100 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Lactic Acid Cleansing Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+      "officialTitle": "LACTIC ACID CLEANSING GEL",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Гель для умывания с молочной кислотой, 200 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/gel_dlya_umyvaniya_s_molochnoy_kislotoy/",
+          "title": "Гель для умывания с молочной кислотой, 200 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "CL09",
+          "snapshot": ".unlazy/b05-angiopharm/7.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=18",
+          "title": "LACTIC ACID CLEANSING GEL",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 18,
+          "manufacturerCodes": [
+            "CL08",
+            "CL09",
+            "CL10"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Гель для умывания с молочной кислотой, 200 мл",
+        "manufacturerFamilyCodes": [
+          "CL08",
+          "CL09",
+          "CL10"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "identityNote": "The official English family explicitly includes the 100 ml CL08 gel. A retailer listing independently names the same 100 ml Lactic Acid Cleansing Gel; no additional concentration is inferred.",
+      "corroboratingSourceUrl": "https://mycremebar.ru/brend/angiopharm/page/3/",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002300",
+      "originalName": "Солнцезащитный крем СПФ 30 Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Sunscreen Matrix Cream SPF30"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=64",
+      "officialTitle": "SUNSCREEN MATRIX CREAM SPF30",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Солнцезащитный крем СПФ30 III, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/solntsezashchitnyy_krem_spf30_iii/",
+          "title": "Солнцезащитный крем СПФ30 III, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "SPF03",
+          "snapshot": ".unlazy/b05-angiopharm/106.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=64",
+          "title": "SUNSCREEN MATRIX CREAM SPF30",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 64,
+          "manufacturerCodes": [
+            "SPF03"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Солнцезащитный крем СПФ30 III, 50 мл",
+        "manufacturerFamilyCodes": [
+          "SPF03"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "editionLimitation": "Current Russian heading contains III; Grace omits a generation. Only the cream/SPF30 name family is verified. UV filter formula and generation of Grace stock are not asserted.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "gc002301",
+      "originalName": "Солнцезащитный крем СПФ 50 Angiopharm 50 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Sunscreen Matrix Cream SPF50"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=63",
+      "officialTitle": "SUNSCREEN MATRIX CREAM SPF50",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Солнцезащитный крем СПФ50 IV, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/solntsezashchitnyy_krem_spf50_iv/",
+          "title": "Солнцезащитный крем СПФ50 IV, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "SPF02",
+          "snapshot": ".unlazy/b05-angiopharm/107.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=63",
+          "title": "SUNSCREEN MATRIX CREAM SPF50",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 63,
+          "manufacturerCodes": [
+            "SPF02"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Солнцезащитный крем СПФ50 IV, 50 мл",
+        "manufacturerFamilyCodes": [
+          "SPF02"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "editionLimitation": "Current Russian heading contains IV; Grace omits a generation. Only the cream/SPF50 name family is verified. UV filter formula and generation of Grace stock are not asserted.",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    },
+    {
+      "productId": "parent-0324",
+      "originalName": "Антиоксидантный увлажняющий лосьон Angiopharm",
+      "decision": "verified",
+      "copy": {
+        "en": "Angiopharm Antioxidant Moisturizing Lotion"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=60",
+      "officialTitle": "ANTIOXIDANT MOISTURIZING LOTION",
+      "sourceKind": "official_english_catalog",
+      "sourceMethod": "web_search_indexed_pdf",
+      "ruOriginal": "Антиоксидантный увлажняющий лосьон, 50 мл",
+      "sources": [
+        {
+          "url": "https://angiopharm.com/product/antioksidantnyy_uvlazhnyayushchiy_loson/",
+          "title": "Антиоксидантный увлажняющий лосьон, 50 мл",
+          "sourceKind": "official_russian_page",
+          "method": "direct_http_html",
+          "manufacturerCode": "MV54",
+          "snapshot": ".unlazy/b05-angiopharm/221.html"
+        },
+        {
+          "url": "https://angiopharm.com/image/catalog_angiofarm_eng.pdf#page=60",
+          "title": "ANTIOXIDANT MOISTURIZING LOTION",
+          "sourceKind": "official_english_catalog",
+          "method": "web_search_indexed_pdf",
+          "catalogueEdition": "2025 / 2026",
+          "page": 60,
+          "manufacturerCodes": [
+            "AO01",
+            "AO02",
+            "MV54"
+          ],
+          "liveAvailability": "Old direct PDF URL returned HTTP 404. Title and codes verified in indexed official PDF text, not a downloaded live PDF."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Angiopharm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "verifiedRussianName": "Антиоксидантный увлажняющий лосьон, 50 мл",
+        "manufacturerFamilyCodes": [
+          "AO01",
+          "AO02",
+          "MV54"
+        ],
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Manufacturer codes bridge Russian and English source labels; they are not matched to Grace or 1C SKUs. Exact packaging, formula, edition and commercial variant are not asserted."
+      },
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "50 мл"
+        }
+      ],
+      "reviewedAt": "2026-12-02T21:00:55.393Z"
+    }
+  ]
+}

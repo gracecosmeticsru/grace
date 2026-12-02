@@ -8,7 +8,8 @@ import {ProductImage} from './product-card';
 import {Skeleton} from './ui/skeleton';
 import {formatPrice} from '@/lib/pricing';
 import {variantProductUrl} from '@/lib/variant-product';
-import {demoInventory, stockNotice} from '@/lib/demo-inventory';
+import {isProductVisible} from '@/lib/product-visibility';
+
 import {
   checkoutTotal, checkoutUnavailableMessage, emptyCheckoutFields, prepareGuestOrder, submitGuestOrder,
   type CheckoutErrors, type CheckoutFields,
@@ -19,8 +20,11 @@ import {confirmOrderQuote, createOrderClient, orderSubmission} from '@/lib/order
 import type {OrderQuoteLine, OrderSubmission} from '@/lib/order-contract';
 import {storeDetails} from '@/lib/store-details';
 
+const hiddenBagMessage='В корзине есть товар, скрытый с витрины. Для новой заявки удалите его в корзине. Если заявка уже отправлялась, повторите неподтверждённую отправку.';
+
 export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pickupEnabled = true}: {ordersEnabled?: boolean; friendsOrders?: boolean; pickupEnabled?: boolean}) {
   const {bag, ready, consumeOrder} = useShop();
+  const hiddenBag=bag.some(line=>!isProductVisible(line.product.id));
   const [fields, setFields] = useState<CheckoutFields>({...emptyCheckoutFields, ...(!pickupEnabled ? {delivery: 'cdek-courier' as const} : {})});
   const [errors, setErrors] = useState<CheckoutErrors>({});
   const [message, setMessage] = useState('');
@@ -202,6 +206,7 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
             {confirmOrderQuote(review.submission, review.quote) ? <button type="button" className="button primary" disabled={busy} onClick={() => check(undefined, true)}>{friendsOrders ? 'Подтвердить изменения и отправить заявку' : 'Подтвердить изменения и сохранить тестовую заявку'}</button> : <p>Нет доступных позиций для подтверждения. Измените корзину.</p>}
             <button type="button" className="button" disabled={busy} onClick={() => {setReview(null);setMessage('Изменения не приняты. Корзина и данные формы сохранены.');}}>Не принимать изменения</button>
           </section>}
+          {hiddenBag&&<p role="status">{hiddenBagMessage} <Link href="/bag">Вернуться в корзину</Link></p>}
           {(!review || uncertain) && <button type="submit" className="button primary" disabled={busy}>{busy ? 'Проверяем…' : uncertain ? 'Повторить неподтверждённую отправку' : friendsOrders ? 'Отправить заявку' : ordersEnabled ? 'Сохранить тестовую заявку' : 'Проверить данные'}<ArrowRight size={18}/></button>}
           <p className={styles.hint}>{ordersEnabled ? 'Успех будет показан только после сохранения. При ошибке повторите отправку с теми же данными. Контакты не сохраняются в браузере и пропадут после перезагрузки.' : 'Проверка не отправляет заказ. Данные остаются только в открытой форме и не сохраняются после перезагрузки.'}</p>
           <Link href="/legal/privacy" className={styles.privacy}>Политика конфиденциальности</Link>
@@ -209,8 +214,8 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
         <aside className={styles.summary} aria-labelledby="checkout-summary-title">
           <div className={styles.summaryHeading}><h2 id="checkout-summary-title">Твой заказ</h2><Link href="/bag">Изменить</Link></div>
           <ul className={styles.items}>{bag.map(line => <li key={line.variant.id}>
-            <Link className={styles.image} href={variantProductUrl(line.product, line.variant)} aria-label={`${line.product.name}, ${line.variant.label}`}><ProductImage product={line.product} variant={line.variant}/></Link>
-            <div className={styles.itemCopy}><span className="product-brand">{line.product.brand}</span><Link href={variantProductUrl(line.product, line.variant)}>{line.product.name}</Link>
+            {isProductVisible(line.product.id)?<Link className={styles.image} href={variantProductUrl(line.product, line.variant)} aria-label={`${line.product.name}, ${line.variant.label}`}><ProductImage product={line.product} variant={line.variant}/></Link>:<div className={styles.image}><ProductImage product={line.product} variant={line.variant}/></div>}
+            <div className={styles.itemCopy}><span className="product-brand">{line.product.brand}</span>{isProductVisible(line.product.id)?<Link href={variantProductUrl(line.product, line.variant)}>{line.product.name}</Link>:<><span>{line.product.name}</span><p>Товар скрыт с витрины</p></>}
               <p>{line.variant.label} · {line.quantity} шт.</p><p className={styles.hint}>Код: {line.variant.sku || line.variant.id}</p>
               <strong>{formatPrice(line.variant.price)}{line.quantity > 1 && ' / шт.'}</strong>
             </div>
@@ -218,7 +223,7 @@ export function GuestCheckout({ordersEnabled = false, friendsOrders = false, pic
           <div className={styles.total}><span>Сумма товаров · {bag.reduce((count, line) => count + line.quantity, 0)} шт.</span><strong>{formatPrice(total)}</strong></div>
           {total === null && <p className={styles.hint}>Цена есть не у всех товаров. Сумму уточнит менеджер.</p>}
           <p className={styles.deliveryNote}>{deliveryNote}</p>
-          <p className={styles.hint}>{demoInventory.enabled && `${stockNotice} `}Цену и наличие подтвердит менеджер.</p>
+          <p className={styles.hint}>Цену и наличие подтвердит менеджер.</p>
           <Link href="/bag" className={styles.back}><ArrowLeft size={16}/> Вернуться в корзину</Link>
         </aside>
       </div>

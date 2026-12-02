@@ -1,0 +1,238 @@
+{
+  "at": "2026-12-02T13:21:03.930Z",
+  "candidate": "http://127.0.0.1:5191/",
+  "baseline": "3e0b4f60b6e99f9f6c224fb49bfa7486217f4110",
+  "features": {
+    "b01": "c2d4befe55b566b8bd9143062d8f2b4333297841",
+    "b02": "cc063a6d385cceeade95257b0da991fadb0e0418"
+  },
+  "head": "ce616e7b69d06d412e3d6cb01262a2ca105e3517",
+  "branch": "codex/b01-b02-mobile-review",
+  "sourceHashes": {
+    "components/store-shell.tsx": "d0e06def5c3d645a1306263c43903e9422851f0e8bc680c83233edc48d530b99",
+    "components/ui/sheet.tsx": "b28a0f2dc7e28762555e633cc2ec1ddd1117a9ca62f33eafb99cee09e1983dc4",
+    "components/homepage-mobile-catalog.tsx": "9e72f6dab21efed0b50a131a3d47123b14db563e345e91e27760f26d6d90fb16",
+    "components/homepage-mobile-header.module.css": "0ebd016da67ec1cd209f30ebdbfa31bd115da88239ab40b41d31d40d5a1786e7",
+    "lib/account-focus.ts": "add785083131597782b7cb9cea22bef155a17ffc9f86cb6649eb19398c4e7d18",
+    "public/fonts/montserrat-cyrillic-700.woff2": "c6880741986ff5648d6b6c08ebbacfe7ba77861a002bff2643b8af4221f40d34",
+    "public/fonts/montserrat-latin-700.woff2": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+    "components/hero.tsx": "9b32ee4c79cabc0bce74b29865c03cd4985e2cb54e30395962471512c5bf2fd9",
+    "components/hero.module.css": "2ca5617f0c39e01083026ce682613360dfc355ab9dd64651e24ffd52627f711b"
+  },
+  "mobile": [
+    {
+      "width": 320,
+      "seam": 0,
+      "headerHeight": 63,
+      "hero": {
+        "x": 0,
+        "y": 63,
+        "width": 320,
+        "height": 220,
+        "top": 63,
+        "right": 320,
+        "bottom": 283,
+        "left": 0
+      },
+      "logoInk": {
+        "count": 302,
+        "density": 0.06720071206052515,
+        "minY": 15,
+        "maxY": 46,
+        "centerY": 31
+      },
+      "dots": "12px / step26 / bottom14",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "seam": 0,
+      "headerHeight": 63,
+      "hero": {
+        "x": 0,
+        "y": 63,
+        "width": 390,
+        "height": 268.125,
+        "top": 63,
+        "right": 390,
+        "bottom": 331.125,
+        "left": 0
+      },
+      "logoInk": {
+        "count": 302,
+        "density": 0.06720071206052515,
+        "minY": 15,
+        "maxY": 46,
+        "centerY": 31
+      },
+      "dots": "12px / step26 / bottom14",
+      "overflow": false
+    },
+    {
+      "width": 428,
+      "seam": 0,
+      "headerHeight": 63,
+      "hero": {
+        "x": 0,
+        "y": 63,
+        "width": 428,
+        "height": 294.25,
+        "top": 63,
+        "right": 428,
+        "bottom": 357.25,
+        "left": 0
+      },
+      "logoInk": {
+        "count": 585,
+        "density": 0.0667960721625942,
+        "minY": 9,
+        "maxY": 52,
+        "centerY": 31
+      },
+      "dots": "12px / step26 / bottom14",
+      "overflow": false
+    },
+    {
+      "width": 600,
+      "seam": 0,
+      "headerHeight": 63,
+      "hero": {
+        "x": 0,
+        "y": 63,
+        "width": 600,
+        "height": 412.5,
+        "top": 63,
+        "right": 600,
+        "bottom": 475.5,
+        "left": 0
+      },
+      "logoInk": {
+        "count": 585,
+        "density": 0.0667960721625942,
+        "minY": 9,
+        "maxY": 52,
+        "centerY": 31
+      },
+      "dots": "12px / step26 / bottom14",
+      "overflow": false
+    },
+    {
+      "width": 760,
+      "seam": 0,
+      "headerHeight": 63,
+      "hero": {
+        "x": 0,
+        "y": 63,
+        "width": 760,
+        "height": 522.5,
+        "top": 63,
+        "right": 760,
+        "bottom": 585.5,
+        "left": 0
+      },
+      "logoInk": {
+        "count": 585,
+        "density": 0.0667960721625942,
+        "minY": 9,
+        "maxY": 52,
+        "centerY": 31
+      },
+      "dots": "12px / step26 / bottom14",
+      "overflow": false
+    }
+  ],
+  "desktop": [
+    {
+      "width": 768,
+      "equal": true,
+      "visibleElements": 137,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 140,
+        "top": 0,
+        "right": 768,
+        "bottom": 140,
+        "left": 0
+      },
+      "hero": {
+        "x": 24,
+        "y": 207,
+        "width": 720,
+        "height": 385,
+        "top": 207,
+        "right": 744,
+        "bottom": 592,
+        "left": 24
+      },
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "method": "All visible header/promo/hero computed CSS and geometry compared with original Git hero CSS and inactive mobile module inside this isolated browser only"
+    },
+    {
+      "width": 1440,
+      "equal": true,
+      "visibleElements": 137,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 140,
+        "top": 0,
+        "right": 1440,
+        "bottom": 140,
+        "left": 0
+      },
+      "hero": {
+        "x": 24,
+        "y": 207,
+        "width": 1392,
+        "height": 460,
+        "top": 207,
+        "right": 1416,
+        "bottom": 667,
+        "left": 24
+      },
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "method": "All visible header/promo/hero computed CSS and geometry compared with original Git hero CSS and inactive mobile module inside this isolated browser only"
+    }
+  ],
+  "smoke": [
+    "Upper catalog open/close/focus",
+    "Header search submits original q to /search",
+    "Hero dot selection and swipe without accidental navigation",
+    "Hero short tap follows exact active campaign URL"
+  ],
+  "screenshots": [
+    "b01-b02-joint-428.png",
+    "b01-b02-joint-1440.png"
+  ],
+  "errors": [],
+  "limits": [
+    "Headless Chromium, not physical Safari",
+    "Narrow integration gate only; owner acceptance remains pending"
+  ],
+  "result": "PASS",
+  "independentEvidenceReview": {
+    "agent": "/root/homepage_qa",
+    "result": "PASS",
+    "method": "Read-only comparison of current HEAD,9 source hashes,feature diff and two saved PNGs; not a new browser run."
+  },
+  "coordinatorCua": {
+    "result": "PASS",
+    "viewport": {
+      "width": 428,
+      "height": 926
+    },
+    "headerBottom": 62.799999237,
+    "heroTop": 62.799999237,
+    "headerX": 0,
+    "heroX": 0,
+    "availableBoxWidth": 412.8,
+    "clientWidth": 413,
+    "heroHeight": 283.8,
+    "notes": "Coordinator visually checked upper420px; native browser scrollbar/rounding makes available content width smaller than viewport. Logo,text,CTA,dots visible; seam0. Original owner tabs unchanged."
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "brand": "MEDI-PEEL",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Official English labels preferred; exact distinctive Russian product descriptions corroborated by retailer English labels. No automatic transfer to 2.0, Pro, H8 or special editions.",
+  "evidenceLimitations": [
+    "English names of discontinued families are retained from explicit retailer sources rather than replaced by current manufacturer reformulations.",
+    "Naite Thread Neck Cream name identity only: source 100 ml, Grace 50 ml; size and SKU unverified.",
+    "Three generic or set records remain pending."
+  ],
+  "summary": {
+    "total": 16,
+    "reviewed": 16,
+    "verified": 13,
+    "pending": 3,
+    "missingEnFilled": 13,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc002712",
+      "originalName": "Гидрофильное масло с лактобактериями MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Red Lacto Collagen Cleansing Oil"
+      },
+      "sourceUrl": "https://hellobeauty.kg/shop/1/63/1637.html",
+      "sourceTitle": "Medi-Peel Lacto Collagen Cleansing Oil Гидрофильное масло с лактобактериями, 155мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Red Lacto Collagen Cleansing Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный опубликованный тип — гидрофильное масло с лактобактериями — связан в описании с Red Lacto Collagen Cleansing Oil. Только семейство имени; версия 2.0, текущий объём и состав не присваиваются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002555",
+      "originalName": "Сыворотка для лица MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Указана только сыворотка 50 мл. В официальном ассортименте есть Peptide 9 Aqua Essence Lifting Ampoule и Retinol Collagen Lifting Ampoule того же объёма; ингредиент/линия/упаковка Grace отсутствуют.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://m.medipeel.com/product/list.html?cate_no=170",
+          "sourceTitle": "- MEDIPEEL",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.medipeel.co.kr/product/detail.html?cate_no=768&display_group=1&product_no=2717",
+          "sourceTitle": "메디필 | 레티놀 콜라겐 리프팅 앰플",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003301",
+      "originalName": "Лифтинг-ампула с ретинолом и коллагеном сыворотка для лица MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Retinol Collagen Lifting Ampoule"
+      },
+      "sourceUrl": "https://www.medipeel.co.kr/product/detail.html?cate_no=768&display_group=1&product_no=2717",
+      "sourceTitle": "메디필 | 레티놀 콜라겐 리프팅 앰플",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "MEDI-PEEL Retinol Collagen Lifting Ampoule",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Ампульный тип, ретинол, коллаген и 50 мл совпадают с официальным английским именем. Состав не переносится.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002574",
+      "originalName": "Восстанавливающий крем для проблемной кожи MEDI-PEEL 30 мл",
+      "graceVariants": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Cica Antio Cream"
+      },
+      "sourceUrl": "https://koreaonni.ru/catalog/cica-antio-cream/",
+      "sourceTitle": "Medi-peel Cica Antio Cream восстанавливающий крем для проблемной кожи 30 мл (арт. 8809409343549) - купить в Москве с доставкой по России",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Cica Antio Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный русский товарный заголовок «восстанавливающий крем для проблемной кожи», 30 мл и бренд в источнике прямо связаны с Cica Antio Cream.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002755",
+      "originalName": "Двойной крем с 50% комбучи и церамидами MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Hyal Kombucha Tea-Tox Cream"
+      },
+      "sourceUrl": "https://www.medipeel.co.kr/product/detail.html?cate_no=795&display_group=1&product_no=2704",
+      "sourceTitle": "[해외전용 상품] 히알 콤부차 티톡스 크림 50ml메디필",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "MEDI-PEEL Hyal Kombucha Tea-Tox Cream",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://keratinstore.ru/brands/medi_peel/16229/",
+          "sourceTitle": "Купить онлайн MEDI-PEEL Двойной крем с 50% комбучи и церамидами Hyal Kombucha Tea-Tox Cream 50 ml",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают двойной крем, 50% комбучи, церамиды и 50 мл; официальная таблица подтверждает точное EN и 50% чайного фермента.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003170",
+      "originalName": "Крем с экстрактом золотого шелкопряда MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Gold Age Tox Cream"
+      },
+      "sourceUrl": "https://mmarket.kg/product/medi-peel-antivozrastnoi-kapsulnyi-krem-s-ekstraktom-zolotogo-shelkopriada-gold-age-tox-cream-50-ml/",
+      "sourceTitle": "MEDI-PEEL Антивозрастной капсульный крем с экстрактом золотого шелкопряда Gold Age Tox Cream 50 мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Gold Age Tox Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Редкий отличительный ингредиент — золотой шелкопряд — и крем 50 мл прямо связаны с Gold Age Tox Cream. Новое название H8 не подставляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003303",
+      "originalName": "Лифтинг-крем с пептидными капсулами MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Power Aqua Cream"
+      },
+      "sourceUrl": "https://hellobeauty.kg/shop/1/90/1155.html",
+      "sourceTitle": "MEDI-PEEL Power Aqua Creme Лифтинг-крем с пептидными капсулами, 50мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Power Aqua Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный русский заголовок лифтинг-крема с пептидными капсулами и 50 мл; в описании полное имя Power Aqua Cream. Power Aqua Tox special edition производителя не присваивается без bridge.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004336",
+      "originalName": "Подтягивающий крем для шеи с пептидным комплексом MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Naite Thread Neck Cream"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/medi-peel-podtyagivayushchiy-krem-dlya-shei-s-peptidnym-kompleksom-naite-thread-neck-cream-100-ml/4349793843",
+      "sourceTitle": "MEDI-PEEL Подтягивающий крем для шеи с пептидным комплексом Naite Thread Neck Cream, 100 мл — купить в интернет-магазине Корея Люкс на Яндекс Маркете",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Naite Thread Neck Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Источник прямо связывает точное описание подтягивающего крема для шеи с пептидным комплексом с Naite Thread Neck Cream. Подтверждается только семейство имени: у источника 100 мл, у Grace 50 мл; размер и версия не проверены, Premium/2.0 не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005119",
+      "originalName": "Укрепляющий крем с коллагеном и лактобактериями MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Red Lacto Collagen Cream"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=2624126",
+      "sourceTitle": "Крем для лица с коллагеном и лактобактериями — Lacto — Medi Peel",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Red Lacto Collagen Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Укрепляющий крем именно с коллагеном и лактобактериями прямо назван Red Lacto Collagen Cream; иной тип или поколение не добавлены.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005168",
+      "originalName": "Успокаивающий капсульный фито-крем MEDI-PEEL 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Phyto Cica-Nol B5 Calming Drop Gel Cream"
+      },
+      "sourceUrl": "https://market.o.kg/ru/bishkek/krasota/uhod-za-litsom/product/35cedbbb-92fd-48a6-a434-1fd4482ffd33/uspokaivajuschij-kapsulnyj-fito-krem-medi-peel-cica-nol-b5-50ml",
+      "sourceTitle": "Успокаивающий капсульный фито-крем Medi-Peel CICA-Nol B5, 50мл · O!Market",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Phyto Cica-Nol B5 Calming Drop Gel Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное название «успокаивающий капсульный фито-крем», объём 50 мл и полное EN даны в одном описании. Не подменён обычным Phyto Cica-Nol B5 Repair Cream.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003722",
+      "originalName": "Омолаживающий лифтинг-крем для век с пептидным комплексом MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Пептидный омолаживающий лифтинг-крем для век не содержит линии или специфического комплекса. Найдено точное описание 5 GF Eye Tox Cream, но официально есть Peptide 9 Aqua Essence Lifting Eye Cream с тем же общим типом и действием. 5 GF не подтверждён данными Grace.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.katyakyudae.com/product-page/medi-peel-eye-tox-cream",
+          "sourceTitle": "katyakyudae",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://m.medipeel.com/product/list.html?cate_no=170",
+          "sourceTitle": "- MEDIPEEL",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003372",
+      "originalName": "Маска-плёнка для сужения пор с коллагеном MEDI-PEEL 70 мл",
+      "graceVariants": [
+        {
+          "label": "70 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Red Lacto Collagen Wrapping Mask"
+      },
+      "sourceUrl": "https://keratinstore.ru/brands/medi_peel/16235/",
+      "sourceTitle": "Купить онлайн MEDI-PEEL Маска-плёнка для сужения пор с коллагеном Red Lacto Collagen Wrapping Mask 70 ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Red Lacto Collagen Wrapping Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают плёночный формат, назначение для пор, коллаген и 70 мл; название прямо дано в товарной странице.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005164",
+      "originalName": "Успокаивающие гидрогелевые патчи с пептидами MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Hyaluron Cica Peptide 9 Ampoule Eye Patch"
+      },
+      "sourceUrl": "https://www.ozon.ru/product/uspokaivayushchie-gidrogelevye-patchi-s-peptidami-medi-peel-hyaluron-cica-peptide-9-ampoule-3201071588/?at=1oWr1MdEHCrMWKuRXV57FCmRuXTdxs6G",
+      "sourceTitle": "Успокаивающие гидрогелевые патчи с пептидами Medi-Peel Hyaluron Cica Peptide 9 Ampoule Eye Patch купить на OZON по низкой цене (3201071588)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Hyaluron Cica Peptide 9 Ampoule Eye Patch",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное описание успокаивающих гидрогелевых пептидных патчей прямо дано с полным EN. В том же каталоге Aqua обозначены увлажняющими, Cica — успокаивающими; не переносится тип Aqua.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003744",
+      "originalName": "Осветляющая сыворотка с глутатионом MEDI-PEEL 30 мл",
+      "graceVariants": [
+        {
+          "label": "30мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Bio-Intense Glutathione White Ampoule"
+      },
+      "sourceUrl": "https://m.integration.vs.market.yandex.net/card/osvetlyayushchaya-ampulnaya-syvorotka-s-glutationom-medi-peel-bio-intense-glutathione-white-ampoule-30-ml/5818513851",
+      "sourceTitle": "Осветляющая ампульная сыворотка с глутатионом Medi-Peel Bio-Intense Glutathione White Ampoule, 30 мл — купить в интернет-магазине ALDENAR COSMETICS на Яндекс Маркете",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Bio-Intense Glutathione White Ampoule",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Осветляющая сыворотка с глутатионом 30 мл прямо связана с Bio-Intense Glutathione White Ampoule. Текущая 2.0 не назначается.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004685",
+      "originalName": "Солнцезащитный крем с комплексом пептидов и шёлка MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEDI-PEEL Active Silky Sun Cream SPF50+ PA+++"
+      },
+      "sourceUrl": "https://hollyshop.ru/catalog/product/solntsezashchitnyy_krem_s_kompleksom_peptidov_i_shyelka_medi_peel_active_silky_sun_cream_spf50_pa_/",
+      "sourceTitle": "MEDI-PEEL Active Silky Sun Cream SPF50+PA+++ - Солнцезащитный крем с комплексом пептидов и шёлка",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "MEDI-PEEL Active Silky Sun Cream SPF50+ PA+++",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадает точное сочетание солнцезащитного крема, комплекса пептидов и шёлка; источник даёт EN и SPF50+ PA+++. Текущая версия 2.0 не добавляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003595",
+      "originalName": "Набор для лица с глутатионом MEDI-PEEL",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Набор указан лишь как уход с глутатионом: неизвестны число средств, типы, мини/полноразмерный формат и версия. Найден Bio Intense Glutathione set, но его комплектация не подтверждена исходной карточкой.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=5009269",
+          "sourceTitle": "Набор косметических средств для лица «Bio Intense Glutathione» — Medi Peel",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-medi-peel/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEDI-PEEL",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:20:01.642Z"
+}

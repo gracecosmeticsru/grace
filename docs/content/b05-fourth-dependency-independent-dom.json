@@ -1,0 +1,726 @@
+{
+  "method": "Isolated browser DOM text wrapping with computed styles from the actual card; clamp/height disabled for full line count. This is preflight, not merged-site acceptance.",
+  "at": "2026-12-02T23:15:57.754Z",
+  "sourceHashes": {
+    "proposal": "7ee0cd408685cfffa01eb39d4574d7cf8812f40a2fee01b1b6c0a06edb6a6f03",
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "78cfd7f95e0ed03506cacb90b76630b9d730532a02442d5a5e1754f1521bd4af",
+    "formatter": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "passes": [
+    {
+      "metric": {
+        "viewport": 320,
+        "width": 130,
+        "fontSize": 11
+      },
+      "styles": {
+        "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "fontStretch": "100%",
+        "fontVariant": "normal",
+        "fontKerning": "auto",
+        "fontFeatureSettings": "normal",
+        "fontVariationSettings": "normal",
+        "lineHeight": "18.7px",
+        "letterSpacing": "normal",
+        "wordSpacing": "0px",
+        "whiteSpace": "normal",
+        "wordBreak": "normal",
+        "overflowWrap": "anywhere",
+        "hyphens": "manual",
+        "textTransform": "none",
+        "textIndent": "0px",
+        "textRendering": "auto",
+        "tabSize": "4"
+      },
+      "loadedFaces": [
+        {
+          "family": "Grace Cards Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        },
+        {
+          "family": "Grace Cards Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        }
+      ],
+      "results": [
+        {
+          "id": "gc001638",
+          "variantId": "gc001638",
+          "text": "Бальзам для восстановления",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            73.09375,
+            95.25
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003321",
+          "variantId": "gc003321",
+          "text": "Мини-блеск для губ 001",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            117.5,
+            18.75
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003556",
+          "variantId": "gc003556",
+          "text": "Набор румян и масла для губ",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            125.515625,
+            42.921875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003573",
+          "variantId": "gc003573",
+          "text": "Масло и пенка с пробиотиками",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            94.859375,
+            86.25
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc004675",
+          "variantId": "gc004675",
+          "text": "Крем от солнца с центеллой",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            100.15625,
+            62.765625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc005065",
+          "variantId": "gc005065",
+          "text": "Крем с берёзовым соком",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            109.265625,
+            35.453125
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc002712",
+          "variantId": "gc002712",
+          "text": "Гидрофильное масло",
+          "lines": 1,
+          "height": 18.703125,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            124.5625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "parent-0094",
+          "variantId": "gc003229",
+          "text": "Скульптор · Bright Side",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            105.125,
+            24.140625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "parent-0094",
+          "variantId": "gc003230",
+          "text": "Скульптор · Happy Sol",
+          "lines": 1,
+          "height": 18.703125,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            126.015625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "metric": {
+        "viewport": 761,
+        "width": 156.328125,
+        "fontSize": 14
+      },
+      "styles": {
+        "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "fontStyle": "normal",
+        "fontStretch": "100%",
+        "fontVariant": "normal",
+        "fontKerning": "auto",
+        "fontFeatureSettings": "normal",
+        "fontVariationSettings": "normal",
+        "lineHeight": "23.8px",
+        "letterSpacing": "normal",
+        "wordSpacing": "0px",
+        "whiteSpace": "normal",
+        "wordBreak": "normal",
+        "overflowWrap": "anywhere",
+        "hyphens": "manual",
+        "textTransform": "none",
+        "textIndent": "0px",
+        "textRendering": "auto",
+        "tabSize": "4"
+      },
+      "loadedFaces": [
+        {
+          "family": "Grace Cards Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        },
+        {
+          "family": "Grace Cards Montserrat",
+          "weight": "400 500",
+          "status": "loaded"
+        }
+      ],
+      "results": [
+        {
+          "id": "gc001638",
+          "variantId": "gc001638",
+          "text": "Бальзам для восстановления",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            93.03125,
+            121.21875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003321",
+          "variantId": "gc003321",
+          "text": "Мини-блеск для губ 001",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            149.546875,
+            23.859375
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003556",
+          "variantId": "gc003556",
+          "text": "Набор румян и масла для губ",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            111.546875,
+            102.828125
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc003573",
+          "variantId": "gc003573",
+          "text": "Масло и пенка с пробиотиками",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            120.734375,
+            109.765625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc004675",
+          "variantId": "gc004675",
+          "text": "Крем от солнца с центеллой",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            127.46875,
+            79.875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc005065",
+          "variantId": "gc005065",
+          "text": "Крем с берёзовым соком",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            139.0625,
+            45.109375
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "gc002712",
+          "variantId": "gc002712",
+          "text": "Гидрофильное масло",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            109.625,
+            45.15625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "parent-0094",
+          "variantId": "gc003229",
+          "text": "Скульптор · Bright Side",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            133.796875,
+            30.71875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "id": "parent-0094",
+          "variantId": "gc003230",
+          "text": "Скульптор · Happy Sol",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            135.140625,
+            21.5
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    }
+  ],
+  "sourceStable": true,
+  "records": [
+    {
+      "productId": "gc001638",
+      "originalName": "Бальзам восстанавливающий с ароматом Клубничный смузи Pure Paw Paw 15 г",
+      "shortRu": "Бальзам для восстановления",
+      "appliedEnglish": "Pure Paw Paw Strawberry Paw Paw Ointment",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc001638",
+          "variantId": "gc001638",
+          "text": "Бальзам для восстановления",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            73.09375,
+            95.25
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc001638",
+          "variantId": "gc001638",
+          "text": "Бальзам для восстановления",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            93.03125,
+            121.21875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc003321",
+      "originalName": "Максимайзер мини 001 блеск или масло для губ Dior",
+      "shortRu": "Мини-блеск для губ 001",
+      "appliedEnglish": "Dior Addict Lip Maximizer",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc003321",
+          "variantId": "gc003321",
+          "text": "Мини-блеск для губ 001",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            117.5,
+            18.75
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc003321",
+          "variantId": "gc003321",
+          "text": "Мини-блеск для губ 001",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            149.546875,
+            23.859375
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc003556",
+      "originalName": "Набор жидкие румяна кремовые румяна масло для губ Rare Beauty",
+      "shortRu": "Набор румян и масла для губ",
+      "appliedEnglish": "Rare Beauty Soft Pinch Cheek & Lip Trio",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc003556",
+          "variantId": "gc003556",
+          "text": "Набор румян и масла для губ",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            125.515625,
+            42.921875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc003556",
+          "variantId": "gc003556",
+          "text": "Набор румян и масла для губ",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            111.546875,
+            102.828125
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc003573",
+      "originalName": "Набор гидрофильное масло и пенка с пробиотиками Dr. Ceuracle",
+      "shortRu": "Масло и пенка с пробиотиками",
+      "appliedEnglish": "Dr. Ceuracle Pro Balance Cleansing Duo Set",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc003573",
+          "variantId": "gc003573",
+          "text": "Масло и пенка с пробиотиками",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            94.859375,
+            86.25
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc003573",
+          "variantId": "gc003573",
+          "text": "Масло и пенка с пробиотиками",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            120.734375,
+            109.765625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc004675",
+      "originalName": "Солнцезащитный веганский крем с центеллой из набора Dr. Ceuracle 1 шт",
+      "shortRu": "Крем от солнца с центеллой",
+      "appliedEnglish": "Dr. Ceuracle Cica Regen Vegan Sun SPF50+ PA++++",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc004675",
+          "variantId": "gc004675",
+          "text": "Крем от солнца с центеллой",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            100.15625,
+            62.765625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc004675",
+          "variantId": "gc004675",
+          "text": "Крем от солнца с центеллой",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            127.46875,
+            79.875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc005065",
+      "originalName": "Увлажняющий крем для чувствительной кожи с берёзовым соком Round Lab 80 мл",
+      "shortRu": "Крем с берёзовым соком",
+      "appliedEnglish": "Round Lab Birch Moisturizing Cream",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc005065",
+          "variantId": "gc005065",
+          "text": "Крем с берёзовым соком",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            109.265625,
+            35.453125
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc005065",
+          "variantId": "gc005065",
+          "text": "Крем с берёзовым соком",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            139.0625,
+            45.109375
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "gc002712",
+      "originalName": "Гидрофильное масло с лактобактериями MEDI-PEEL",
+      "shortRu": "Гидрофильное масло",
+      "appliedEnglish": "MEDI-PEEL Red Lacto Collagen Cleansing Oil",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "gc002712",
+          "variantId": "gc002712",
+          "text": "Гидрофильное масло",
+          "lines": 1,
+          "height": 18.703125,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            124.5625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "gc002712",
+          "variantId": "gc002712",
+          "text": "Гидрофильное масло",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            109.625,
+            45.15625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    },
+    {
+      "productId": "parent-0094",
+      "originalName": "Кремовый скульптор Rare Beauty",
+      "shortRu": "Скульптор",
+      "appliedEnglish": "Rare Beauty Warm Wishes Effortless Bronzer Stick",
+      "measurements": [
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "parent-0094",
+          "variantId": "gc003229",
+          "text": "Скульптор · Bright Side",
+          "lines": 2,
+          "height": 37.40625,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            105.125,
+            24.140625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 320,
+          "width": 130,
+          "fontSize": 11,
+          "id": "parent-0094",
+          "variantId": "gc003230",
+          "text": "Скульптор · Happy Sol",
+          "lines": 1,
+          "height": 18.703125,
+          "lineHeight": 18.7,
+          "rectWidths": [
+            126.015625
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "parent-0094",
+          "variantId": "gc003229",
+          "text": "Скульптор · Bright Side",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            133.796875,
+            30.71875
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        },
+        {
+          "viewport": 761,
+          "width": 156.328125,
+          "fontSize": 14,
+          "id": "parent-0094",
+          "variantId": "gc003230",
+          "text": "Скульптор · Happy Sol",
+          "lines": 2,
+          "height": 47.59375,
+          "lineHeight": 23.8,
+          "rectWidths": [
+            135.140625,
+            21.5
+          ],
+          "wordSplits": [],
+          "tokenSplits": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "products": 8,
+    "variants": 9,
+    "checks": 18,
+    "failures": []
+  }
+}

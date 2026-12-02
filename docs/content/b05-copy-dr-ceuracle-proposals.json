@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "brand": "Dr. Ceuracle",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Explicit product type and distinctive ingredient/line names from retailer and regional storefront sources; exact English labels retained. Manufacturer lghmall.co.kr identified, but exact English labels were not available from its indexed pages.",
+  "evidenceLimitations": [
+    "Regional drceuracle.com.ua sources are labelled retailer/regional, not asserted as manufacturer-owned. Parked drceuracle.com and unrelated drceuraclestore.com are not used as product evidence.",
+    "Four generic/generation/set-identity records remain pending.",
+    "Individual Cica Vegan Sun identity does not establish its source gift set or size."
+  ],
+  "summary": {
+    "total": 15,
+    "reviewed": 15,
+    "verified": 11,
+    "pending": 4,
+    "missingEnFilled": 11,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc003573",
+      "originalName": "Набор гидрофильное масло и пенка с пробиотиками Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Pro Balance Cleansing Duo Set"
+      },
+      "sourceUrl": "https://www.yesstyle.com/en/dr-ceuracle-pro-balance-cleansing-duo-set-2-pcs/info.html/pid.1131426779",
+      "sourceTitle": "Dr. Ceuracle - Pro Balance Cleansing Duo Set | YesStyle",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Pro Balance Cleansing Duo Set",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают два точно указанных типа: гидрофильное масло и очищающая пенка с пробиотиками. Страница явно называет два компонента Pro Balance и название комплекта; объёмы/упаковка не назначаются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004251",
+      "originalName": "Пенка для умывания с экстрактом чайного дерева Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Tea Tree Purifine 30 Cleansing Foam"
+      },
+      "sourceUrl": "https://drceuracle.com.ua/ru/line/tea-tree/",
+      "sourceTitle": "Серия Чайное Дерево Dr.Ceuracle - купить в Киеве, Украина",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Tea Tree Purifine 30 Cleansing Foam",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают пенка для умывания и отличительный чайный экстракт; региональная страница прямо связывает RU и полное EN.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004624",
+      "originalName": "Себорегулирующая пенка для жирной кожи Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle 5α Control Clearing Cleansing Foam"
+      },
+      "sourceUrl": "https://redesign.osima.kz/ru/catalog/uxod-za-licom/ocishhenie/dr-ceuracle-5a-control-cleansing-foam",
+      "sourceTitle": "ОЧИЩЕНИЕ Себорегулирующая пенка для жирной кожи Dr.Ceuracle...",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle 5α Control Clearing Cleansing Foam",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Источник прямо связывает точное описание себорегулирующей пенки для жирной кожи с 5α Control Clearing Cleansing Foam; не подменяется чайной или пробиотической пенкой.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002683",
+      "originalName": "Гиалуроновый тонер Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Гиалуроновый тонер без объёма/линии недостаточно определён: в региональном каталоге присутствуют Hyal Reyouth Toner и Hyal Reyouth BHA 2% Tonic с гиалуроновой кислотой. Наличие или отсутствие BHA из Grace не установлено.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://drceuracle.com.ua/ru/product-cat/toners/",
+          "sourceTitle": "Тонер для лица Dr.Ceuracle. Купить в Украине. Официальный сайт",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://drceuracle.com.ua/ru/line/hialuronova-kyslota/",
+          "sourceTitle": "Комплекс Гиларуновой кислоты для увлажнения | Dr. Ceuracle",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004628",
+      "originalName": "Себорегулирующий тоник для жирной кожи Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle 5α Control Clearing Toner"
+      },
+      "sourceUrl": "https://market.o.kg/ru/bishkek/krasota/uhod-za-litsom/product/da5208d7-c2b9-40e0-bebd-aff02f0c5d23/toner-drceuracle-5-control-clearing-toner-120-ml",
+      "sourceTitle": "Тонер Dr.Ceuracle 5α Control Clearing Toner, 120 мл · O!Market",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle 5α Control Clearing Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный русский товарный descriptor себорегулирующего тоника для жирной кожи прямо связан с 5α Control Clearing Toner.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004964",
+      "originalName": "Тонер с экстрактом чайного дерева Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Tea Tree Purifine Toner"
+      },
+      "sourceUrl": "https://drceuracle.com.ua/ru/product-cat/toners/",
+      "sourceTitle": "Тонер для лица Dr.Ceuracle. Купить в Украине. Официальный сайт",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Tea Tree Purifine Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип тонера и чайное дерево; региональная карточка даёт точное Tea Tree Purifine Toner.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004798",
+      "originalName": "Сыворотка-эмульсия для сужения пор Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle 5α Control Clearing Serum in Emulsion"
+      },
+      "sourceUrl": "https://market.o.kg/ru/bishkek/krasota/uhod-za-litsom/product/617d11b3-c101-4b0f-a5d4-69b6e5fcd2af/syvorotka-emulsija-dlja-suzhenija-por-drceuracle-5-control-clearing-serum-in-emulsion-100-ml",
+      "sourceTitle": "Сыворотка-эмульсия для сужения пор Dr.Ceuracle 5α Control Clearing Serum in Emulsion, 100 мл · O!Market",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle 5α Control Clearing Serum in Emulsion",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Отличительный комбинированный тип сыворотки-эмульсии для сужения пор совпадает с точным EN Serum in Emulsion.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003171",
+      "originalName": "Крем с экстрактом прополиса для сияния кожи Dr. Ceuracle 50 мл",
+      "graceVariants": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Royal Vita Propolis 33 Cream"
+      },
+      "sourceUrl": "https://maskshop.ru/catalog/dr-ceuracle-royal-vita-propolis-33-cream/reviews/",
+      "sourceTitle": "Крем с экстрактом прополиса для сияния кожи Dr. Ceuracle Royal Vita Propolis 33 Cream — отзывы покупателей | Интернет-магазин корейской косметики Maskshop.ru",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Royal Vita Propolis 33 Cream",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://fabo.ua/ru/brands/drceuracle",
+          "sourceTitle": "Dr.Ceuracle – купить косметику Dr Ceuracle, цены на официальном сайте Fabo Украина",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Заголовок товара на странице отзывов прямо связывает крем с экстрактом прополиса для сияния кожи с Royal Vita Propolis 33 Cream; eye cream и ampoule исключены.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003454",
+      "originalName": "Микрокапсульный крем для зоны вокруг глаз с прополисом Dr. Ceuracle 20 мл",
+      "graceVariants": [
+        {
+          "label": "20 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Royal Vita Propolis 33 Capsule Eye Cream"
+      },
+      "sourceUrl": "https://www.apotekhjartat.se/varumarken/dr-ceuracle/dr-ceuracle-royal-vita-propolis-33-capsule-eye-cream-20-ml",
+      "sourceTitle": "Dr. Ceuracle Royal Vita Propolis 33 Capsule Eye Cream 20 ml | Apotek Hjärtat",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Royal Vita Propolis 33 Capsule Eye Cream",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://fareraparfum.ru/dr-ceuracle/",
+          "sourceTitle": "Dr. Ceuracle (Сиракл косметика) покупай красоту на Фарера",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают микрокапсульный тип для зоны глаз, прополис и 20 мл; английское имя дано в аптечной карточке.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002699",
+      "originalName": "Гидрогелевые патчи увлажняющие Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Hyal Reyouth Hydrogel Eye Mask"
+      },
+      "sourceUrl": "https://m.integration.vs.market.yandex.net/card/patchi-drceuracle-uvlazhnyayushchiye-gidrogelevyye-30-par/102179307225",
+      "sourceTitle": "Dr. Ceuracle Hyal reyouth Dr.Ceuracle Гидрогелевые патчи увлажняющие 30 пар — купить в интернет-магазине КОСМЕДЭЛЬ на Яндекс Маркете",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Hyal Reyouth Hydrogel Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Источник прямо связывает увлажняющие гидрогелевые патчи с Hyal Reyouth Hydrogel Eye Mask. Подтверждён патч/маска для глаз, а не крем или тканевая маска для лица.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005312",
+      "originalName": "Энзимная пудра с пробиотиками Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Pro Balance Morning Enzyme Wash"
+      },
+      "sourceUrl": "https://hellobeauty.kg/shop/1/75/2100.html",
+      "sourceTitle": "Dr.Ceuracle Pro Balance Morning Enzyme Wash Энзимная пудра с пробиотиками для чувствительной кожи, 50г",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Pro Balance Morning Enzyme Wash",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают энзимная пудра и пробиотики, полное EN прямо указано в товарном заголовке.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004674",
+      "originalName": "Солнцезащитный веганский крем с пробиотиками из набора Dr. Ceuracle 1 шт",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Найден солнцезащитный Pro Balance Biotics Clear Up Sun с пробиотиками, но точное сочетание веганского крема и продукта из неизвестного набора не подтверждено; у бренда также есть отдельный Pro Balance Comfort Sun Stick. Формат/издание исходного набора неизвестны, свойство vegan не перенесено по догадке.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.skincarisma.com/products/dr-ceuracle/pro-balance-biotics-clear-up-sun-spf-50",
+          "sourceTitle": "Pro Balance Biotics Clear Up Sun SPF 50+ | Dr.Ceuracle | Skincarisma",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://drceuracle.com.ua/ru/product-cat/sontsezakhysni-zasoby-z-spf/",
+          "sourceTitle": "Солнцезащитный крем для лица SPF❤️Dr.Ceuracle купить в Киеве, Украина",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004675",
+      "originalName": "Солнцезащитный веганский крем с центеллой из набора Dr. Ceuracle 1 шт",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dr. Ceuracle Cica Regen Vegan Sun SPF50+ PA++++"
+      },
+      "sourceUrl": "https://drceuracle.com.ua/ru/product-cat/sontsezakhysni-zasoby-z-spf/",
+      "sourceTitle": "Солнцезащитный крем для лица SPF❤️Dr.Ceuracle купить в Киеве, Украина",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Dr. Ceuracle Cica Regen Vegan Sun SPF50+ PA++++",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Региональная страница прямо подтверждает сочетание веганского солнцезащитного крема и центеллы. Отдельный Waterproof Sun не подставляется. Подтверждено имя индивидуального средства; набор/размер не восстанавливаются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003572",
+      "originalName": "Набор бестселлеров с чаем комбуча Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Набор бестселлеров с чаем комбуча» встречается как название Vegan Kombucha Tea Beginning Set, но Grace не задаёт ни число, ни типы средств, ни мини-формат. Не подтверждается конкретная комплектация Beginning Set только по рекламному обозначению.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://maskshop.ru/catalog/dr-ceuracle-vegan-kombucha-tea-beginning-set/",
+          "sourceTitle": "Купить набор бестселлеров с чаем комбуча dr.ceuracle vegan kombucha tea beginning set 50 мл, 30 мл с доставкой по Москве и РФ — Maskshop.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.o.kg/bishkek/krasota/nabory-kosmetiki/product/9bd57954-927f-40a3-8a53-ae2c706c16e1/nabor-drceuracle-vegan-kombucha-tea-beginning-set-5030ml",
+          "sourceTitle": "Набор Dr.Ceuracle Vegan Kombucha Tea Beginning Set 50+30мл · O!Market",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003640",
+      "originalName": "Набор с уходом мини Dr. Ceuracle",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Мини-набор ухода не содержит линии, количества и типов средств. У бренда есть разные очищающие и Kombucha наборы; полный продукт/комплектация из Grace не устанавливаются.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.yesstyle.com/en/dr-ceuracle-pro-balance-cleansing-duo-set-2-pcs/info.html/pid.1131426779",
+          "sourceTitle": "Dr. Ceuracle - Pro Balance Cleansing Duo Set | YesStyle",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://maskshop.ru/catalog/dr-ceuracle-vegan-kombucha-tea-beginning-set/",
+          "sourceTitle": "Купить набор бестселлеров с чаем комбуча dr.ceuracle vegan kombucha tea beginning set 50 мл, 30 мл с доставкой по Москве и РФ — Maskshop.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dr-ceuracle/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dr. Ceuracle",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:31:46.977Z"
+}

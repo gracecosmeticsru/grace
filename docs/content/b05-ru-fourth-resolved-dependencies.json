@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "status": "REVIEWED_PENDING_PREFLIGHT",
+  "scope": "Exactly six old1843 dependencies and two supplemental118 dependencies; no other deferred cases unlocked.",
+  "records": [
+    {
+      "productId": "gc001638",
+      "originalName": "Бальзам восстанавливающий с ароматом Клубничный смузи Pure Paw Paw 15 г",
+      "originalRu": "Бальзам восстанавливающий с ароматом Клубничный смузи",
+      "shortRu": "Бальзам для восстановления",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "fitstatus": "NOT_APPLIED",
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "previousProposedShortRu": "Бальзам «Клубничный смузи»",
+      "narrowReview": "Actual classic-scrollbar title width156.328125px at14px; manually retain source type/feature or exact fragrance name without inventing benefit. Existing full source/English remain available.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch03.json",
+      "applied": false,
+      "beforeCopyExists": false,
+      "proposedTypeRu": "Восстанавливающий бальзам",
+      "status": "PENDING_EN_DEPENDENCY",
+      "previousShortRu": "Бальзам восстанавливающий с ароматом Клубничный смузи",
+      "previousMergeReadiness": "PENDING_EN_DEPENDENCY",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "outsideInitialEstimate": false,
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-pure-paw-paw-proposals.json",
+        "sourceUrl": "https://purepawpaw.com.au/products/strawberry-paw-paw-ointment",
+        "provenance": "official_english",
+        "english": "Pure Paw Paw Strawberry Paw Paw Ointment",
+        "identityBasis": {
+          "brand": "Pure Paw Paw",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Клубничный смузи прямо связан с Ointment Strawberry в русском каталоге CubeBeauty; дополнительная точная RU карточка Подружки подтверждает 15 г. Это также запрошенная A13 identity dependency, но ID уже входит в A9 baseline и не считается второй раз. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch03.json",
+        "previousReason": "Root semantic review: preserve full named fragrance in original RU until a complete verified English identity is paired. Unnatural title/type inversion rejected; excluded from applied shortening count.",
+        "previousStatus": "PENDING_EN_DEPENDENCY",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.485Z"
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Бальзам для восстановления",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Бальзам для восстановления",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003321",
+      "originalName": "Максимайзер мини 001 блеск или масло для губ Dior",
+      "originalRu": "Максимайзер мини 001 блеск или масло для губ",
+      "shortRu": "Мини-блеск для губ 001",
+      "beforeRu": null,
+      "englishAtDraft": "Dior",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "001; тип в исходнике неоднозначен «блеск или масло»",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "reviewNote": "В исходнике указан альтернативный тип «блеск или масло». До определения точного товара/полного EN применять нельзя.",
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мини-блеск для губ 001",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мини-блеск для губ 001",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "PRODUCT_IDENTITY",
+      "englishAtFinalCheck": "Dior",
+      "proposal": "docs/content/b05-ru-shortcopy-batch04.json",
+      "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.516Z",
+      "previousShortRu": "Мини-максимайзер 001",
+      "previousMergeReadiness": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dior-proposals.json",
+        "sourceUrl": "https://www.dior.com/en_int/beauty/products/dior-addict-lip-maximizer-C006500001.html",
+        "provenance": "official_english",
+        "english": "Dior Addict Lip Maximizer",
+        "identityBasis": {
+          "brand": "Dior",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Lip Maximizer gloss 001; mini is a size presentation, no edition inferred.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch04.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «001; тип в исходнике неоднозначен «блеск или масло»» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "gc003556",
+      "originalName": "Набор жидкие румяна кремовые румяна масло для губ Rare Beauty",
+      "originalRu": "Набор жидкие румяна кремовые румяна масло для губ",
+      "shortRu": "Набор румян и масла для губ",
+      "beforeRu": null,
+      "englishAtDraft": "Rare Beauty",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "жидкие и кремовые румяна плюс масло для губ; EN только бренд",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Набор румян и масла для губ",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Набор румян и масла для губ",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "previousShortRu": "Набор румян и масла для губ",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-rare-beauty-proposals.json",
+        "sourceUrl": "https://www.rarebeauty.com/products/soft-pinch-cheek-lip-trio",
+        "provenance": "official_english",
+        "english": "Rare Beauty Soft Pinch Cheek & Lip Trio",
+        "identityBasis": {
+          "brand": "Rare Beauty",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Совпадают все три прямо указанных типа: жидкие румяна, кремовые Matte Bouncy румяна и масло для губ. Другие найденные трио включают хайлайтер или блеск и исключены. Имя комплекта без присвоения оттенка/года/объёмов.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «жидкие и кремовые румяна плюс масло для губ; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "gc003573",
+      "originalName": "Набор гидрофильное масло и пенка с пробиотиками Dr. Ceuracle",
+      "originalRu": "Набор гидрофильное масло и пенка с пробиотиками",
+      "shortRu": "Масло и пенка с пробиотиками",
+      "beforeRu": null,
+      "englishAtDraft": "Dr. Ceuracle",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "гидрофильное масло; пенка; пробиотики; нужно полное EN до удаления гидрофильного типа",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Масло и пенка с пробиотиками",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Масло и пенка с пробиотиками",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "previousShortRu": "Масло и пенка с пробиотиками",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dr-ceuracle-proposals.json",
+        "sourceUrl": "https://www.yesstyle.com/en/dr-ceuracle-pro-balance-cleansing-duo-set-2-pcs/info.html/pid.1131426779",
+        "provenance": "retailer_english",
+        "english": "Dr. Ceuracle Pro Balance Cleansing Duo Set",
+        "identityBasis": {
+          "brand": "Dr. Ceuracle",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Совпадают два точно указанных типа: гидрофильное масло и очищающая пенка с пробиотиками. Страница явно называет два компонента Pro Balance и название комплекта; объёмы/упаковка не назначаются.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «гидрофильное масло; пенка; пробиотики; нужно полное EN до удаления гидрофильного типа» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "gc004675",
+      "originalName": "Солнцезащитный веганский крем с центеллой из набора Dr. Ceuracle 1 шт",
+      "originalRu": "Солнцезащитный веганский крем с центеллой из набора",
+      "shortRu": "Крем от солнца с центеллой",
+      "beforeRu": null,
+      "englishAtDraft": "Dr. Ceuracle",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "центелла и формат товара из набора не должны теряться при одном бренде в EN",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Крем от солнца с центеллой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Крем от солнца с центеллой",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.521Z",
+      "previousShortRu": "Крем от солнца с центеллой",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dr-ceuracle-proposals.json",
+        "sourceUrl": "https://drceuracle.com.ua/ru/product-cat/sontsezakhysni-zasoby-z-spf/",
+        "provenance": "retailer_english",
+        "english": "Dr. Ceuracle Cica Regen Vegan Sun SPF50+ PA++++",
+        "identityBasis": {
+          "brand": "Dr. Ceuracle",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Региональная страница прямо подтверждает сочетание веганского солнцезащитного крема и центеллы. Отдельный Waterproof Sun не подставляется. Подтверждено имя индивидуального средства; набор/размер не восстанавливаются.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «центелла и формат товара из набора не должны теряться при одном бренде в EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "gc005065",
+      "originalName": "Увлажняющий крем для чувствительной кожи с берёзовым соком Round Lab 80 мл",
+      "originalRu": "Увлажняющий крем для чувствительной кожи с берёзовым соком",
+      "shortRu": "Крем с берёзовым соком",
+      "beforeRu": null,
+      "englishAtDraft": "Round Lab",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "сок берёзы сохранён, но для удаления чувствительного типа кожи нужен полный EN",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Крем с берёзовым соком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Крем с берёзовым соком",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.525Z",
+      "previousShortRu": "Крем с берёзовым соком",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-round-lab-proposals.json",
+        "sourceUrl": "https://roundlab.com/products/birch-moisturizing-cream",
+        "provenance": "official_english",
+        "english": "Round Lab Birch Moisturizing Cream",
+        "identityBasis": {
+          "brand": "Round Lab",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Russian hydrating birch sensitive-skin cream wording appears with Birch Juice Moisturizing Cream at retailer; official family title omits Juice. No Intensive upgrade.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «сок берёзы сохранён, но для удаления чувствительного типа кожи нужен полный EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "gc002712",
+      "originalName": "Гидрофильное масло с лактобактериями MEDI-PEEL",
+      "originalRu": "Гидрофильное масло с лактобактериями",
+      "shortRu": "Гидрофильное масло",
+      "beforeRu": null,
+      "englishAtDraft": "MEDI-PEEL",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "гидрофильный тип сохранён, лактобактерии требуют полного EN; готовое будущее A9 Red Lacto Collagen Cleansing Oil ещё не применено",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Гидрофильное масло",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Гидрофильное масло",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "FUTURE_VERIFIED_EN_APPLICATION",
+      "dependencyReason": "Verified proposal exists in future A9 package but is not in the frozen current map. Do not treat its English as currently visible or this Russian shortening as ready.",
+      "futureEnglishDependency": {
+        "notApplied": true,
+        "proposedEnglish": "MEDI-PEEL Red Lacto Collagen Cleansing Oil",
+        "proposalFile": "docs/content/b05-copy-medi-peel-proposals.json",
+        "proposalSha256": "362a1d55a422ba84b7277ebd2f7c9525d5caa7bb22bd22a59fcf3e4caf83ba7c",
+        "sourceUrl": "https://hellobeauty.kg/shop/1/63/1637.html",
+        "sourceKind": "retailer_source",
+        "provenance": "retailer_english",
+        "identityBasis": {
+          "brand": "MEDI-PEEL",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Точный опубликованный тип — гидрофильное масло с лактобактериями — связан в описании с Red Lacto Collagen Cleansing Oil. Только семейство имени; версия 2.0, текущий объём и состав не присваиваются.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "currentEnglish": "MEDI-PEEL"
+      },
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "previousShortRu": "Гидрофильное масло",
+      "previousMergeReadiness": "DEFER_UNTIL_FUTURE_EN_APPLIED_AND_RECHECKED",
+      "outsideInitialEstimate": true,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-medi-peel-proposals.json",
+        "sourceUrl": "https://hellobeauty.kg/shop/1/63/1637.html",
+        "provenance": "retailer_english",
+        "english": "MEDI-PEEL Red Lacto Collagen Cleansing Oil",
+        "identityBasis": {
+          "brand": "MEDI-PEEL",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Точный опубликованный тип — гидрофильное масло с лактобактериями — связан в описании с Red Lacto Collagen Cleansing Oil. Только семейство имени; версия 2.0, текущий объём и состав не присваиваются.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «гидрофильный тип сохранён, лактобактерии требуют полного EN; готовое будущее A9 Red Lacto Collagen Cleansing Oil ещё не применено» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_FUTURE_EN_APPLIED_AND_RECHECKED",
+        "scope": "SUPPLEMENTAL118",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    },
+    {
+      "productId": "parent-0094",
+      "originalName": "Кремовый скульптор Rare Beauty",
+      "originalRu": "Кремовый скульптор · Bright Side",
+      "shortRu": "Скульптор",
+      "beforeRu": null,
+      "englishAtDraft": "Rare Beauty",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "кремовый тип требует полного EN; готовое будущее A9 Warm Wishes Effortless Bronzer Stick ещё не применено, оба точных оттенка неизменны",
+      "reason": "Тип и известное отличие сохранены в естественном коротком RU; полная идентичность теперь подтверждена применённым EN и записанным источником. Исторический defer сохраняется отдельно.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Скульптор · Bright Side",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Скульптор · Happy Sol",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Скульптор · Bright Side",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Скульптор · Happy Sol",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "FUTURE_VERIFIED_EN_APPLICATION",
+      "dependencyReason": "Verified proposal exists in future A9 package but is not in the frozen current map. Do not treat its English as currently visible or this Russian shortening as ready.",
+      "futureEnglishDependency": {
+        "notApplied": true,
+        "proposedEnglish": "Rare Beauty Warm Wishes Effortless Bronzer Stick",
+        "proposalFile": "docs/content/b05-copy-rare-beauty-proposals.json",
+        "proposalSha256": "0bce4dc7400f7e19400595070d4009b3d53e97b310feff212e6a50e187d62e8c",
+        "sourceUrl": "https://www.rarebeauty.com/products/warm-wishes-effortless-bronzer-stick",
+        "sourceKind": "official_brand_source",
+        "provenance": "official_english",
+        "identityBasis": {
+          "brand": "Rare Beauty",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Кремовый скульптор и оба точных оттенка Bright Side/Happy Sol соответствуют именно Warm Wishes Effortless Bronzer Stick. Каталог Grace не меняется.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "currentEnglish": "Rare Beauty"
+      },
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 2,
+        "maxLines": 2,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "previousShortRu": "Скульптор",
+      "previousMergeReadiness": "DEFER_UNTIL_FUTURE_EN_APPLIED_AND_RECHECKED",
+      "outsideInitialEstimate": true,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-rare-beauty-proposals.json",
+        "sourceUrl": "https://www.rarebeauty.com/products/warm-wishes-effortless-bronzer-stick",
+        "provenance": "official_english",
+        "english": "Rare Beauty Warm Wishes Effortless Bronzer Stick",
+        "identityBasis": {
+          "brand": "Rare Beauty",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Кремовый скульптор и оба точных оттенка Bright Side/Happy Sol соответствуют именно Warm Wishes Effortless Bronzer Stick. Каталог Grace не меняется.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «кремовый тип требует полного EN; готовое будущее A9 Warm Wishes Effortless Bronzer Stick ещё не применено, оба точных оттенка неизменны» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "previousStatus": "DEFER_UNTIL_FUTURE_EN_APPLIED_AND_RECHECKED",
+        "scope": "SUPPLEMENTAL118",
+        "resolvedAt": "2026-12-02T23:13:20.486Z"
+      }
+    }
+  ],
+  "summary": {
+    "reviewed": 8,
+    "applied": 0,
+    "domPreflightPass": 8,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "domPreflightEvidence": ".unlazy/b05-russian-shortcopy/fourth-resolved-dom-preflight.json"
+}

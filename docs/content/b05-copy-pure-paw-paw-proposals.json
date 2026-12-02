@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "brand": "Pure Paw Paw",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Live official feed (31 products), exact ointment type and aroma. Russian marketing aliases Grape Soda, Passion Fruit Dessert and Strawberry Smoothie explicitly bridged by bilingual retailer labels; no literal invented flavour names.",
+  "evidenceLimitations": [
+    "Official product-title wording retained, including Paw Paw within some product names after the full brand prefix.",
+    "gc001638 is both an A9 record and an A13 dependency, counted once in this 14-record batch.",
+    "15g/25g variants establish family identity only; raw variants, sizes and formulas unchanged."
+  ],
+  "summary": {
+    "total": 14,
+    "reviewed": 14,
+    "verified": 14,
+    "pending": 0,
+    "missingEnFilled": 14,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001635",
+      "originalName": "Бальзам восстанавливающий без запаха Pure Paw Paw 15 г",
+      "graceVariants": [
+        {
+          "label": "15 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Original Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/original",
+      "sourceTitle": "Original Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Original Paw Paw Ointment",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://cubebeauty.ru/catalog/pure-paw-paw/",
+          "sourceTitle": "Косметика Pure Paw Paw на официальном сайте интернет магазина | Купить в Москве профессиональную косметику [Пьюр Па Па] из каталога по низкой цене - CubeBeauty.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Original, без добавленного аромата; прямое подтверждение официальным описанием no added flavour or scent. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001636",
+      "originalName": "Бальзам восстанавливающий с ароматом Виноградная газировка Pure Paw Paw 15 г",
+      "graceVariants": [
+        {
+          "label": "15 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Grape Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/grape-ointment",
+      "sourceTitle": "Grape Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Grape Paw Paw Ointment",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://cubebeauty.ru/catalog/pure-paw-paw/",
+          "sourceTitle": "Косметика Pure Paw Paw на официальном сайте интернет магазина | Купить в Москве профессиональную косметику [Пьюр Па Па] из каталога по низкой цене - CubeBeauty.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Виноградная газировка прямо связана с Ointment Grape в русском каталоге CubeBeauty. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001637",
+      "originalName": "Бальзам восстанавливающий с ароматом Десерт из маракуйи Pure Paw Paw 15 г",
+      "graceVariants": [
+        {
+          "label": "15 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Passion Fruit Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/passion-fruit",
+      "sourceTitle": "Passion Fruit Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Passion Fruit Ointment",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://cubebeauty.ru/catalog/pure-paw-paw/",
+          "sourceTitle": "Косметика Pure Paw Paw на официальном сайте интернет магазина | Купить в Москве профессиональную косметику [Пьюр Па Па] из каталога по низкой цене - CubeBeauty.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Десерт из маракуйи прямо связан с Ointment Passion Fruit в русском каталоге CubeBeauty. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001638",
+      "originalName": "Бальзам восстанавливающий с ароматом Клубничный смузи Pure Paw Paw 15 г",
+      "graceVariants": [
+        {
+          "label": "15 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Strawberry Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/strawberry-paw-paw-ointment",
+      "sourceTitle": "Strawberry Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Strawberry Paw Paw Ointment",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://cubebeauty.ru/catalog/pure-paw-paw/",
+          "sourceTitle": "Косметика Pure Paw Paw на официальном сайте интернет магазина | Купить в Москве профессиональную косметику [Пьюр Па Па] из каталога по низкой цене - CubeBeauty.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.podrygka.ru/catalog/ukhod/litso/guby/201350-balzam-dlya-gub-pure-paw-paw-klubnichnyy-smuzi-15-g/",
+          "sourceTitle": "(https://www.podrygka.ru/catalog/ukhod/litso/guby/201350-balzam-dlya-gub-pure-paw-paw-klubnichnyy-smuzi-15-g/)",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Клубничный смузи прямо связан с Ointment Strawberry в русском каталоге CubeBeauty; дополнительная точная RU карточка Подружки подтверждает 15 г. Это также запрошенная A13 identity dependency, но ID уже входит в A9 baseline и не считается второй раз. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001639",
+      "originalName": "Бальзам для губ и кожи классический Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "25 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Original Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/original",
+      "sourceTitle": "Original Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Original Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Классический бальзам соответствует официальному Original; 25 г явно есть в вариантах. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001640",
+      "originalName": "Бальзам для губ и кожи с ароматом арбуза Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "25 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Watermelon Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/watermelon",
+      "sourceTitle": "Watermelon Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Watermelon Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный аромат арбуза и бальзам для губ/кожи соответствуют Watermelon Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001641",
+      "originalName": "Бальзам для губ и кожи с ароматом винограда Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "25 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Grape Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/grape-ointment",
+      "sourceTitle": "Grape Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Grape Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный виноградный аромат и бальзам для губ/кожи соответствуют Grape Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001642",
+      "originalName": "Бальзам для губ и кожи с ароматом клубники Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "25 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Strawberry Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/strawberry-paw-paw-ointment",
+      "sourceTitle": "Strawberry Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Strawberry Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный клубничный аромат и бальзам для губ/кожи соответствуют Strawberry Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001643",
+      "originalName": "Бальзам для губ и кожи с ароматом маракуйи Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "25 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Passion Fruit Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/passion-fruit",
+      "sourceTitle": "Passion Fruit Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Passion Fruit Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный аромат маракуйи и бальзам для губ/кожи соответствуют Passion Fruit Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001645",
+      "originalName": "Восстанавливающий бальзам с ароматом Вишня Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Cherry Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/cherry-ointment",
+      "sourceTitle": "Cherry Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Cherry Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный вишнёвый аромат и восстанавливающий бальзам соответствуют Cherry Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001646",
+      "originalName": "Восстанавливающий бальзам с ароматом Кокос Pure Paw Paw",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Coconut Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/coconut-ointment",
+      "sourceTitle": "Coconut Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Coconut Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный кокосовый аромат и бальзам соответствуют Coconut Paw Paw Ointment. Неизвестный объём Standard не мешает имени семейства и не изменяется. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001647",
+      "originalName": "Восстанавливающий бальзам с ароматом Кокос Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Coconut Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/coconut-ointment",
+      "sourceTitle": "Coconut Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Coconut Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный кокосовый аромат и бальзам соответствуют Coconut Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001648",
+      "originalName": "Восстанавливающий бальзам с ароматом Манго Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Mango Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/mango-ointment",
+      "sourceTitle": "Mango Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Mango Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный аромат манго и бальзам соответствуют Mango Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001649",
+      "originalName": "Восстанавливающий бальзам с ароматом Черная Смородина Pure Paw Paw 25 г",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Pure Paw Paw Blackcurrant Paw Paw Ointment"
+      },
+      "sourceUrl": "https://purepawpaw.com.au/products/blackcurrant-ointment",
+      "sourceTitle": "Blackcurrant Paw Paw Ointment",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-pure-paw-paw/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Pure Paw Paw Blackcurrant Paw Paw Ointment",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pure Paw Paw",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный аромат чёрной смородины и бальзам соответствуют Blackcurrant Paw Paw Ointment. Подтверждено имя семейства, без объёма, состава или назначения нового варианта.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:36:18.347Z"
+}

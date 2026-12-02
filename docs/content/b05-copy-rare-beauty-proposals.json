@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "brand": "Rare Beauty",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Public official product feed with exact type and supplied shade labels; separate checks of kit contents and powder-puff pair. Mixed product lines and unspecified perfume formats remain pending.",
+  "evidenceLimitations": [
+    "Nearly Maure/Nearly Rosel raw variant spellings are preserved; family name only, not exact shade/SKU verification.",
+    "Two unspecified perfume products cannot be assigned to Rare versus Rare Beginnings from size alone.",
+    "Mixed balm parent and highlighter with shared shades remain pending."
+  ],
+  "summary": {
+    "total": 14,
+    "reviewed": 14,
+    "verified": 9,
+    "pending": 5,
+    "missingEnFilled": 9,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0050",
+      "originalName": "Пудра для лица Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "linen"
+        },
+        {
+          "label": "Porcelain"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty True To Myself Tinted Pressed Finishing Powder"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/true-to-myself-tinted-pressed-finishing-powder",
+      "sourceTitle": "True To Myself Tinted Pressed Finishing Powder",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty True To Myself Tinted Pressed Finishing Powder",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Оба точных оттенка Linen/Porcelain входят в эту компактную пудру. Рассыпчатая Always an Optimist имеет другую систему оттенков.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0062",
+      "originalName": "Жидкие румяна Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Adore"
+        },
+        {
+          "label": "Believe"
+        },
+        {
+          "label": "Happy"
+        },
+        {
+          "label": "Hope"
+        },
+        {
+          "label": "Worth"
+        },
+        {
+          "label": "Bliss"
+        },
+        {
+          "label": "Encourage"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Soft Pinch Liquid Blush"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush",
+      "sourceTitle": "Soft Pinch Liquid Blush",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Soft Pinch Liquid Blush",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Жидкий тип и все семь точных оттенков Adore/Believe/Happy/Hope/Worth/Bliss/Encourage подтверждены официальным feed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0065",
+      "originalName": "Жидкие румяна мини Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Happy"
+        },
+        {
+          "label": "Hope"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Soft Pinch Liquid Blush Mini"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/soft-pinch-liquid-blush-mini",
+      "sourceTitle": "Soft Pinch Liquid Blush Mini",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Soft Pinch Liquid Blush Mini",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Явный мини-формат и оба точных оттенка Happy/Hope подтверждены отдельным официальным продуктом Mini.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0068",
+      "originalName": "Кремовые румяна Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Nearly Maure"
+        },
+        {
+          "label": "Nearly Neutral"
+        },
+        {
+          "label": "Nearly Rosel"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Stay Vulnerable Melting Blush"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/stay-vulnerable-melting-blush",
+      "sourceTitle": "Stay Vulnerable Melting Blush",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Stay Vulnerable Melting Blush",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кремовый тип и точный оттенок Nearly Neutral определяют Stay Vulnerable. Остальные Grace labels Nearly Maure/Nearly Rosel содержат расхождения с официальными Nearly Mauve/Nearly Rose; они не исправляются и не заявлены как точные SKU. Название общего семейства подтверждено; новая Matte Bouncy линия не имеет Nearly-оттенков.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003556",
+      "originalName": "Набор жидкие румяна кремовые румяна масло для губ Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Soft Pinch Cheek & Lip Trio"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/soft-pinch-cheek-lip-trio",
+      "sourceTitle": "Soft Pinch Cheek & Lip Trio",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Soft Pinch Cheek & Lip Trio",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://rozetka.com.ua/566767966/p566767966/",
+          "sourceTitle": "Лимитированный набор Rare Beauty Soft Pinch Cheek & Lip Trio (Worth) – купить онлайн на ROZETKA",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают все три прямо указанных типа: жидкие румяна, кремовые Matte Bouncy румяна и масло для губ. Другие найденные трио включают хайлайтер или блеск и исключены. Имя комплекта без присвоения оттенка/года/объёмов.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0093",
+      "originalName": "Жидкий кремовый скульптор Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Gentle"
+        },
+        {
+          "label": "Mellow"
+        },
+        {
+          "label": "Solace"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Soft Pinch Liquid Contour"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/soft-pinch-liquid-contour",
+      "sourceTitle": "Soft Pinch Liquid Contour",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Soft Pinch Liquid Contour",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Жидкий скульптор и все три точных оттенка Gentle/Mellow/Solace подтверждены официальным feed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0094",
+      "originalName": "Кремовый скульптор Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Bright Side"
+        },
+        {
+          "label": "Happy Sol"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Warm Wishes Effortless Bronzer Stick"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/warm-wishes-effortless-bronzer-stick",
+      "sourceTitle": "Warm Wishes Effortless Bronzer Stick",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Warm Wishes Effortless Bronzer Stick",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кремовый скульптор и оба точных оттенка Bright Side/Happy Sol соответствуют именно Warm Wishes Effortless Bronzer Stick. Каталог Grace не меняется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0103",
+      "originalName": "Жидкий хайлайтер Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Exhilarate"
+        },
+        {
+          "label": "Enlighten"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Positive Light Liquid Luminizer"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/products/positive-light-liquid-luminizer-1",
+      "sourceTitle": "Positive Light Liquid Luminizer",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Positive Light Liquid Luminizer",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Жидкий тип и оба точных оттенка Exhilarate/Enlighten совпадают с официальной жидкой линией.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0106",
+      "originalName": "Хайлайтер для лица Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Exhilarate"
+        },
+        {
+          "label": "Mesmerize"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Хайлайтер Exhilarate/Mesmerize не содержит формата. Оба оттенка доступны одновременно в Positive Light Liquid Luminizer и Positive Light Silky Touch Highlighter. Нельзя выбрать пудровый тип только потому, что другая карточка Grace названа жидкой.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/positive-light-liquid-luminizer-1",
+          "sourceTitle": "Positive Light Liquid Luminizer",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/positive-light-silky-touch-highlighter",
+          "sourceTitle": "Positive Light Silky Touch Highlighter",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0185",
+      "originalName": "Бальзам для губ Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Honor"
+        },
+        {
+          "label": "Support"
+        },
+        {
+          "label": "Loved"
+        },
+        {
+          "label": "Friendly"
+        },
+        {
+          "label": "Uplifting"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Родитель объединяет разные линии бальзамов: Honor/Support принадлежат With Gratitude Dewy Lip Balm, Loved/Friendly/Uplifting — Find Comfort Lip Butter. Общее полное имя одной линии не подходит всем вариантам; группировка не изменяется.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://alaziz-pharmacy.com/product/rare-beauty-dewy-lip-blam/",
+          "sourceTitle": "Rare Beauty Dewy Lip Blam – El Aziz Pharmacies",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/find-comfort-lip-butter",
+          "sourceTitle": "Find Comfort Lip Butter",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "perf-0173",
+      "originalName": "Парфюм Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Указан только парфюм бренда и флакон 50 мл. Официально есть Rare Eau de Parfum и Rare Beginnings Eau de Parfum по 50 мл; исходная карточка не задаёт аромат или имя.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/rare-eau-de-parfum",
+          "sourceTitle": "Rare Eau de Parfum",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/rare-beginnings-eau-de-parfum",
+          "sourceTitle": "Rare Beginnings Eau de Parfum",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003635",
+      "originalName": "Набор с парфюмом + Rare Beauty 5 мл",
+      "graceVariants": [
+        {
+          "label": "10мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Не указаны имя парфюма и второй предмет набора. В имени Grace 5 мл, в варианте 10 мл; существуют Mini Rare Eau de Parfum Set, Rare Beginnings Mini Eau de Parfum Set и другие gift sets. Состав и выпуск не установлены.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/mini-rare-eau-de-parfum-set",
+          "sourceTitle": "Mini Rare Eau de Parfum Set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/rare-beginnings-mini-eau-de-parfum-set",
+          "sourceTitle": "Rare Beginnings Mini Eau de Parfum Set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/rare-eau-de-parfum-fragrance-gift-set",
+          "sourceTitle": "Rare Eau de Parfum Fragrance Gift Set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000047",
+      "originalName": "Набор из двух бархатных пуховок Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rare Beauty Soft Touch Powder Puff"
+      },
+      "sourceUrl": "https://www.rarebeauty.com/collections/shop-all/products/soft-touch-powder-puff",
+      "sourceTitle": "Soft Touch Powder Puff | Triangular Powder Puff",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rare Beauty Soft Touch Powder Puff",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальные Details явно подтверждают две пуховки и чехол; материал soft-touch velvet совпадает с исходным бархатным набором. Количество/состав в Grace не переписываются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004702",
+      "originalName": "Спонж для макияжа каплевидной формы спонж или аппликатор Rare Beauty",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Каплевидный спонж без названия модели может быть новым Soft Touch Makeup Blending Sponge; также подтверждён прежний Liquid Touch Multi-Tasking Sponge. Упаковки или модели Grace нет, явной официальной связи переименования не найдено. Не присваивается новое имя только по общей форме.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/soft-touch-makeup-blending-sponge",
+          "sourceTitle": "Soft Touch Makeup Blending Sponge",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rarebeauty.com/products/liquid-touch-brightening-concealer",
+          "sourceTitle": "Liquid Touch Brightening Concealer | Non Comedogenic",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rare-beauty/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rare Beauty",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:22:14.012Z"
+}

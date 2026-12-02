@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "brand": "Meizer",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Externally verified Russian product type plus exact supplied model number, translated to English. No model inferred from shared color or shape.",
+  "evidenceLimitations": [
+    "Official meizer.ru live fetch timed out; indexed official scissors page retained. Other verified model labels come from named retailers.",
+    "8107-1, 204 B and 2182-2 lack exact external model confirmation.",
+    "Five generic accessories remain pending rather than receiving invented models."
+  ],
+  "summary": {
+    "total": 15,
+    "reviewed": 15,
+    "verified": 7,
+    "pending": 8,
+    "missingEnFilled": 7,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc003242",
+      "originalName": "Кусачки маникюрные 87110 маникюрный инструмент Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Manicure Nippers 87110"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=1120671",
+      "sourceTitle": "Кусачки маникюрные — Meizer",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Manicure Nippers 87110",
+      "ruOriginal": "Кусачки маникюрные 87110",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Источник явно содержит бренд Meizer, тип маникюрных кусачек и артикул 87110; переводится тип, модель сохраняется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003665",
+      "originalName": "Ножницы маникюрные 1005 маникюрный инструмент Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Manicure Scissors 1005"
+      },
+      "sourceUrl": "https://meizer.ru/Korobki/Manikyur/Nozhnitsy-manicure/Nozhnitsi-manikyurnie/Nozhnitsi-1005-1690.html",
+      "sourceTitle": "Ножницы 1005 (уп. 10 шт.)",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Manicure Scissors 1005",
+      "ruOriginal": "Ножницы маникюрные 1005",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальная категория маникюрных ножниц и точная модель 1005 подтверждены. Оптовая упаковка 10 шт. относится к источнику и не переносится в Grace.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004286",
+      "originalName": "Пилка для ногтей 2501 маникюрный инструмент Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Nail File 2501"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/pilka-dlya-nogtey-sapfirovayanozh-meizer-2501-100-g/103731822682",
+      "sourceTitle": "Пилка для ногтей Сапфировая+Нож MEIZER 2501 100 г – купить в интернет-магазине Сапфир косметик на Яндекс Маркете, 103731822682",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Nail File 2501",
+      "ruOriginal": "Пилка для ногтей 2501",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Подтверждён точный номер 2501, бренд и тип пилки для ногтей. Непроверенные граммовка/режущая функция не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004287",
+      "originalName": "Пилка для ногтей 8107-1 маникюрный инструмент Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Точная модель пилки 8107-1 не найдена в прочитанных источниках. Поиск возвращает пилки Meizer без этого номера и нерелевантные товары 8107; совпадение типа не подтверждает суффикс -1.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=4592215",
+          "sourceTitle": "Пилка для шлифовки натуральных и искусственных ногтей — Meizer: купить в Казахстане",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=2718648",
+          "sourceTitle": "Пилка для ногтей — Meizer: купить в Казахстане",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004715",
+      "originalName": "Спонжик-пуф для макияжа спонж или аппликатор Meizer 2 шт",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Два спонжа-пуфа без формы/модели не определяются: найден прямоугольный 8001 и отдельный набор 7203 по два изделия. Форму и номер нельзя добавить из одного похожего товара.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/sponzh-pukhovka-dlya-makiyazha-2sht-8001-meizer-dlya-pudry-pryamougolnyy/227032701059317760",
+          "sourceTitle": "Спонж-пуховка для макияжа 2шт. 8001 MEIZER для пудры прямоугольный — купить в интернет-магазине Force of nature на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/catalog--c-kreul/64806216/list",
+          "sourceTitle": "Спонжи косметические — купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004396",
+      "originalName": "Профессиональный пинцет 30014 пинцет Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Slant Tweezers 30014"
+      },
+      "sourceUrl": "https://www.proflineshop.kz/collection/pintset",
+      "sourceTitle": "Пинцет – купить в Казахстане | Profline - nail shop..",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Slant Tweezers 30014",
+      "ruOriginal": "Пинцет скошенный 30014",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "В каталоге явно указаны Meizer, скошенный пинцет и модель 30014. Рисунок/цвет и дополнительные свойства не присваиваются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004478",
+      "originalName": "Расческа 204 В Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Точная маркировка 204 В/B не подтверждена источником. Число 204 встречается как цена у других расчёсок, что не является номером модели; нельзя переносить название другого гребня.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.ozon.ru/seller/meizer-3146757/",
+          "sourceTitle": "Meizer – официальный интернет-магазин на OZON, каталог товаров Meizer",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://keratinstore.ru/catalog/meizer/",
+          "sourceTitle": "Всё для волос! Купить Meizer по доступной цене",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004479",
+      "originalName": "Расческа 2145-2 Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Handled Comb 2145-2"
+      },
+      "sourceUrl": "https://xn--80aplbiahy8i.xn--p1ai/krasota-volos/rascheski/",
+      "sourceTitle": "Расчески - купить в интернет-магазине Оптима",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Handled Comb 2145-2",
+      "ruOriginal": "Гребень с ручкой 2145-2",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Каталог Оптима явно показывает MEIZER Гребень с ручкой 2145-2; тип и полный номер, включая суффикс, совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004480",
+      "originalName": "Расческа 2182-2 Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Найден Meizer Гребень 2182, но точная модель 2182-2 из Grace не подтверждена. Суффикс может различать исполнение; 2182 без суффикса не объявляется тем же продуктом.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://maksavit.ru/sarov/catalog/944409/",
+          "sourceTitle": "MEIZER ГРЕБЕНЬ 2182 — купить в аптеке Максавит в Сарове. Низкие цены, инструкция по применению, отзывы, аналоги, заказ лекарств онлайн в интернет-аптеке Максавит",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004481",
+      "originalName": "Расческа 6111 Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Massage Hair Brush with Mirror 6111"
+      },
+      "sourceUrl": "https://market.yandex.ru/category/rascheski-i-schetki-meizer",
+      "sourceTitle": "Расчески и щетки Meizer - купить по низкой цене на Яндекс Маркете",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Massage Hair Brush with Mirror 6111",
+      "ruOriginal": "Расческа массажная с зеркалом 6111",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "В товарном каталоге явно присутствует Meizer Расческа массажная с зеркалом 6111. Совпадает конкретный номер, а не только общий тип.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004482",
+      "originalName": "Расческа 6139 Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Meizer Massage Hair Brush 6139"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=4260519",
+      "sourceTitle": "Расческа массажная, черный — Meizer: купить в Казахстане",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-meizer/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Meizer Massage Hair Brush 6139",
+      "ruOriginal": "Расческа массажная 6139",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Товарная страница подтверждает бренд, массажную щётку и артикул 6139. Цвет/размеры не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004484",
+      "originalName": "Расчёска Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Общее название расчёски не содержит формы, модели или размера. В источниках есть массажные 6015/6139, продувные 6000/6163, гребни; полное имя не определяется.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://keratinstore.ru/catalog/meizer/",
+          "sourceTitle": "Всё для волос! Купить Meizer по доступной цене",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/rascheski-i-schetki-meizer",
+          "sourceTitle": "Расчески и щетки Meizer - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004485",
+      "originalName": "Расчёска массажная Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Массажный тип не определяет модель: как минимум 6015, 2288 H-H, 6139 и 6111 имеют этот тип. Номер/размер/наличие зеркала Grace неизвестны.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://keratinstore.ru/catalog/meizer/",
+          "sourceTitle": "Всё для волос! Купить Meizer по доступной цене",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/rascheski-i-schetki-meizer",
+          "sourceTitle": "Расчески и щетки Meizer - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004486",
+      "originalName": "Расчёска брашинг Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "У брашинга отсутствуют диаметр, материал щетины и номер модели. Наличие круглой продувной расчёски 42 мм в каталоге не позволяет назначить её неизвестному брашингу.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/category/rascheski-i-schetki-meizer",
+          "sourceTitle": "Расчески и щетки Meizer - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004492",
+      "originalName": "Расческа продувная зеленая Meizer",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Зелёный цвет и продувной тип встречаются у разных моделей. Найден LY-006 и отдельная зелёно-сиреневая вентиляционная серия Эко; модель Grace неизвестна. Цвет не используется как достаточное доказательство полного имени.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=5717881",
+          "sourceTitle": "Расческа вентиляционная с пластиковыми зубьями, зеленый — Meizer: купить в Казахстане",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=1458038",
+          "sourceTitle": "Расческа вентиляционная с пластиковыми зубьями, зеленый/сиреневый — Эко — Meizer",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-meizer/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Meizer",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:28:37.747Z"
+}

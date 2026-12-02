@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "brand": "PUSY",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Live official product pages and exact English labels; literal translation of verified official Russian names where English label absent. Legacy body products corroborated by named retailers.",
+  "evidenceLimitations": [
+    "Current rebranding pages verify names only; old Grace capacities and formulas preserved.",
+    "Body Shimmering Scrub official page now 404; indexed official English evidence retained.",
+    "Two unspecified brow gels and unspecified hand-cream fragrance remain pending."
+  ],
+  "summary": {
+    "total": 15,
+    "reviewed": 15,
+    "verified": 12,
+    "pending": 3,
+    "missingEnFilled": 12,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001651",
+      "originalName": "Фиксатор для бровей новинка гель или мыло для бровей PUSY",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Фиксатор новинка» не определяет форму и модель. Производитель предлагает обычный прозрачный гель, Super Fix, Lamination и восстанавливающий гель; новизна не является идентификатором.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://pusy.beauty/products/prozrachnyiy-gel-fiksator-dlya-broveiy-100801",
+          "sourceTitle": "Прозрачный гель-фиксатор для бровей 5 мл — фиксация до 24 часов",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://pusy.beauty/products/super-gel-dlya-broveiy-100800",
+          "sourceTitle": "Супер-гель для бровей Super Fix: прозрачный, фиксация до 48 часов, 5 мл",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://pusy.beauty/products/fiksiruyshchiiy-gel-dlya-broveiy-pusy-lamination-5-ml-5-1-100619",
+          "sourceTitle": "Фиксирующий гель для бровей Lamination 5 мл — прозрачный, стойкость до 48 часов",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc002644",
+      "originalName": "Гель для укладки бровей PUSY 5 мл",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Общий гель для бровей 5 мл неоднозначен: как минимум прозрачный фиксатор, Super Fix и Lamination имеют этот объём. Сила фиксации/модель Grace не указаны.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://pusy.beauty/products/prozrachnyiy-gel-fiksator-dlya-broveiy-100801",
+          "sourceTitle": "Прозрачный гель-фиксатор для бровей 5 мл — фиксация до 24 часов",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://pusy.beauty/products/super-gel-dlya-broveiy-100800",
+          "sourceTitle": "Супер-гель для бровей Super Fix: прозрачный, фиксация до 48 часов, 5 мл",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://pusy.beauty/products/fiksiruyshchiiy-gel-dlya-broveiy-pusy-lamination-5-ml-5-1-100619",
+          "sourceTitle": "Фиксирующий гель для бровей Lamination 5 мл — прозрачный, стойкость до 48 часов",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004240",
+      "originalName": "Пенка для умывания PUSY 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Gentle Face Foam"
+      },
+      "sourceUrl": "https://pusy.beauty/products/rebrending-penka-dlya-umyvaniya-pusy150ml-100227",
+      "sourceTitle": "Пенка для умывания Gentle Face Foam с силиконовой щёточкой 150 мл",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "PUSY Gentle Face Foam",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальный тип пенки для умывания, 150 мл и полное EN совпадают; наличие щёточки/новая формула не добавляются в Grace.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003475",
+      "originalName": "Мицеллярная вода мицеллярное средство PUSY 290 мл",
+      "graceVariants": [
+        {
+          "label": "290 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Micellar Water"
+      },
+      "sourceUrl": "https://pusy.beauty/products/rebrending-micellyarnaya-voda-pusy-300-ml-100192",
+      "sourceTitle": "Мицеллярная вода PÚSY Micellar water 300 мл для снятия макияжа",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "PUSY Micellar Water",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.bodycare.az/en/brands/pusy",
+          "sourceTitle": "PUSY in Baku: brow gels and makeup | BODYCARE",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Имя единого семейства мицеллярной воды официально Micellar Water. Grace 290 мл подтверждено отдельной карточкой Bodycare, текущий официальный формат 300 мл; объём и формула не изменяются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004720",
+      "originalName": "Спрей для лица с автозагаром PUSY 100 мл",
+      "graceVariants": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Magic Water Face Self Tanner"
+      },
+      "sourceUrl": "https://pusy.beauty/products/avtozagar-dlya-lica-pusy-magic-water-face-self-tanner-pusy-magic-water-100-ml-25-100566",
+      "sourceTitle": "Автозагар для лица Magic Water спрей 100 мл — PÚSY",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "PUSY Magic Water Face Self Tanner",
+      "ruOriginal": "Автозагар для лица Magic Water от PÚSY, спрей",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальная страница подтверждает лицевой автозагар-спрей Magic Water 100 мл; отдельный мусс для тела исключён. EN компонент Face Self Tanner виден в опубликованном товарном URL, Magic Water — в заголовке.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004975",
+      "originalName": "Тоник для лица PUSY 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Ice Morning Tonic"
+      },
+      "sourceUrl": "https://www.bodycare.az/en/brands/pusy",
+      "sourceTitle": "PUSY in Baku: brow gels and makeup | BODYCARE",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "PUSY Ice Morning Tonic",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://pusy.beauty/products/rebrending-utrenniiy-ohlajdayshchiiy-tonik-dlya-koji-lica-i-shei-pusy150ml-100232",
+          "sourceTitle": "Утренний охлаждающий тоник для лица 150 мл — лимфодренаж и свежесть",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Лицевой тоник 150 мл прямо назван Ice Morning Tonic в английском каталоге продавца; официальная страница подтверждает утренний охлаждающий тоник того же типа и формата.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002681",
+      "originalName": "Гиалуроновая эмульсия PUSY 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Hyaluronic Emulsion"
+      },
+      "sourceUrl": "https://pusy.beauty/products/rebrending-gialuronovaya-emulsiya-dlya-lica-pusy50ml-100191",
+      "sourceTitle": "Гиалуроновая эмульсия для лица PÚSY с муцином улитки и церамидами, 50 мл",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "PUSY Hyaluronic Emulsion",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальная индексированная страница прямо связывает гиалуроновую эмульсию для лица 50 мл с Hyaluronic Emulsion; крем для лица не подставляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004279",
+      "originalName": "Пилинг-скатка PUSY 100 мл",
+      "graceVariants": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Facial Peeling Gel"
+      },
+      "sourceUrl": "https://pusy.beauty/products/rebrending-piling-skatka-pusy100ml-100193",
+      "sourceTitle": "Пилинг-скатка для лица PÚSY, 100 мл — мягкое обновление кожи",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "PUSY Facial Peeling Gel",
+      "ruOriginal": "Пилинг-скатка для лица",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный перевод официального типа «пилинг-скатка для лица», 100 мл; особая кислота/линия не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002669",
+      "originalName": "Гель-масло для душа PUSY 200 мл",
+      "graceVariants": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Shower Body Oil"
+      },
+      "sourceUrl": "https://liblab.store/brand/pusy/",
+      "sourceTitle": "PUSY купить — уход и косметика | LibLab Beauty",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "PUSY Shower Body Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное исходное описание геля-масла для душа 200 мл в каталоге прямо связано с Shower Body Oil. Новый Shower Body Gel не подставляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004203",
+      "originalName": "Пена для душа средство для душа PUSY 300 мл",
+      "graceVariants": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Home Shower Body Foam"
+      },
+      "sourceUrl": "https://gorzdrav.org/p/pusi-penka-dlja-dusha-flakon-300ml-656961/instruction/#page=1",
+      "sourceTitle": "# Инструкция по применению",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "PUSY Home Shower Body Foam",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Аптечный источник подтверждает пену для душа 300 мл и английские надписи PUSY HOME / SHOWER BODY FOAM на упаковке; пена для ванны и мыло для рук исключены.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003453",
+      "originalName": "Мерцающий скраб для тела PUSY 250 мл",
+      "graceVariants": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Body Shimmering Scrub"
+      },
+      "sourceUrl": "https://pusy.beauty/products/skrab-dlya-tela-pusy-body-shimmering-scrub-250gr-100195",
+      "sourceTitle": "PÚSY Мерцающий скраб для тела с маслом ши и брокколи, золотой оттенок",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "official_english_legacy",
+      "verifiedName": "PUSY Body Shimmering Scrub",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Индексированная официальная страница даёт точное EN и тип мерцающего скраба. При live-проверке URL уже 404; подтверждение названия из официального web index, текущая доступность не заявляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002682",
+      "originalName": "Гиалуроновый крем для тела PUSY 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Hyaluronic Body Cream-Gel"
+      },
+      "sourceUrl": "https://pusy.beauty/products/v-tube-gialuronovyiy-krem-gel-dlya-tela-pusy-hyaluronic-body-cream-gel-150-ml-100237",
+      "sourceTitle": "Гиалуроновый крем-гель для тела 150 мл — увлажнение и питание кожи",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "PUSY Hyaluronic Body Cream-Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официальное название гиалуронового крема-геля для тела прямо дано по-английски; тип и 150 мл совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004640",
+      "originalName": "Сияющий спрей для тела PUSY 100 мл",
+      "graceVariants": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Shimmering Body Spray"
+      },
+      "sourceUrl": "https://pusy.beauty/products/mercayshchiiy-spreiy-dlya-tela-pusy-shine-100ml-100250",
+      "sourceTitle": "Мерцающий спрей для тела с блестками 100 мл — уход и сияние",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "PUSY Shimmering Body Spray",
+      "ruOriginal": "Мерцающий спрей для тела с блестками",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный перевод текущего официального полного русского названия мерцающего спрея для тела, 100 мл. Не добавляются неизвестные аромат/оттенок.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003147",
+      "originalName": "Крем для рук PUSY 30 мл",
+      "graceVariants": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Крем для рук 30 мл не содержит аромата/линии. Официально есть Ginger Verveine и базовый крем Tobacco Pepper Vanilla того же объёма; в региональном каталоге также BLANC MUSK. Конкретный продукт не определяется общим типом.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://pusy.beauty/products/rebrending-uvlajnyayshchiiy-krem-dlya-ruk-pusy-tobacco-pepper-vanilla-13-100658",
+          "sourceTitle": "Увлажняющий крем для рук PÚSY 30 мл с пантенолом и маслом ши",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://pusy.beauty/products/uvlajnyayshchiiy-krem-dlya-ruk-pusy-ginger-verveine-100763",
+          "sourceTitle": "Увлажняющий крем для рук Ginger Verveine 30 мл — лимон и имбирь",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.bodycare.az/en/brands/pusy",
+          "sourceTitle": "PUSY in Baku: brow gels and makeup | BODYCARE",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-pusy/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003535",
+      "originalName": "Мыло-пена для рук PUSY 300 мл",
+      "graceVariants": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PUSY Foaming Hand Soap"
+      },
+      "sourceUrl": "https://wee.ae/product/pusy-foaming-hand-soap-300-ml-21707",
+      "sourceTitle": "Buy PUSY Foaming Hand Soap 300 ml in Dubai, UAE | WEE (00021707)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-pusy/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "PUSY Foaming Hand Soap",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PUSY",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Английская товарная страница подтверждает именно мыло-пену для рук 300 мл. Имя не переносится от пены для душа; аромат не добавляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:25:37.149Z"
+}

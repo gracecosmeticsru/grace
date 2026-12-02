@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "brand": "Rhode",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Reviewed full official public products feed (145 products), exact type and named shade family; legacy shades corroborated by retailer pages.",
+  "evidenceLimitations": [
+    "Current feed contains scented and unscented lip tint editions; only shared Peptide Lip Tint family name proposed, no scent/formula change.",
+    "No kit contents or cosmetic bag model inferred from generic labels."
+  ],
+  "summary": {
+    "total": 14,
+    "reviewed": 14,
+    "verified": 10,
+    "pending": 4,
+    "missingEnFilled": 10,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0082",
+      "originalName": "Румяна кремовые Rhode",
+      "graceVariants": [
+        {
+          "label": "freckle"
+        },
+        {
+          "label": "juice box"
+        },
+        {
+          "label": "piggy"
+        },
+        {
+          "label": "Sleepy Girl"
+        },
+        {
+          "label": "spicy marg"
+        },
+        {
+          "label": "Sprinkle"
+        },
+        {
+          "label": "toasted teddy"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Pocket Blush"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-freckle",
+      "sourceTitle": "pocket blush freckle",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Pocket Blush",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-juice-box",
+          "sourceTitle": "pocket blush juice box",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-piggy",
+          "sourceTitle": "pocket blush piggy",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-sleepy-girl",
+          "sourceTitle": "pocket blush sleepy girl",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-spicy-marg",
+          "sourceTitle": "pocket blush spicy marg",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-sprinkle",
+          "sourceTitle": "pocket blush sprinkle",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-blush-toasted-teddy",
+          "sourceTitle": "pocket blush toasted teddy",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All seven Grace named shades are explicit official Pocket Blush products.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0101",
+      "originalName": "Кремовый бронзер Rhode",
+      "graceVariants": [
+        {
+          "label": "Pebble"
+        },
+        {
+          "label": "Sip"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Pocket Bronze"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/pocket-bronze-pebble",
+      "sourceTitle": "pocket bronze pebble",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Pocket Bronze",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/pocket-bronze-sip",
+          "sourceTitle": "pocket bronze sip",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact cream bronzer family, Pebble and Sip official products.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0176",
+      "originalName": "Карандаш для губ Rhode",
+      "graceVariants": [
+        {
+          "label": "lift"
+        },
+        {
+          "label": "lunge"
+        },
+        {
+          "label": "press"
+        },
+        {
+          "label": "twist"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Peptide Lip Shape"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-shape-lift",
+      "sourceTitle": "peptide lip shape lift",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Peptide Lip Shape",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-shape-lunge",
+          "sourceTitle": "peptide lip shape lunge",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-shape-press",
+          "sourceTitle": "peptide lip shape press",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-shape-twist",
+          "sourceTitle": "peptide lip shape twist",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact lip shaping pencil family, Lift/Lunge/Press/Twist all official.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0186",
+      "originalName": "Бальзам для губ Rhode",
+      "graceVariants": [
+        {
+          "label": "espresso"
+        },
+        {
+          "label": "guava spritz"
+        },
+        {
+          "label": "Pbj"
+        },
+        {
+          "label": "raspberry jelly"
+        },
+        {
+          "label": "ribbon"
+        },
+        {
+          "label": "shortcake"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Peptide Lip Tint"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-tint-ribbon-unscented",
+      "sourceTitle": "peptide lip tint unscented ribbon",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Peptide Lip Tint",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-tint-espresso-unscented",
+          "sourceTitle": "peptide lip tint unscented espresso",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-tint-pbj-unscented",
+          "sourceTitle": "peptide lip tint unscented pbj",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/peptide-lip-tint-raspberry-jelly-unscented",
+          "sourceTitle": "peptide lip tint unscented raspberry jelly",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://sutore.com/product/rhode-peptide-lip-tint-guava-spritz/",
+          "sourceTitle": "Rhode Peptide Lip Tint Guava Spritz | RPLTGS92 | sutore",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://cococutemx.com/collections/rhode",
+          "sourceTitle": "Rhode – Coco Cute",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Espresso/Raspberry Jelly/Ribbon/PBJ official Lip Tint; Guava Spritz and Shortcake exact retailer corroboration. Family name excludes scent/reformulation, which raw Grace does not identify.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004728",
+      "originalName": "Средство для умывания Rhode 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Pineapple Refresh"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/pineapple-refresh-cleanser",
+      "sourceTitle": "pineapple refresh",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Pineapple Refresh",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official facial cleanser, corresponding family and 150 mL presentation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003465",
+      "originalName": "Мист для лица Rhode 80 мл",
+      "graceVariants": [
+        {
+          "label": "80 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Glazing Mist"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/glazing-mist",
+      "sourceTitle": "glazing mist",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Glazing Mist",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official hydrating face mist, 80 mL big presentation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0214",
+      "originalName": "Молочный тонер для лица Rhode",
+      "graceVariants": [
+        {
+          "label": "124 мл"
+        },
+        {
+          "label": "65 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Glazing Milk"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/glazing-milk",
+      "sourceTitle": "glazing milk",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Glazing Milk",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Milky facial essence family, no alternate Highlight Milk inferred. Grace 65 mL historical variant not verified; no size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004261",
+      "originalName": "Пептидная сыворотка для лица Rhode 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Peptide Glazing Fluid"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/peptide-glazing-fluid",
+      "sourceTitle": "peptide glazing fluid",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Peptide Glazing Fluid",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official peptide facial gel serum, 50 mL.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002404",
+      "originalName": "Барьерный крем для лица Rhode 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Barrier Restore Cream"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/barrier-restore-cream",
+      "sourceTitle": "barrier restore cream",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Barrier Restore Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official barrier cream 50 mL matches Grace; distinct from intensive Barrier Butter 40/100 mL.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003558",
+      "originalName": "Набор молочко два бальзама для губ Rhode",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Milk plus two lip balms does not give balm scents or complete kit composition. Historical Glazing Kit also included Peptide Glazing Fluid; cannot assume omitted item or kit name.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://abcnews.com/GMA/Shop/stocking-stuffers-boring-shop-bombas-socks-theragun-minis/story?id=105654134",
+          "sourceTitle": "Stocking stuffers don't have to be boring: Shop Bombas socks, Theragun minis and more - ABC News",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/full-rhode-kit",
+          "sourceTitle": "the rhode kit",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003600",
+      "originalName": "Набор для полноценного ухода Rhode",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Full skincare routine kit has no contents, item count or edition. Rhode Kit and Barrier Set are different named routines; generic purpose does not choose one.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/full-rhode-kit",
+          "sourceTitle": "the rhode kit",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/the-barrier-set",
+          "sourceTitle": "the barrier set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003639",
+      "originalName": "Набор с уходом для лица мини 4 продукта Rhode",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Four mini skincare products lacks component names or edition. Current Travel Set has six, Winter Skin Set five and The Rhode Kit four full routine products. Cannot transfer a named kit or infer historical contents.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/the-travel-set",
+          "sourceTitle": "the travel set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/the-winter-skin-set",
+          "sourceTitle": "the winter skin set",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/full-rhode-kit",
+          "sourceTitle": "the rhode kit",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003107",
+      "originalName": "Косметичка Rhode",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Cosmetic bag has no material, color, size or model. Mini Bubble Bag, full Bubble Bag bundled with kit and Carry Case are distinct products.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/mini-bubble-bag",
+          "sourceTitle": "mini bubble bag",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/carry-case",
+          "sourceTitle": "carry case",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.rhodeskin.com/products/full-rhode-kit",
+          "sourceTitle": "the rhode kit",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-rhode/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc002823",
+      "originalName": "Зеркало Rhode",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Rhode Mirror"
+      },
+      "sourceUrl": "https://www.rhodeskin.com/products/rhode-mirror",
+      "sourceTitle": "rhode mirror",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-rhode/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Rhode Mirror",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rhode",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer's exact product title is rhode mirror; official compact mirror product verifies type and family, dimensions not imported.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:46:56.369Z"
+}

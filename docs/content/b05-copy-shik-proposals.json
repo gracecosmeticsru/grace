@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "brand": "SHIK",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Reviewed exact product types, explicit legacy labels and brush series; no SKU or formula matching.",
+  "evidenceLimitations": [
+    "Some legacy English names survive only on retailer pages; those are explicitly retailer_english.",
+    "Number-only brushes and generic cream contour cannot select among series."
+  ],
+  "summary": {
+    "total": 14,
+    "reviewed": 14,
+    "verified": 10,
+    "pending": 4,
+    "missingEnFilled": 10,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001843",
+      "originalName": "Румяна запеченные 02 SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Blush Melange"
+      },
+      "sourceUrl": "https://www.krasotkapro.ru/catalog/rumyana/shik_zapechennye_rumyana_blush_melange_ton_02/",
+      "sourceTitle": "SHIK, Запеченные румяна Blush Melange, тон 02 - купить в интернет-магазине КрасоткаПро.",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "SHIK Blush Melange",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact SHIK baked blush 02, retailer explicitly names Blush Melange.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0058",
+      "originalName": "Румяна-суфле SHIK",
+      "graceVariants": [
+        {
+          "label": "DELPHINIUM"
+        },
+        {
+          "label": "LUPINE"
+        },
+        {
+          "label": "ROSE HIP"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Crimson Blush"
+      },
+      "sourceUrl": "https://shikstore.ru/news/mousse-sculptor-crimson-blush",
+      "sourceTitle": "MOUSSE SCULPTOR & CRIMSON BLUSH",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "SHIK Crimson Blush",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official mousse blush article explicitly lists all Grace shades: Delphinium, Lupine, Rose Hip.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001802",
+      "originalName": "Запеченный скульптор для лица 01 средство для контуринга SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Perfect Sculptor"
+      },
+      "sourceUrl": "https://www.vizaje-nica.com/ru/katalog/bronzeryi-i-konturing/103069",
+      "sourceTitle": "SHIK Perfect Sculptor 01 Скульптор запеченный | Vizaje-Nica",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "SHIK Perfect Sculptor",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact baked sculptor 01. Do not confuse with current liquid Perfect Sculptor.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001829",
+      "originalName": "Кремовый скульптор для лица 01 SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Cream contour 01 does not distinguish legacy Perfect Cream Contour pan from Perfect Liquid Contour tube or current Tender Touch Cream Contour. Grace has no format or line.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shikstore.ru/en/news/vstrecajte-novye-ottenki-perfect-cream-contour",
+          "sourceTitle": "Новые оттенки PERFECT CREAM CONTOUR",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://shikstore.ru/news/wheel-of-fortune",
+          "sourceTitle": "КОЛЕСО ФОРТУНЫ",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://shikstore.ru/",
+          "sourceTitle": "SHIK COSMETICS — Официальный интернет-магазин",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001839",
+      "originalName": "Объёмная тушь для ресниц SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Extra Volume Eyelash Mascara"
+      },
+      "sourceUrl": "https://shikstore.ru/tag/shik-studio-novinki",
+      "sourceTitle": "SHIK studio Новинки",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "SHIK Extra Volume Eyelash Mascara",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://mbeauty.kg/product/shik-extra-volume-eyelash-mascara-709332",
+          "sourceTitle": "Shik Extra Volume Eyelash Mascara 11.5 g — купить в Бишкеке | M Beauty",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official exact English mascara family; retailer bridges Grace wording Объёмная тушь. NEW/edition not added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001803",
+      "originalName": "Интенсивно омолаживающая маска SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Anti Age Mask"
+      },
+      "sourceUrl": "https://labeautylab.ee/product/shik-antiagemask/",
+      "sourceTitle": "SHIK ANTI AGE MASK Тканевая маска с лифтинг-эффектом для лица — L. A. Beauty Ilustuudio",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "SHIK Anti Age Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact intensive rejuvenating sheet mask title and English name, single mask not kit.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001813",
+      "originalName": "Кисть 04 из козы для сухих текстур SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Face Brush 04"
+      },
+      "sourceUrl": "https://shikstore.ru/product/kist-dla-makiaza-lica-04-5v-new-shikstudio",
+      "sourceTitle": "Кисть для макияжа лица 04 (5В) new SHIKstudio",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "SHIK Face Brush 04",
+      "ruOriginal": "Кисть № 04. Кисть для лица для сухих текстур SHIKstudio",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact 04 face brush, natural goat hair and dry textures match Grace; no NEW packaging claim.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001814",
+      "originalName": "Кисть 13 из таклона для подводки SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Eyeliner Brush 13"
+      },
+      "sourceUrl": "https://lite.shikstore.ru/kz/product/kist-dla-makiaza-glaz-13-48t-shikstudio",
+      "sourceTitle": "Кисть для макияжа глаз 13 (48Т) SHIKstudio",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "SHIK Eyeliner Brush 13",
+      "ruOriginal": "Кисть № 13. Кисть для глаз SHIKstudio. Для создания подводки глаз; ворс: таклон.",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact numbered brush, eyeliner use and taklon material match Grace.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001815",
+      "originalName": "Кисть для макияжа SHIK 06",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Brush 06 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shikstore.ru/product/category/brushes-and-sponges/brushes",
+          "sourceTitle": "Кисти SHIK для макияжа — купить в Москве",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001816",
+      "originalName": "Кисть для макияжа SHIK 07",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Brush 07 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shikstore.ru/product/category/brushes-and-sponges/brushes",
+          "sourceTitle": "Кисти SHIK для макияжа — купить в Москве",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001817",
+      "originalName": "Кисть для макияжа SHIK 09",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Brush 09 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shikstore.ru/product/category/brushes-and-sponges/brushes",
+          "sourceTitle": "Кисти SHIK для макияжа — купить в Москве",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-shik/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001845",
+      "originalName": "Спонж для макияжа белый большой спонж или аппликатор SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Make-Up Sponge"
+      },
+      "sourceUrl": "https://shikstore.ru/product/sponz-bolsoj-belyj-shikstudio-make-up-sponge-white-shikstudio?color=%D0%91%D0%B5%D0%B6%D0%B5%D0%B2%D1%8B%D0%B9",
+      "sourceTitle": "Спонж большой белый SHIKstudio / Make-up sponge white SHIKstudio",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "SHIK Make-Up Sponge",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official large Make-Up Sponge explicitly lists white and black. Grace white large sponge matches; color remains in raw identity, no Multiuse model inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001846",
+      "originalName": "Спонж для макияжа черный большой спонж или аппликатор SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Make-Up Sponge"
+      },
+      "sourceUrl": "https://shikstore.ru/product/sponz-bolsoj-belyj-shikstudio-make-up-sponge-white-shikstudio?color=%D0%91%D0%B5%D0%B6%D0%B5%D0%B2%D1%8B%D0%B9",
+      "sourceTitle": "Спонж большой белый SHIKstudio / Make-up sponge white SHIKstudio",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "SHIK Make-Up Sponge",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official large Make-Up Sponge explicitly lists white and black. Grace black large sponge matches; color remains in raw identity, no Multiuse model inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001840",
+      "originalName": "Подарочный пакет средний подарочная упаковка SHIK",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SHIK Medium Gift Bag"
+      },
+      "sourceUrl": "https://shikstore.ru/product/category/vse-tovary/accessories",
+      "sourceTitle": "Аксессуары",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-shik/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "SHIK Medium Gift Bag",
+      "ruOriginal": "Подарочный пакет SHIKstudio средний",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SHIK",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer distinguishes large, medium and small bags and explicitly names medium gift bag. Grace states same named size.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:43:05.225Z"
+}

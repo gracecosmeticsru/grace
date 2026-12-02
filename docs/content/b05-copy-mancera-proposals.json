@@ -1,0 +1,2195 @@
+{
+  "schemaVersion": 1,
+  "brand": "Mancera",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "All 15 exact named fragrances verified on live manufacturer product pages; add only missing 3-4-word Russian product type/note descriptions. Existing full English names preserved.",
+  "evidenceLimitations": [
+    "13 manufacturer page titles explicitly say Eau de Parfum; Aqua Wood and Midnight Gold concentrations are additionally confirmed by Notino product titles.",
+    "Official olfactory notes identify the description, not ingredient formula, longevity, gender restriction or SKU matching.",
+    "Grace decant sizes are not manufacturer variants and are not changed."
+  ],
+  "summary": {
+    "total": 15,
+    "reviewed": 15,
+    "verified": 15,
+    "pending": 0,
+    "missingEnFilled": 0,
+    "missingRuFilled": 15,
+    "domPreflightPass": 15,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0103",
+      "originalName": "Mancera Aoud Vanille",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ванилью"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/woody/105-aoud-vanille.html",
+      "sourceTitle": "Aoud Vanille - Oud Vanilla Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с ванилью",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Intense Vanilla. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0104",
+      "originalName": "Mancera AQUA WOOD",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с грушей"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/esp/en/all-fragrances/95-aqua-wood.html",
+      "sourceTitle": "Aqua Wood",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с грушей",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.notino.it/mancera/aqua-wood-eau-de-parfum-per-uomo/",
+          "sourceTitle": "Mancera Aqua Wood Eau de Parfum per uomo | notino.it",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mancera/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Juicy Pear. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грушей",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0105",
+      "originalName": "Mancera Black Vanilla",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ванилью"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/gourmand/63-black-vanilla.html",
+      "sourceTitle": "Black Vanilla - Dark Vanilla Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с ванилью",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Vanilla Pods from Madagascar. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0106",
+      "originalName": "Mancera Feminity",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с кофе"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/fruity/111-feminity.html",
+      "sourceTitle": "Feminity - Fruity Floral Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с кофе",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Black Coffee. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кофе",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0107",
+      "originalName": "Mancera French Riviera",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Морская парфюмерная вода"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/marine/106-french-riviera.html",
+      "sourceTitle": "French Riviera - Marine Solar Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Морская парфюмерная вода",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Marine Solar / Sea Sprays. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Морская парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0108",
+      "originalName": "Mancera Gold Incense",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ладаном"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/oriental/70-gold-incense.html",
+      "sourceTitle": "Gold Incense - Incense Amber Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с ладаном",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Incense from Oman. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ладаном",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003914",
+      "originalName": "Отливант Mancera Jardin Exclusif",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с жасмином"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/gourmand/74-jardin-exclusif.html",
+      "sourceTitle": "Jardin Exclusif - Fruity Floral Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с жасмином",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Jasmine. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с жасмином",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0109",
+      "originalName": "Mancera Melody Of The Sun",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с грейпфрутом"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/fruity/113-melody-of-the-sun.html",
+      "sourceTitle": "Melody of the Sun - Solar Woody Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с грейпфрутом",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Grapefruit. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с грейпфрутом",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0110",
+      "originalName": "Mancera Midnight Gold",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с кардамоном"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/esp/en/all-fragrances/94-midnight-gold.html",
+      "sourceTitle": "Midnight Gold",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с кардамоном",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.notino.co.uk/mancera/midnight-gold-eau-de-parfum-unisex/p-16112069/",
+          "sourceTitle": "Mancera Midnight Gold eau de parfum unisex | notino.co.uk",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mancera/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Cardamom. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кардамоном",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0111",
+      "originalName": "Mancera Musky Garden",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с мускусом"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/fruity/62-musky-garden.html",
+      "sourceTitle": "Musky Garden - Floral Musk Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с мускусом",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Sweet White Musk. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мускусом",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0112",
+      "originalName": "Mancera Red Tobacco",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с табаком"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/oriental/67-red-tobacco.html",
+      "sourceTitle": "Red Tobacco - Amber Tobacco Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с табаком",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Precious Tobacco. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с табаком",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0113",
+      "originalName": "Mancera Roses Greedy",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с розой"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/floral/13-roses-greedy.html",
+      "sourceTitle": "Roses Greedy - Gourmand Rose Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с розой",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство French Rose. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0114",
+      "originalName": "Mancera Roses Vanille",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ванилью"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/gourmand/15-roses-vanille.html",
+      "sourceTitle": "Roses Vanille - Rose Vanilla Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода с ванилью",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Intense Vanilla. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0115",
+      "originalName": "Mancera Wild Fruits",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Фруктовая парфюмерная вода"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/fruity/23-wild-fruits.html",
+      "sourceTitle": "Wild Fruits - Fruity Woody Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Фруктовая парфюмерная вода",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Fruity Woody / Basket of Fruits. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0116",
+      "originalName": "Mancera Wind Wood",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 120 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Древесная парфюмерная вода"
+      },
+      "sourceUrl": "https://www.manceraparfums.com/en/fougere/32-wind-wood.html",
+      "sourceTitle": "Wind Wood - Classic Woody Eau de Parfum | Mancera",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-mancera/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Древесная парфюмерная вода",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mancera",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное существующее имя аромата совпадает с H1 официальной страницы. RU описывает подтверждённую концентрацию Eau de Parfum и ноту/семейство Classic Woody. Existing EN и объёмы отливантов не меняются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:34:41.570Z",
+  "domPreflightEvidence": ".unlazy/b05-mancera/dom-preflight.json"
+}

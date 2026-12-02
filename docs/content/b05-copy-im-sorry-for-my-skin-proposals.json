@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "brand": "I'm Sorry For My Skin",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Reviewed manufacturer Ultru supplier catalog and brand Korean website. Existing source labels verify candidate names; exact line identity also requires a distinguishing feature in Grace. Generic effects and retailer title similarity do not select a line.",
+  "evidenceLimitations": [
+    "tradeKorea references selected here are linked from manufacturer Ultru catalog; this does not treat every marketplace seller as official.",
+    "Real Mugwort English title sourced from AMUTY supplier, explicitly retailer_english.",
+    "Generic relaxing, revitalizing, recovery and radiance mask descriptions remain pending where Grace has no distinguishing line or packaging evidence.",
+    "A barcode shared by two external sources does not identify a Grace card without a matching identifier or other distinguishing evidence from Grace."
+  ],
+  "summary": {
+    "total": 12,
+    "reviewed": 12,
+    "verified": 8,
+    "pending": 4,
+    "missingEnFilled": 8,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001070",
+      "originalName": "Тканевая маска с зеленой глиной I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Green Mud Mask - Soothing"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P737477/I'm-sorry-for-my-skin-Green-Mud-Mask-–-Soothing-18g.html?pageCode=1",
+      "sourceTitle": "I'm sorry for my skin Green Mud Mask – Soothing 18g",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin Green Mud Mask - Soothing",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://iconmarket.ru/marketplace/product/983671",
+          "sourceTitle": "НАБОР Тканевая маска для лица с глиной СМЯГЧАЮЩАЯ I'm Sorry for My Skin Green Mud Mask Soothing, 30 шт*18 мл купить оптом на ICONMARKET",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://bloombeauty.uz/en/product/im-sorry-for-my-skin-green-mud-mask-soothing-maska-dlya-litsa",
+          "sourceTitle": "Buy I'm Sorry for My Skin Green Mud Mask - Soothing Маска для лица at the best price of 49000.00 with delivery in Uzbekistan at the Bloom Beauty Shop online store in Tashkent",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact green clay sheet mask; manufacturer Green Mud model, retailer confirms sheet clay format.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003749",
+      "originalName": "Осветляющая тканевая маска с экстрактом лотоса I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Brightening Jelly Mask"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P731331/160689/I'm-Sorry-for-My-Skin---Brightening-Jelly-Mask-33ml.html?pageCode=1",
+      "sourceTitle": "I'm Sorry for My Skin - Brightening Jelly Mask 33ml",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin Brightening Jelly Mask",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://leyakoreya.ee/en/product/im-sorry-for-my-skin-brightening-jelly-mask/",
+          "sourceTitle": "I'm Sorry For My Skin Brightening Jelly Mask - leyakoreya",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact lotus brightening mask, retailer bridges lotus to standard Brightening Jelly Mask; not pH5.5 Brightening.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003982",
+      "originalName": "Отшелушивающая тканевая маска для сужения пор I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Pore Care Jelly Mask"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P731333/160689/I'm-Sorry-for-My-Skin---Pore-care-Jelly-Mask-33ml.html?pageCode=1",
+      "sourceTitle": "I'm Sorry for My Skin - Pore care Jelly Mask 33ml",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin Pore Care Jelly Mask",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://nesthetics.ru/otshelushivayuschaya-tkanevaya-maska-dlya-suzheniya-por-i-m-sorry-for-my-skin-pore-care-jelly-mask-icecream/",
+          "sourceTitle": "Отшелушивающая тканевая маска для сужения пор I'm Sorry for My Skin Pore Care Jelly Mask (Icecream) - купить в интернет-магазине Nesthetics",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact exfoliating pore-care sheet mask Russian title and manufacturer Pore Care Jelly name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004468",
+      "originalName": "Расслабляющая тканевая маска I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Relaxing sheet mask is insufficient to distinguish standard Relaxing Jelly Mask (Smoke) from pH5.5 Jelly Mask Relaxing (Shoes). Both are externally described as relaxing; Grace lacks pH, ingredient or package design.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.tradekorea.com/product/detail/P731332/160689/I'm-Sorry-for-My-Skin---Relaxing-Jelly-Mask-33ml.html?pageCode=1",
+          "sourceTitle": "I'm Sorry for My Skin - Relaxing Jelly Mask 33ml",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.gobizkorea.com/user/goods/frontGoodsDetail.do?goods_no=GS2020050690746",
+          "sourceTitle": "I’m Sorry For My Skin pH5.5 Jelly Mask – Relaxing | Skin Care | GOBIZKOREA.COM",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://bbcosmetics.org/catalog/maski/maski_tkanevye/maska-tkanevo-gelevaya-dlya-litsa-rasslablyayushchaya-i-m-sorry-for-my-skin-jelly-mask-relaxing-smok_/",
+          "sourceTitle": "Маска тканево-гелевая для лица расслабляющая I'm Sorry for My Skin Jelly Mask - Relaxing - Smoke",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.korspace.ru/product/7291",
+          "sourceTitle": "I'm Sorry For My Skin Тканево-гелевая маска антистресс pH5.5 Jelly Mask-Relaxing, 33 мл — Korspace",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004495",
+      "originalName": "Ревитализирующая тканевая маска I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Revitalizing sheet mask could mean Revitalizing Jelly Mask or Real Calendula Revitalizing. Both use that descriptor; Grace has no calendula, jelly, packaging motif or other identifying feature.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.tradekorea.com/product/detail/P731330/160689/Im-Sorry-for-My-Skin---Revitalizing-Jelly-Mask-33ml.html?pageCode=1",
+          "sourceTitle": "Im Sorry for My Skin - Revitalizing Jelly Mask 33ml",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/tkanevaya_maska_s_lepestkami_kalenduly_i_m_sorry_for_my_skin_real_calendula_revitalizing/",
+          "sourceTitle": "I'm Sorry for My Skin Real Calendula Revitalizing — тканевая маска с лепестками календулы",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004883",
+      "originalName": "Тканевая маска для восстановления кожи I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace называет только тканевую маску для восстановления кожи. Это общий эффект, который не отличает Revitalizing Jelly Mask от Real Calendula Revitalizing. В Grace отсутствуют Jelly, Calendula, рисунок упаковки, ингредиент-маркер и исходная ссылка на продавца; совпадение русской фразы с заголовком Парфюм-Лидер не доказывает линию товара.",
+      "missingIdentityEvidence": [
+        "точное указание Jelly или Calendula в исходном наименовании/маркировке",
+        "фото или иной отличительный признак упаковки",
+        "исходная карточка поставщика либо проверяемая маркировка конкретного товара Grace"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.tradekorea.com/product/detail/P731330/160689/Im-Sorry-for-My-Skin---Revitalizing-Jelly-Mask-33ml.html?pageCode=1",
+          "sourceTitle": "Im Sorry for My Skin - Revitalizing Jelly Mask 33ml",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.parfum-lider.ru/catalog/litso/maski_dlya_litsa/tkanevye_maski_dlya_litsa/512440/",
+          "sourceTitle": "Маска тканевая для восстановления кожи I’m Sorry For My Skin Revitalizing Jelly Mask 1 шт (1-10045283) купить от в интернет-магазине Парфюм-Лидер",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/tkanevaya_maska_s_lepestkami_kalenduly_i_m_sorry_for_my_skin_real_calendula_revitalizing/",
+          "sourceTitle": "I'm Sorry for My Skin Real Calendula Revitalizing — тканевая маска с лепестками календулы",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false,
+        "basis": "Подтверждена марка и тип тканевой маски; точная линия по общему обещаемому эффекту не установлена.",
+        "limitation": "Источники подтверждают существование кандидатов, но не соответствие этой карточке Grace. Предложение EN отозвано; существующие поля не меняются."
+      },
+      "revisionEvidenceFile": ".unlazy/b05-im-sorry-for-my-skin/two-identity-revision.json"
+    },
+    {
+      "productId": "gc004887",
+      "originalName": "Тканевая маска для сияния кожи I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace называет только тканевую маску для сияния кожи. Это общий эффект, который не отличает pH5.5 Jelly Mask - Brightening от обычной Brightening Jelly Mask. В Grace отсутствуют pH5.5, Jelly, Disco, экстракт лотоса, рисунок упаковки и исходная ссылка. Штрихкод 8809511987549 совпадает только между внешними карточками производителя и продавца, но не известен для товара Grace; он не доказывает связь с Grace.",
+      "missingIdentityEvidence": [
+        "точное указание pH5.5 либо обычной линии Brightening в исходной маркировке",
+        "отличительный ингредиент или рисунок упаковки",
+        "исходная карточка поставщика либо проверяемая маркировка конкретного товара Grace"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.gobizkorea.com/user/goods/frontGoodsDetail.do?goods_no=GS2020050690752",
+          "sourceTitle": "I’m Sorry For My Skin pH5.5 Jelly Mask - Brightening | Skin Care | GOBIZKOREA.COM",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/tkanevaya_maska_dlya_siyaniya_kozhi_i_m_sorry_for_my_skin_ph_5_5_jelly_mask_brightening/",
+          "sourceTitle": "I'm Sorry for My Skin pH 5.5 Jelly Mask Brightening - тканевая маска",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.tradekorea.com/product/detail/P731331/160689/I'm-Sorry-for-My-Skin---Brightening-Jelly-Mask-33ml.html?pageCode=1",
+          "sourceTitle": "I'm Sorry for My Skin - Brightening Jelly Mask 33ml",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false,
+        "basis": "Подтверждена марка и тип тканевой маски; точная линия по общему обещаемому эффекту не установлена.",
+        "limitation": "Источники подтверждают существование кандидатов, но не соответствие этой карточке Grace. Предложение EN отозвано; существующие поля не меняются."
+      },
+      "revisionEvidenceFile": ".unlazy/b05-im-sorry-for-my-skin/two-identity-revision.json"
+    },
+    {
+      "productId": "gc004889",
+      "originalName": "Тканевая маска с глиной для сужения пор I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Black Mud Mask - Tightening"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P737482/I'm-sorry-for-my-skin-Black-Mud-Mask---Tightening-18g.html?pageCode=1",
+      "sourceTitle": "I'm sorry for my skin Black Mud Mask - Tightening 18g",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin Black Mud Mask - Tightening",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://hoolly.ru/brands/im-sorry-for-my-skin",
+          "sourceTitle": "Купить товары бренда I'm Sorry For My Skin в интернет-магазине Hoolly.ru",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://m.gobizkorea.com/mobile/mobileGoodsDetail.do?goods_no=GS2018051449331",
+          "sourceTitle": "Im Sorry for My Skin Black Mud Mask - Tightening | Skin Care | GOBIZKOREA.COM",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact clay sheet mask for pore tightening; retailer bilingual title links to manufacturer Black Mud Tightening.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004890",
+      "originalName": "Тканевая маска с охлаждающим действием I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin S.O.S Soothing Jelly Mask"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P737468/160689/I'm-sorry-for-my-skin---S-O-S-Soothing-Jelly-Mask-33ml.html?pageCode=1",
+      "sourceTitle": "I'm sorry for my skin - S.O.S Soothing Jelly Mask 33ml",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin S.O.S Soothing Jelly Mask",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://osima.kz/catalog/brands/im-sorry-for-my-skin",
+          "sourceTitle": "IM SORRY FOR MY SKIN — купить с доставкой по Казахстану",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact cooling sheet mask Russian title linked by retailer to S.O.S Jelly Mask Soothing (Flamingo), manufacturer confirms family.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005140",
+      "originalName": "Успокаивающая маска с полынью I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Real Mugwort Calming Mask"
+      },
+      "sourceUrl": "https://tradekorea.com/product/detail/P861806/-I-m-Sorry-for-My-Skin--Real-Mugwort-Calming-Mask-23ml.html",
+      "sourceTitle": "(I'm Sorry for My Skin) Real Mugwort Calming Mask 23ml | tradekorea",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedName": "I'm Sorry For My Skin Real Mugwort Calming Mask",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://bbcosmetics.org/catalog/brendy/i_m_sorry_for_my_skin/",
+          "sourceTitle": "I'm Sorry for My Skin",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact mugwort calming sheet mask. English title from AMUTY supplier, not Ultru manufacturer's listing; retailer corroboration confirms same line.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005160",
+      "originalName": "Успокаивающая тканевая маска с центеллой I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin pH5.5 Jelly Mask - Soothing"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P783803/I'm-Sorry-for-My-Skin-Jelly-Mask-pH5-5-Soothing-33ml.html?pageCode=1",
+      "sourceTitle": "I'm Sorry for My Skin Jelly Mask pH5.5 Soothing 33ml",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin pH5.5 Jelly Mask - Soothing",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/uspokaivayushchaya_tkanevaya_maska_s_tsentelloy_i_m_sorry_for_my_skin_ph5_5_jelly_mask_soothing_cat/",
+          "sourceTitle": "I’m Sorry For My Skin pH5.5 Jelly Mask-Soothing (Cat) - успокаивающая тканевая маска",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact calming centella sheet mask Russian title bridges to pH5.5 Soothing (Cat), manufacturer named model.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005161",
+      "originalName": "Успокаивающая тканевая маска с экстрактом солодки I'm Sorry For My Skin",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "I'm Sorry For My Skin Relaxing Jelly Mask"
+      },
+      "sourceUrl": "https://www.tradekorea.com/product/detail/P731332/160689/I'm-Sorry-for-My-Skin---Relaxing-Jelly-Mask-33ml.html?pageCode=1",
+      "sourceTitle": "I'm Sorry for My Skin - Relaxing Jelly Mask 33ml",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "manufacturer_supplier_catalog_live_http_200",
+      "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "I'm Sorry For My Skin Relaxing Jelly Mask",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://bbcosmetics.org/catalog/maski/maski_tkanevye/maska-tkanevo-gelevaya-dlya-litsa-rasslablyayushchaya-i-m-sorry-for-my-skin-jelly-mask-relaxing-smok_/",
+          "sourceTitle": "Маска тканево-гелевая для лица расслабляющая I'm Sorry for My Skin Jelly Mask - Relaxing - Smoke",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-im-sorry-for-my-skin/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "I'm Sorry For My Skin",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact licorice calming mask retailer title bridges to standard Relaxing Jelly Mask (Smoke), not pH5.5 Relaxing.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:52:52.760Z",
+  "revisedAt": "2026-12-02T23:05:14.393Z",
+  "revisionEvidenceFile": ".unlazy/b05-im-sorry-for-my-skin/two-identity-revision.json"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "at": "2026-12-02T23:28:14.693Z",
+  "baseline": "713735fea3215f47e0103a0d7e7722d5e8a71863",
+  "mapSha": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+  "ru": 128,
+  "en": 122,
+  "products": 241,
+  "verified": 924,
+  "pending": 817,
+  "hidden": 6,
+  "shortened": 1889,
+  "unresolvedShortcopy": 68,
+  "sourceAndLedgerConsistency": "PASS",
+  "protectedDiff": "data/product-card-copy.json",
+  "limits": [
+    "Data, provenance consistency and scope checked; not all external sources independently re-researched.",
+    "Browser gate and owner visual acceptance are separate."
+  ]
+}

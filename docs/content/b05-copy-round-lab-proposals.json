@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "brand": "Round Lab",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Reviewed 127 official feed products with line/type/name identity; exact Russian retailer labels bridge descriptive source names where useful.",
+  "evidenceLimitations": [
+    "Name identity only; no formula, SKU or volume validation implied.",
+    "Niacinamide cream lacks a feature distinguishing two official cream lines."
+  ],
+  "summary": {
+    "total": 13,
+    "reviewed": 13,
+    "verified": 12,
+    "pending": 1,
+    "missingEnFilled": 12,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc004306",
+      "originalName": "Питательное гидрофильное масло с чёрной соей Round Lab 200 мл",
+      "graceVariants": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Soybean Nourishing Cleansing Oil"
+      },
+      "sourceUrl": "https://roundlab.com/products/soybean-nourishing-cleansing-oil",
+      "sourceTitle": "Soybean Nourishing Cleansing Oil | Round Lab",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Soybean Nourishing Cleansing Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact nourishing black soybean oil cleanser; retain Nourishing line, do not upgrade to Panthenol.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004256",
+      "originalName": "Пенка с экстрактом сосны и центеллы для проблемной кожи Round Lab 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Pine Calming Cica Cleanser"
+      },
+      "sourceUrl": "https://roundlab.com/products/pine-calming-cica-cleanser",
+      "sourceTitle": "Pine Calming Cica Cleanser",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Pine Calming Cica Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact pine and centella foaming cleanser; distinct from clay mask cleanser.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005051",
+      "originalName": "Увлажняющий гель для умывания с березовым соком Round Lab 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Birch Moisturizing Cleanser"
+      },
+      "sourceUrl": "https://roundlab.com/products/birch-moisturizing-cleanser",
+      "sourceTitle": "Birch Moisturizing Cleanser",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Birch Moisturizing Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official water-gel facial cleanser with birch sap 150 mL, matches Grace gel wash.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005142",
+      "originalName": "Успокаивающая пенка для умывания с полынью Round Lab 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Mugwort Calming Cleanser"
+      },
+      "sourceUrl": "https://roundlab.com/products/mugwort-calming-cleanser",
+      "sourceTitle": "Mugwort Calming Cleanser",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Mugwort Calming Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact mugwort calming foaming cleanser 150 mL.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005106",
+      "originalName": "Увлажняющий тоник с берёзовым соком Round Lab 300 мл",
+      "graceVariants": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Birch Moisturizing Toner"
+      },
+      "sourceUrl": "https://roundlab.com/products/birch-moisturizing-toner",
+      "sourceTitle": "Birch Moisturizing Toner",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Birch Moisturizing Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact birch hydrating liquid toner, no pads.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003736",
+      "originalName": "Осветляющая капсульная сыворотка с ниацинамидом Round Lab 30 мл",
+      "graceVariants": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Vita Niacinamide Dark Spot Serum"
+      },
+      "sourceUrl": "https://roundlab.com/products/vita-niacinamide-dark-spot-serum",
+      "sourceTitle": "Vita Niacinamide Dark Spot Serum",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Vita Niacinamide Dark Spot Serum",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=4839368",
+          "sourceTitle": "Осветляющая капсульная сыворотка с ниацинамидом «Vita Niacinamide Dark Spot Serum», 30 мл — Round Lab",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact brightening niacinamide serum; retailer explicitly bridges Russian capsule serum wording and 30 mL.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003287",
+      "originalName": "Лёгкий успокаивающий крем с полынью Round Lab 80 мл",
+      "graceVariants": [
+        {
+          "label": "80 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Mugwort Calming Cream"
+      },
+      "sourceUrl": "https://roundlab.com/products/mugwort-calming-cream",
+      "sourceTitle": "Mugwort Calming Cream",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Mugwort Calming Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official lightweight mugwort calming cream 80 mL.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003762",
+      "originalName": "Осветляющий крем с ниацинамидом Round Lab 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Brightening niacinamide cream 50 mL does not distinguish official Vita Niacinamide Dark Spot Cream from Vita Niacinamide Glow Capsule Cream, also 50 mL. Grace lacks capsule/texture/line details.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://roundlab.com/products/vita-niacinamide-dark-spot-cream",
+          "sourceTitle": "Vita Niacinamide Dark Spot Cream",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "official_public_products_json",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://roundlab.com/products/vita-niacinamide-glow-capsule-cream",
+          "sourceTitle": "Vita Niacinamide Glow Capsule Cream | Round Lab",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/card/krem-kapsulnyy-s-niatsinamidom--round-lab-vita-niacinamide-glow-capsule-cream-50ml/5144909758",
+          "sourceTitle": "Крем капсульный с ниацинамидом | Round Lab Vita Niacinamide Glow Capsule Cream 50ml — купить c доставкой за 2 часа в интернет-магазине koreanbutik на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004316",
+      "originalName": "Питательный крем с чёрной соей Round Lab 80 мл",
+      "graceVariants": [
+        {
+          "label": "80 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Soybean Nourishing Cream"
+      },
+      "sourceUrl": "https://roundlab.com/products/soybean-nourishing-cream",
+      "sourceTitle": "Soybean Nourishing Cream",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Soybean Nourishing Cream",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.o.kg/ru/bishkek/krasota/uhod-za-litsom/product/5c0fe740-6ce7-4068-bf7c-c567cb458793/pitatelnyj-krem-s-chernoj-soej-round-lab-soybean-nourishing-cream-80-ml",
+          "sourceTitle": "Питательный крем с чёрной соей Round Lab Soybean Nourishing Cream, 80 мл · O!Market",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official Nourishing black soybean cream 80 mL; exact Russian source title bridged by retailer. No Panthenol upgrade.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005065",
+      "originalName": "Увлажняющий крем для чувствительной кожи с берёзовым соком Round Lab 80 мл",
+      "graceVariants": [
+        {
+          "label": "80мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Birch Moisturizing Cream"
+      },
+      "sourceUrl": "https://roundlab.com/products/birch-moisturizing-cream",
+      "sourceTitle": "Birch Moisturizing Cream",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Birch Moisturizing Cream",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/uvlazhnyayushchiy-krem-dlya-chuvstvitelnoy-kozhi-s-berezovym-sokom-round-lab-birch-juice-moisturizing-cream-80-ml/232442189753114624",
+          "sourceTitle": "Увлажняющий крем для чувствительной кожи с берёзовым соком Round Lab Birch Juice Moisturizing Cream, 80 мл — купить в интернет-магазине клуб красоты Ангел на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Russian hydrating birch sensitive-skin cream wording appears with Birch Juice Moisturizing Cream at retailer; official family title omits Juice. No Intensive upgrade.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003739",
+      "originalName": "Осветляющая маска с ниацинамидом Round Lab 1 шт",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Vita Niacinamide Dark Spot Serum Mask"
+      },
+      "sourceUrl": "https://roundlab.com/products/vita-niacinamide-dark-spot-mask",
+      "sourceTitle": "Vita Niacinamide Dark Spot Serum Mask",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "official_public_products_json",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Vita Niacinamide Dark Spot Serum Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official niacinamide brightening sheet mask 1pc, distinct from serum bottle.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc002784",
+      "originalName": "Дорожный набор уходовых средств с экстрактом сосны и центеллы Round Lab",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Pine Calming Cica Travel Routine Trial Kit"
+      },
+      "sourceUrl": "https://roundlab.com/products/pine-calming-cica-travel-routine-trial-kit",
+      "sourceTitle": "Pine Calming Cica Travel Routine Trial Kit | Round Lab",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Pine Calming Cica Travel Routine Trial Kit",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.o.kg/ru/bishkek/krasota-i-uhod/nabory-kosmetiki/product/8d253949-5e57-4049-878b-6942f2be0376/dorozhnyj-nabor-uhodovyh-sredstv-s-ekstraktom-sosny-i-tsentelly-round-lab-pine-calming-cica-trial-kit",
+          "sourceTitle": "Дорожный набор уходовых средств с экстрактом сосны и центеллы Round Lab Pine Calming Cica Trial Kit · O!Market",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://roundlab.com/products/pine-calming-cica-travel-routine-trial-kit?_pos=3&_sid=064187877&_ss=r",
+          "sourceTitle": "Pine Calming Cica Travel Routine Trial Kit | Round Lab",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Named pine/centella travel trial kit. Exact Grace Russian description independently appears at retailer with Pine Calming Cica Trial Kit; retailer and official page list same four component types. Contents not written to catalog.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc001773",
+      "originalName": "Противовосполительный гель для душа с экстрактом сосны Round Lab 400 мл",
+      "graceVariants": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Round Lab Pine Calming Cica Body Wash"
+      },
+      "sourceUrl": "https://roundlab.com/products/pine-cica-calming-body-wash",
+      "sourceTitle": "Pine Calming Cica Body Wash | Round Lab",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Round Lab Pine Calming Cica Body Wash",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://us.oliveyoung.com/products/UA11863646",
+          "sourceTitle": "ROUND LAB Pine Calming Cica Body Wash 13.53 fl. oz.(400ml) | OLIVE YOUNG US",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-round-lab/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Round Lab",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official pine calming body wash, exact 400 mL presentation corroborated by Olive Young.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:48:53.005Z"
+}

@@ -1,0 +1,3630 @@
+{
+  "createdAt": "2026-12-02T23:07:22.042Z",
+  "scope": "Finite 20-brand A9 assignment; no children; missing-only proposals, no shared changes.",
+  "sourceHashes": {
+    "inventory": "5fdee655ecf231828c24dd8759c6f85c76fe1ce2bdf0160718d7f44c01e45a34",
+    "registry": "11bb472622893dfa50c812df8eb2dc4047b8c13eeaab6782fb21870999063595",
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2"
+  },
+  "scannedProposalFiles": [
+    "docs\\content\\b05-copy-zielinski-proposals.json",
+    "docs\\content\\b05-copy-vitex-proposals.json",
+    "docs\\content\\b05-copy-unidentified71-proposals.json",
+    "docs\\content\\b05-copy-soldejaneiro-proposals.json",
+    "docs\\content\\b05-copy-shik-proposals.json",
+    "docs\\content\\b05-copy-saba-proposals.json",
+    "docs\\content\\b05-copy-round-lab-proposals.json",
+    "docs\\content\\b05-copy-rhode-proposals.json",
+    "docs\\content\\b05-copy-rare-beauty-proposals.json",
+    "docs\\content\\b05-copy-pusy-proposals.json",
+    "docs\\content\\b05-copy-pure-paw-paw-proposals.json",
+    "docs\\content\\b05-copy-narrow-dependencies-proposals.json",
+    "docs\\content\\b05-copy-meizer-proposals.json",
+    "docs\\content\\b05-copy-medi-peel-proposals.json",
+    "docs\\content\\b05-copy-mea-proposals.json",
+    "docs\\content\\b05-copy-manyo-proposals.json",
+    "docs\\content\\b05-copy-mancera-proposals.json",
+    "docs\\content\\b05-copy-levrana-proposals.json",
+    "docs\\content\\b05-copy-jelai-proposals.json",
+    "docs\\content\\b05-copy-janeke-proposals.json",
+    "docs\\content\\b05-copy-im-sorry-for-my-skin-proposals.json",
+    "docs\\content\\b05-copy-haus-labs-proposals.json",
+    "docs\\content\\b05-copy-gisou-proposals.json",
+    "docs\\content\\b05-copy-farmstay-proposals.json",
+    "docs\\content\\b05-copy-ecolab-proposals.json",
+    "docs\\content\\b05-copy-eatmy-proposals.json",
+    "docs\\content\\b05-copy-eatmy-first8-proposals.json",
+    "docs\\content\\b05-copy-dr-ceuracle-proposals.json",
+    "docs\\content\\b05-copy-dolcemilk-proposals.json",
+    "docs\\content\\b05-copy-dior-proposals.json",
+    "docs\\content\\b05-copy-dabur-vatika-proposals.json",
+    "docs\\content\\b05-copy-charlotte-tilbury-proposals.json",
+    "docs\\content\\b05-copy-belita-proposals.json",
+    "docs\\content\\b05-copy-belita-a13-dependency-proposals.json",
+    "docs\\content\\b05-copy-aravia-proposals.json",
+    "docs\\content\\b05-copy-angiopharm-proposals.json"
+  ],
+  "brands": [
+    {
+      "brand": "Elizavecca",
+      "activeCount": 13,
+      "selectedCount": 13,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000802",
+          "name": "Тонер с фруктовыми кислотами Elizavecca 20 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/1",
+          "parsed": {
+            "ru": "Тонер с фруктовыми кислотами · 20 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|тонерсфруктовымикислотами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000796",
+          "name": "Сыворотка 97% гиалуроновая кислота Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка 97% гиалуроновая кислота · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сыворотка97гиалуроноваякислота",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000797",
+          "name": "Сыворотка бифидобактериями Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка бифидобактериями · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сывороткабифидобактериями",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000798",
+          "name": "Сыворотка золото Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка золото · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сыворотказолото",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000799",
+          "name": "Сыворотка коллаген Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка коллаген · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сывороткаколлаген",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000800",
+          "name": "Сыворотка ласточкино гнездо Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка ласточкино гнездо · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сывороткаласточкиногнездо",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000801",
+          "name": "Сыворотка с эпидермальным фактором роста Elizavecca 50 мл",
+          "brand": "Elizavecca",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка с эпидермальным фактором роста · 50 мл",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|сывороткасэпидермальнымфакторомроста",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000794",
+          "name": "Карбонизированная глиняно-пузырьковая маска Elizavecca 100 г",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Карбонизированная глиняно-пузырьковая маска · 100 г",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|карбонизированнаяглинянопузырьковаямаска",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003748",
+          "name": "Осветляющая тканевая маска для лица с молочными протеинами Elizavecca",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Осветляющая тканевая маска для лица с молочными протеинами",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|осветляющаятканеваямаскадлялицасмолочнымипротеинами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004303",
+          "name": "Питательная тканевая маска для лица с экстрактом мёда Elizavecca",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Питательная тканевая маска для лица с экстрактом мёда",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|питательнаятканеваямаскадлялицасэкстрактоммёда",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004497",
+          "name": "Регенерирующая тканевая маска для лица с экстрактом красного женьшеня Elizavecca",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Регенерирующая тканевая маска для лица с экстрактом красного женьшеня",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|регенерирующаятканеваямаскадлялицасэкстрактомкрасногоженьшеня",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004970",
+          "name": "Тонизирующая тканевая маска для лица с фруктовыми экстрактами Elizavecca",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Тонизирующая тканевая маска для лица с фруктовыми экстрактами",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|тонизирующаятканеваямаскадлялицасфруктовымиэкстрактами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005154",
+          "name": "Успокаивающая тканевая маска для лица с экстрактом чайного дерева Elizavecca",
+          "brand": "Elizavecca",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Успокаивающая тканевая маска для лица с экстрактом чайного дерева",
+            "en": "Elizavecca"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "elizavecca|успокаивающаятканеваямаскадлялицасэкстрактомчайногодерева",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Compliment",
+      "activeCount": 12,
+      "selectedCount": 12,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000617",
+          "name": "Гидрофильное Гель-масло для умывания зрелой кожи Compliment 150 мл",
+          "brand": "Compliment",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное Гель-масло для умывания зрелой кожи · 150 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|гидрофильноегельмаслодляумываниязрелойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000618",
+          "name": "Гидрофильное Гель-масло для умывания проблемной кожи Compliment 150 мл",
+          "brand": "Compliment",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное Гель-масло для умывания проблемной кожи · 150 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|гидрофильноегельмаслодляумыванияпроблемнойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000619",
+          "name": "Гидрофильное Гель-масло для умывания Сухой чувствительной кожи Compliment 150 мл",
+          "brand": "Compliment",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное Гель-масло для умывания Сухой чувствительной кожи · 150 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|гидрофильноегельмаслодляумываниясухойчувствительнойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000620",
+          "name": "Гидрофильное Гель-масло для умывания чувствительной кожи Compliment 150 мл",
+          "brand": "Compliment",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное Гель-масло для умывания чувствительной кожи · 150 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|гидрофильноегельмаслодляумываниячувствительнойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000621",
+          "name": "Пилинг для лица Compliment 80 мл",
+          "brand": "Compliment",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг для лица · 80 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|пилингдлялица",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000625",
+          "name": "Пилинг-скатка для лица с древесным углем Compliment 80 мл",
+          "brand": "Compliment",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка для лица с древесным углем · 80 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|пилингскаткадлялицасдревеснымуглем",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000626",
+          "name": "Пилинг-скатка для лица с муцином улитки 80м Compliment",
+          "brand": "Compliment",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка для лица с муцином улитки 80м",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|пилингскаткадлялицасмуциномулитки80м",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000627",
+          "name": "Пилинг-скатка для лица с фруктовыми кислотами Compliment 80 мл",
+          "brand": "Compliment",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка для лица с фруктовыми кислотами · 80 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|пилингскаткадлялицасфруктовымикислотами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000628",
+          "name": "Эксфолиант-энергетик для очищения лица Нони и Фруктовые АНА-кислоты Compliment 80 мл",
+          "brand": "Compliment",
+          "category": "skincare/extra/5",
+          "parsed": {
+            "ru": "Эксфолиант-энергетик для очищения лица Нони и Фруктовые АНА-кислоты · 80 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|эксфолиантэнергетикдляочищениялицанониифруктовыеанакислоты",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004036",
+          "name": "Очищающий детокс-скраб для лица с глиной и маслом мяты Compliment 80 мл",
+          "brand": "Compliment",
+          "category": "skincare/extra/5",
+          "parsed": {
+            "ru": "Очищающий детокс-скраб для лица с глиной и маслом мяты · 80 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|очищающийдетоксскрабдлялицасглинойимасломмяты",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000624",
+          "name": "Обертывание с красным перцем крем или лосьон для тела Compliment 475 мл",
+          "brand": "Compliment",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Обертывание с красным перцем крем или лосьон для тела · 475 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|обертываниескраснымперцемкремилилосьондлятела",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004645",
+          "name": "Скраб для ног Комплимент Жидкая пемза Compliment 150 мл",
+          "brand": "Compliment",
+          "category": "body/10",
+          "parsed": {
+            "ru": "Скраб для ног Комплимент Жидкая пемза · 150 мл",
+            "en": "Compliment"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "compliment|скрабдляногкомплиментжидкаяпемза",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Mertz",
+      "activeCount": 11,
+      "selectedCount": 11,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc003015",
+          "name": "Книпсер с обрезной ручкой маникюрный инструмент Mertz",
+          "brand": "Mertz",
+          "category": "accessories",
+          "parsed": {
+            "ru": "Книпсер с обрезной ручкой маникюрный инструмент",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|книпсерсобрезнойручкойманикюрныйинструмент",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003016",
+          "name": "Книпсер с цветной ручкой маникюрный инструмент Mertz",
+          "brand": "Mertz",
+          "category": "accessories",
+          "parsed": {
+            "ru": "Книпсер с цветной ручкой маникюрный инструмент",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|книпсерсцветнойручкойманикюрныйинструмент",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003664",
+          "name": "Ножницы Аист маникюрный инструмент Mertz",
+          "brand": "Mertz",
+          "category": "accessories",
+          "parsed": {
+            "ru": "Ножницы Аист маникюрный инструмент",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|ножницыаистманикюрныйинструмент",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004288",
+          "name": "Пилка металлическая маникюрный инструмент Mertz",
+          "brand": "Mertz",
+          "category": "accessories",
+          "parsed": {
+            "ru": "Пилка металлическая маникюрный инструмент",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|пилкаметаллическаяманикюрныйинструмент",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004290",
+          "name": "Маникюрный инструмент Mertz",
+          "brand": "Mertz",
+          "category": "accessories",
+          "parsed": {
+            "ru": "Маникюрный инструмент",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|маникюрныйинструмент",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004397",
+          "name": "ПРОФЕССИОНАЛЬНЫЙ ПИНЦЕТ А140",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "ПРОФЕССИОНАЛЬНЫЙ ПИНЦЕТ А140",
+            "en": ""
+          },
+          "missingRu": false,
+          "enReason": "empty",
+          "familyKey": "mertz|профессиональныйпинцета140",
+          "status": "pending",
+          "reasons": [
+            "empty"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004398",
+          "name": "Профессиональный пинцет а201 пинцет Mertz",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "Профессиональный пинцет а201 пинцет",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|профессиональныйпинцета201пинцет",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004399",
+          "name": "Профессиональный пинцет а208 пинцет Mertz",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "Профессиональный пинцет а208 пинцет",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|профессиональныйпинцета208пинцет",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004400",
+          "name": "Профессиональный пинцет а пинцет Mertz",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "Профессиональный пинцет а пинцет",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|профессиональныйпинцетапинцет",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004401",
+          "name": "Профессиональный пинцет а242 пинцет Mertz",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "Профессиональный пинцет а242 пинцет",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|профессиональныйпинцета242пинцет",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004402",
+          "name": "Профессиональный пинцет а257 пинцет Mertz",
+          "brand": "Mertz",
+          "category": "accessories/8",
+          "parsed": {
+            "ru": "Профессиональный пинцет а257 пинцет",
+            "en": "Mertz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "mertz|профессиональныйпинцета257пинцет",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Celimax",
+      "activeCount": 11,
+      "selectedCount": 11,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc002710",
+          "name": "Гидрофильное масло от чёрных точек Celimax 150 мл",
+          "brand": "Celimax",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное масло от чёрных точек · 150 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|гидрофильноемаслоотчёрныхточек",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003649",
+          "name": "Нежный гель-пенка для умывания с комплексом церамидов Celimax 200 мл",
+          "brand": "Celimax",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Нежный гель-пенка для умывания с комплексом церамидов · 200 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|нежныйгельпенкадляумыванияскомплексомцерамидов",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004664",
+          "name": "Слабокислотная очищающая пенка Celimax 150 мл",
+          "brand": "Celimax",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Слабокислотная очищающая пенка · 150 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|слабокислотнаяочищающаяпенка",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002407",
+          "name": "Барьерный кремовый тонер Celimax 150 мл",
+          "brand": "Celimax",
+          "category": "skincare/daily/1",
+          "parsed": {
+            "ru": "Барьерный кремовый тонер · 150 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|барьерныйкремовыйтонер",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005103",
+          "name": "Увлажняющий тоник для лица с экстрактом нони Celimax 150 мл",
+          "brand": "Celimax",
+          "category": "skincare/daily/1",
+          "parsed": {
+            "ru": "Увлажняющий тоник для лица с экстрактом нони · 150 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|увлажняющийтоникдлялицасэкстрактомнони",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002565",
+          "name": "Восстанавливающая сыворотка на основе нони Celimax 30 мл",
+          "brand": "Celimax",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Восстанавливающая сыворотка на основе нони · 30 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|восстанавливающаясыворотканаосновенони",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002578",
+          "name": "Восстанавливающий крем на основе нони Celimax 50 мл",
+          "brand": "Celimax",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Восстанавливающий крем на основе нони · 50 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|восстанавливающийкремнаосновенони",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004335",
+          "name": "Подтягивающий бустер-крем с ретиналем Celimax 15 мл",
+          "brand": "Celimax",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Подтягивающий бустер-крем с ретиналем · 15 мл",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|подтягивающийбустеркремсретиналем",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005155",
+          "name": "Успокаивающая тканевая маска на основе нони Celimax",
+          "brand": "Celimax",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Успокаивающая тканевая маска на основе нони",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|успокаивающаятканеваямасканаосновенони",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005156",
+          "name": "Успокаивающая тканевая маска на основе центеллы Celimax",
+          "brand": "Celimax",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Успокаивающая тканевая маска на основе центеллы",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|успокаивающаятканеваямасканаосновецентеллы",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003753",
+          "name": "Осветляющие пэды для тела Celimax 60 шт",
+          "brand": "Celimax",
+          "category": "body/4",
+          "parsed": {
+            "ru": "Осветляющие пэды для тела · 60 шт",
+            "en": "Celimax"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "celimax|осветляющиепэдыдлятела",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Petitfee",
+      "activeCount": 11,
+      "selectedCount": 11,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc002650",
+          "name": "Гель для умывания с кислотами Petitfee 100 мл",
+          "brand": "Petitfee",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Гель для умывания с кислотами · 100 мл",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|гельдляумыванияскислотами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004264",
+          "name": "Пептидный крем для глаз с лифтинг-эффектом Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/daily/7",
+          "parsed": {
+            "ru": "Пептидный крем для глаз с лифтинг-эффектом",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|пептидныйкремдляглазслифтингэффектом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002685",
+          "name": "Гидро-гелевые патчи для век с муцином улитки и коллоидным золотом Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Гидро-гелевые патчи для век с муцином улитки и коллоидным золотом",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|гидрогелевыепатчидлявексмуциномулиткииколлоиднымзолотом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002695",
+          "name": "Гидрогелевые патчи для век с чёрным жемчугом Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Гидрогелевые патчи для век с чёрным жемчугом",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|гидрогелевыепатчидлявексчёрнымжемчугом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002698",
+          "name": "Гидрогелевые патчи с коллагеном Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Гидрогелевые патчи с коллагеном",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|гидрогелевыепатчисколлагеном",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003756",
+          "name": "Осветляющие тканевые патчи для глаз с витаминным комплексом Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Осветляющие тканевые патчи для глаз с витаминным комплексом",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|осветляющиетканевыепатчидляглазсвитаминнымкомплексом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003995",
+          "name": "Охлаждающие гидрогелевые патчи с экстрактом агавы Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Охлаждающие гидрогелевые патчи с экстрактом агавы",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|охлаждающиегидрогелевыепатчисэкстрактомагавы",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004201",
+          "name": "Патчи против темных кругов с экстрактом ромашки Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Патчи против темных кругов с экстрактом ромашки",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|патчипротивтемныхкруговсэкстрактомромашки",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004393",
+          "name": "Противоотёчные гидрогелевые патчи с артишоком Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Противоотёчные гидрогелевые патчи с артишоком",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|противоотёчныегидрогелевыепатчисартишоком",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004971",
+          "name": "Тонизирующие гидрогелевые патчи с какао Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Тонизирующие гидрогелевые патчи с какао",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|тонизирующиегидрогелевыепатчискакао",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005116",
+          "name": "Укрепляющие тканевые патчи для глаз с бета-глюканом Petitfee",
+          "brand": "Petitfee",
+          "category": "skincare/extra/2",
+          "parsed": {
+            "ru": "Укрепляющие тканевые патчи для глаз с бета-глюканом",
+            "en": "Petitfee"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "petitfee|укрепляющиетканевыепатчидляглазсбетаглюканом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Attar Collection",
+      "activeCount": 10,
+      "selectedCount": 10,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "perf-0014",
+          "name": "Attar Collection MUSK KASHMIR",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection MUSK KASHMIR"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionmuskkashmir",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003824",
+          "name": "Отливант Attar Collection Annabella",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант",
+            "en": "Attar Collection Annabella"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionannabella",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0010",
+          "name": "Attar Collection Areej",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection Areej"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionareej",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003776",
+          "name": "Отливант Attar Collection Azora edp 1ml",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант · 1ml",
+            "en": "Attar Collection Azora edp"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionazoraedp",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003826",
+          "name": "Отливант Attar Collection Capella",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант",
+            "en": "Attar Collection Capella"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectioncapella",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0012",
+          "name": "Attar Collection Crystal Love For Her",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection Crystal Love For Her"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectioncrystalloveforher",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0013",
+          "name": "Attar Collection HAYATI",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection HAYATI"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionhayati",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003778",
+          "name": "Отливант Attar Collection Musk Kashmir edp 1ml",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант · 1ml",
+            "en": "Attar Collection Musk Kashmir edp"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionmuskkashmiredp",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0015",
+          "name": "Attar Collection Rosa Galore",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection Rosa Galore"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionrosagalore",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0016",
+          "name": "Attar Collection Sierra",
+          "brand": "Attar Collection",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Attar Collection Sierra"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "attarcollection|attarcollectionsierra",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "By Kaori",
+      "activeCount": 10,
+      "selectedCount": 10,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000452",
+          "name": "Интерьерный парфюм аромат By Kaori 50 мл",
+          "brand": "By Kaori",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "Интерьерный парфюм аромат · 50 мл",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|интерьерныйпарфюмаромат",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0256",
+          "name": "Колба диффузор By Kaori",
+          "brand": "By Kaori",
+          "category": "fragrance/home/1",
+          "parsed": {
+            "ru": "Колба диффузор",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|колбадиффузор",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000496",
+          "name": "Палочки диффузор By Kaori",
+          "brand": "By Kaori",
+          "category": "fragrance/home/1",
+          "parsed": {
+            "ru": "Палочки диффузор",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|палочкидиффузор",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000497",
+          "name": "By Kaori рефил для диффузора",
+          "brand": "By Kaori",
+          "category": "fragrance/home/2",
+          "parsed": {
+            "ru": "рефил для диффузора",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|рефилдлядиффузора",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000498",
+          "name": "Свеча By Kaori 160 мл",
+          "brand": "By Kaori",
+          "category": "fragrance/home/3",
+          "parsed": {
+            "ru": "Свеча · 160 мл",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|свеча",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000412",
+          "name": "Ароматическое саше By Kaori",
+          "brand": "By Kaori",
+          "category": "fragrance/home/5",
+          "parsed": {
+            "ru": "Ароматическое саше",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|ароматическоесаше",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000499",
+          "name": "Твердое мыло By Kaori",
+          "brand": "By Kaori",
+          "category": "body/2",
+          "parsed": {
+            "ru": "Твердое мыло",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|твердоемыло",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0307",
+          "name": "Крем для тела By Kaori",
+          "brand": "By Kaori",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Крем для тела",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|кремдлятела",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0328",
+          "name": "Крем для рук By Kaori",
+          "brand": "By Kaori",
+          "category": "body/9",
+          "parsed": {
+            "ru": "Крем для рук",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|кремдлярук",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000411",
+          "name": "Автопарфюм ароматизатор для автомобиля By Kaori",
+          "brand": "By Kaori",
+          "category": "fragrance",
+          "parsed": {
+            "ru": "Автопарфюм ароматизатор для автомобиля",
+            "en": "By Kaori"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "bykaori|автопарфюмароматизатордляавтомобиля",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "PATRICK TA",
+      "activeCount": 9,
+      "selectedCount": 9,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "parent-0061",
+          "name": "Жидкая матовая помада PATRICK TA",
+          "brand": "PATRICK TA",
+          "category": "makeup/lips/1",
+          "parsed": {
+            "ru": "Жидкая матовая помада",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|жидкаяматоваяпомада",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0077",
+          "name": "Румяна PATRICK TA 5 г",
+          "brand": "PATRICK TA",
+          "category": "makeup/face/6",
+          "parsed": {
+            "ru": "Румяна · 5 г",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|румяна",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0084",
+          "name": "Румяна мини PATRICK TA",
+          "brand": "PATRICK TA",
+          "category": "makeup/face/6",
+          "parsed": {
+            "ru": "Румяна мини",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|румянамини",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0113",
+          "name": "Спарк для глаз тени для век PATRICK TA",
+          "brand": "PATRICK TA",
+          "category": "makeup/eyes/2",
+          "parsed": {
+            "ru": "Спарк для глаз тени для век",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|спаркдляглазтенидлявек",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002680",
+          "name": "Гель-фиксатор для бровей PATRICK TA 2,5 мл",
+          "brand": "PATRICK TA",
+          "category": "makeup/brows/2",
+          "parsed": {
+            "ru": "Гель-фиксатор для бровей · 2,5 мл",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|гельфиксатордлябровей",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0184",
+          "name": "Бальзам для губ PATRICK TA 15 мл",
+          "brand": "PATRICK TA",
+          "category": "makeup/lips/5",
+          "parsed": {
+            "ru": "Бальзам для губ · 15 мл",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|бальзамдлягуб",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003158",
+          "name": "Крем для тела с сияющим эффектом PATRICK TA 220 мл",
+          "brand": "PATRICK TA",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Крем для тела с сияющим эффектом · 220 мл",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|кремдлятелассияющимэффектом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003003",
+          "name": "Кисть для макияжа 06 PATRICK TA",
+          "brand": "PATRICK TA",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Кисть для макияжа 06",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|кистьдлямакияжа06",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004708",
+          "name": "Спонжик для макияжа 06 спонж или аппликатор PATRICK TA",
+          "brand": "PATRICK TA",
+          "category": "accessories/6",
+          "parsed": {
+            "ru": "Спонжик для макияжа 06 спонж или аппликатор",
+            "en": "PATRICK TA"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "patrickta|спонжикдлямакияжа06спонжилиаппликатор",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "The Act",
+      "activeCount": 9,
+      "selectedCount": 9,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc001940",
+          "name": "Масло для рук и ногтей The Act 20 мл",
+          "brand": "The Act",
+          "category": "makeup/more/3",
+          "parsed": {
+            "ru": "Масло для рук и ногтей · 20 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|маслодлярукиногтей",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001935",
+          "name": "Крем для лица с Витамином С The Act 65 мл",
+          "brand": "The Act",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Крем для лица с Витамином С · 65 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|кремдлялицасвитаминомс",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001934",
+          "name": "Крем для кожи вокруг глаз The Act 20 мл",
+          "brand": "The Act",
+          "category": "skincare/daily/7",
+          "parsed": {
+            "ru": "Крем для кожи вокруг глаз · 20 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|кремдлякоживокругглаз",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001938",
+          "name": "Маска для лица The Act 65 мл",
+          "brand": "The Act",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Маска для лица · 65 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|маскадлялица",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001941",
+          "name": "Скраб для лица The Act 65 мл",
+          "brand": "The Act",
+          "category": "skincare/extra/5",
+          "parsed": {
+            "ru": "Скраб для лица · 65 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|скрабдлялица",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001937",
+          "name": "Маска для волос The Act 150 мл",
+          "brand": "The Act",
+          "category": "hair/4",
+          "parsed": {
+            "ru": "Маска для волос · 150 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|маскадляволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001939",
+          "name": "Масло для волос восстанавливающее для всех типов волос The Act 100 мл",
+          "brand": "The Act",
+          "category": "hair/6",
+          "parsed": {
+            "ru": "Масло для волос восстанавливающее для всех типов волос · 100 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|маслодляволосвосстанавливающеедлявсехтиповволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001933",
+          "name": "Кофейный скраб шоколад для тела от растяжек антицеллюлитный The Act 300 г",
+          "brand": "The Act",
+          "category": "body/4",
+          "parsed": {
+            "ru": "Кофейный скраб шоколад для тела от растяжек антицеллюлитный · 300 г",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|кофейныйскрабшоколаддлятелаотрастяжекантицеллюлитный",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001936",
+          "name": "Ламеллярный крем для рук увлажняющий и питательный The Act 65 мл",
+          "brand": "The Act",
+          "category": "body/9",
+          "parsed": {
+            "ru": "Ламеллярный крем для рук увлажняющий и питательный · 65 мл",
+            "en": "The Act"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "theact|ламеллярныйкремдлярукувлажняющийипитательный",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Beauty of Joseon",
+      "activeCount": 9,
+      "selectedCount": 9,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc002711",
+          "name": "Гидрофильное масло с женьшенем Beauty of Joseon 210 мл",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/cleansing/1",
+          "parsed": {
+            "ru": "Гидрофильное масло с женьшенем · 210 мл",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|гидрофильноемаслосженьшенем",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003727",
+          "name": "Освежающий гель для умывания с зелёной сливой Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Освежающий гель для умывания с зелёной сливой",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|освежающийгельдляумываниясзелёнойсливой",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004967",
+          "name": "Тонер-эссенция с женьшенем Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/daily/1",
+          "parsed": {
+            "ru": "Тонер-эссенция с женьшенем",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|тонерэссенциясженьшенем",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002331",
+          "name": "Антиоксидантная успокаивающая сыворотка Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Антиоксидантная успокаивающая сыворотка",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|антиоксидантнаяуспокаивающаясыворотка",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003298",
+          "name": "Липосомная омолаживающая сыворотка для век Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Липосомная омолаживающая сыворотка для век",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|липосомнаяомолаживающаясывороткадлявек",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003625",
+          "name": "Набор миниатюр с сыворотками-бестселлерами Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/extra/8",
+          "parsed": {
+            "ru": "Набор миниатюр с сыворотками-бестселлерами",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|наборминиатюрссывороткамибестселлерами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005035",
+          "name": "Увлажняющая сыворотка для осветления кожи Beauty of Joseon",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Увлажняющая сыворотка для осветления кожи",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|увлажняющаясывороткадляосветлениякожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004006",
+          "name": "Очищающая маска с красной фасолью Beauty of Joseon 140 мл",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Очищающая маска с красной фасолью · 140 мл",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|очищающаямаскаскраснойфасолью",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004276",
+          "name": "Пилинг-гоммаж с экстрактом японского абрикоса Beauty of Joseon 100 мл",
+          "brand": "Beauty of Joseon",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-гоммаж с экстрактом японского абрикоса · 100 мл",
+            "en": "Beauty of Joseon"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "beautyofjoseon|пилинггоммажсэкстрактомяпонскогоабрикоса",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Ajmal",
+      "activeCount": 9,
+      "selectedCount": 9,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000128",
+          "name": "AJMAL AURUM 100 ml",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "100 ml",
+            "en": "AJMAL AURUM"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalaurum",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0003",
+          "name": "Ajmal Aurum Winter",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal Aurum Winter"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalaurumwinter",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0174",
+          "name": "Ajmal Ambre Pimente",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal Ambre Pimente"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalambrepimente",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0175",
+          "name": "Ajmal Cerise",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal Cerise"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalcerise",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0005",
+          "name": "Ajmal shadow",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/1",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal shadow"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalshadow",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003775",
+          "name": "Отливант AJMAL ARISTOKRAT edp WOMAN 1ml",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант · 1ml",
+            "en": "AJMAL ARISTOKRAT edp WOMAN"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalaristokratedpwoman",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0002",
+          "name": "Ajmal AURUM",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal AURUM"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalaurum",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "perf-0004",
+          "name": "Ajmal Cashmere Musc",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "",
+            "en": "Ajmal Cashmere Musc"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalcashmeremusc",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003819",
+          "name": "Отливант Ajmal Violet Musc 1ml",
+          "brand": "Ajmal",
+          "category": "fragrance/personal/3",
+          "parsed": {
+            "ru": "Отливант · 1ml",
+            "en": "Ajmal Violet Musc"
+          },
+          "missingRu": true,
+          "enReason": null,
+          "familyKey": "ajmal|ajmalvioletmusc",
+          "status": "pending",
+          "reasons": [
+            "missing_meaningful_ru"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Marvis",
+      "activeCount": 9,
+      "selectedCount": 9,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc001485",
+          "name": "Зубная паста Классическая насыщенная мята Marvis 10 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Зубная паста Классическая насыщенная мята · 10 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|зубнаяпастаклассическаянасыщеннаямята",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001486",
+          "name": "Зубная паста Лакрица Амарелли Marvis 25 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Зубная паста Лакрица Амарелли · 25 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|зубнаяпасталакрицаамарелли",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002828",
+          "name": "Зубная паста Мята и Имбирь Marvis 85 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Зубная паста Мята и Имбирь · 85 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|зубнаяпастамятаиимбирь",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003331",
+          "name": "Марвис Зубная паста Мята и Жасмин Marvis 85 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Марвис Зубная паста Мята и Жасмин · 85 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|марвисзубнаяпастамятаижасмин",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004191",
+          "name": "Паста зубная лакрица амарелли Marvis 85 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Паста зубная лакрица амарелли · 85 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|пастазубнаялакрицаамарелли",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004192",
+          "name": "Паста зубная отбеливающая мята Marvis 25 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Паста зубная отбеливающая мята · 25 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|пастазубнаяотбеливающаямята",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004193",
+          "name": "Паста зубная отбеливающая мята антитабак Marvis 85 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Паста зубная отбеливающая мята антитабак · 85 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|пастазубнаяотбеливающаямятаантитабак",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004194",
+          "name": "Паста зубная свежая мята Marvis 25 мл",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Паста зубная свежая мята · 25 мл",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|пастазубнаясвежаямята",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005303",
+          "name": "Щетка зубная с нейлоновой щетиной мягкая Marvis",
+          "brand": "Marvis",
+          "category": null,
+          "parsed": {
+            "ru": "Щетка зубная с нейлоновой щетиной мягкая",
+            "en": "Marvis"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "marvis|щетказубнаяснейлоновойщетиноймягкая",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Eveline Cosmetics",
+      "activeCount": 8,
+      "selectedCount": 8,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "parent-0041",
+          "name": "Минеральная компактная пудра для лица Eveline Cosmetics",
+          "brand": "Eveline Cosmetics",
+          "category": "makeup/face/5",
+          "parsed": {
+            "ru": "Минеральная компактная пудра для лица",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|минеральнаякомпактнаяпудрадлялица",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005044",
+          "name": "Увлажняюще-успокаивающий гель для умывания Eveline Cosmetics 150 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Увлажняюще-успокаивающий гель для умывания · 150 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|увлажняющеуспокаивающийгельдляумывания",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000821",
+          "name": "Компонентов Крем омолаживающий против морщин Французская роза дневной и ночной Eveline Cosmetics 50 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Компонентов Крем омолаживающий против морщин Французская роза дневной и ночной · 50 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|компонентовкремомолаживающийпротивморщинфранцузскаярозадневнойиночной",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000822",
+          "name": "Компонентов Крем против морщин Гиалуроновая кислота и зеленая олива дневной и ночной Eveline Cosmetics 50 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Компонентов Крем против морщин Гиалуроновая кислота и зеленая олива дневной и ночной · 50 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|компонентовкремпротивморщингиалуроноваякислотаизеленаяоливадневнойиночной",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000883",
+          "name": "Био Оливки крем эксклюзивный интенсивно восстанавливающий Eveline Cosmetics 200 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Био Оливки крем эксклюзивный интенсивно восстанавливающий · 200 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|биооливкикремэксклюзивныйинтенсивновосстанавливающий",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000889",
+          "name": "Отбеливающий крем для любого типа кожи Eveline Cosmetics 200 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "skincare/daily/4",
+          "parsed": {
+            "ru": "Отбеливающий крем для любого типа кожи · 200 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|отбеливающийкремдлялюбоготипакожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000834",
+          "name": "Балансирующий шампунь Eveline Cosmetics 400 мл",
+          "brand": "Eveline Cosmetics",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Балансирующий шампунь · 400 мл",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|балансирующийшампунь",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000823",
+          "name": "Алоэ многофункциональный гель для тела и лица Eveline Cosmetics",
+          "brand": "Eveline Cosmetics",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Алоэ многофункциональный гель для тела и лица",
+            "en": "Eveline Cosmetics"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "evelinecosmetics|алоэмногофункциональныйгельдлятелаилица",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Masil",
+      "activeCount": 8,
+      "selectedCount": 8,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "parent-0264",
+          "name": "Шампунь глубокоочищающий с пробиотиками Masil",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Шампунь глубокоочищающий с пробиотиками",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|шампуньглубокоочищающийспробиотиками",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0269",
+          "name": "Восстанавливающий профессиональный шампунь с керамидами Masil",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Восстанавливающий профессиональный шампунь с керамидами",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|восстанавливающийпрофессиональныйшампуньскерамидами",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002725",
+          "name": "Глубокоочищающий шампунь с пробиотиками 5 Masil 300 мл",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Глубокоочищающий шампунь с пробиотиками 5 · 300 мл",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|глубокоочищающийшампуньспробиотиками5",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc004990",
+          "name": "Тонирующий шампунь для осветленных волос Masil 150 мл",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Тонирующий шампунь для осветленных волос · 150 мл",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|тонирующийшампуньдляосветленныхволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0278",
+          "name": "Шампунь для объема волос с пробиотиками Masil",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Шампунь для объема волос с пробиотиками",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|шампуньдляобъемаволосспробиотиками",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005287",
+          "name": "Шампунь от перхоти с яблочным уксусом Masil 300 мл",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Шампунь от перхоти с яблочным уксусом · 300 мл",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|шампуньотперхотисяблочнымуксусом",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc005292",
+          "name": "Шампунь с пробиотиками для защиты цвета Masil 300 мл",
+          "brand": "Masil",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Шампунь с пробиотиками для защиты цвета · 300 мл",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|шампуньспробиотикамидлязащитыцвета",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003579",
+          "name": "Набор для восстановления волос Masil",
+          "brand": "Masil",
+          "category": "hair/10",
+          "parsed": {
+            "ru": "Набор для восстановления волос",
+            "en": "Masil"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "masil|набордлявосстановленияволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Hempz",
+      "activeCount": 8,
+      "selectedCount": 8,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc001029",
+          "name": "Гель для душа ананас и медовая дыня Hempz 500 мл",
+          "brand": "Hempz",
+          "category": "body/1",
+          "parsed": {
+            "ru": "Гель для душа ананас и медовая дыня · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|гельдлядушаананасимедоваядыня",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001030",
+          "name": "Гель для душа гранат Hempz 500 мл",
+          "brand": "Hempz",
+          "category": "body/1",
+          "parsed": {
+            "ru": "Гель для душа гранат · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|гельдлядушагранат",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001031",
+          "name": "Гель для душа оригинальный Hempz 500 мл",
+          "brand": "Hempz",
+          "category": "body/1",
+          "parsed": {
+            "ru": "Гель для душа оригинальный · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|гельдлядушаоригинальный",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001032",
+          "name": "Гель для душа тройное увлажнение Hempz 500 мл",
+          "brand": "Hempz",
+          "category": "body/1",
+          "parsed": {
+            "ru": "Гель для душа тройное увлажнение · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|гельдлядушатройноеувлажнение",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003508",
+          "name": "Молочко для тела увлажняющее Абрикос крем или лосьон для тела Hempz 500 мл",
+          "brand": "Hempz",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Молочко для тела увлажняющее Абрикос крем или лосьон для тела · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|молочкодлятелаувлажняющееабрикоскремилилосьондлятела",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003509",
+          "name": "Увлажняющее молочко для тела Hempz Белая персиковая роза и пион 500 мл",
+          "brand": "Hempz",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Увлажняющее молочко для тела Белая персиковая роза и пион · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|увлажняющеемолочкодлятелабелаяперсиковаярозаипион",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003510",
+          "name": "Увлажняющее молочко для тела Hempz Розовый лимон и мимоза 500 мл",
+          "brand": "Hempz",
+          "category": "body/5",
+          "parsed": {
+            "ru": "Увлажняющее молочко для тела Розовый лимон и мимоза · 500 мл",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|увлажняющеемолочкодлятеларозовыйлимонимимоза",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001051",
+          "name": "Набор с молочками для тела по Hempz 3 шт",
+          "brand": "Hempz",
+          "category": "body/16",
+          "parsed": {
+            "ru": "Набор с молочками для тела по · 3 шт",
+            "en": "Hempz"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "hempz|наборсмолочкамидлятелапо",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Topface",
+      "activeCount": 7,
+      "selectedCount": 7,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "parent-0133",
+          "name": "Помада кремовая для губ с витамином Е Topface",
+          "brand": "Topface",
+          "category": "makeup/lips/1",
+          "parsed": {
+            "ru": "Помада кремовая для губ с витамином Е",
+            "en": "Topface"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "topface|помадакремоваядлягубсвитаминоме",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0134",
+          "name": "Помада матовая для губ с витамином Е Topface",
+          "brand": "Topface",
+          "category": "makeup/lips/1",
+          "parsed": {
+            "ru": "Помада матовая для губ с витамином Е",
+            "en": "Topface"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "topface|помадаматоваядлягубсвитаминоме",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001956",
+          "name": "Коническая кисть для пудры Topface №04",
+          "brand": "Topface",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Коническая кисть для пудры",
+            "en": "Topface №04"
+          },
+          "missingRu": false,
+          "enReason": "brand_plus_code_only",
+          "familyKey": "topface|коническаякистьдляпудры",
+          "status": "pending",
+          "reasons": [
+            "brand_plus_code_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001957",
+          "name": "Средняя кисть для тональных средств Topface №06",
+          "brand": "Topface",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Средняя кисть для тональных средств",
+            "en": "Topface №06"
+          },
+          "missingRu": false,
+          "enReason": "brand_plus_code_only",
+          "familyKey": "topface|средняякистьдлятональныхсредств",
+          "status": "pending",
+          "reasons": [
+            "brand_plus_code_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001958",
+          "name": "Кисть для консилера Topface №10",
+          "brand": "Topface",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Кисть для консилера",
+            "en": "Topface №10"
+          },
+          "missingRu": false,
+          "enReason": "brand_plus_code_only",
+          "familyKey": "topface|кистьдляконсилера",
+          "status": "pending",
+          "reasons": [
+            "brand_plus_code_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001959",
+          "name": "Большая кисть для теней Topface №11",
+          "brand": "Topface",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Большая кисть для теней",
+            "en": "Topface №11"
+          },
+          "missingRu": false,
+          "enReason": "brand_plus_code_only",
+          "familyKey": "topface|большаякистьдлятеней",
+          "status": "pending",
+          "reasons": [
+            "brand_plus_code_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001960",
+          "name": "Кисть для губ Topface №14",
+          "brand": "Topface",
+          "category": "accessories/4",
+          "parsed": {
+            "ru": "Кисть для губ",
+            "en": "Topface №14"
+          },
+          "missingRu": false,
+          "enReason": "brand_plus_code_only",
+          "familyKey": "topface|кистьдлягуб",
+          "status": "pending",
+          "reasons": [
+            "brand_plus_code_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "SOME BY MI",
+      "activeCount": 7,
+      "selectedCount": 7,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc004013",
+          "name": "Очищающая пенка для проблемной кожи SOME BY MI 100 мл",
+          "brand": "SOME BY MI",
+          "category": "skincare/cleansing/3",
+          "parsed": {
+            "ru": "Очищающая пенка для проблемной кожи · 100 мл",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|очищающаяпенкадляпроблемнойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001882",
+          "name": "Сыворотка с экстрактом юдзу SOME BY MI 50 мл",
+          "brand": "SOME BY MI",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Сыворотка с экстрактом юдзу · 50 мл",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|сывороткасэкстрактомюдзу",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc002986",
+          "name": "Кислотная сыворотка для проблемной кожи SOME BY MI 50 мл",
+          "brand": "SOME BY MI",
+          "category": "skincare/daily/3",
+          "parsed": {
+            "ru": "Кислотная сыворотка для проблемной кожи · 50 мл",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|кислотнаясывороткадляпроблемнойкожи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001881",
+          "name": "Ночная маска с экстрактом юдзу SOME BY MI 50 мл",
+          "brand": "SOME BY MI",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Ночная маска с экстрактом юдзу · 50 мл",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|ночнаямаскасэкстрактомюдзу",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003621",
+          "name": "Набор миниатюр для сужения пор с чаем матча SOME BY MI",
+          "brand": "SOME BY MI",
+          "category": "skincare/extra/8",
+          "parsed": {
+            "ru": "Набор миниатюр для сужения пор с чаем матча",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|наборминиатюрдлясуженияпорсчаемматча",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003624",
+          "name": "Набор миниатюр с муцином улитки SOME BY MI",
+          "brand": "SOME BY MI",
+          "category": "skincare/extra/8",
+          "parsed": {
+            "ru": "Набор миниатюр с муцином улитки",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|наборминиатюрсмуциномулитки",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003626",
+          "name": "Набор миниатюр с юдзу для выравнивания тона SOME BY MI",
+          "brand": "SOME BY MI",
+          "category": "skincare/extra/8",
+          "parsed": {
+            "ru": "Набор миниатюр с юдзу для выравнивания тона",
+            "en": "SOME BY MI"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "somebymi|наборминиатюрсюдзудлявыравниваниятона",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Ekel",
+      "activeCount": 7,
+      "selectedCount": 7,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000792",
+          "name": "Увлажняющий успокаивающий гель с муцином улитки Ekel 300 мл",
+          "brand": "Ekel",
+          "category": "skincare/daily/5",
+          "parsed": {
+            "ru": "Увлажняющий успокаивающий гель с муцином улитки · 300 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|увлажняющийуспокаивающийгельсмуциномулитки",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000782",
+          "name": "Пилинг-скатка абрикос Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка абрикос · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткаабрикос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000783",
+          "name": "Пилинг-скатка виноград Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка виноград · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткавиноград",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000784",
+          "name": "Пилинг-скатка рисовые отруби Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка рисовые отруби · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткарисовыеотруби",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000785",
+          "name": "Пилинг-скатка уголь Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка уголь · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткауголь",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000786",
+          "name": "Пилинг-скатка черная улитка Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка черная улитка · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткачернаяулитка",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000787",
+          "name": "Пилинг-скатка ягола акаи Ekel 180 мл",
+          "brand": "Ekel",
+          "category": "skincare/extra/4",
+          "parsed": {
+            "ru": "Пилинг-скатка ягола акаи · 180 мл",
+            "en": "Ekel"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "ekel|пилингскаткаяголаакаи",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Chupa Chups",
+      "activeCount": 6,
+      "selectedCount": 6,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc000589",
+          "name": "Тональная основа-кушон в оттенке 3.0 Chupa Chups 14 г",
+          "brand": "Chupa Chups",
+          "category": "makeup/face/2",
+          "parsed": {
+            "ru": "Тональная основа-кушон в оттенке 3.0 · 14 г",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|тональнаяосновакушонвоттенке30",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0020",
+          "name": "Сменный блок для тональной основы-кушона в оттенке Chupa Chups",
+          "brand": "Chupa Chups",
+          "category": "makeup/face/3",
+          "parsed": {
+            "ru": "Сменный блок для тональной основы-кушона в оттенке",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|сменныйблокдлятональнойосновыкушонавоттенке",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000583",
+          "name": "Жидкий тинт для губ Chupa Chups кола",
+          "brand": "Chupa Chups",
+          "category": "makeup/lips/3",
+          "parsed": {
+            "ru": "Жидкий тинт для губ кола",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|жидкийтинтдлягубкола",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000584",
+          "name": "Жидкий тинт для губ Chupa Chups малина и сливки",
+          "brand": "Chupa Chups",
+          "category": "makeup/lips/3",
+          "parsed": {
+            "ru": "Жидкий тинт для губ малина и сливки",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|жидкийтинтдлягубмалинаисливки",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000585",
+          "name": "Жидкий тинт для губ Chupa Chups манго",
+          "brand": "Chupa Chups",
+          "category": "makeup/lips/3",
+          "parsed": {
+            "ru": "Жидкий тинт для губ манго",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|жидкийтинтдлягубманго",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc000586",
+          "name": "Жидкий тинт для губ Chupa Chups черри",
+          "brand": "Chupa Chups",
+          "category": "makeup/lips/3",
+          "parsed": {
+            "ru": "Жидкий тинт для губ черри",
+            "en": "Chupa Chups"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "chupachups|жидкийтинтдлягубчерри",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    },
+    {
+      "brand": "Trichup",
+      "activeCount": 6,
+      "selectedCount": 6,
+      "excluded": [],
+      "records": [
+        {
+          "productId": "gc001991",
+          "name": "Маска для воло против выпадения Trichup 500 мл",
+          "brand": "Trichup",
+          "category": "skincare/extra/1",
+          "parsed": {
+            "ru": "Маска для воло против выпадения · 500 мл",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|маскадляволопротиввыпадения",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "parent-0268",
+          "name": "Шампунь против перхоти Trichup",
+          "brand": "Trichup",
+          "category": "hair/1",
+          "parsed": {
+            "ru": "Шампунь против перхоти",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|шампуньпротивперхоти",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003037",
+          "name": "Кондиционер для волос Тричап Черный тмин Trichup",
+          "brand": "Trichup",
+          "category": "hair/3",
+          "parsed": {
+            "ru": "Кондиционер для волос Тричап Черный тмин",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|кондиционердляволостричапчерныйтмин",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003038",
+          "name": "Кондиционер для волос Тричуп Контроль выпадения волос Trichup",
+          "brand": "Trichup",
+          "category": "hair/3",
+          "parsed": {
+            "ru": "Кондиционер для волос Тричуп Контроль выпадения волос",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|кондиционердляволостричупконтрольвыпаденияволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc001992",
+          "name": "Маска для волос Длинные и сильные Trichup 500 мл",
+          "brand": "Trichup",
+          "category": "hair/4",
+          "parsed": {
+            "ru": "Маска для волос Длинные и сильные · 500 мл",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|маскадляволосдлинныеисильные",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        },
+        {
+          "productId": "gc003422",
+          "name": "Масло Тричуп для лечения выпадения волос Trichup 100 мл",
+          "brand": "Trichup",
+          "category": "hair/6",
+          "parsed": {
+            "ru": "Масло Тричуп для лечения выпадения волос · 100 мл",
+            "en": "Trichup"
+          },
+          "missingRu": false,
+          "enReason": "brand_only",
+          "familyKey": "trichup|маслотричупдлялечениявыпаденияволос",
+          "status": "pending",
+          "reasons": [
+            "brand_only"
+          ],
+          "existingSourceUrls": [],
+          "activeBacklog": true
+        }
+      ]
+    }
+  ],
+  "total": 180
+}

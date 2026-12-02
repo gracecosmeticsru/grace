@@ -1,0 +1,1083 @@
+{
+  "schemaVersion": 1,
+  "brand": "Dior",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All fixed active missing-field records for this brand; complete fields unchanged.",
+  "method": "Reviewed exact product line, type and shades; fragrance concentration is not inferred from bottle volume.",
+  "evidenceLimitations": [
+    "Sauvage concentration is unknown; generic palette and accessory records remain pending.",
+    "Peach Glow spelling is bridged by a retailer's indexed Dior product label to official Peachy Glow; existing EN is not rewritten."
+  ],
+  "summary": {
+    "total": 14,
+    "reviewed": 14,
+    "verified": 8,
+    "pending": 6,
+    "missingEnFilled": 4,
+    "missingRuFilled": 4,
+    "domPreflightPass": 4,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0074",
+      "originalName": "Румяна Dior",
+      "graceVariants": [
+        {
+          "label": "001 Pink"
+        },
+        {
+          "label": "004 Coral"
+        },
+        {
+          "label": "012 Rosewood"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dior Rosy Glow"
+      },
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/rosy-glow-Y0373000.html",
+      "sourceTitle": "Rosy Glow: Clean Blush with Healthy Glow Effect | DIOR",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "official_english_legacy",
+      "verifiedName": "Dior Rosy Glow",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official blush lists exact 001 Pink, 004 Coral, 012 Rosewood. Preserve legacy family label, do not claim new formula.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "parent-0095",
+      "originalName": "Кремовый скульптор-стик Dior",
+      "graceVariants": [
+        {
+          "label": "01"
+        },
+        {
+          "label": "03"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dior Forever Skin Contour Stick"
+      },
+      "sourceUrl": "https://www.dior.com/en_us/beauty/products/dior-forever-skin-contour-stick-C045300003.html",
+      "sourceTitle": "Dior Forever Skin Contour and Bronzing Stick | DIOR US",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Dior Forever Skin Contour Stick",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official cream contour stick, shades 01 Light and 03 Medium match both Grace variants.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc005234",
+      "originalName": "Хайлайтер лимитка 001 Dior",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Limited highlighter 001 lacks the shade name or edition. Official 001 Or Lumière and indexed 001 Abracadior limited highlighters are different editions; cannot choose full name.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.dior.com/en_int/beauty/products/dior-forever-couture-luminizer---limited-edition-Y0998014.html",
+          "sourceTitle": "Dior Forever Couture Luminizer, Limited-Edition Highlighter | DIOR",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://m.integration.vs.market.yandex.net/category/siyayuschiye-pudry-dlya-litsa-dior",
+          "sourceTitle": "Сияющие пудры для лица Dior - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000649",
+      "originalName": "Dior Максимайзер (без коробки)",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dior Addict Lip Maximizer"
+      },
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/dior-addict-lip-maximizer-C006500001.html",
+      "sourceTitle": "Dior Addict Lip Maximizer. Immediate Volume and Hydration Gloss | DIOR",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Dior Addict Lip Maximizer",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace source category makeup/lips/2 plus Maximizer identifies lip gloss family. Box condition does not change name. Shade unknown and not added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc003321",
+      "originalName": "Максимайзер мини 001 блеск или масло для губ Dior",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dior Addict Lip Maximizer"
+      },
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/dior-addict-lip-maximizer-C006500001.html",
+      "sourceTitle": "Dior Addict Lip Maximizer. Immediate Volume and Hydration Gloss | DIOR",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "official_english",
+      "verifiedName": "Dior Addict Lip Maximizer",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Lip Maximizer gloss 001; mini is a size presentation, no edition inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      }
+    },
+    {
+      "productId": "gc004132",
+      "originalName": "Палетка Хайлайтеров 006 Dior",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Palette 006 could be Backstage Glow Face Palette Celestial Glow (2024) or new Glow Maximizer Palette Icy Rosy Glow. Grace gives no shade label or edition.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shop-beauty.dior.co.za/pages/dior-backstage-celestial-collection",
+          "sourceTitle": "DIOR BACKSTAGE CELESTIAL COLLECTION | DIOR ZA",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.dior.com/en_gb/beauty/products/dior-backstage-glow-maximizer-palette-E000000583.html",
+          "sourceTitle": "Dior Backstage Glow Maximizer Palette: Dior Highlighter Palette | Dior UK",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "perf-0036",
+      "originalName": "Dior Peach Glow",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 30 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        },
+        {
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с персиком"
+      },
+      "sourceUrl": "https://www.dior.com/en_us/beauty/products/dior-addict-peachy-glow-E000000925.html",
+      "sourceTitle": "Dior Addict Peachy Glow: gourmet fragrance - jasmine and peach notes | Dior US",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior Addict Peachy Glow",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.ishopchangi.com/en/brand/dior/product/dior-addict-peachy-glow-mp00809678",
+          "sourceTitle": "Dior | iShopChangi",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official EDP with peach; exact retailer Dior page uses DIOR ADDICT PEACH GLOW while URL names Peachy Glow, bridging Grace spelling. Only missing RU proposed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с персиком",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0037",
+      "originalName": "Dior Purple Glow",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 30 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        },
+        {
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ирисом"
+      },
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/dior-addict-purple-glow-Y0000182.html",
+      "sourceTitle": "Dior Addict Purple Glow: gourmet fragrance - iris and raspberry notes | Dior",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior Addict Purple Glow",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Purple Glow fragrance, official EDP and iris notes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ирисом",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0038",
+      "originalName": "Dior Rosy Glow",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 30 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        },
+        {
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с розой"
+      },
+      "sourceUrl": "https://www.dior.com/en_us/beauty/products/dior-addict-rosy-glow-Y0000180.html",
+      "sourceTitle": "Dior Addict Rosy Glow : gourmet fragrance - rose and lychee notes | Dior US",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior Addict Rosy Glow",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Rosy Glow fragrance identified by perfume context, official EDP with rose.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003844",
+      "originalName": "Отливант Dior Homme Sport 1ml",
+      "graceVariants": [
+        {
+          "label": "1мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Мужская туалетная вода"
+      },
+      "sourceUrl": "https://www.dior.com/en_us/beauty/products/dior-homme-sport-Y0996476.html",
+      "sourceTitle": "Dior Homme Sport: Brand New Eau de Toilette for Men | Dior US",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior Homme Sport",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Homme Sport EDT for men. Do not select reformulation year or transfer current note pyramid.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мужская туалетная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мужская туалетная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0039",
+      "originalName": "Dior Sauvage",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        },
+        {
+          "label": "Флакон 30 мл"
+        },
+        {
+          "label": "Флакон 60 мл"
+        },
+        {
+          "label": "Флакон 100 мл"
+        },
+        {
+          "label": "Флакон 200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Sauvage has EDT, EDP, Parfum and Elixir with different concentration and note profiles. Grace supplies no concentration or edition; cannot assign precise RU type or note from one version.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.dior.com/fr_fr/beauty/le-parfum/les-parfums-pour-homme/sauvage",
+          "sourceTitle": "Sauvage : l'univers du parfum pour homme Dior iconique | DIOR FR",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "perf-0180",
+      "originalName": "Dior J'adore L'Or",
+      "graceVariants": [
+        {
+          "label": "Заводская миниатюра 3,5 мл"
+        },
+        {
+          "label": "Флакон 35 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        },
+        {
+          "label": "Флакон 80 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://www.dior.com/fr_fr/beauty/products/jadore-lor-Y0997096.html",
+      "sourceTitle": "L'Or de J'adore : essence de parfum notes florales et intenses | DIOR FR",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior J'adore L'Or",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official L'Or de J'adore essence de parfum, floral jasmine. RU describes fragrance and note without claiming EDP or concentration percentage.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "proposedRuDescription": "Цветочные духи с жасмином",
+      "pendingKind": "layout_dependency",
+      "reason": "Product name/type and note verified, but existing formatter appends «Отливант Заводская миниатюра» to miniature variant: 4 DOM lines at both required widths. RU copy alone is 2 lines. Raw variants/formatter are out of this proposal scope.",
+      "blockedDomPreflight": {
+        "status": "OVERFLOW",
+        "maxLines": 4,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 4,
+            "text": "Цветочные духи с жасмином · Отливант Заводская миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 4,
+            "text": "Цветочные духи с жасмином · Отливант Заводская миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с жасмином",
+            "wordSplits": []
+          }
+        ]
+      },
+      "blockedVariantIds": [
+        {
+          "variantId": "perf-0180-a31664df",
+          "label": "Заводская миниатюра 3,5 мл"
+        }
+      ],
+      "blockedDomEvidence": ".unlazy/b05-dior/dom-preflight-with-miniature-overflow.json"
+    },
+    {
+      "productId": "perf-0181",
+      "originalName": "Miss Dior Essence",
+      "graceVariants": [
+        {
+          "label": "Заводская миниатюра 5 мл"
+        },
+        {
+          "label": "Флакон 35 мл"
+        },
+        {
+          "label": "Флакон 50 мл"
+        },
+        {
+          "label": "Флакон 80 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/miss-dior-essence-E000000264.html",
+      "sourceTitle": "Miss Dior Essence: the fruity, floral and woody essence de parfum | Dior",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Dior Miss Dior Essence",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Miss Dior Essence essence de parfum, floral blackberry accord. No EDP or concentration percentage inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "proposedRuDescription": "Цветочные духи с ежевикой",
+      "pendingKind": "layout_dependency",
+      "reason": "Product name/type and note verified, but existing formatter appends «Отливант Заводская миниатюра» to miniature variant: 4 DOM lines at both required widths. RU copy alone is 2 lines. Raw variants/formatter are out of this proposal scope.",
+      "blockedDomPreflight": {
+        "status": "OVERFLOW",
+        "maxLines": 4,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 4,
+            "text": "Цветочные духи с ежевикой · Отливант Заводская миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 4,
+            "text": "Цветочные духи с ежевикой · Отливант Заводская миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочные духи с ежевикой",
+            "wordSplits": []
+          }
+        ]
+      },
+      "blockedVariantIds": [
+        {
+          "variantId": "perf-0181-01314e65",
+          "label": "Заводская миниатюра 5 мл"
+        }
+      ],
+      "blockedDomEvidence": ".unlazy/b05-dior/dom-preflight-with-miniature-overflow.json"
+    },
+    {
+      "productId": "gc003108",
+      "originalName": "Косметичка белая Dior",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "White cosmetic bag has no model, material, dimensions or edition. Multiple Dior gift and canvas pouches share this color/type; generic translation would not verify the full product identity.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mercari.com/us/item/m40403065916/",
+          "sourceTitle": "Dior Beauty White Cosmetic Bag Pouch Travel | Mercari",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.1stdibs.com/fashion/handbags-purses-bags/wallets-small-accessories/dior-white-canvas-embroidered-plan-de-paris-cosmetic-pouch-bag-dior-logo-cd/id-v_29026042/",
+          "sourceTitle": "Dior White Canvas Embroidered Plan De Paris Cosmetic Pouch bag with Dior logo CD For Sale at 1stDibs",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-dior/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:44:57.265Z",
+  "domPreflightEvidence": ".unlazy/b05-dior/dom-preflight.json"
+}

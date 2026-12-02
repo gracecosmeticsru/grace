@@ -1,0 +1,155 @@
+{
+  "status": "INDEPENDENT_CHANGED_DATA_QA_PASS",
+  "completedAt": "2026-12-02T23:23:08.464Z",
+  "baselineCommit": "713735fea3215f47e0103a0d7e7722d5e8a71863",
+  "mapSha256": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+  "summary": {
+    "status": "PASS",
+    "expected": 860,
+    "actual": 860,
+    "passed": 860,
+    "failed": 0,
+    "knownGapRows": 0,
+    "knownGapProducts": 0,
+    "knownGapVariants": 0,
+    "errors": 0,
+    "pageErrors": 0,
+    "blockedWrites": 0
+  },
+  "coverage": {
+    "products": 241,
+    "variants": 406,
+    "uniqueMeasurements": 860,
+    "missing": [],
+    "widthCounts": {
+      "320": 406,
+      "390": 8,
+      "428": 8,
+      "600": 8,
+      "760": 8,
+      "761": 406,
+      "1440": 8,
+      "1920": 8
+    },
+    "groups": {
+      "changedRU": {
+        "products": 128,
+        "variants": 248,
+        "rows": 532,
+        "failed": 0
+      },
+      "resolvedDependencies": {
+        "products": 8,
+        "variants": 9,
+        "rows": 30,
+        "failed": 0
+      },
+      "ENonly": {
+        "products": 113,
+        "variants": 158,
+        "rows": 328,
+        "failed": 0
+      },
+      "wideSample": {
+        "products": 8,
+        "variants": 8,
+        "rows": 64,
+        "failed": 0
+      }
+    }
+  },
+  "alignment": [
+    {
+      "viewport": 320,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 390,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 428,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 600,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 760,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 761,
+      "cards": 24,
+      "rows": 8,
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "cards": 24,
+      "rows": 6,
+      "pass": true
+    },
+    {
+      "viewport": 1920,
+      "cards": 24,
+      "rows": 6,
+      "pass": true
+    }
+  ],
+  "sourceBefore": {
+    "data/product-card-copy.json": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-fourth-changed-ids.json": "812a92ecc7eeeb0750d7f84ebd02924a02a809a24d8f3a947bdc24fe1cb56c5a"
+  },
+  "sourceAfter": {
+    "data/product-card-copy.json": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-fourth-changed-ids.json": "812a92ecc7eeeb0750d7f84ebd02924a02a809a24d8f3a947bdc24fe1cb56c5a"
+  },
+  "hashesStable": true,
+  "originalResultSha256": "5155dd899566e1e38612fea6b60987854d816a8dd2db11b11ad0aa30509cb21d",
+  "originalSummarySha256": "6813ff93fa00b73faa3ee4a4805d94ba1708b6fd7ef6a00a1f774fd0f49bda7c",
+  "screenshots": [
+    "example-parent-0060-gc002391-320.png",
+    "example-gc002712-gc002712-1440.png",
+    "example-gc001790-gc001790-761.png"
+  ],
+  "limitations": [
+    "Changed-data actual route gate only; not all catalogue acceptance. Separate full formatter DOM census is discovery only.",
+    "Long unchanged Russian text on EN-only records is a known gap, not failed new English content.",
+    "No physical Safari or owner acceptance. Original53 + supplemental15 deferred and two Dior layout blockers remain separate."
+  ],
+  "rootVerification": "root-data-verification.json",
+  "rootFormatterTests": "10/10 PASS; node --experimental-strip-types --test tests/brand-card-title.test.mjs",
+  "rootVisualReview": [
+    "example-parent-0060-gc002391-320.png",
+    "example-gc001790-gc001790-761.png"
+  ],
+  "agentRuntime": "Usage limit error received after complete QA artifacts were saved; coordinator independently reread their counters, hashes and sample screenshots. No rerun or resumed agent claimed.",
+  "ownerAcceptance": "PENDING",
+  "physicalSafari": "NOT_CHECKED"
+}

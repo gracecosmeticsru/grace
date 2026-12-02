@@ -26,6 +26,7 @@ export default function Hero(){
  const [hovered,setHovered]=useState(false);
  const [reducedMotion,setReducedMotion]=useState(true);
  const [visible,setVisible]=useState(true);
+ const [mobile,setMobile]=useState(false);
  const trackId=useId();
  const slideLinks=useRef<Array<HTMLAnchorElement|null>>([]);
  const moveSlideFocus=useRef(false);
@@ -42,17 +43,19 @@ export default function Hero(){
  },[api]);
  useEffect(()=>{
   const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const mobileViewport=window.matchMedia('(max-width: 760px)');
   const syncMotion=()=>setReducedMotion(preference.matches);
+  const syncMobile=()=>setMobile(mobileViewport.matches);
   const syncVisibility=()=>setVisible(!document.hidden);
-  syncMotion();syncVisibility();
-  preference.addEventListener('change',syncMotion);document.addEventListener('visibilitychange',syncVisibility);
-  return()=>{preference.removeEventListener('change',syncMotion);document.removeEventListener('visibilitychange',syncVisibility);};
+  syncMotion();syncMobile();syncVisibility();
+  preference.addEventListener('change',syncMotion);mobileViewport.addEventListener('change',syncMobile);document.addEventListener('visibilitychange',syncVisibility);
+  return()=>{preference.removeEventListener('change',syncMotion);mobileViewport.removeEventListener('change',syncMobile);document.removeEventListener('visibilitychange',syncVisibility);};
  },[]);
  useEffect(()=>{
   if(!api||paused||hovered||reducedMotion||!visible)return;
-  const timer=window.setInterval(()=>api.scrollNext(),7000);
+  const timer=window.setInterval(()=>api.scrollNext(),mobile?5000:7000);
   return()=>window.clearInterval(timer);
- },[api,paused,hovered,reducedMotion,visible]);
+ },[api,paused,hovered,reducedMotion,visible,mobile]);
  function step(direction:-1|1){setPaused(true);if(direction===1)api?.scrollNext(reducedMotion);else api?.scrollPrev(reducedMotion);}
  return <section className={styles.hero} aria-label="Главные подборки Grace Cosmetics" aria-roledescription="карусель"
   onFocusCapture={e=>{if(!(e.target instanceof Element)||!e.target.closest('[data-autoplay-toggle]')||e.target.matches(':focus-visible'))setPaused(true);}}

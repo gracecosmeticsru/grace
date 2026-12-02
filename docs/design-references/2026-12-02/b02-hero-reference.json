@@ -1,0 +1,551 @@
+{
+  "measuredAt": "2026-12-02T12:49:19.012Z",
+  "method": "Isolated Playwright Chromium browser, CSS viewport390x844, deviceScaleFactor1, isMobile+hasTouch. No user browser tabs accessed.",
+  "url": "https://www.heybabescosmetics.com/",
+  "params": {
+    "autoplay": {
+      "enabled": true,
+      "delay": 5000,
+      "waitForTransition": true,
+      "disableOnInteraction": true,
+      "stopOnLastSlide": false,
+      "reverseDirection": false,
+      "pauseOnMouseEnter": false
+    },
+    "speed": 600,
+    "loop": true,
+    "allowTouchMove": true
+  },
+  "rect": {
+    "x": 0,
+    "y": 63,
+    "width": 390,
+    "height": 268.125,
+    "top": 63,
+    "right": 390,
+    "bottom": 331.125,
+    "left": 0
+  },
+  "dots": [
+    {
+      "active": true,
+      "rect": {
+        "x": 72,
+        "y": 305.125,
+        "width": 12,
+        "height": 12,
+        "top": 305.125,
+        "right": 84,
+        "bottom": 317.125,
+        "left": 72
+      },
+      "background": "rgba(0, 0, 0, 0.1)",
+      "opacity": "1",
+      "border": "0px none rgb(85, 85, 85)",
+      "before": {
+        "background": "rgb(0, 0, 0)",
+        "opacity": "1",
+        "transform": "matrix(1.5, 0, 0, 1.5, 0, 0)",
+        "width": "8px",
+        "height": "8px",
+        "content": "\"\""
+      },
+      "after": {
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "transform": "none",
+        "content": "none"
+      }
+    },
+    {
+      "active": false,
+      "rect": {
+        "x": 98,
+        "y": 305.125,
+        "width": 12,
+        "height": 12,
+        "top": 305.125,
+        "right": 110,
+        "bottom": 317.125,
+        "left": 98
+      },
+      "background": "rgba(0, 0, 0, 0.1)",
+      "opacity": "1",
+      "border": "0px none rgb(85, 85, 85)",
+      "before": {
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "transform": "none",
+        "width": "8px",
+        "height": "8px",
+        "content": "\"\""
+      },
+      "after": {
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "transform": "none",
+        "content": "none"
+      }
+    }
+  ],
+  "widthMeasurements": [
+    {
+      "viewport": 320,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 320,
+        "height": 220,
+        "top": 63,
+        "right": 320,
+        "bottom": 283,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "220px",
+      "infoHeight": "220px",
+      "dot": {
+        "box": {
+          "x": 37,
+          "y": 257,
+          "width": 12,
+          "height": 12,
+          "top": 257,
+          "right": 49,
+          "bottom": 269,
+          "left": 37
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 375,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 375,
+        "height": 257.8125,
+        "top": 63,
+        "right": 375,
+        "bottom": 320.8125,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "257.812px",
+      "infoHeight": "257.812px",
+      "dot": {
+        "box": {
+          "x": 64.5,
+          "y": 294.8125,
+          "width": 12,
+          "height": 12,
+          "top": 294.8125,
+          "right": 76.5,
+          "bottom": 306.8125,
+          "left": 64.5
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 390,
+        "height": 268.125,
+        "top": 63,
+        "right": 390,
+        "bottom": 331.125,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "268.125px",
+      "infoHeight": "268.125px",
+      "dot": {
+        "box": {
+          "x": 72,
+          "y": 305.125,
+          "width": 12,
+          "height": 12,
+          "top": 305.125,
+          "right": 84,
+          "bottom": 317.125,
+          "left": 72
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 430,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 430,
+        "height": 295.625,
+        "top": 63,
+        "right": 430,
+        "bottom": 358.625,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "295.625px",
+      "infoHeight": "295.625px",
+      "dot": {
+        "box": {
+          "x": 92,
+          "y": 332.625,
+          "width": 12,
+          "height": 12,
+          "top": 332.625,
+          "right": 104,
+          "bottom": 344.625,
+          "left": 92
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 760,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 760,
+        "height": 522.5,
+        "top": 63,
+        "right": 760,
+        "bottom": 585.5,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "522.5px",
+      "infoHeight": "522.5px",
+      "dot": {
+        "box": {
+          "x": 257,
+          "y": 559.5,
+          "width": 12,
+          "height": 12,
+          "top": 559.5,
+          "right": 269,
+          "bottom": 571.5,
+          "left": 257
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 761,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 761,
+        "height": 523.1875,
+        "top": 63,
+        "right": 761,
+        "bottom": 586.1875,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "url(\"https://www.heybabescosmetics.com/upload/dev2fun.imagecompress/webp/iblock/604/dqh6w31xa18j5ascwf14aa2jzvsu0q96/mob-banner-5-_8_-_1_.webp\")",
+      "imageSize": "cover",
+      "slideHeight": "523.188px",
+      "infoHeight": "523.188px",
+      "dot": {
+        "box": {
+          "x": 257.5,
+          "y": 560.1875,
+          "width": 12,
+          "height": 12,
+          "top": 560.1875,
+          "right": 269.5,
+          "bottom": 572.1875,
+          "left": 257.5
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 768,
+      "rect": {
+        "x": 0,
+        "y": 63,
+        "width": 768,
+        "height": 380,
+        "top": 63,
+        "right": 768,
+        "bottom": 443,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "none",
+      "imageSize": "auto 100%",
+      "slideHeight": "380px",
+      "infoHeight": "380px",
+      "dot": {
+        "box": {
+          "x": 261,
+          "y": 414,
+          "width": 12,
+          "height": 12,
+          "top": 414,
+          "right": 273,
+          "bottom": 426,
+          "left": 261
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "none",
+          "visibility": "visible"
+        },
+        {
+          "display": "none",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 1024,
+      "rect": {
+        "x": 0,
+        "y": 136,
+        "width": 1024,
+        "height": 480,
+        "top": 136,
+        "right": 1024,
+        "bottom": 616,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "none",
+      "imageSize": "auto 100%",
+      "slideHeight": "480px",
+      "infoHeight": "480px",
+      "dot": {
+        "box": {
+          "x": 389,
+          "y": 577,
+          "width": 12,
+          "height": 12,
+          "top": 577,
+          "right": 401,
+          "bottom": 589,
+          "left": 389
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "rect": {
+        "x": 0,
+        "y": 136,
+        "width": 1440,
+        "height": 480,
+        "top": 136,
+        "right": 1440,
+        "bottom": 616,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "none",
+      "imageSize": "auto 100%",
+      "slideHeight": "480px",
+      "infoHeight": "480px",
+      "dot": {
+        "box": {
+          "x": 597,
+          "y": 577,
+          "width": 12,
+          "height": 12,
+          "top": 577,
+          "right": 609,
+          "bottom": 589,
+          "left": 597
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "viewport": 1920,
+      "rect": {
+        "x": 0,
+        "y": 136,
+        "width": 1920,
+        "height": 480,
+        "top": 136,
+        "right": 1920,
+        "bottom": 616,
+        "left": 0
+      },
+      "maxWidth": "none",
+      "imageBackground": "none",
+      "imageSize": "auto 100%",
+      "slideHeight": "480px",
+      "infoHeight": "480px",
+      "dot": {
+        "box": {
+          "x": 837,
+          "y": 577,
+          "width": 12,
+          "height": 12,
+          "top": 577,
+          "right": 849,
+          "bottom": 589,
+          "left": 837
+        },
+        "background": "rgba(0, 0, 0, 0.1)",
+        "border": "0px none rgb(85, 85, 85)",
+        "radius": "50%"
+      },
+      "arrows": [
+        {
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    }
+  ],
+  "observedInteractions": {
+    "auto": {
+      "before": 0,
+      "after": 1,
+      "elapsedMs": 5002
+    },
+    "dotTap": {
+      "before": 1,
+      "after": 3
+    },
+    "horizontalTouchSwipe": {
+      "before": 3,
+      "after": 4
+    },
+    "dotHover": {
+      "before": 4,
+      "after": 4
+    },
+    "bannerClick": {
+      "expected": "https://www.heybabescosmetics.com/sale/balzam_tochilka_v_podarok_pri_pokupke_round_lab_ot_10_000/",
+      "actual": "https://www.heybabescosmetics.com/sale/balzam_tochilka_v_podarok_pri_pokupke_round_lab_ot_10_000/"
+    }
+  },
+  "limits": [
+    "Desktop geometries were measured with resized mobile-emulated context; not physical devices.",
+    "Reference artwork is not copied.",
+    "Hover pause differs from Grace accessibility behavior; accessibility retained."
+  ]
+}

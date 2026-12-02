@@ -1,0 +1,289 @@
+{
+  "semantic10": {
+    "at": "2026-12-02T22:36:45.004Z",
+    "scope": "Ten specified corrections only. No shared catalog/copy/ledger/runtime changes.",
+    "diff": [
+      {
+        "productId": "gc002315",
+        "batch": "04",
+        "before": "Сыворотка с ретинолом 3%",
+        "after": "Сыворотка с ретинолом",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Сохранён тип сыворотки и ретинол. Число 3% убрано из короткой подписи, чтобы не выдавать 3% липосомальной формы/комплекса за концентрацию чистого ретинола. Полный исходник неизменен.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc002403",
+        "batch": "04",
+        "before": "Барьерная сыворотка-бустер",
+        "after": "Барьерная сыворотка-бустер",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "dependency": "PRODUCT_IDENTITY",
+        "reason": "Raw data/products.json repeats contradictory Russian serum-booster and English Celimax Dual Barrier Skin Wearable Cream. No description/image/source-ledger match resolves it. Existing draft text is retained only as historical/unapplied proposal; choose neither product type.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc002418",
+        "batch": "04",
+        "before": "«Скандинавское утро» — мист",
+        "after": "Мист «Скандинавское утро»",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "dependency": "VERIFIED_FULL_EN",
+        "reason": "Natural type-first «Мист «Скандинавское утро»» needs three desktop lines. Full fragrance cannot be shortened or inverted. Existing Belita Lovely Moments does not preserve the exact fragrance in English; defer until verified complete English permits a shorter natural Russian type/area.",
+        "maxDomLines": 3,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc002430",
+        "batch": "04",
+        "before": "Маска для волос с мумиё",
+        "after": "Маска от выпадения волос",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Сохранены назначение против выпадения и область волос. Мумие трактуется как название серии, не ингредиент; точный Belita-M Mumiyo Anti-Hair Loss Mask уже сохранён в существующем EN.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc002432",
+        "batch": "04",
+        "before": "Сыворотка для волос с мумиё",
+        "after": "Сыворотка для волос «Мумие»",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Сохранены тип и область волос; «Мумие» обозначает исходное название серии и не утверждает наличие ингредиента.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc003741",
+        "batch": "05",
+        "before": "Сыворотка, витамин и пептиды",
+        "after": "Сыворотка с витамином C",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Естественная подпись типа и актива. Витамин из RU и маркер C из полной исходной строки «Осветляющая сыворотка с витамином и пептидами SKIN&LAB C» прочитаны совместно; новые концентрации или эффекты не добавлены.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc004276",
+        "batch": "05",
+        "before": "Японский абрикос, пилинг-гоммаж",
+        "after": "Гоммаж с японским абрикосом",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Естественный порядок тип → исходный компонент. Японский абрикос не сокращён и не заменён новым ингредиентом.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc004576",
+        "batch": "05",
+        "before": "Натуральный розовый, румяна",
+        "after": "Румяна «Натуральный розовый»",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "dependency": "UNABRIDGED_SHADE_FIT",
+        "reason": "Natural type-first full shade needs three lines at both widths. Existing EN retains Macaron 04 but there is no verified full English shade source in the registry and variant label only contains size. Do not silently drop/rename Натуральный розовый; defer.",
+        "maxDomLines": 3,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc004685",
+        "batch": "05",
+        "before": "Крем от солнца, пептиды и шёлк",
+        "after": "Крем SPF с шёлком и пептидами",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Естественная подпись крема SPF с обоими исходными компонентами. SPF обозначает солнцезащиту, численное значение защиты не придумано. Порядок компонентов изменён без потери смысла.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      },
+      {
+        "productId": "gc004771",
+        "batch": "05",
+        "before": "Сыворотка, ниацинамид 5%",
+        "after": "Ниацинамидная сыворотка 5%",
+        "beforeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "afterReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+        "dependency": null,
+        "reason": "Естественное прилагательное сохраняет ниацинамид и его исходную концентрацию 5%, не меняя смысл на другой актив.",
+        "maxDomLines": 2,
+        "wordSplits": 0
+      }
+    ],
+    "sourceHashes": {
+      "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "copy": "557e80c9af811ae3b6470d3e55bd39aba27722225874933fe549c2879d26e98c",
+      "formatter": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+      "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+    },
+    "domEvidence": ".unlazy/b05-russian-shortcopy/third-review-10-dom-preflight.json",
+    "domPass": 8,
+    "domOverflow": 2,
+    "wordSplitFailures": 0,
+    "correctedReady": 7,
+    "newExplicitDeferred": 3,
+    "unrelatedRecordsUnchanged": true,
+    "historicalDeferredUnchanged": true,
+    "existingResolvedDependencySidecarUntouched": true,
+    "newChangedCollisions": [],
+    "files": {
+      "04": {
+        "file": "docs/content/b05-ru-shortcopy-batch04.json",
+        "sha256": "83dc03090cd119fdfc84cff0458905884f3c5350900698e958e8c7d2ff372d45",
+        "summary": {
+          "assigned": 400,
+          "reviewed": 400,
+          "domPreflightPass": 398,
+          "domPreflightOverflow": 2,
+          "domWordSplitFailures": 0,
+          "readyForMergerReview": 386,
+          "deferredEnglish": 8,
+          "deferredIdentity": 5,
+          "deferredShadeFit": 1,
+          "applied": 0,
+          "finalMergedSiteQa": 0
+        }
+      },
+      "05": {
+        "file": "docs/content/b05-ru-shortcopy-batch05.json",
+        "sha256": "44aff22d8a863993bfab84825c3c3683c181c1100713cb3e26e4586b7c936d90",
+        "summary": {
+          "assigned": 400,
+          "reviewed": 400,
+          "variantsMeasured": 418,
+          "domMeasurements": 836,
+          "domPreflightPass": 399,
+          "domPreflightOverflow": 1,
+          "domWordSplitFailures": 0,
+          "readyForMergerReview": 371,
+          "deferredEnglish": 26,
+          "deferredIdentity": 2,
+          "applied": 0,
+          "finalMergedSiteQa": 0,
+          "deferredShadeFit": 1
+        }
+      }
+    }
+  },
+  "semantic4": {
+    "at": "2026-12-02T22:39:23.886Z",
+    "scope": "Four specified corrections only; shared data, ledger, runtime and assignments unchanged.",
+    "diff": [
+      {
+        "productId": "gc005122",
+        "before": "Крем, физические фильтры",
+        "after": "Минеральный SPF-крем",
+        "reason": "Связная подпись солнцезащитного крема. Минеральный — обычное обозначение исходных физических фильтров; конкретный минеральный ингредиент или численный SPF не придуман. SPF50+ PA сохранены в существующем EN.",
+        "maxDomLines": 2,
+        "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA"
+      },
+      {
+        "productId": "gc005124",
+        "before": "Маска, ласточкино гнездо",
+        "after": "Маска с гнездом ласточки",
+        "reason": "Связная подпись сохраняет маску и исходный компонент ласточкино гнездо; новый ингредиент не добавлен.",
+        "maxDomLines": 2,
+        "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA"
+      },
+      {
+        "productId": "gc005125",
+        "before": "Маска, экстракт медузы",
+        "after": "Маска с экстрактом медузы",
+        "reason": "Связная подпись сохраняет тип маски и именно экстракт медузы, а не изменённый ингредиент.",
+        "maxDomLines": 2,
+        "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA"
+      },
+      {
+        "productId": "gc005237",
+        "before": "Осветляющая маска, распив",
+        "after": "Осветляющая маска",
+        "reason": "Сохранены тип и осветляющее действие. По прямому уточнению слово распив убрано только из короткой RU-строки; исходное название, вариант и объём не изменены.",
+        "maxDomLines": 1,
+        "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA"
+      }
+    ],
+    "sourceHashes": {
+      "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "copy": "3bfd2d0413e5376f45e351b4a28e0180f30cd9cbb6cf3aa2ffe5be988ee1cc1c",
+      "formatter": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+      "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+    },
+    "domEvidence": ".unlazy/b05-russian-shortcopy/batch06-review4-dom-preflight.json",
+    "domPass": 4,
+    "domMeasurements": 8,
+    "domOverflow": 0,
+    "wordSplitFailures": 0,
+    "unrelated313RecordsUnchanged": true,
+    "historicalDeferredUnchanged": true,
+    "newChangedCollisions": [],
+    "file": "docs/content/b05-ru-shortcopy-batch06.json",
+    "sha256": "790a7c97fc3686adf4bca3ce8caf8b244bac98d1882ce2c8f74ef4ce7750e9ce",
+    "summary": {
+      "assigned": 317,
+      "reviewed": 317,
+      "variantsMeasured": 583,
+      "domMeasurements": 1166,
+      "domPreflightPass": 314,
+      "domPreflightOverflow": 3,
+      "domWordSplitFailures": 0,
+      "readyForMergerReview": 294,
+      "deferredEnglish": 19,
+      "deferredIdentity": 3,
+      "deferredShadeFit": 1,
+      "applied": 0,
+      "finalMergedSiteQa": 0
+    },
+    "assignmentSha256": "74f88b8f28f9299b2805e923d5e366d17b5e1132a4ef07b71a55f622649687df",
+    "coverageFile": ".unlazy/b05-russian-shortcopy/batch06-coverage.json",
+    "coverageSha256": "5b33b0940b9dfc9f2bc183f8bf9d818422d88a0a8d7a91b2dff2cbd4fcec8e66",
+    "coverage": {
+      "expected": 1843,
+      "actual": 1843,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0
+    },
+    "updatedProposalHashes": [
+      {
+        "file": "docs/content/b05-ru-shortcopy-batch04.json",
+        "count": 400,
+        "sha256": "83dc03090cd119fdfc84cff0458905884f3c5350900698e958e8c7d2ff372d45"
+      },
+      {
+        "file": "docs/content/b05-ru-shortcopy-batch05.json",
+        "count": 400,
+        "sha256": "44aff22d8a863993bfab84825c3c3683c181c1100713cb3e26e4586b7c936d90"
+      },
+      {
+        "file": "docs/content/b05-ru-shortcopy-batch06.json",
+        "count": 317,
+        "sha256": "790a7c97fc3686adf4bca3ce8caf8b244bac98d1882ce2c8f74ef4ce7750e9ce"
+      }
+    ]
+  },
+  "runtimeSpf": {
+    "evidence": "docs/content/b05-third-spf-hyphen-dom.json",
+    "cases": 2,
+    "pass": 2,
+    "fail": 0,
+    "productId": "gc005122",
+    "before": "Минеральный SPF-крем",
+    "after": "Минеральный SPF‑крем",
+    "previousCandidateMapSHA": "0d713667bacfd912b6649b8eede3c92db6fd5140e79bbc7274940bd5b4b00bcb",
+    "onlyChangedField": "gc005122.ru"
+  }
+}

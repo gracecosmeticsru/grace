@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "brand": "Gisou",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All 18 active missing-field Gisou records reviewed; 17 missing EN and 2 missing RU inspected. Existing complete fields remain unchanged.",
+  "method": "Exact official names with supplied scent/shade/type discriminators; common lip-oil family name without invented shade. Official public product feed, live pages and explicit original-scent bridge. Generic or generation-ambiguous products and sets remain pending.",
+  "evidenceLimitations": [
+    "Current and legacy hair-care lines differ; shared types and capacities do not automatically identify their formulas.",
+    "One record fills only the missing four-word RU description; its existing EN is not corrected or renamed.",
+    "Pending sets do not inherit unverified scents, editions, years or contents. Brand-only decant identity remains unknown.",
+    "All identity decisions concern display names, not SKU, inventory or manufacturer variant matching."
+  ],
+  "summary": {
+    "total": 18,
+    "reviewed": 18,
+    "verified": 7,
+    "pending": 11,
+    "missingEnFilled": 6,
+    "missingRuFilled": 1
+  },
+  "records": [
+    {
+      "productId": "parent-0159",
+      "originalName": "Масло для губ Gisou",
+      "graceVariants": [
+        {
+          "label": "Coco-Cacao"
+        },
+        {
+          "label": "Pineapple Pout"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Lip Oil - Limited Edition"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-lip-oil-limited-edition",
+      "sourceTitle": "Honey Infused Lip Oil - Limited Edition",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 15565678575946,
+      "sourceVariantTitles": [
+        "Coco-Cacao",
+        "Pineapple Pout"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Lip Oil - Limited Edition",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Оба точных варианта Grace Coco-Cacao и Pineapple Pout совпадают с двумя вариантами официального Honey Infused Lip Oil - Limited Edition. Имя общее для этих двух оттенков, оттенки не переписываются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc003404",
+      "originalName": "Масло для губ Gisou 8 мл",
+      "graceVariants": [
+        {
+          "label": "8 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Lip Oil"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-lip-oil",
+      "sourceTitle": "Honey Infused Lip Oil",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 10186804592970,
+      "sourceVariantTitles": [
+        "Watermelon Sugar",
+        "Glazed Plum",
+        "Bee-llini Peach",
+        "Raspberry Swirl",
+        "Honey Gold",
+        "Strawberry Sorbet",
+        "Mango Passion Punch"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Lip Oil",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-lip-oil-limited-edition",
+          "sourceTitle": "Honey Infused Lip Oil - Limited Edition",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15565678575946,
+          "sourceVariantTitles": [
+            "Coco-Cacao",
+            "Pineapple Pout"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Установлено общее официальное семейство масла для губ Honey Infused Lip Oil. Все найденные обычные и лимитированные оттенки относятся к этому семейству; неизвестному оттенку Grace не присваиваются Honey Gold, вкус или признак лимитированного выпуска.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc003555",
+      "originalName": "Набор блеск для губ и масло для волос Gisou 20 мл",
+      "graceVariants": [
+        {
+          "label": "20 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Описаны только масло для волос 20 мл и средство для губ без оттенка. Официальные Glossy Glazed и Swipe & Glow Duo имеют эти два типа, но разные имена и масла для губ Glazed Plum/Sticky Toffee. Название комплекта не установлено.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/the-gisou-gift-guide",
+          "sourceTitle": "THE GISOU GIFT GUIDE | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/swipe-glow-duo",
+          "sourceTitle": "Swipe & Glow Duo | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003557",
+      "originalName": "Набор маска масло дымка для волос и масло для губ Gisou",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Четыре типа средств подходят нескольким выпускам Glow All The Way, но не известны аромат дымки, оттенок масла для губ и поколение маски. Официальный gift guide описывает Wildflower Honey, а Sephora — вариант Wild Rose. Не присваивается конкретное имя комплекта без подтверждения издания и состава.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/the-gisou-gift-guide",
+          "sourceTitle": "THE GISOU GIFT GUIDE | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.sephora.com/ca/en/product/glow-all-the-way-hair-and-lip-gift-set-P518329?icid2=products+grid%3Ap518329%3Aproduct&skuId=2906931",
+          "sourceTitle": "Glow All The Way Hair and Lip Gift Set - Gisou | Sephora",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003617",
+      "originalName": "Набор лимитированный масло для губ дымка для волос масло для волос Gisou 50 мл",
+      "graceVariants": [
+        {
+          "label": "20 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Лимитированный набор из масла для губ, дымки и масла для волос не содержит названия, ароматов или года. Исходное имя указывает 50 мл, вариант Grace — 20 мл; это не исправляется. Найденный официальный Style, Shine & Spritz Trio включает styling cream вместо lip oil, поэтому не совпадает. Точный трёхпредметный комплект не подтверждён.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/style-shine-spritz-trio",
+          "sourceTitle": "Style, Shine & Spritz Trio",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15712373965130,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/the-gisou-gift-guide",
+          "sourceTitle": "THE GISOU GIFT GUIDE | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004150",
+      "originalName": "Парфюм-дымка для волос медовый аромат Gisou 50 мл",
+      "graceVariants": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Hair Perfume Wildflower Honey"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wildflower-honey",
+      "sourceTitle": "Honey Infused Hair Perfume Wildflower Honey",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 10192014508362,
+      "sourceVariantTitles": [
+        "15ml",
+        "50ml"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Hair Perfume Wildflower Honey",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/find-your-hair-perfume",
+          "sourceTitle": "Find the right Hair Perfume for you | Gisou",
+          "sourceKind": "official_brand_article",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-gisou/official-pages.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace явно называет медовый аромат парфюма для волос. Официальная статья прямо называет Wildflower Honey исходным ароматом бренда; продуктовая страница подтверждает тот же медовый аромат и формат 50 мл. Подтверждается имя, не формула или партия.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc004149",
+      "originalName": "Парфюм-дымка для волос медовый миниатюра аромата Gisou 15 мл",
+      "graceVariants": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Hair Perfume Wildflower Honey"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wildflower-honey",
+      "sourceTitle": "Honey Infused Hair Perfume Wildflower Honey",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 10192014508362,
+      "sourceVariantTitles": [
+        "15ml",
+        "50ml"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Hair Perfume Wildflower Honey",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/find-your-hair-perfume",
+          "sourceTitle": "Find the right Hair Perfume for you | Gisou",
+          "sourceKind": "official_brand_article",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-gisou/official-pages.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Медовый аромат и миниатюрный парфюм для волос соответствуют Wildflower Honey; официальный источник явно связывает Wildflower Honey с Original и содержит вариант 15 мл. Название семейства не включает объём.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc004151",
+      "originalName": "Парфюм-дымка для волос роза миниатюра аромата Gisou 15 мл",
+      "graceVariants": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Hair Perfume Wild Rose"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wild-rose",
+      "sourceTitle": "Honey Infused Hair Perfume Wild Rose",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 10186737025354,
+      "sourceVariantTitles": [
+        "15ml",
+        "50ml"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Hair Perfume Wild Rose",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "В Grace явно указан аромат розы; официальное семейство Wild Rose содержит миниатюру 15 мл. Лавандовая Floral Edition и медовый Wildflower Honey не подставляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc004153",
+      "originalName": "Парфюм-дымка для волос цветочный миниатюра аромата Gisou 15 мл",
+      "graceVariants": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Цветочный» не определяет конкретный аромат. Есть исходный Honey Infused Hair Perfume Floral Edition (ныне Lavender Berry) и Floral Edition Wild Rose; обе цветочные версии доступны миниатюрами. Без полного названия/упаковки нельзя выбрать Lavender Berry только по общему описанию.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/hair-perfume-floral-edition",
+          "sourceTitle": "Introducing New Gisou Honey Infused Hair Perfume - Floral Edition",
+          "sourceKind": "official_brand_article",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-gisou/official-pages.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/new-wild-rose-hair-perfume?_mkt=EUR",
+          "sourceTitle": "New: Honey Infused Hair Perfume Floral Edition - Wild Rose | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-lavender-berry",
+          "sourceTitle": "Honey Infused Hair Perfume Lavender Berry",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186736992586,
+          "sourceVariantTitles": [
+            "15ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wild-rose",
+          "sourceTitle": "Honey Infused Hair Perfume Wild Rose",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186737025354,
+          "sourceVariantTitles": [
+            "15ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003790",
+      "originalName": "Отливант Gisou 1ml",
+      "graceVariants": [
+        {
+          "label": "1мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Отливант Gisou 1ml» не содержит даже исходного продукта или аромата; категория парфюмерии не определяет его. У бренда несколько парфюмов для волос. Нельзя дополнить EN либо точное RU описание без установления исходного продукта.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wildflower-honey",
+          "sourceTitle": "Honey Infused Hair Perfume Wildflower Honey",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10192014508362,
+          "sourceVariantTitles": [
+            "15ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-wild-rose",
+          "sourceTitle": "Honey Infused Hair Perfume Wild Rose",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186737025354,
+          "sourceVariantTitles": [
+            "15ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-perfume-lavender-berry",
+          "sourceTitle": "Honey Infused Hair Perfume Lavender Berry",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186736992586,
+          "sourceVariantTitles": [
+            "15ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003865",
+      "originalName": "Отливант Gisou Honey Infused Hair Parfume",
+      "graceVariants": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмированная дымка для волос"
+      },
+      "sourceUrl": "https://gisou.com/blogs/blog/hair-perfume-floral-edition",
+      "sourceTitle": "Introducing New Gisou Honey Infused Hair Perfume - Floral Edition",
+      "sourceKind": "official_brand_article",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-gisou/official-pages.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Исходное полное EN Honey Infused Hair Parfume уже определяет тип парфюма для волос. Дополняется только четырёхсловное RU описание типа; конкретный аромат, концентрация, формула и объём отливанта не определяются. Существующее EN, включая написание Parfume, сохраняется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "parent-0275",
+      "originalName": "Шампунь для волос Gisou",
+      "graceVariants": [
+        {
+          "label": "250 мл"
+        },
+        {
+          "label": "330 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Родитель объединяет 250 и 330 мл без названия линии. Официальный Honey Gloss Ceramide Therapy Hydrating Shampoo имеет 250 мл, а сохранённые карточки продавцов Honey Infused Hair Wash — 330 мл. Единая полная идентичность обоих вариантов не доказана; новая формула на всю карточку не переносится.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-gloss-ceramide-therapy-hydrating-shampoo",
+          "sourceTitle": "Honey Gloss Ceramide Therapy Hydrating Shampoo",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10243017113930,
+          "sourceVariantTitles": [
+            "250ml",
+            "75ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://hairpharma.al/products/gisou-honey-infused-hair-wash",
+          "sourceTitle": "GISOU | HONEY INFUSED HAIR WASH – hairpharma",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003032",
+      "originalName": "Кондиционер для волос Gisou 200 мл",
+      "graceVariants": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В исходном имени нет линии кондиционера. Текущий Honey Gloss Ceramide Therapy Hydrating Conditioner имеет 200 мл, но существовали Honey Infused Conditioner и карточки продавцов с переходным/смешанным описанием старой и новой линии. Объём сам по себе не доказывает поколение формулы; требуется название с упаковки.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-gloss-ceramide-therapy-hydrating-conditioner",
+          "sourceTitle": "Honey Gloss Ceramide Therapy Hydrating Conditioner",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10243030024522,
+          "sourceVariantTitles": [
+            "200ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://www.fricotesny.com/gisou-condicionador-capilar-honey-infused-conditioner",
+          "sourceTitle": "Gisou Condicionador Capilar Honey Infused Conditioner",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003466",
+      "originalName": "Мист-кондиционер для волос Gisou 150 мл",
+      "graceVariants": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Спрей-кондиционер 150 мл может относиться к Honey Infused Leave-In Conditioner либо к новому Honey Milk Active Repair Leave-In Conditioner Mist. Оба типа подтверждены официальными источниками; Grace не указывает поколение/линию.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/new-gisou-honey-infused-leave-in-conditioner",
+          "sourceTitle": "NEW Gisou Honey Infused Leave-In Conditioner",
+          "sourceKind": "official_brand_article",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-gisou/official-pages.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-milk-leave-in-conditioner",
+          "sourceTitle": "Honey Milk Active Repair Leave-In Conditioner Mist",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15509455634762,
+          "sourceVariantTitles": [
+            "150ml",
+            "50ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004386",
+      "originalName": "Пробники маски для волос Gisou 10 мл",
+      "graceVariants": [
+        {
+          "label": "10мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Пробник 10 мл не определяет маску: у продавцов есть Honey Infused Hair Mask 10 мл и Honey Gloss Ceramide Therapy Hair Mask 10 мл. Официальный текущий sample не доказывает поколение пробника Grace; формулу не подставляем.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://tryluxe.mn/products/250096/991894",
+          "sourceTitle": "Gisou Honey Infused Hair Mask - 10ml | Discover the Luxury & Try the Experience | tryLuxé",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://skinstorepakistan.com/collections/vendors?q=gisou",
+          "sourceTitle": "gisou – Skin Store Pakistan",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-gloss-ceramide-therapy-hair-mask-sample",
+          "sourceTitle": "Honey Gloss Ceramide Therapy Hair Mask Sample",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186803347786,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003377",
+      "originalName": "Масло для волос Gisou 20 мл",
+      "graceVariants": [
+        {
+          "label": "20 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Масло 20 мл неоднозначно: официально одновременно существуют Honey Infused Hair Oil 20 мл и Honey Gloss Collagen Drops Hair Oil 20 мл, в том числе в одном Honey Hair Oil Duo. Grace не содержит названия линии; одинаковый тип и объём не определяют продукт.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-infused-hair-oil",
+          "sourceTitle": "Honey Infused Hair Oil",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 10186803052874,
+          "sourceVariantTitles": [
+            "50ml",
+            "20ml"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-gloss-collagen-drops-hair-oil",
+          "sourceTitle": "Honey Gloss Collagen Drops Hair Oil",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15659466031434,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/products/honey-hair-oil-duo",
+          "sourceTitle": "Honey Hair Oil Duo",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15700363215178,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003378",
+      "originalName": "Масло для волос Gisou 50 мл",
+      "graceVariants": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gisou Honey Infused Hair Oil"
+      },
+      "sourceUrl": "https://gisou.com/products/honey-infused-hair-oil",
+      "sourceTitle": "Honey Infused Hair Oil",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_products_json_exact_handle",
+      "sourceProductId": 10186803052874,
+      "sourceVariantTitles": [
+        "50ml",
+        "20ml"
+      ],
+      "evidenceFile": ".unlazy/b05-gisou/official-feed.json",
+      "provenance": "official_english",
+      "officialTitle": "Honey Infused Hair Oil",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/honey-gloss-collagen-drops-hair-oil",
+          "sourceTitle": "Honey Gloss Collagen Drops Hair Oil",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15659466031434,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Подтверждённое семейство Honey Infused Hair Oil имеет формат 50 мл из Grace. Второй отдельный продукт Honey Gloss Collagen Drops в официальном каталоге имеет формат 20 мл; его название и формула не переносятся в карточку 50 мл.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства либо только недостающее RU описание типа; SKU, формула, объём, оттенок, аромат, упаковка и каталог Grace не изменяются."
+      }
+    },
+    {
+      "productId": "gc003632",
+      "originalName": "Набор с дымками для волос 3 Gisou 15 мл",
+      "graceVariants": [
+        {
+          "label": "15 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Три дымки по 15 мл не определяют ароматы и выпуск набора. Текущий Glazed Scents Trio Bundle содержит Vanilla Glaze, Sticky Toffee и Milky Mocha; ни один из этих ароматов не указан в Grace. Нельзя присвоить имя этого набора только по количеству и объёму.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://gisou.com/products/gourmand-hair-perfume-trio",
+          "sourceTitle": "Glazed Scents Trio Bundle",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "public_products_json_exact_handle",
+          "sourceProductId": 15297935212874,
+          "sourceVariantTitles": [
+            "Default Title"
+          ],
+          "evidenceFile": ".unlazy/b05-gisou/official-feed.json"
+        },
+        {
+          "sourceUrl": "https://gisou.com/blogs/blog/the-gisou-gift-guide",
+          "sourceTitle": "THE GISOU GIFT GUIDE | Gisou",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-gisou/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Gisou",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:14:05.445Z"
+}

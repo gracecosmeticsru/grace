@@ -1,0 +1,373 @@
+{
+  "completedAt": "2026-12-02T22:54:06.685Z",
+  "status": "BOUNDED_CHANGED_DATA_PASS_WITH_SEPARATE_DISCOVERY",
+  "actualRouteGate": {
+    "status": "PASS",
+    "expected": 2986,
+    "actual": 2986,
+    "passed": 2986,
+    "failed": 0,
+    "knownGapRows": 8,
+    "knownGapProducts": 8,
+    "knownGapVariants": 8,
+    "errors": 0,
+    "pageErrors": 0,
+    "blockedWrites": 0
+  },
+  "coverage": {
+    "products": 1173,
+    "variants": 1460,
+    "uniqueMeasurements": 2986,
+    "missing": [],
+    "widthCounts": {
+      "320": 1460,
+      "390": 11,
+      "428": 11,
+      "600": 11,
+      "760": 11,
+      "761": 1460,
+      "1440": 11,
+      "1920": 11
+    },
+    "groups": {
+      "changedRU": {
+        "products": 1062,
+        "variants": 1339,
+        "rows": 2720,
+        "failed": 0
+      },
+      "previous39": {
+        "products": 39,
+        "variants": 59,
+        "rows": 130,
+        "failed": 0
+      },
+      "ENonly": {
+        "products": 111,
+        "variants": 121,
+        "rows": 266,
+        "failed": 0
+      },
+      "wideSample": {
+        "products": 11,
+        "variants": 11,
+        "rows": 88,
+        "failed": 0
+      }
+    }
+  },
+  "changedEnglish": {
+    "products": 131,
+    "variants": 141,
+    "measurements": 318,
+    "exactFormattedCopy": true
+  },
+  "previous39": {
+    "products": 39,
+    "variants": 59,
+    "rows": 130,
+    "failed": 0,
+    "status": "ALL_PREVIOUS_GAPS_CLOSED"
+  },
+  "alignment": [
+    {
+      "viewport": 320,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 390,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 428,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 600,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 760,
+      "cards": 24,
+      "rows": 12,
+      "pass": true
+    },
+    {
+      "viewport": 761,
+      "cards": 24,
+      "rows": 8,
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "cards": 24,
+      "rows": 6,
+      "pass": true
+    },
+    {
+      "viewport": 1920,
+      "cards": 24,
+      "rows": 6,
+      "pass": true
+    }
+  ],
+  "sourceBefore": {
+    "data/product-card-copy.json": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-third-changed-ids.json": "adbc4fce17795758cf7e4fc03dde20f434e73cb64f29b643d01a1810f7e3210d"
+  },
+  "sourceAfter": {
+    "data/product-card-copy.json": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-third-changed-ids.json": "adbc4fce17795758cf7e4fc03dde20f434e73cb64f29b643d01a1810f7e3210d"
+  },
+  "hashesStable": true,
+  "protectedScope": {
+    "at": "2026-12-02T22:49:44.129Z",
+    "baseline": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
+    "pathsCompared": [
+      "app",
+      "components",
+      "lib",
+      "public",
+      "data",
+      "package.json",
+      "package-lock.json",
+      "vite.config.ts"
+    ],
+    "actualDiff": [
+      "data/product-card-copy.json"
+    ],
+    "pass": true,
+    "mapSha": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5"
+  },
+  "observedNativeGutters": [
+    15
+  ],
+  "newEnOnlyExistingRuGaps": {
+    "products": 8,
+    "variants": 8,
+    "rows": 8,
+    "records": [
+      {
+        "productId": "gc001131",
+        "variant": "gc001131",
+        "viewport": 761,
+        "ru": "Крем-баттер для тела мускус пион личи",
+        "en": "Jelai Body Butter Musk, Peony, Lychee",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc001534",
+        "variant": "gc001534",
+        "viewport": 761,
+        "ru": "Гель для душа Брызги шампанского",
+        "en": "MEA Sweet Champagne Shower Gel",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc001539",
+        "variant": "gc001539",
+        "viewport": 761,
+        "ru": "Гель для душа Нектар дикой вишни",
+        "en": "MEA Wild Cherry Nectar Shower Gel",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc001540",
+        "variant": "gc001540",
+        "viewport": 761,
+        "ru": "Гель для тела Брызги шампанского",
+        "en": "MEA Sweet Champagne Perfumed Body Gel",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc001560",
+        "variant": "gc001560",
+        "viewport": 761,
+        "ru": "Спрей для тела Нектар дикой вишни",
+        "en": "MEA Wild Cherry Nectar Perfumed Body Spray",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc000678",
+        "variant": "gc000678",
+        "viewport": 761,
+        "ru": "Бальзам для губ Виноградный сорбет",
+        "en": "Eat My Grape Sorbet",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc000683",
+        "variant": "gc000683",
+        "viewport": 761,
+        "ru": "Бальзам для губ Малиновый пломбир",
+        "en": "Eat My Raspberry Ice Cream",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      },
+      {
+        "productId": "gc000686",
+        "variant": "gc000686",
+        "viewport": 761,
+        "ru": "Бальзам для губ Облепиховый сорбет",
+        "en": "Eat My Sea Buckthorn Sorbet",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+      }
+    ],
+    "allIncludedInDiscovery118": true,
+    "status": "EXISTING_RU_NOT_NEW_EN_REGRESSION"
+  },
+  "discovery": {
+    "status": "DISCOVERY_NOT_ROUTE_ACCEPTANCE",
+    "products": 4520,
+    "variants": 6083,
+    "measurements": 12166,
+    "flaggedMeasurements": 273,
+    "flaggedProducts": 176,
+    "outsideEstimate": 118,
+    "outsideEstimateNotDeferred": 118,
+    "notDeferred": 118,
+    "knownDeferred": 58,
+    "emptyRuProducts": 139,
+    "fontsLoaded": true,
+    "hashesStable": true,
+    "all59DeferredRemainOpen": true,
+    "excludedDeferredIds": [
+      "gc001638",
+      "gc002105",
+      "gc002165",
+      "gc002170",
+      "gc002213",
+      "gc002403",
+      "gc002418",
+      "gc002495",
+      "gc002550",
+      "gc002777",
+      "gc002781",
+      "gc002902",
+      "gc003165",
+      "gc003321",
+      "gc003433",
+      "gc003477",
+      "gc003478",
+      "gc003509",
+      "gc003510",
+      "gc003556",
+      "gc003557",
+      "gc003573",
+      "gc003577",
+      "gc003579",
+      "gc003591",
+      "gc003617",
+      "gc003652",
+      "gc003685",
+      "gc004030",
+      "gc004161",
+      "gc004189",
+      "gc004304",
+      "gc004325",
+      "gc004327",
+      "gc004576",
+      "gc004651",
+      "gc004654",
+      "gc004674",
+      "gc004675",
+      "gc004684",
+      "gc004990",
+      "gc004996",
+      "gc005065",
+      "gc005093",
+      "gc005146",
+      "gc005180",
+      "gc005289",
+      "gc005298",
+      "gc005299",
+      "gc005300",
+      "gc005307",
+      "parent-0088",
+      "parent-0171",
+      "parent-0323",
+      "parent-0326",
+      "parent-0327",
+      "perf-0093",
+      "perf-0094",
+      "perf-0157"
+    ],
+    "details": "formatter-dom-census-result.json",
+    "outsideEstimateList": "discovery-outside-1843.json",
+    "realRouteConfirmation": "census-route-samples.json"
+  },
+  "visualReview": {
+    "viewed": [
+      "example-gc000229-gc000229-320.png",
+      "example-gc005105-gc005105-761.png",
+      "example-gc005122-gc005122-1440.png",
+      "discovery-real-gc004930-761.png",
+      "discovery-real-gc001790-761.png"
+    ],
+    "finding": "Changed RU complete in narrow and desktop examples; standalone discovery independently confirmed on two real routes for third-line ellipsis and internal-word split."
+  },
+  "screenshots": [
+    "example-gc005105-gc005105-761.png",
+    "example-gc000229-gc000229-320.png",
+    "example-gc005122-gc005122-1440.png"
+  ],
+  "limitations": [
+    "Changed-data actual route gate only; not all catalogue acceptance. Separate full formatter DOM census is discovery only.",
+    "Long unchanged Russian text on EN-only records is a known gap, not failed new English content.",
+    "No physical Safari or owner acceptance. Deferred59 records remain separate."
+  ],
+  "evidence": [
+    "result.json",
+    "dom-gate.cjs",
+    "formatter-dom-census-result.json",
+    "formatter-dom-census-summary.json",
+    "discovery-outside-1843.json",
+    "census-route-samples.json",
+    "protected-source-boundary.json"
+  ]
+}

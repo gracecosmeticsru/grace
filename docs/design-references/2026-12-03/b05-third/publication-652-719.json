@@ -1,0 +1,15 @@
+{
+  "status": "COMMITTED_PUSHED_REMOTE_SHA_VERIFIED_CI_SUCCESS",
+  "commit": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
+  "commitTitle": "Expand verified product copy and fix Russian title wrapping",
+  "branch": "codex/b05-reels-product-cards",
+  "files": 37,
+  "remoteShaMethod": "git ls-remote origin refs/heads/codex/b05-reels-product-cards matched local HEAD",
+  "ci": {"name": "Grace checks", "run": 46984219086, "status": "completed", "conclusion": "success", "headSha": "e1a5fa3369cc6d986d5ffbaf65039f515e137223", "url": "https://github.com/gracecosmeticsru/grace/actions/runs/46984219086"},
+  "copySha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+  "A9": {"verified": 652, "pending": 1089, "hidden": 6},
+  "A13": {"shortened": 719, "unchanged": 5, "deferred": 2},
+  "browserGate": {"passed": 4308, "products": 593, "variants": 642, "knownEnOnlyLongRuGaps": 39},
+  "contextOsCheckpoint": {"last": "0010", "newWritten": false, "reason": "Automatic approval review rejected checkpointTask process before execution with blocked by policy, without a detailed reason. No alternate write attempted."},
+  "limits": ["Intermediate B05 milestone, not complete catalog or owner acceptance.", "Physical Safari not checked; public Cloudflare viewer and accepted comparison tabs not updated."]
+}

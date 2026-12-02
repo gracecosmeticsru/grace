@@ -1,0 +1,1212 @@
+{
+  "schemaVersion": 1,
+  "brand": "Jelai",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Missing EN only. Existing RU and catalog/variant data unchanged.",
+  "method": "Exact externally verified Russian product type and aroma translated to English; no inference from similar scent names.",
+  "evidenceLimitations": [
+    "Official wholesale site lists only a few bestsellers; other exact names verified on retailer pages or explicitly labelled catalog aggregators.",
+    "Product names are translated factual labels, not asserted official English commercial titles.",
+    "Two lemon/vanilla conflicts, ambiguous body/hair cream, and unverified black-pepper scrub remain pending."
+  ],
+  "summary": {
+    "total": 40,
+    "reviewed": 40,
+    "verified": 36,
+    "pending": 4,
+    "missingEnFilled": 36,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001112",
+      "originalName": "Гель для умывания Jelai 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Cleansing Gel"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=5301573",
+      "sourceTitle": "Интернет-магазин Казахстана. Купить c доставкой",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Гель для умывания",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001141",
+      "originalName": "Мист для тела и волос альдегиды фиалка пион Jelai 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body and Hair Mist Aldehydes, Violet, Peony"
+      },
+      "sourceUrl": "https://iset-market.ru/brand/jelai",
+      "sourceTitle": "Купить Jelai по лучшим ценам - Iset Market - Лучшие товары по выгодным ценам",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Мист для тела и волос Jelai Альдегиды, фиалка, пион",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001142",
+      "originalName": "Мист для тела и волос маракуйя персик сандал Jelai 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body and Hair Mist Passion Fruit, Peach, Sandalwood"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/102254",
+      "sourceTitle": "Jelai Мист для волос и тела Маракуйя, Персик, Сандал | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Парфюмированный Мист для Волос и Тела",
+        "Маракуйя, Персик, Сандал 100 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Мист для волос и тела Маракуйя, Персик, Сандал",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001113",
+      "originalName": "Диффузор альдегиды фиалка пион Jelai",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Reed Diffuser Aldehydes, Violet, Peony"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3798309",
+      "sourceTitle": "Диффузор ароматический «Blanсhe», альдегиды, фиалка, пион — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Диффузор ароматический, альдегиды, фиалка, пион",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001114",
+      "originalName": "Диффузор ваниль Jelai",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Reed Diffuser Vanilla"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3798427",
+      "sourceTitle": "Диффузор ароматический «Vanilla Blend», ваниль — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Диффузор ароматический, ваниль",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001115",
+      "originalName": "Диффузор ежевика кедр ветивер Jelai",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Reed Diffuser Blackberry, Cedar, Vetiver"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3798349",
+      "sourceTitle": "Диффузор ароматический «Blackberry & Bay», ежевика, кедр, ветивер — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Диффузор ароматический, ежевика, кедр, ветивер",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001116",
+      "originalName": "Диффузор маракуйа персик сандал Jelai",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Reed Diffuser Passion Fruit, Peach, Sandalwood"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3798387",
+      "sourceTitle": "Диффузор ароматический «Kirke», маракуйя, персик, сандал — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Диффузор ароматический, маракуйя, персик, сандал",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001117",
+      "originalName": "Диффузор пачули сандал жасмин Jelai",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Reed Diffuser Patchouli, Sandalwood, Jasmine"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3798375",
+      "sourceTitle": "Диффузор ароматический «Shaik 70», пачули, сандал, жасмин — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Диффузор ароматический, пачули, сандал, жасмин",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001138",
+      "originalName": "Маска для волос ежевика кедр ветивер Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Mask Blackberry, Cedar, Vetiver"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101481",
+      "sourceTitle": "Jelai Ежевика, Кедр, Ветивер — маска для волос 200 мл | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Маска для Волос",
+        "Ежевика, Кедр, Ветивер 200 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Маска для волос Ежевика, Кедр, Ветивер",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001139",
+      "originalName": "Маска для волос табак ваниль кардамон Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Mask Tobacco, Vanilla, Cardamom"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101479",
+      "sourceTitle": "Jelai Табак, Ваниль, Кардамон — маска для волос | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Маска для Волос",
+        "Табак, Ваниль, Кардамон 200 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Маска для волос Табак, Ваниль, Кардамон",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001140",
+      "originalName": "Маска для волос черный перец амбра нейроли Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Mask Black Pepper, Amber, Neroli"
+      },
+      "sourceUrl": "https://hoolly.ru/brands/jelai",
+      "sourceTitle": "Маска для волос парфюмированная черный перец, амбра, нероли 200",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+      "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав.",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Маска для волос парфюмированная черный перец, амбра, нероли",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001132",
+      "originalName": "Крем-спрей для волос альдегиды фиалка пион Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Cream Spray Aldehydes, Violet, Peony"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=4586704",
+      "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 «Blanche», альдегиды, фиалка, пион — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-спрей для волос парфюмированный 30 в 1, альдегиды, фиалка, пион",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001133",
+      "originalName": "Крем-спрей для волос апельсин жасмин лимон Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В Grace апельсин, жасмин, лимон. Найденный крем-спрей Jelai прямо обозначен апельсин, жасмин, ваниль. Связь между ароматами не подтверждена; лимон не заменён ванилью.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=4586707",
+          "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 «Orange & Jasmine, Vanilla», апельсин, жасмин, ваниль — Jelai",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-jelai/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001134",
+      "originalName": "Крем-спрей для волос ежевика кедр ветивер Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Cream Spray Blackberry, Cedar, Vetiver"
+      },
+      "sourceUrl": "https://mpshop.su/catalog/kosmetika_ukhodovaya/ukhod_za_telom/jelai_krem_sprey_dlya_volos_200ml_ezhevika_kedr_vetiver/",
+      "sourceTitle": "✔️JELAI Крем-спрей для волос 200мл Ежевика,Кедр,Ветивер - купить в г. Махачкале | МылоПорошок",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-спрей для волос Ежевика, Кедр, Ветивер",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001135",
+      "originalName": "Крем-спрей для волос мускус пион личи Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Cream Spray Musk, Peony, Lychee"
+      },
+      "sourceUrl": "https://hoolly.ru/brands/jelai",
+      "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 мускус, пион, личи 200",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+      "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав.",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-спрей для волос парфюмированный 30 в 1 мускус, пион, личи",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001136",
+      "originalName": "Крем-спрей для волос пачули сандал жасмин Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Cream Spray Patchouli, Sandalwood, Jasmine"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3792203",
+      "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 «Ла Султан», пачули, сандал, жасмин — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-спрей для волос парфюмированный 30 в 1, пачули, сандал, жасмин",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001137",
+      "originalName": "Крем-спрей для волос табак ваниль кардамон Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hair Cream Spray Tobacco, Vanilla, Cardamom"
+      },
+      "sourceUrl": "https://hoolly.ru/brands/jelai",
+      "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 табак, ваниль, кардамон 200",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+      "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав.",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-спрей для волос парфюмированный 30 в 1 табак, ваниль, кардамон",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001143",
+      "originalName": "Разглаживающий крем для волос альдегиды фиалка пион Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Smoothing Hair Cream Aldehydes, Violet, Peony"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101992",
+      "sourceTitle": "Jelai Разглаживающий крем для волос Альдегиды, Фиалка, Пион | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Разглаживающий Крем для Волос",
+        "Альдегиды, Фиалка, Пион 150 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Разглаживающий крем для волос Альдегиды, Фиалка, Пион",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001144",
+      "originalName": "Разглаживающий крем для волос амбра ваниль пачули Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Smoothing Hair Cream Amber, Vanilla, Patchouli"
+      },
+      "sourceUrl": "https://ym.kg/product/jelai-pachuli-ambra-vanil-krem-150-ml-130459007/",
+      "sourceTitle": "Купить Jelai пачули, амбра, ваниль крем 150 мл в Tap в Бишкеке",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Разглаживающий крем для волос, пачули, амбра, ваниль",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001145",
+      "originalName": "Разглаживающий крем для волос апельсин жасмин лимон Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В Grace разглаживающий крем апельсин, жасмин, лимон. Каталог содержит апельсин, жасмин, ваниль; точного источника с лимоном для крема не найдено. Аромат и тип не перенесены от спрея.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=4586707",
+          "sourceTitle": "Крем-спрей для волос парфюмированный 30 в 1 «Orange & Jasmine, Vanilla», апельсин, жасмин, ваниль — Jelai",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-jelai/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001146",
+      "originalName": "Разглаживающий крем для волос ваниль Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Smoothing Hair Cream Vanilla"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=4352908",
+      "sourceTitle": "Крем для волос для придания блеска разглаживающий «Vanilla Blend», ваниль — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для волос для придания блеска разглаживающий, ваниль",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001147",
+      "originalName": "Разглаживающий крем для волос кашмеран сандал османтус Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Smoothing Hair Cream Cashmeran, Sandalwood, Osmanthus"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101990",
+      "sourceTitle": "Jelai Разглаживающий крем для волос Кашмеран, Сандал, Османтус | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Разглаживающий Крем для Волос",
+        "Кашмеран, Сандал, Османтус 150 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Разглаживающий крем для волос Кашмеран, Сандал, Османтус",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001148",
+      "originalName": "Разглаживающий крем для волос табак ваниль кардамон Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Smoothing Hair Cream Tobacco, Vanilla, Cardamom"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101995",
+      "sourceTitle": "Jelai Разглаживающий крем для волос Табак, Ваниль, Кардамон | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Разглаживающий Крем для Волос",
+        "Табак, Ваниль, Кардамон 150 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Разглаживающий крем для волос Табак, Ваниль, Кардамон",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001149",
+      "originalName": "Скраб для кожи тела табак ваниль кардамон Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Scrub Tobacco, Vanilla, Cardamom"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/102243",
+      "sourceTitle": "Jelai Скраб для тела Табак, Ваниль, Кардамон | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Скраб для Тела",
+        "Табак, Ваниль, Кардамон 200 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Скраб для тела Табак, Ваниль, Кардамон",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001150",
+      "originalName": "Скраб для тела черный перец амбра нейроли Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Точный скраб для тела с чёрным перцем, амброй и нероли не найден. У бренда подтверждены крем-баттер и жидкое мыло с этим ароматом, а скрабы — с табаком и шафраном. Название нельзя перенести с другого типа или аромата.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.bodycare.az/ru/product/101505",
+          "sourceTitle": "Jelai Парфюмированное жидкое мыло для рук Черный перец | BODYCARE",
+          "sourceHeadings": [
+            "Jelai Парфюмированное Жидкое Мыло для Рук",
+            "Черный Перец, Амбра, Нероли 250 мл"
+          ],
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-jelai/product-pages.json"
+        },
+        {
+          "sourceUrl": "https://www.bodycare.az/ru/product/102243",
+          "sourceTitle": "Jelai Скраб для тела Табак, Ваниль, Кардамон | BODYCARE",
+          "sourceHeadings": [
+            "Jelai Скраб для Тела",
+            "Табак, Ваниль, Кардамон 200 мл"
+          ],
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-jelai/product-pages.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001151",
+      "originalName": "Скраб тела шафран жасмин амбра Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Scrub Saffron, Jasmine, Amber"
+      },
+      "sourceUrl": "https://jelai.ru/",
+      "sourceTitle": "Jelai",
+      "sourceKind": "official_brand_website",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/official-home.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Скраб для тела антицеллюлитный с маслами. Шафран, жасмин, амбра.",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001120",
+      "originalName": "Крем для тела и волос амбра ваниль пачули Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Исходник называет крем для тела И ВОЛОС. У того же аромата существуют отдельные крем для волос и крем для рук/тела; общего средства для тела и волос не подтверждено. Требуется уточнение типа по упаковке.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://hoolly.ru/brands/jelai",
+          "sourceTitle": "Парфюмированный крем для тела амбра, ваниль, пачули",
+          "sourceKind": "retailer_catalog_aggregator",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+          "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав."
+        },
+        {
+          "sourceUrl": "https://hoolly.ru/brands/jelai",
+          "sourceTitle": "Парфюмированный крем для волос амбра, ваниль, пачули 150",
+          "sourceKind": "retailer_catalog_aggregator",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+          "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав."
+        }
+      ],
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001121",
+      "originalName": "Крем для тела и рук ветивер лимон бергамот Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand and Body Cream Vetiver, Lemon, Bergamot"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3791639",
+      "sourceTitle": "Крем для рук и тела парфюмированный «Vetiver & lemon, bergamot», ветивер, лимон, бергамот — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для рук и тела парфюмированный, ветивер, лимон, бергамот",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001122",
+      "originalName": "Крем для тела и рук ежевика кедр ветивер Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand and Body Cream Blackberry, Cedar, Vetiver"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101414",
+      "sourceTitle": "Jelai Ежевика, Кедр, Ветивер — крем для рук и тела | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Крем для Рук и Тела",
+        "Ежевика, Кедр, Ветивер 150 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для рук и тела Ежевика, Кедр, Ветивер",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001123",
+      "originalName": "Крем для тела и рук ирис жасмин амброксан Jelai 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand and Body Cream Iris, Jasmine, Ambroxan"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3791564",
+      "sourceTitle": "Крем для рук и тела парфюмированный «Escentric 02», ирис, жасмин, амброксан — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для рук и тела парфюмированный, ирис, жасмин, амброксан",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001124",
+      "originalName": "Крем для тела и рук пачули сандал жасмин Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand and Body Cream Patchouli, Sandalwood, Jasmine"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=4586680",
+      "sourceTitle": "Крем для тела парфюмированный «La Sultane», пачули, сандал, жасмин — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для тела парфюмированный, пачули, сандал, жасмин; описание: крем для рук и тела",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001125",
+      "originalName": "Крем для тела и рук черный перец амбра нейроли Jelai 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand and Body Cream Black Pepper, Amber, Neroli"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101421",
+      "sourceTitle": "Jelai Черный Перец, Амбра, Нероли крем для рук и тела | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Крем для Рук и Тела",
+        "Черный Перец, Амбра, Нероли 150 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для рук и тела Черный Перец, Амбра, Нероли",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001126",
+      "originalName": "Крем-баттер для кожи тела вишня миндаль сандал Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Butter Cherry, Almond, Sandalwood"
+      },
+      "sourceUrl": "https://hoolly.ru/brands/jelai",
+      "sourceTitle": "Парфюмированный крем-баттер для тела вишня, миндаль, сандал",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+      "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав.",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Парфюмированный крем-баттер для тела вишня, миндаль, сандал",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001127",
+      "originalName": "Крем-баттер для кожи тела ирис жасмин амброксан Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Butter Iris, Jasmine, Ambroxan"
+      },
+      "sourceUrl": "https://hoolly.ru/brands/jelai",
+      "sourceTitle": "Парфюмированный крем-баттер для тела ирис, жасмин, амброксан",
+      "sourceKind": "retailer_catalog_aggregator",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/retailer-catalogs.json",
+      "limitation": "Агрегатор каталога ЛЭТУАЛЬ; конечная карточка продавца не открылась. Используется только точное название, не состав.",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Парфюмированный крем-баттер для тела ирис, жасмин, амброксан",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001128",
+      "originalName": "Крем-баттер для кожи тела корица сандал бабы тонко Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Butter Cinnamon, Sandalwood, Tonka Beans"
+      },
+      "sourceUrl": "https://kaspi.kz/shop/p/jelai-koritsa-sandal-boby-tonka-krem-batter-dlja-tela-200-ml-117158038/",
+      "sourceTitle": "Купить Jelai Корица, сандал, бобы тонка крем-баттер для тела 200 мл в Алматы – Магазин на Kaspi.kz",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Корица, сандал, бобы тонка крем-баттер для тела",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются. Опечатка исходника «бабы тонко» нормализована только в новом EN по точному внешнему названию «бобы тонка»; исходник неизменён.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001131",
+      "originalName": "Крем-баттер для тела мускус пион личи Jelai 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Body Butter Musk, Peony, Lychee"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101852",
+      "sourceTitle": "Jelai Крем-Баттер для Тела с Коллагеном и Кокосовым маслом | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Крем-Баттер для Тела",
+        "Мускус, Пион, Личи 200 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-баттер для тела Мускус, Пион, Личи",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001118",
+      "originalName": "Жидкое мыло для рук маракуйя персик сандал Jelai 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Liquid Hand Soap Passion Fruit, Peach, Sandalwood"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101506",
+      "sourceTitle": "Jelai Парфюмированное жидкое мыло для рук | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Парфюмированное Жидкое Мыло для Рук",
+        "Маракуйя, Персик, Сандал 250 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Парфюмированное жидкое мыло для рук Маракуйя, Персик, Сандал",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001119",
+      "originalName": "Жидкое мыло для рук черный перец амбра нероли Jelai 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Liquid Hand Soap Black Pepper, Amber, Neroli"
+      },
+      "sourceUrl": "https://www.bodycare.az/ru/product/101505",
+      "sourceTitle": "Jelai Парфюмированное жидкое мыло для рук Черный перец | BODYCARE",
+      "sourceHeadings": [
+        "Jelai Парфюмированное Жидкое Мыло для Рук",
+        "Черный Перец, Амбра, Нероли 250 мл"
+      ],
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-jelai/product-pages.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Парфюмированное жидкое мыло для рук Черный Перец, Амбра, Нероли",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001129",
+      "originalName": "Крем-баттер для рук османтус нарцисс кедр Jelai 30 мл",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand Butter Osmanthus, Narcissus, Cedar"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3792572",
+      "sourceTitle": "Крем-баттер для рук парфюмированный «Good Girl Gone Bad», османтус, нарцисс, кедр — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-баттер для рук парфюмированный, османтус, нарцисс, кедр",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    },
+    {
+      "productId": "gc001130",
+      "originalName": "Крем-баттер для рук табак ваниль кардамон Jelai 30 мл",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Jelai Hand Butter Tobacco, Vanilla, Cardamom"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=3792558",
+      "sourceTitle": "Крем-баттер для рук парфюмированный «Tobacco Vanille», табак, ваниль, кардамон — Jelai",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-jelai/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем-баттер для рук парфюмированный, табак, ваниль, кардамон",
+      "identityBasis": {
+        "brand": "Jelai",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Внешний источник явно называет тот же тип и всю ароматическую композицию. Перевод этих фактов; названия чужих парфюмерных брендов из источников не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Не совпадение SKU, формулы или объёма. Подтверждены только имя и тип. Описания состава и маркетинговые обещания не копируются."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:54:56.767Z"
+}

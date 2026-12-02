@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "brand": "Belita",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Explicit A13 identity dependency gc000229 outside fixed 1747 A9 baseline. Do not increment A9 numerator or denominator.",
+  "counting": {
+    "queue": "A13_identity_dependency",
+    "a9Baseline": false,
+    "reviewed": 1,
+    "verified": 1,
+    "pending": 0
+  },
+  "summary": {
+    "total": 1,
+    "reviewed": 1,
+    "verified": 1,
+    "pending": 0,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000229",
+      "originalName": "Гель для душа Романтическая Франция Belita Lovely Moments 345 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Lovely Moments Romantic France Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Гель для душа Романтическая Франция LOVELY MOMENTS",
+      "sourceUrl": "https://www.letu.ru/product/belita-lovely-moments-gel-dlya-dusha-romanticheskaya-frantsiya/103700221",
+      "sourceTitle": "БЕЛИТА Гель для душа Романтическая Франция LOVELY MOMENTS, 345 мл",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-belita-a13-dependency/web-evidence.json",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://okeandra.ru/collection/all/product/%D0%A2%D0%A6%D0%A6ZD005032",
+          "sourceTitle": "Lovely moments Гель для душа Романтическая Франция 345 мл Белита",
+          "sourceKind": "retailer_product_page"
+        }
+      ],
+      "graceVariants": [
+        {
+          "label": "345 мл"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "В двух внешних товарных страницах совпадают бренд, линия Lovely Moments, название аромата Романтическая Франция, тип геля для душа и 345 мл. EN — точный разрешённый перевод подтверждённого RU; это не заявленное производителем английское имя.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only the explicitly requested incomplete EN identity is proposed. Existing RU, catalog, variants and baseline A9 counts stay unchanged."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:26:32.570Z"
+}

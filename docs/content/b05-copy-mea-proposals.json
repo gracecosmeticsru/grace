@@ -1,0 +1,1042 @@
+{
+  "schemaVersion": 1,
+  "brand": "MEA",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Missing EN only. Existing RU and catalog/variant data unchanged.",
+  "method": "Exact line and type review against public LETOILE UAE English catalog, Russian retailer corroboration and one verified Russian translation.",
+  "evidenceLimitations": [
+    "LETOILE is labelled retailer, not manufacturer. English feed titles, IDs and handles retained verbatim in evidence.",
+    "English names differ from literal Russian line translations: Melted Sun, Rosebud Dew, Just a Second, Kahlua Gold. Same product-page handles preserve the Russian-equivalent name.",
+    "Gift Bag is only a shared category; numbered colour/pattern variants are not identified, so this record remains pending.",
+    "Unspecified hand/body care, ambiguous rose-shaped bath bomb and unspecified gift bag remain pending."
+  ],
+  "summary": {
+    "total": 30,
+    "reviewed": 30,
+    "verified": 26,
+    "pending": 4,
+    "missingEnFilled": 26,
+    "missingRuFilled": 0,
+    "retailerEnglish": 25,
+    "translatedVerifiedRussian": 1
+  },
+  "records": [
+    {
+      "productId": "gc001561",
+      "originalName": "Флюид для рук Брызги шампанского средство для рук MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Sweet Champagne Hand Lotion"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-velvety-fluid-for-hands-champagne-spritz-100-ml-ltc008078",
+      "sourceTitle": "Mea Hand lotion 100 ml  Sweet champaigne",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651101171957,
+      "sourceCode": "ltc008078",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Sweet Champagne Hand Lotion",
+      "ruIdentityLabel": "Бархатистый флюид для рук «Брызги шампанского»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "normalizationNote": "Опечатки feed «champaign/champaigne» нормализованы в Champagne; точное написание Sweet champagne подтверждено соседними товарами той же линии в том же feed (LTC008057 и LTC007974)."
+    },
+    {
+      "productId": "gc003452",
+      "originalName": "Средство для рук MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Не указан тип или аромат средства для рук. В подтверждённом каталоге есть разные Hand Lotion и Hand Cream; 100 мл не выбирает между ароматами.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-velvety-fluid-for-hands-champagne-spritz-100-ml-ltc008078",
+          "sourceTitle": "Mea Hand lotion 100 ml  Sweet champaigne",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9651101171957,
+          "sourceCode": "ltc008078",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        },
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-velvet-fluid-for-hands-dewdrop-100-ml-ltc008077",
+          "sourceTitle": "Mea Hand lotion 100 ml Rosebud dew",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9653577351413,
+          "sourceCode": "ltc008077",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001534",
+      "originalName": "Гель для душа Брызги шампанского MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Sweet Champagne Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-sparkling-shower-gel-champagne-splashes-300-ml-of-sweet-pause-ltc006851",
+      "sourceTitle": "Shower gel Mea Sweet champaign 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650611028213,
+      "sourceCode": "ltc006851",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Sweet Champagne Shower Gel",
+      "ruIdentityLabel": "Игристый гель для душа «Брызги шампанского»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "normalizationNote": "Опечатки feed «champaign/champaigne» нормализованы в Champagne; точное написание Sweet champagne подтверждено соседними товарами той же линии в том же feed (LTC008057 и LTC007974)."
+    },
+    {
+      "productId": "gc001535",
+      "originalName": "MEA Гель для душа Догорающее солнце 300мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Melted Sun Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-hypnotic-shower-gel-fading-sun-300-ml-of-summer-mood-ltc006857",
+      "sourceTitle": "Shower gel Mea Melted sun 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650716999925,
+      "sourceCode": "ltc006857",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Melted Sun Shower Gel",
+      "ruIdentityLabel": "Гипнотический гель для душа «Догорающее солнце»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001536",
+      "originalName": "Гель для душа Жидкое Небо MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Liquid Sky Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-hypnotic-shower-gel-liquid-sky-300-ml-awakening-dawn-ltc006855",
+      "sourceTitle": "Shower gel Mea Liquid sky 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9655420846325,
+      "sourceCode": "ltc006855",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Liquid Sky Shower Gel",
+      "ruIdentityLabel": "Гипнотический гель для душа «Жидкое небо»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001537",
+      "originalName": "Гель для душа Капля росы MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-floral-shower-gel-dewdrop-300-ml-of-crystal-purity-ltc006852",
+      "sourceTitle": "Shower gel Rosebud dew 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651225755893,
+      "sourceCode": "ltc006852",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Shower Gel",
+      "ruIdentityLabel": "Цветочный гель для душа «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001538",
+      "originalName": "Гель для душа Красота мгновений MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Just a Second Mesmerizing Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-hypnotic-shower-gel-beauty-of-the-moment-300-ml-of-invigorating-reality-ltc007983",
+      "sourceTitle": "Mea Mesmerizing shower Just a second   300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651730678005,
+      "sourceCode": "ltc007983",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Just a Second Mesmerizing Shower Gel",
+      "ruIdentityLabel": "Гипнотический гель для душа «Красота мгновения»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://megamarket.ru/catalog/details/mea-gipnoticheskiy-gel-dlya-dusha-krasota-mgnoveniya-700012755734_266500/",
+          "sourceTitle": "МЕА Гипнотический гель для душа \"Красота мгновения",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001539",
+      "originalName": "Гель для душа Нектар дикой вишни MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Wild Cherry Nectar Shower Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-wild-cherry-nectar-floral-shower-gel-300-ml-of-crystal-purity-ltc006853",
+      "sourceTitle": "Shower gel Mea Wild cherry nectar 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9666555707637,
+      "sourceCode": "ltc006853",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Wild Cherry Nectar Shower Gel",
+      "ruIdentityLabel": "Цветочный гель для душа «Нектар дикой вишни»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001543",
+      "originalName": "Гель-масло для душа Капля росы MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Jelly Shower Oil"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-sensual-shower-gel-oil-dewdrop-200-ml-ltc006859",
+      "sourceTitle": "Jelly shower oil Mea Rosebud dew 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651349487861,
+      "sourceCode": "ltc006859",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Jelly Shower Oil",
+      "ruIdentityLabel": "Чувственное гель-масло для душа «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.letu.ru/product/mea-chuvstvennoe-gel-maslo-dlya-dusha-kaplya-rosy-/114000521",
+          "sourceTitle": "MEA Чувственное гель-масло для душа \"Капля росы\" купить по низким ценам в ЛЭТУАЛЬ",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001533",
+      "originalName": "Бомбочка для ванны Роза средство для ванны MEA",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Роза» обозначает форму бомбочки и встречается как минимум у Sweet Champagne и Perfect Rose. В Grace аромат отсутствует; нельзя выбрать точное имя линейки по форме.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-bath-bomb-rose-sweet-champagne-150-g-ltc007974",
+          "sourceTitle": "Bath bomb Rose Mea Sweet champagne, 150 g",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9657568100597,
+          "sourceCode": "ltc007974",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        },
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-bath-bomb-rose-mea-perfect-rose-150-g-ltc007975",
+          "sourceTitle": "Bath bomb Rose Mea Perfect rose, 150 g",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9650864488693,
+          "sourceCode": "ltc007975",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001556",
+      "originalName": "Соль для ванны Догорающее солнце средство для ванны MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Melted Sun Shiny Crystal Bath Salt"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-shimmering-bath-salt-setting-sun-450-g-ltc008046",
+      "sourceTitle": "Shiny crystal bath salt Mea Melted sun, 450 g",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651355615477,
+      "sourceCode": "ltc008046",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Melted Sun Shiny Crystal Bath Salt",
+      "ruIdentityLabel": "Сверкающая соль для ванны «Догорающее солнце»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001557",
+      "originalName": "Соль для ванны Капля росы средство для ванны MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Shiny Crystal Bath Salt"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea_shiny_crystal_bath_salt_mea_rosebud_dew_450_g_ltc008045",
+      "sourceTitle": "Shiny crystal bath salt Mea Rosebud dew, 450 g",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9711502622965,
+      "sourceCode": "ltc008045",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Shiny Crystal Bath Salt",
+      "ruIdentityLabel": "Сверкающая соль для ванны «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001558",
+      "originalName": "Соль для ванны Манящее золото средство для ванны MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Kahlua Gold Shiny Crystal Bath Salt"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-shimmering-bath-salt-alluring-gold-450-g-ltc008047",
+      "sourceTitle": "Shiny crystal bath salt Mea Kahlua gold, 450 g",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650976162037,
+      "sourceCode": "ltc008047",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Kahlua Gold Shiny Crystal Bath Salt",
+      "ruIdentityLabel": "Сверкающая соль для ванны «Манящее золото»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://megamarket.ru/catalog/details/sverkayushaya-sol-dlya-vanny-mea-manyashee-zoloto-450-g-600013568210/",
+          "sourceTitle": "Сверкающая соль для ванны MEA Манящее золото 450 г - маркетплейс Мегамаркет",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001544",
+      "originalName": "Гель-скраб Брызги шампанского MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Sweet Champagne Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-gel-exfoliant-champagne-splash-200-ml-ltc006872",
+      "sourceTitle": "Exfoliating gel Mea Sweet champaign 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651342213365,
+      "sourceCode": "ltc006872",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Sweet Champagne Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Брызги шампанского»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "normalizationNote": "Опечатки feed «champaign/champaigne» нормализованы в Champagne; точное написание Sweet champagne подтверждено соседними товарами той же линии в том же feed (LTC008057 и LTC007974)."
+    },
+    {
+      "productId": "gc001545",
+      "originalName": "Гель-скраб Догорающее солнце MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Melted Sun Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-exfoliating-gel-fading-sun-200-ml-ltc006878",
+      "sourceTitle": "Exfoliating gel Mea Melted sun 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650935365877,
+      "sourceCode": "ltc006878",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Melted Sun Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Догорающее солнце»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001546",
+      "originalName": "Гель-скраб Капля росы MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-exfoliating-gel-dew-drop-200-ml-ltc006873",
+      "sourceTitle": "Exfoliating gel Mea Rosebud dew 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650961285365,
+      "sourceCode": "ltc006873",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001547",
+      "originalName": "Гель-скраб Нектар дикой вишни MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Wild Cherry Nectar Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-wild-cherry-nectar-exfoliating-gel-200-ml-ltc006874",
+      "sourceTitle": "Exfoliating gel Mea Wild cherry nectar 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9654034628853,
+      "sourceCode": "ltc006874",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Wild Cherry Nectar Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Нектар дикой вишни»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://megamarket.ru/catalog/details/gel-skrab-mea-nektar-dikoy-vishni-200-ml-100056426052/",
+          "sourceTitle": "Гель-скраб MEA Нектар дикой вишни 200 мл - маркетплейс Мегамаркет",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001548",
+      "originalName": "Гель-скраб Пузырьки Апероля MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Bubble Aperol Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-exfoliating-gel-aperol-bubbles-200-ml-ltc006870",
+      "sourceTitle": "Exfoliating gel Mea Bubble aperol 200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9653371175157,
+      "sourceCode": "ltc006870",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Bubble Aperol Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Пузырьки апероля»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://m.integration.vs.market.yandex.net/card/mea-gel-skrab-puzyrki-aperolya-200-ml/103201166805",
+          "sourceTitle": "MEA Гель-скраб Пузырьки апероля 200 мл — купить в интернет-магазине MALINDA на Яндекс Маркете",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001549",
+      "originalName": "Гель-эксфолиант для душа Красота мгновений MEA 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Just a Second Mesmerizing Exfoliating Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-moment-of-beauty-exfoliating-gel-200-ml-of-awakening-freshness-ltc007989",
+      "sourceTitle": "Mea Mesmerizing  exfoliating gel Just a second   200 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9653005779189,
+      "sourceCode": "ltc007989",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Just a Second Mesmerizing Exfoliating Gel",
+      "ruIdentityLabel": "Гель-эксфолиант «Красота мгновения»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001540",
+      "originalName": "Гель для тела Брызги шампанского MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Sweet Champagne Perfumed Body Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-perfumed-body-gel-sweet-champaign-100-ml-ltc008102",
+      "sourceTitle": "Perfumed body gel Mea Sweet champaign 100 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650659459317,
+      "sourceCode": "ltc008102",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Sweet Champagne Perfumed Body Gel",
+      "ruIdentityLabel": "Парфюмированный гель для тела «Брызги шампанского»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "normalizationNote": "Опечатки feed «champaign/champaigne» нормализованы в Champagne; точное написание Sweet champagne подтверждено соседними товарами той же линии в том же feed (LTC008057 и LTC007974)."
+    },
+    {
+      "productId": "gc001541",
+      "originalName": "Гель для тела Жидкое небо MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Liquid Sky Body Gel"
+      },
+      "sourceUrl": "https://m.integration.vs.market.yandex.net/card/mea-gel-dlya-tela-zhidkoye-nebo-100-ml/103248369352",
+      "sourceTitle": "MEA Гель для тела Жидкое небо 100 мл — купить в интернет-магазине MALINDA на Яндекс Маркете",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-mea/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MEA Гель для тела Жидкое небо 100 мл",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Полное русское название геля для тела и аромат точно подтверждены отдельной карточкой; не гель для душа, масло либо эксфолиант.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc001542",
+      "originalName": "Гель для тела Капля росы MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Perfumed Body Gel"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-perfumed-body-gel-rosebud-dew-100-ml-ltc008103",
+      "sourceTitle": "Perfumed body gel Mea Rosebud dew 100 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651869253877,
+      "sourceCode": "ltc008103",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Perfumed Body Gel",
+      "ruIdentityLabel": "Парфюмированный гель для тела «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001551",
+      "originalName": "Молочко для тела Догорающее солнце крем или лосьон для тела MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Melted Sun Body Milk"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-body-milk-with-blue-lotus-extract-fading-sun-300-ml-of-enlightening-care-ltc006866",
+      "sourceTitle": "Body milk Mea Melted sun 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650733940981,
+      "sourceCode": "ltc006866",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Melted Sun Body Milk",
+      "ruIdentityLabel": "Молочко для тела с экстрактом голубого лотоса «Догорающее солнце»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001552",
+      "originalName": "Молочко для тела Капля росы крем или лосьон для тела MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Rosebud Dew Body Milk"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-body-milk-with-pearl-extract-dew-drop-300-ml-of-inspiring-care-ltc006863",
+      "sourceTitle": "Body milk Mea Rosebud dew 300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9652155810037,
+      "sourceCode": "ltc006863",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Rosebud Dew Body Milk",
+      "ruIdentityLabel": "Молочко для тела с экстрактом жемчуга «Капля росы»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001553",
+      "originalName": "Молочко для тела Красота мгновений крем или лосьон для тела MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Just a Second Mesmerizing Body Milk"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-body-milk-with-pearl-extract-beauty-of-the-moment-300-ml-of-care-and-zen-ltc007988",
+      "sourceTitle": "Mea Mesmerizing body milk  Just a second   300 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9650972328181,
+      "sourceCode": "ltc007988",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Just a Second Mesmerizing Body Milk",
+      "ruIdentityLabel": "Молочко для тела с экстрактом жемчуга «Красота мгновения»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001554",
+      "originalName": "Крем или лосьон для тела MEA 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Не указан аромат и даже точный тип крема/лосьона. Каталог содержит несколько Body Milk, Body Souffle и Bronzing Body Milk; объём 300 мл не определяет линию.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-body-milk-with-blue-lotus-extract-fading-sun-300-ml-of-enlightening-care-ltc006866",
+          "sourceTitle": "Body milk Mea Melted sun 300 ml",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9650733940981,
+          "sourceCode": "ltc006866",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        },
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-body-milk-with-pearl-extract-dew-drop-300-ml-of-inspiring-care-ltc006863",
+          "sourceTitle": "Body milk Mea Rosebud dew 300 ml",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9652155810037,
+          "sourceCode": "ltc006863",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001559",
+      "originalName": "Спрей для тела догорающее солнце MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Melted Sun Perfumed Body Spray"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-perfumed-body-spray-fading-sun-100-ml-ltc008022",
+      "sourceTitle": "Perfumed body spray Mea Melted sun 100 ml STOP",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9651213762805,
+      "sourceCode": "ltc008022",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Melted Sun Perfumed Body Spray",
+      "ruIdentityLabel": "Парфюмированный спрей для тела «Догорающее солнце»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001560",
+      "originalName": "Спрей для тела Нектар дикой вишни MEA 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Wild Cherry Nectar Perfumed Body Spray"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-perfumed-body-spray-wild-cherry-nectar-100-ml-ltc008020",
+      "sourceTitle": "Perfumed body spray Mea Wild cherry nectar 100 ml STOP",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9655463510261,
+      "sourceCode": "ltc008020",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Wild Cherry Nectar Perfumed Body Spray",
+      "ruIdentityLabel": "Парфюмированный спрей для тела «Нектар дикой вишни»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      }
+    },
+    {
+      "productId": "gc001550",
+      "originalName": "Крем для рук Глоток розы MEA 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "MEA Chilly Rose Hand Cream"
+      },
+      "sourceUrl": "https://letoile.ae/products/mea-soothing-hand-cream-a-sip-of-rose-50-ml-ltc006879",
+      "sourceTitle": "Hand cream Mea Chilly rose 50 ml",
+      "sourceKind": "retailer_english_catalog",
+      "sourceMethod": "live_public_products_feed",
+      "sourceProductId": 9658874265845,
+      "sourceCode": "ltc006879",
+      "evidenceFile": ".unlazy/b05-mea/english-feed.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Chilly Rose Hand Cream",
+      "ruIdentityLabel": "Успокаивающий крем для рук «Глоток розе»",
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "LETOILE UAE: английский заголовок, тип и адрес этой же карточки с переводом русского названия. Сохранены название английской линейки и точный тип; не сопоставление складского SKU. Grace «Глоток розы» имеет ошибочное окончание; отдельная карточка ЛЭТУАЛЬ подтверждает «Глоток розе» / A Sip of Rose / Chilly Rose. Исправлен только новый EN, исходник неизменён.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства. Объёмы Grace неизменны; у соли источник 450 г, в Grace 200 мл — объём не подтверждён. STOP в feed — служебный статус, не часть имени."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.letu.ru/product/mea-uspokaivayushchii-krem-dlya-ruk-glotok-roze-/111501256/sku/126601648",
+          "sourceTitle": "MEA Успокаивающий крем для рук \"Глоток розе\", 50 мл купить по цене 99₽ в ЛЭТУАЛЬ",
+          "sourceKind": "retailer_product_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-mea/web-evidence.json"
+        }
+      ]
+    },
+    {
+      "productId": "gc001555",
+      "originalName": "Подарочный пакет подарочная упаковка MEA",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Подтверждена только категория подарочного пакета. В каталоге есть разные пронумерованные Paper Bag 1/2/3/4/5 с разными рисунками и цветами; Grace не указывает эти признаки. Общее Gift Bag не является полным названием конкретного товара.",
+      "proposedLiteralTranslation": "MEA Gift Bag",
+      "translationStatus": "provisional_translation_model_unknown_do_not_apply",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-gift-bag-1-mea-gold-1-pc-ltc006927",
+          "sourceTitle": "Paper bag 1,size  319*148*248mm , gold",
+          "sourceKind": "retailer_english_catalog",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        },
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-gift-bag-2-mea-roses-1-pc-ltc006928",
+          "sourceTitle": "Paper bag 2, 319*148*248mm, rose",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9651398770933,
+          "sourceCode": "ltc006928",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        },
+        {
+          "sourceUrl": "https://letoile.ae/products/mea-gift-bag-3-mea-green-1-pc-ltc006929",
+          "sourceTitle": "Paper bag 3, 319*148*248mm, turquoise",
+          "sourceKind": "retailer_english_catalog",
+          "sourceMethod": "live_public_products_feed",
+          "sourceProductId": 9652003143925,
+          "sourceCode": "ltc006929",
+          "evidenceFile": ".unlazy/b05-mea/english-feed.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "MEA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:03:07.131Z"
+}

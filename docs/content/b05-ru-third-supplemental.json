@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "scope": "One previously measured long-RU gap outside frozen1843 estimate, explicitly authorized by coordinator; no A9 count change.",
+  "records": [
+    {
+      "productId": "gc005105",
+      "originalName": "Увлажняющий тоник на термальной воде ma:nyo",
+      "originalRu": "Увлажняющий тоник на термальной воде",
+      "shortRu": "Тоник на термальной воде",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Сохранены тип и термальная вода; увлажнение также явно сохранено в подтверждённом полном EN. Дополнение вне исходных1843 оценённых длинных RU.",
+      "outsideInitialEstimate": true,
+      "manualPairReview": true,
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "sourceEnglish": "ma:nyo Thermal Water Moisturizing Skin",
+      "englishSourceUrl": "https://www.manyo.ru/thermal-water-skin",
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Тоник на термальной воде",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Тоник на термальной воде",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "reviewed": 1,
+    "applied": 0,
+    "domPreflightPass": 1,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "domPreflightEvidence": ".unlazy/b05-russian-shortcopy/third-supplemental-dom-preflight.json"
+}

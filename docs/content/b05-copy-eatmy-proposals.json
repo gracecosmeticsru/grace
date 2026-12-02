@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "brand": "Eat My",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Remaining 12 active missing EN records; no overlap or rewrite of first 8 Eat My proposals. Existing RU unchanged.",
+  "method": "Exact official bilingual product flavour and lip-balm type verification.",
+  "evidenceLimitations": [
+    "Unspecified hair accessory remains pending.",
+    "Official English product flavour labels retained consistently with the first 8 proposals; product type remains in the existing Russian description."
+  ],
+  "summary": {
+    "total": 12,
+    "reviewed": 12,
+    "verified": 11,
+    "pending": 1,
+    "missingEnFilled": 11,
+    "missingRuFilled": 0,
+    "officialEnglish": 11
+  },
+  "records": [
+    {
+      "productId": "gc000673",
+      "originalName": "Бальзам для губ Ананас Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Pineapple"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "verifiedEnglishTitle": "Pineapple",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-pineapple",
+        "sourceTitle": "EAT MY бальзам для губ Ананас",
+        "productName": "Ананас",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000675",
+      "originalName": "Бальзам для губ Банана фламбе Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Banana Flambe"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "verifiedEnglishTitle": "Banana Flambe",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-banana-flambe",
+        "sourceTitle": "EAT MY бальзам для губ Банана фламбе",
+        "productName": "Банана фламбе",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000676",
+      "originalName": "Бальзам для губ Банановый пломбир Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Banana Ice Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Banana Ice Cream",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-banana-ice-cream",
+        "sourceTitle": "Банановый пломбир",
+        "productName": "Банановый пломбир",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000678",
+      "originalName": "Бальзам для губ Виноградный сорбет Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Grape Sorbet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Grape Sorbet",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-grape-sorbet",
+        "sourceTitle": "EAT MY бальзам для губ Виноградный сорбет",
+        "productName": "Виноградный сорбет",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000679",
+      "originalName": "Бальзам для губ Вишневый мусс Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Cherry Mousse"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "verifiedEnglishTitle": "Cherry Mousse",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-cherry-mousse",
+        "sourceTitle": "Вишневый мусс",
+        "productName": "Вишневый мусс",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000681",
+      "originalName": "Бальзам для губ Йогурт с голубикой Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Blueberry Yoghurt"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "verifiedEnglishTitle": "Blueberry Yoghurt",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-blueberry-yoghurt",
+        "sourceTitle": "EAT MY бальзам для губ Йогурт с голубикой",
+        "productName": "Йогурт с голубикой",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000682",
+      "originalName": "Бальзам для губ Лимонный тарт Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Lemon Tart"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "verifiedEnglishTitle": "Lemon Tart",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-lemon-tart",
+        "sourceTitle": "EAT MY бальзам для губ Лимонный тарт",
+        "productName": "Лимонный тарт",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000683",
+      "originalName": "Бальзам для губ Малиновый пломбир Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Raspberry Ice Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Raspberry Ice Cream",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-raspberry-ice-cream",
+        "sourceTitle": "EAT MY бальзам для губ Малиновый пломбир",
+        "productName": "Малиновый пломбир",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000686",
+      "originalName": "Бальзам для губ Облепиховый сорбет Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Sea Buckthorn Sorbet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Sea Buckthorn Sorbet",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-sea-buckthorn-sorbet",
+        "sourceTitle": "Облепиховый сорбет",
+        "productName": "Облепиховый сорбет",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "Только регистр заглавных букв."
+    },
+    {
+      "productId": "gc000688",
+      "originalName": "Бальзам для губ Сливочный бабл гам Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Cream Bubble Gum"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Cream Bubble Gum",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-cream-bubble-gum",
+        "sourceTitle": "Сливочный бабл гам",
+        "productName": "Сливочный бабл гам",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "В официальном EN тексте первая буква «Сream» набрана кириллической С; в новом EN заменена на латинскую C. Остальные слова без перевода."
+    },
+    {
+      "productId": "gc000689",
+      "originalName": "Бальзам для губ Сливочный кокос Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eat My Cream Coconut"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "verifiedEnglishTitle": "Cream Coconut",
+      "sourceKind": "official_brand_english_catalog",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json",
+      "russianSource": {
+        "sourceUrl": "https://eatmybrand.ru/balm-cream-coconut",
+        "sourceTitle": "Сливочный кокос",
+        "productName": "Сливочный кокос",
+        "observedType": "Бальзам для губ",
+        "sourceKind": "official_brand_product_page",
+        "evidenceFile": ".unlazy/b05-eatmy/official-russian-products.json"
+      },
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точный полный вкус + тип бальзама подтверждены отдельной официальной русской карточкой; английское имя прямо дано в официальной странице серии. Согласовано с уже готовыми первыми 8 Eat My.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Размер и формула не сопоставляются; существующий RU содержит тип. Состав и рекламные описания не копируются."
+      },
+      "normalizationNote": "В официальном EN тексте первая буква «Сream» набрана кириллической С; в новом EN заменена на латинскую C. Остальные слова без перевода."
+    },
+    {
+      "productId": "gc000672",
+      "originalName": "Резинки аксессуар для волос Eat My",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "У резинок не указаны серия, цвет, модель или количество. Официальный каталог содержит разные Ice Cream/Lollipop Bobbles и мини-упаковки. Общее название аксессуара не выбирает конкретный продукт.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://eatmybrand.ru/bobbles",
+          "sourceTitle": "EAT MY Все резинки",
+          "sourceKind": "official_brand_catalog",
+          "evidenceFile": ".unlazy/b05-eatmy/official-catalogs.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Eat My",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:03:06.349Z"
+}

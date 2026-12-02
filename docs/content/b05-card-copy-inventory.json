@@ -34,8 +34,8 @@
     "brandUnconfirmed": 23,
     "hiddenReviewed": 6,
     "activeCandidates": 1741,
-    "verified": 652,
-    "activePending": 1089
+    "verified": 783,
+    "activePending": 958
   },
   "brands": [
     [
@@ -8267,7 +8267,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Увлажняющая тональная основа» и номера 1/2 не определяют линию. Есть Beautiful Skin Foundation, Unreal Skin Hydrating Foundation Stick и Hollywood Flawless Filter с числовыми оттенками; не указаны формат и подтон.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc005042",
@@ -8286,7 +8288,9 @@
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Номер 3 и увлажняющее назначение не определяют линию тонального средства. Не доказано, что это Beautiful Skin, Unreal Skin либо Hollywood Flawless Filter; нет фото и полного оттенка.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc000077",
@@ -8715,7 +8719,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Пудра-вуаль не указывает компактный или рассыпчатый тип. 1 Fair/2 Medium встречаются у Airbrush Flawless Finish и Genius Magic Powder. 0 Light найден только в карточке продавца Airbrush Flawless Finish; это не подтверждает, что все варианты родителя относятся к одной линии.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "parent-0055",
@@ -8947,7 +8953,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Варианты относятся к разным продуктам: Peachgasm/Pinkgasm — Beauty Light Wand, Pink Pop — Matte Beauty Blush Wand. Название одной линии неверно для другой; существующую группировку не меняем.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "parent-0065",
@@ -9080,7 +9088,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Набор описан только типами хайлайтер + матовые румяна + сияющие румяна. Blush & Glow Trio позволяет выбрать два Beauty Light Wand и Matte Beauty Blush Wand, а другие trio включают контур. Без оттенков/формата/названия издания конкретный набор не установлен.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "parent-0074",
@@ -9170,12 +9180,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|румянавстике",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0080",
@@ -9208,12 +9220,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|румянадлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0082",
@@ -9569,12 +9583,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|секретсияниякремхайлайтеризумительноесияниесмасломморошкиивитс",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0103",
@@ -9721,12 +9737,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|фиксаторматирующийфиксатормакияжа",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0108",
@@ -9745,7 +9763,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Не указана формула фиксирующего спрея. Производитель предлагает Original и Matte под общим Airbrush Flawless Setting Spray; оба имеют 100 и 34 мл. Вариант 200 мл указывает на Original, но не подтверждает остальные варианты родителя. Не переносим формулу по объёмам.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc001839",
@@ -9797,12 +9817,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|кремовыетенидлявек",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0113",
@@ -10341,7 +10363,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Нет количества, оттенков, формул и названия набора помад. Среди кандидатов Mini Celebrity Lipstick Charms и Iconic Mini Lip Trio; общая категория не определяет комплект.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc003636",
@@ -10360,7 +10384,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Описание «в виде губы» указывает только на форму упаковки. У бренда есть Hot Lips makeup bag и разные наборы мини-помад; без количества и оттенков форма не определяет комплект или год.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "parent-0140",
@@ -10735,12 +10761,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|маслодлягуб",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003404",
@@ -10754,12 +10782,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|маслодлягуб",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003555",
@@ -10778,7 +10808,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Описаны только масло для волос 20 мл и средство для губ без оттенка. Официальные Glossy Glazed и Swipe & Glow Duo имеют эти два типа, но разные имена и масла для губ Glazed Plum/Sticky Toffee. Название комплекта не установлено.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc003557",
@@ -10797,7 +10829,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Четыре типа средств подходят нескольким выпускам Glow All The Way, но не известны аромат дымки, оттенок масла для губ и поколение маски. Официальный gift guide описывает Wildflower Honey, а Sephora — вариант Wild Rose. Не присваивается конкретное имя комплекта без подтверждения издания и состава.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc003617",
@@ -10816,7 +10850,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Лимитированный набор из масла для губ, дымки и масла для волос не содержит названия, ароматов или года. Исходное имя указывает 50 мл, вариант Grace — 20 мл; это не исправляется. Найденный официальный Style, Shine & Spritz Trio включает styling cream вместо lip oil, поэтому не совпадает. Точный трёхпредметный комплект не подтверждён.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc000583",
@@ -11185,12 +11221,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|двойнойкарандашдлягуб",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0171",
@@ -11458,12 +11496,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубананас",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000674",
@@ -11498,12 +11538,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягуббананафламбе",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000676",
@@ -11517,12 +11559,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягуббанановыйпломбир",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000677",
@@ -11557,12 +11601,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубвиноградныйсорбет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000679",
@@ -11576,12 +11622,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубвишневыймусс",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000680",
@@ -11616,12 +11664,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубйогуртсголубикой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000682",
@@ -11635,12 +11685,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягублимонныйтарт",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000683",
@@ -11654,12 +11706,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубмалиновыйпломбир",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000684",
@@ -11715,12 +11769,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубоблепиховыйсорбет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000687",
@@ -11755,12 +11811,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубсливочныйбаблгам",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000689",
@@ -11774,12 +11832,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eatmy|бальзамдлягубсливочныйкокос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000690",
@@ -12340,12 +12400,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|палеткадлялицаскульпторхайлайтермини",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004059",
@@ -12459,7 +12521,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Варианты Pillow Talk и Supernude — разные наборы-конфетки для губ и щёк. Подтверждён Super Nudes Spotlight Lip and Cheek Kit; единое полное имя обоих наборов и конкретный состав Grace не доказаны. Не сводим к общему Lip & Cheek Kit.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc003637",
@@ -13390,12 +13454,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|гельдляумывания",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001344",
@@ -14464,7 +14530,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace указано лишь «Мицеллярное средство Belita 150 г» без серии, точного типа и фото. Есть кандидат Belita-M с муцином улитки 150 г, но совпадение массы и общего назначения не подтверждает ни серию, ни отдельного производителя. Имеются также другие мицеллярные продукты Белита; выбирать по догадке нельзя.",
+      "contentEvidence": "docs/content/b05-copy-belita-proposals.json"
     },
     {
       "productId": "gc003471",
@@ -14518,12 +14586,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|секретсияниятоникдемакияжэффектсияющейкожисмасломморошки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0206",
@@ -17118,12 +17188,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|экспресссывороткадлялицаивеквитэксизумительнаякожа25",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000071",
@@ -17305,12 +17377,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|секретсияниякремуходизумительнаякожадневнойсмасломморошки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000403",
@@ -19307,16 +19381,16 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|флюиддлярукбрызгишампанскогосредстводлярук",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [
         "https://m.integration.vs.market.yandex.net/card/mea-flyuid-dlya-ruk-bryzgi-shampanskogo-100-ml/103247612160"
       ],
-      "activeBacklog": true,
+      "activeBacklog": false,
       "contentEvidence": "docs/content/b05-card-copy-sources.json",
-      "reviewReason": "Сохранённый URL Яндекс Маркета недоступен. В ограниченном поиске найдены только сторонние предложения; первичное подтверждённое название MEA не получено."
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000003",
@@ -19478,7 +19552,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Не указан тип или аромат средства для рук. В подтверждённом каталоге есть разные Hand Lotion и Hand Cream; 100 мл не выбирает между ароматами.",
+      "contentEvidence": "docs/content/b05-copy-mea-proposals.json"
     },
     {
       "productId": "gc003879",
@@ -19530,12 +19606,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|секретсияниякремгельдлявексияющийвзглядпротивкруговприпухлсмаслом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001359",
@@ -24296,12 +24374,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|парфюмдымкадляволосмедовыйаромат",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "perf-0174",
@@ -24639,12 +24719,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|парфюмдымкадляволосмедовыйминиатюрааромата",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004151",
@@ -24658,12 +24740,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|парфюмдымкадляволосрозаминиатюрааромата",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004153",
@@ -24682,7 +24766,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Цветочный» не определяет конкретный аромат. Есть исходный Honey Infused Hair Perfume Floral Edition (ныне Lavender Berry) и Floral Edition Wild Rose; обе цветочные версии доступны миниатюрами. Без полного названия/упаковки нельзя выбрать Lavender Berry только по общему описанию.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc000115",
@@ -25787,7 +25873,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Отливант Gisou 1ml» не содержит даже исходного продукта или аромата; категория парфюмерии не определяет его. У бренда несколько парфюмов для волос. Нельзя дополнить EN либо точное RU описание без установления исходного продукта.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc003865",
@@ -25801,12 +25889,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "gisou|gisouhoneyinfusedhairparfume",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "perf-0056",
@@ -28113,12 +28203,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|мистдлятелаиволосальдегидыфиалкапион",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001142",
@@ -28132,12 +28224,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|мистдлятелаиволосмаракуйяперсиксандал",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003467",
@@ -28546,12 +28640,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|диффузоральдегидыфиалкапион",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001114",
@@ -28565,12 +28661,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|диффузорваниль",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001115",
@@ -28584,12 +28682,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|диффузорежевикакедрветивер",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001116",
@@ -28603,12 +28703,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|диффузормаракуйаперсиксандал",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001117",
@@ -28622,12 +28724,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|диффузорпачулисандалжасмин",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc002109",
@@ -29160,12 +29264,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|брюнеткииблондинкишампуньдлясветлыхволоссияющийблонд",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000264",
@@ -29179,12 +29285,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|брюнеткииблондинкишампуньдлятемныхокрашволосзащитацветаисияние",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000269",
@@ -29198,12 +29306,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|гладкиеиухоженныешампуньламинированиедлявсехтиповволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000272",
@@ -29217,12 +29327,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|морскойколлагеншампуньмицеллярныйэффективноеочищениедлявсехтиповволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000531",
@@ -29625,12 +29737,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|ммумиешампуньпротиввыпадения",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc002518",
@@ -29644,12 +29758,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|ватикашампуньпитаниеизащита",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "parent-0269",
@@ -29853,12 +29969,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньминдальмедйогурт",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005242",
@@ -29872,12 +29990,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньобъемныеигустыеволосыскокосомкасторовыммасломихной",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005243",
@@ -29891,12 +30011,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньсаргана",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005244",
@@ -29910,12 +30032,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньсчесноком",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005245",
@@ -29929,12 +30053,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньяйцоимед",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005246",
@@ -30032,12 +30158,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньвосстанавливающийсяичнымибелкамидляповрежденныхсекущихсяволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005261",
@@ -30077,7 +30205,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Родитель объединяет 250 и 330 мл без названия линии. Официальный Honey Gloss Ceramide Therapy Hydrating Shampoo имеет 250 мл, а сохранённые карточки продавцов Honey Infused Hair Wash — 330 мл. Единая полная идентичность обоих вариантов не доказана; новая формула на всю карточку не переносится.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "parent-0276",
@@ -30207,12 +30337,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньсмасломмаслиндлятусклыхислабыхволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005292",
@@ -30245,12 +30377,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньспротеинамияицдлятонкихиломкихволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc005296",
@@ -30264,12 +30398,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|шампуньсхнойдлясухихиповрежденныхволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004744",
@@ -30323,12 +30459,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|брюнеткииблондинкибальзамдлясветлыхволоссияющийблонд",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000262",
@@ -30342,12 +30480,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|брюнеткииблондинкибальзамдлятемныхиокрашволосподдержаниецвета",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000265",
@@ -30361,12 +30501,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|гладкиеиухоженныебальзамламинированиедлявсехтиповволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000529",
@@ -30651,12 +30793,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционераргана",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003025",
@@ -30670,12 +30814,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционерсчесноком",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003026",
@@ -30689,12 +30835,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционеряйцоимед",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003027",
@@ -30729,12 +30877,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционердляволосоливахнаминдаль",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003031",
@@ -30774,7 +30924,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В исходном имени нет линии кондиционера. Текущий Honey Gloss Ceramide Therapy Hydrating Conditioner имеет 200 мл, но существовали Honey Infused Conditioner и карточки продавцов с переходным/смешанным описанием старой и новой линии. Объём сам по себе не доказывает поколение формулы; требуется название с упаковки.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc003033",
@@ -30832,12 +30984,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционердляволосконтрольвыпаденияволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003037",
@@ -30929,12 +31083,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционерспротеинамияицдлятонкихиломкихволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003047",
@@ -30948,12 +31104,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|кондиционерувлажняющийсосладкимминдалем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003466",
@@ -30972,7 +31130,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Спрей-кондиционер 150 мл может относиться к Honey Infused Leave-In Conditioner либо к новому Honey Milk Active Repair Leave-In Conditioner Mist. Оба типа подтверждены официальными источниками; Grace не указывает поколение/линию.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc005058",
@@ -31005,12 +31165,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|гладкиеиухоженныемаскаламинированиеглобокогодействиядлявсехтиповволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000278",
@@ -31024,12 +31186,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|силагиалуронакерапластикамаскафиллергорячееобертываниедляповрежденныхволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001138",
@@ -31043,12 +31207,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|маскадляволосежевикакедрветивер",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001139",
@@ -31062,12 +31228,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|маскадляволостабакванилькардамон",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001140",
@@ -31081,12 +31249,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|маскадляволосчерныйперецамбранейроли",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001937",
@@ -31222,12 +31392,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|ммумиемаскапротиввыпаденияволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc002559",
@@ -31279,12 +31451,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволосарган",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003336",
@@ -31298,12 +31472,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволоскокос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003337",
@@ -31317,12 +31493,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволосолива",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003338",
@@ -31341,7 +31519,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Маска Питание» и 500 г не указывают актив/линию. Найдены разные маски с питательным назначением — Egg & Honey Intensive Nourishment и Egg Protein. Фото отсутствует; слово «питание» не позволяет выбрать ингредиенты или точное английское имя.",
+      "contentEvidence": "docs/content/b05-copy-dabur-vatika-proposals.json"
     },
     {
       "productId": "gc003339",
@@ -31355,12 +31535,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволоспротиввыпаденияволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003340",
@@ -31374,12 +31556,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволоссчернымтмином",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003341",
@@ -31393,12 +31577,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "daburvatika|маскадляволоссчесноком",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003342",
@@ -31459,7 +31645,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Пробник 10 мл не определяет маску: у продавцов есть Honey Infused Hair Mask 10 мл и Honey Gloss Ceramide Therapy Hair Mask 10 мл. Официальный текущий sample не доказывает поколение пробника Grace; формулу не подставляем.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc000266",
@@ -31473,12 +31661,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|гладкиеиухоженныеbbбьютибальзам12в1несмываемыйдлявсехтипов",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000268",
@@ -31492,12 +31682,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|гладкиеиухоженныеспрейламинированиесмасламидлявсехтиповволоснесмываемый",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000530",
@@ -31530,12 +31722,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремспрейдляволосальдегидыфиалкапион",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001133",
@@ -31554,7 +31748,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace апельсин, жасмин, лимон. Найденный крем-спрей Jelai прямо обозначен апельсин, жасмин, ваниль. Связь между ароматами не подтверждена; лимон не заменён ванилью.",
+      "contentEvidence": "docs/content/b05-copy-jelai-proposals.json"
     },
     {
       "productId": "gc001134",
@@ -31568,12 +31764,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремспрейдляволосежевикакедрветивер",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001135",
@@ -31587,12 +31785,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремспрейдляволосмускуспионличи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001136",
@@ -31606,12 +31806,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремспрейдляволоспачулисандалжасмин",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001137",
@@ -31625,12 +31827,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремспрейдляволостабакванилькардамон",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001143",
@@ -31644,12 +31848,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|разглаживающийкремдляволосальдегидыфиалкапион",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001144",
@@ -31663,12 +31869,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|разглаживающийкремдляволосамбраванильпачули",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001145",
@@ -31687,7 +31895,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace разглаживающий крем апельсин, жасмин, лимон. Каталог содержит апельсин, жасмин, ваниль; точного источника с лимоном для крема не найдено. Аромат и тип не перенесены от спрея.",
+      "contentEvidence": "docs/content/b05-copy-jelai-proposals.json"
     },
     {
       "productId": "gc001146",
@@ -31701,12 +31911,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|разглаживающийкремдляволосваниль",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001147",
@@ -31720,12 +31932,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|разглаживающийкремдляволоскашмерансандалосмантус",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001148",
@@ -31739,12 +31953,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|разглаживающийкремдляволостабакванилькардамон",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001939",
@@ -31782,7 +31998,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Неизвестны даже точный тип (масло либо сыворотка), актив и линия. 400 мл совместимы с Enriched Coconut Hair Oil, но объём не доказывает эту идентичность; фото отсутствует.",
+      "contentEvidence": "docs/content/b05-copy-dabur-vatika-proposals.json"
     },
     {
       "productId": "gc003377",
@@ -31801,7 +32019,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Масло 20 мл неоднозначно: официально одновременно существуют Honey Infused Hair Oil 20 мл и Honey Gloss Collagen Drops Hair Oil 20 мл, в том числе в одном Honey Hair Oil Duo. Grace не содержит названия линии; одинаковый тип и объём не определяют продукт.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc003378",
@@ -31815,12 +32035,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gisou|маслодляволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc003422",
@@ -31891,12 +32113,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|морскойколлагенскрабактивобновляющийдлякожиголовыочищениеимикроциркуляция",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000722",
@@ -32116,7 +32340,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Три дымки по 15 мл не определяют ароматы и выпуск набора. Текущий Glazed Scents Trio Bundle содержит Vanilla Glaze, Sticky Toffee и Milky Mocha; ни один из этих ароматов не указан в Grace. Нельзя присвоить имя этого набора только по количеству и объёму.",
+      "contentEvidence": "docs/content/b05-copy-gisou-proposals.json"
     },
     {
       "productId": "gc000078",
@@ -32151,12 +32377,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|морскойколлагенгельмицеллярныйдлядушаочищениеилифтинг",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000723",
@@ -32603,12 +32831,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушабрызгишампанского",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001535",
@@ -32622,12 +32852,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушадогорающеесолнце",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001536",
@@ -32641,12 +32873,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушажидкоенебо",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001537",
@@ -32660,12 +32894,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушакапляросы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001538",
@@ -32679,12 +32915,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушакрасотамгновений",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001539",
@@ -32698,12 +32936,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлядушанектардикойвишни",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001543",
@@ -32717,12 +32957,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельмаслодлядушакапляросы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001656",
@@ -34299,7 +34541,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Роза» обозначает форму бомбочки и встречается как минимум у Sweet Champagne и Perfect Rose. В Grace аромат отсутствует; нельзя выбрать точное имя линейки по форме.",
+      "contentEvidence": "docs/content/b05-copy-mea-proposals.json"
     },
     {
       "productId": "gc001556",
@@ -34313,12 +34557,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|сольдляванныдогорающеесолнцесредстводляванны",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001557",
@@ -34332,12 +34578,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|сольдляванныкапляросысредстводляванны",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001558",
@@ -34351,12 +34599,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|сольдляванныманящеезолотосредстводляванны",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc002495",
@@ -34620,12 +34870,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|скрабдлякожителатабакванилькардамон",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001150",
@@ -34644,7 +34896,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Точный скраб для тела с чёрным перцем, амброй и нероли не найден. У бренда подтверждены крем-баттер и жидкое мыло с этим ароматом, а скрабы — с табаком и шафраном. Название нельзя перенести с другого типа или аромата.",
+      "contentEvidence": "docs/content/b05-copy-jelai-proposals.json"
     },
     {
       "productId": "gc001151",
@@ -34658,12 +34912,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|скрабтелашафранжасминамбра",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001232",
@@ -34908,12 +35164,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельскраббрызгишампанского",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001545",
@@ -34927,12 +35185,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельскрабдогорающеесолнце",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001546",
@@ -34946,12 +35206,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельскрабкапляросы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001547",
@@ -34965,12 +35227,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельскрабнектардикойвишни",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001548",
@@ -34984,12 +35248,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельскрабпузырькиапероля",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001549",
@@ -35003,12 +35269,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельэксфолиантдлядушакрасотамгновений",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001933",
@@ -35514,7 +35782,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Исходник называет крем для тела И ВОЛОС. У того же аромата существуют отдельные крем для волос и крем для рук/тела; общего средства для тела и волос не подтверждено. Требуется уточнение типа по упаковке.",
+      "contentEvidence": "docs/content/b05-copy-jelai-proposals.json"
     },
     {
       "productId": "gc001121",
@@ -35528,12 +35798,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремдлятелаирукветиверлимонбергамот",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001122",
@@ -35547,12 +35819,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремдлятелаирукежевикакедрветивер",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001123",
@@ -35566,12 +35840,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремдлятелаирукирисжасминамброксан",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001124",
@@ -35585,12 +35861,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремдлятелаирукпачулисандалжасмин",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001125",
@@ -35604,12 +35882,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|кремдлятелаирукчерныйперецамбранейроли",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001209",
@@ -35896,12 +36176,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлятелабрызгишампанского",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001541",
@@ -35915,12 +36197,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлятелажидкоенебо",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001542",
@@ -35934,12 +36218,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|гельдлятелакапляросы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001551",
@@ -35953,12 +36239,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|молочкодлятеладогорающеесолнцекремилилосьондлятела",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001552",
@@ -35972,12 +36260,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|молочкодлятелакапляросыкремилилосьондлятела",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001553",
@@ -35991,12 +36281,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|молочкодлятелакрасотамгновенийкремилилосьондлятела",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001554",
@@ -36015,7 +36307,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Не указан аромат и даже точный тип крема/лосьона. Каталог содержит несколько Body Milk, Body Souffle и Bronzing Body Milk; объём 300 мл не определяет линию.",
+      "contentEvidence": "docs/content/b05-copy-mea-proposals.json"
     },
     {
       "productId": "gc001867",
@@ -36798,12 +37092,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердлякожителавишняминдальсандал",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001127",
@@ -36817,12 +37113,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердлякожителаирисжасминамброксан",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001128",
@@ -36836,12 +37134,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердлякожителакорицасандалбабытонко",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001131",
@@ -36855,12 +37155,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердлятеламускуспионличи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001211",
@@ -37483,12 +37785,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|спрейдлятеладогорающеесолнце",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001560",
@@ -37502,12 +37806,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|спрейдлятеланектардикойвишни",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004640",
@@ -37664,12 +37970,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|жидкоемылодлярукмаракуйяперсиксандал",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001119",
@@ -37683,12 +37991,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|жидкоемылодлярукчерныйперецамбранероли",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001129",
@@ -37702,12 +38012,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердлярукосмантуснарцисскедр",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001130",
@@ -37721,12 +38033,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "jelai|крембаттердляруктабакванилькардамон",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001238",
@@ -37908,12 +38222,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mea|кремдлярукглотокрозы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc001936",
@@ -38523,12 +38839,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belita|парфюмированныйкремдлярукителачувственнаяиспания",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc000143",
@@ -39922,7 +40240,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Двустороннюю кисть для контурирования нельзя однозначно назвать: официально доступны Hollywood Complexion Brush и Super Nudes Shapewear Brush. Grace не описывает форму концов и не содержит фото/модели.",
+      "contentEvidence": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
     },
     {
       "productId": "gc002992",
@@ -40960,7 +41280,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Не указаны цвет, размер, ручка или характер зубьев. В каталоге есть Supercomb, Mini Supercomb и другие гребни; общее слово «гребень» не определяет модель.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001093",
@@ -40979,7 +41301,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Точный бирюзовый гребень найден как Small Supercomb Fluo Turquoise, но Grace не указывает размер или модель. Официальный Supercomb имеет также разные бирюзовые оттенки; модель не доказана.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001094",
@@ -40998,7 +41322,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "У продавца одновременно есть Fashioncomb Синий и Mini Supercomb Синий. Тип+цвет не выбирает между разными конструкциями; фотографии и модели Grace нет.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001095",
@@ -41017,7 +41343,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В источниках фиолетовым гребнем называют и J Brush, а у Supercomb/Mini Supercomb есть lilac. Нельзя приравнять фиолетовый к lilac или выбрать конструкцию по цвету.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001096",
@@ -41036,7 +41364,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Круглая» может означать плоскую Mini Superbrush или цилиндрический брашинг. Найдена розовая Mini, но не доказаны форма и светлый оттенок конкретной Grace; диаметра и фото нет.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001098",
@@ -41055,7 +41385,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Найдена чёрная круглая термическая Spiral SP512C-ALM и чёрная Mini Superbrush. Слова «круглая щётка» не выбирают плоскую компактную или цилиндрическую модель.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001097",
@@ -41074,7 +41406,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Исходная формулировка «Черный-Корпус Фиолетовый» неоднозначна по расположению цвета. Найдена Superbrush Small black/purple, но это не доказывает круглую форму и модель Grace.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001075",
@@ -41093,7 +41427,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Найдены бежевые обычная щётка, Superbrush beige/white и щётка-брашинг. Grace не сообщает модель и второй цвет; совпадение бежевого не доказывает полное имя.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001099",
@@ -41112,7 +41448,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Продавец даёт такое же общее имя «Щётка для волос белый+фиолетовый», но не модель. Это подтверждает лишь перевод типа+цвета, не полное коммерческое имя.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001100",
@@ -41131,7 +41469,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Официальные Superbrush и Superbrush small имеют Bianco/nero. Размер и форма Grace отсутствуют, поэтому модель выбрать невозможно.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001101",
@@ -41150,7 +41490,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Официальные Superbrush и Superbrush small имеют Azzurro/rosa fluo. Grace не определяет модель и не подтверждает флуоресцентную версию; цвет сам по себе недостаточен.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001076",
@@ -41169,7 +41511,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Официальные Superbrush и Superbrush small имеют Giallo/arancio fluo. Размер и модель Grace не указаны; название конкретной щётки не установлено.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001102",
@@ -41188,7 +41532,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Продавец подтверждает малиново-голубую Superbrush the Original, а официальный каталог показывает Fucsia/azzurro fluo у обычной и Small. Нельзя выбрать модель по одинаковой паре цветов.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001104",
@@ -41207,7 +41553,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Оранжевый присутствует у Superbrush, Small и Mini; у Grace нет размеров или формы. Полное имя модели не подтверждено.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001103",
@@ -41226,7 +41574,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Точное сочетание «оранжевый-фиолетовый» не найдено. Arancio/fucsia fluo у производителя и оранжево-розовые у продавцов не приравнены к фиолетовому. Модель неизвестна.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001105",
@@ -41245,7 +41595,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Официальный каталог содержит Rosa/riccio bianco у Superbrush и Small; Grace не указывает модель и размер. Цветовое совпадение не выбирает продукт.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001106",
@@ -41264,7 +41616,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Точное обозначение Sapphire/Yellow или «сапфир-жёлтый» не найдено. Голубой/жёлтый в общей палитре не принят как доказанный синоним сапфирового; модель не установлена.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001107",
@@ -41283,7 +41637,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Есть точная карточка светло-розовой/белой Superbrush 93SP226RSA, но официальный Rosa chiaro/bianco также присутствует у Small. В Grace отсутствует различающий размер или код.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001108",
@@ -41302,7 +41658,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Официальная палитра обеих Superbrush содержит Blu/azzurro fluo и Blu scuro/azzurro fluo. В Grace нет модели и точной тёмной/неоновой версии; не выбирается по похожему цвету.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001109",
@@ -41321,7 +41679,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Lilla tinta unita встречается у Superbrush и Small; модель и размер Grace неизвестны. Присваивать Superbrush без уточнения нельзя.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001077",
@@ -41340,7 +41700,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Найдена точная пара цветов в Superbrush Small 86SP234 LIL. Grace не указывает Small или код; цвет не доказывает конкретную модель, общий перевод остаётся provisional.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc001110",
@@ -41359,7 +41721,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Найдена Small black/purple, а у производителя также Corpo nero/fucsia. Без модели и фото Grace нельзя выбрать вариант или объявить purple/fuchsia тождественными.",
+      "contentEvidence": "docs/content/b05-copy-janeke-proposals.json"
     },
     {
       "productId": "gc004478",
@@ -41689,7 +42053,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "У резинок не указаны серия, цвет, модель или количество. Официальный каталог содержит разные Ice Cream/Lollipop Bobbles и мини-упаковки. Общее название аксессуара не выбирает конкретный продукт.",
+      "contentEvidence": "docs/content/b05-copy-eatmy-proposals.json"
     },
     {
       "productId": "gc002402",
@@ -41766,12 +42132,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "charlottetilbury|наборсуходомпенкатонеркремповязка",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product type and line; sources/provenance retained. Name identity only; source SKU/size is not an import mapping."
     },
     {
       "productId": "gc004320",
@@ -42125,7 +42493,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Подтверждена только категория подарочного пакета. В каталоге есть разные пронумерованные Paper Bag 1/2/3/4/5 с разными рисунками и цветами; Grace не указывает эти признаки. Общее Gift Bag не является полным названием конкретного товара.",
+      "contentEvidence": "docs/content/b05-copy-mea-proposals.json"
     },
     {
       "productId": "gc001840",
@@ -43271,9 +43641,9 @@
     ]
   },
   "progress": {
-    "updatedAt": "2026-12-02T21:44:04.020Z",
-    "verified": 652,
-    "pending": 1089,
+    "updatedAt": "2026-12-02T22:32:25.299Z",
+    "verified": 783,
+    "pending": 958,
     "hidden": 6,
     "initialCandidateCount": 1747,
     "byBrand": [
@@ -43291,8 +43661,8 @@
       },
       {
         "brand": "Charlotte Tilbury",
-        "verified": 2,
-        "pending": 17,
+        "verified": 9,
+        "pending": 10,
         "hidden": 0
       },
       {
@@ -43311,6 +43681,12 @@
         "brand": "Eveline Cosmetics",
         "verified": 1,
         "pending": 8,
+        "hidden": 0
+      },
+      {
+        "brand": "Belita",
+        "verified": 21,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -43339,14 +43715,20 @@
       },
       {
         "brand": "Dabur Vatika",
-        "verified": 1,
-        "pending": 25,
+        "verified": 24,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "Gisou",
+        "verified": 7,
+        "pending": 11,
         "hidden": 0
       },
       {
         "brand": "Eat My",
-        "verified": 8,
-        "pending": 12,
+        "verified": 19,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -43386,6 +43768,12 @@
         "hidden": 0
       },
       {
+        "brand": "Jelai",
+        "verified": 36,
+        "pending": 4,
+        "hidden": 0
+      },
+      {
         "brand": "Aravia",
         "verified": 20,
         "pending": 4,
@@ -43395,6 +43783,12 @@
         "brand": "Elizavecca",
         "verified": 1,
         "pending": 13,
+        "hidden": 0
+      },
+      {
+        "brand": "MEA",
+        "verified": 26,
+        "pending": 4,
         "hidden": 0
       },
       {

@@ -1,0 +1,30 @@
+{
+  "scope": "Independent selective name checks; not full brand, SKU, formula or inventory verification",
+  "reviewedAt": "2026-12-03",
+  "checks": [
+    {
+      "productId": "gc003378",
+      "result": "PASS_NAME_FAMILY",
+      "proposedEnglish": "Gisou Honey Infused Hair Oil",
+      "sources": [
+        "https://gisou.com/products/honey-infused-hair-oil",
+        "https://gisou.com/products/honey-gloss-collagen-drops-hair-oil"
+      ],
+      "method": "live web extraction",
+      "evidence": "Official first product is the named hair oil and lists 50ml and 20ml. Separate Collagen Drops product states 20ml. Grace record specifies hair oil 50ml. Applying only the long-standing name family, without current formula, claims or SKU assumptions.",
+      "limitation": "No physical packaging or stock matching; exact formula generation remains unverified."
+    },
+    {
+      "productId": "gc000229",
+      "result": "PASS_TRANSLATED_VERIFIED_RUSSIAN",
+      "proposedEnglish": "Belita Lovely Moments Romantic France Shower Gel",
+      "sources": [
+        "https://www.letu.ru/product/belita-lovely-moments-gel-dlya-dusha-romanticheskaya-frantsiya/103700221",
+        "https://okeandra.ru/collection/all/product/%D0%A2%D0%A6%D0%A6ZD005032"
+      ],
+      "method": "web search index; direct opens did not return usable product content",
+      "evidence": "Both indexed product pages identify Belita, Lovely Moments, Romantic France, shower gel and 345ml. English is an authorized translation of verified Russian, not an official English title.",
+      "counting": "Supplemental A13 identity dependency outside the 1747 A9 baseline; do not increase A9 denominator or completed count."
+    }
+  ]
+}

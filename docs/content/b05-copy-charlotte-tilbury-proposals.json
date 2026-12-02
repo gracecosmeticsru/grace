@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "brand": "Charlotte Tilbury",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "All 17 active missing EN records reviewed. Existing RU and catalog/variant data unchanged.",
+  "method": "Exact official line/type plus supplied shade labels or full stated set contents. Conflicting mixed-line parents and vague kits remain pending.",
+  "evidenceLimitations": [
+    "Ten records lack a product-line discriminator or combine different named products; no generic translation is applied to close A9.",
+    "Two sets/palettes verified only at the named family level using all stated contents/type/mini format; no year, shade or volume is invented."
+  ],
+  "summary": {
+    "total": 17,
+    "reviewed": 17,
+    "verified": 7,
+    "pending": 10,
+    "missingEnFilled": 7,
+    "missingRuFilled": 0,
+    "officialEnglish": 7
+  },
+  "records": [
+    {
+      "productId": "parent-0018",
+      "originalName": "Увлажняющая тональная основа Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "1"
+        },
+        {
+          "label": "2"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Увлажняющая тональная основа» и номера 1/2 не определяют линию. Есть Beautiful Skin Foundation, Unreal Skin Hydrating Foundation Stick и Hollywood Flawless Filter с числовыми оттенками; не указаны формат и подтон.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/ca/product/beautiful-skin-foundation-1-neutral",
+          "sourceTitle": "Beautiful Skin: Hydrating Foundation: 1 Neutral | Charlotte Tilbury | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/unreal-skin-foundation-stick-1-fair",
+          "sourceTitle": "1 Fair: Unreal Skin Foundation Stick | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/uk/product/hollywood-flawless-filter-shade-3-fair?search=Mini",
+          "sourceTitle": "Charlotte Tilbury Hollywood Flawless Filter | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc005042",
+      "originalName": "Увлажняющая тональная основа Charlotte Tilbury 3",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Номер 3 и увлажняющее назначение не определяют линию тонального средства. Не доказано, что это Beautiful Skin, Unreal Skin либо Hollywood Flawless Filter; нет фото и полного оттенка.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/ca/product/beautiful-skin-foundation-1-neutral",
+          "sourceTitle": "Beautiful Skin: Hydrating Foundation: 1 Neutral | Charlotte Tilbury | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/unreal-skin-foundation-stick-1-fair",
+          "sourceTitle": "1 Fair: Unreal Skin Foundation Stick | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/uk/product/hollywood-flawless-filter-shade-3-fair?search=Mini",
+          "sourceTitle": "Charlotte Tilbury Hollywood Flawless Filter | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0053",
+      "originalName": "Пудра-вуаль Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "0 light"
+        },
+        {
+          "label": "1 fair"
+        },
+        {
+          "label": "2 medium"
+        },
+        {
+          "label": "2 Medium/Moyen"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Пудра-вуаль не указывает компактный или рассыпчатый тип. 1 Fair/2 Medium встречаются у Airbrush Flawless Finish и Genius Magic Powder. 0 Light найден только в карточке продавца Airbrush Flawless Finish; это не подтверждает, что все варианты родителя относятся к одной линии.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/airbrush-flawless-finish-1-fair",
+          "sourceTitle": "Airbrush Flawless Finish Setting Powder | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/charlottes-genius-magic-powder-kit",
+          "sourceTitle": "Charlotte's Genius Magic Powder Kit - Setting Powder & Makeup Brush | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/pudra-i-rumyana-charlotte-tilbury",
+          "sourceTitle": "Пудра и румяна Charlotte Tilbury - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0064",
+      "originalName": "Жидкие румяна для лица Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Peachgasm"
+        },
+        {
+          "label": "Pink pop"
+        },
+        {
+          "label": "Pinkgasm"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Варианты относятся к разным продуктам: Peachgasm/Pinkgasm — Beauty Light Wand, Pink Pop — Matte Beauty Blush Wand. Название одной линии неверно для другой; существующую группировку не меняем.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/uk/products/blush/liquid-blush",
+          "sourceTitle": "Liquid Blush: Wands, Tints & Kits | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003591",
+      "originalName": "Набор для лица хайлайтер румяна матовые румяна сияющие Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Набор описан только типами хайлайтер + матовые румяна + сияющие румяна. Blush & Glow Trio позволяет выбрать два Beauty Light Wand и Matte Beauty Blush Wand, а другие trio включают контур. Без оттенков/формата/названия издания конкретный набор не установлен.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/ca/product/disney-blush-and-glow-trio",
+          "sourceTitle": "Charlotte's Blush And Glow Trio | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/iconic-beauty-wand-trio",
+          "sourceTitle": "Charlotte's Iconic Beauty Wand Trio | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0079",
+      "originalName": "Румяна в стике Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Peachy Glow"
+        },
+        {
+          "label": "Pinky Glow"
+        },
+        {
+          "label": "Rosy Glow"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Unreal Blush Healthy Glow Stick"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/unreal-blush-stick-rosy-glow",
+      "sourceTitle": "Unreal Blush Healthy Glow Stick: Rose Cream Blush Stick | Charlotte Tilbury",
+      "sourceKind": "official_brand_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json",
+      "provenance": "official_english",
+      "officialTitle": "Unreal Blush Healthy Glow Stick",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/uk/product/unreal-blush-stick-peachy-glow",
+          "sourceTitle": "Unreal Blush Healthy Glow Stick: Peach Cream Blush Stick | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/unreal-blush-stick-pinky-glow",
+          "sourceTitle": "Unreal Blush Healthy Glow Stick: Pink Cream Blush Stick | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Все три точных оттенка Grace — Peachy Glow, Pinky Glow, Rosy Glow — официально принадлежат именно стиковой линии Unreal Blush Healthy Glow Stick.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "parent-0081",
+      "originalName": "Румяна для лица Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Ecstasy"
+        },
+        {
+          "label": "First Love"
+        },
+        {
+          "label": "Sex On Fire"
+        },
+        {
+          "label": "The Climax"
+        },
+        {
+          "label": "Walk Of No Shame"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Cheek to Chic"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/cheek-to-chic-ecstasy",
+      "sourceTitle": "Cheek To Chic - Ecstasy - Peach Pink Blush | Charlotte Tilbury",
+      "sourceKind": "official_brand_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json",
+      "provenance": "official_english",
+      "officialTitle": "Cheek to Chic",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/it/content/informazioni-sul-riciclaggio",
+          "sourceTitle": "Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/products/makeup/cheek",
+          "sourceTitle": "Cheek Makeup | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Все пять оттенков Grace — Ecstasy, First Love, Sex on Fire, The Climax, Walk of No Shame — явно названы в официальной линии Cheek to Chic; иной тип румян не добавляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "gc005194",
+      "originalName": "Фиксатор матирующий фиксатор макияжа Charlotte Tilbury 100 мл",
+      "graceVariants": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Airbrush Flawless Setting Spray Matte"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/airbrush-flawless-matte-setting-spray",
+      "sourceTitle": "Airbrush Flawless Setting Spray Matte: Mattifying Setting Spray | Charlotte Tilbury",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/matte-spray.json",
+      "provenance": "official_english",
+      "officialTitle": "Airbrush Flawless Setting Spray Matte",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Явный матирующий фиксатор Grace совпадает с отдельно названной официальной матовой формулой; источник подтверждает 100 мл, но SKU не сопоставляется.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "parent-0108",
+      "originalName": "Фиксирующий спрей для макияжа Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "100 мл"
+        },
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "34 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Не указана формула фиксирующего спрея. Производитель предлагает Original и Matte под общим Airbrush Flawless Setting Spray; оба имеют 100 и 34 мл. Вариант 200 мл указывает на Original, но не подтверждает остальные варианты родителя. Не переносим формулу по объёмам.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/products/setting-spray",
+          "sourceTitle": "Setting Spray: Long-lasting &amp; Oil-free Setting Spray | Charlotte Tilbury",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/official-pages.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/airbrush-flawless-matte-setting-spray",
+          "sourceTitle": "Airbrush Flawless Setting Spray Matte: Mattifying Setting Spray | Charlotte Tilbury",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/matte-spray.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0112",
+      "originalName": "Кремовые тени для век Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Pillow Talk"
+        },
+        {
+          "label": "Rose Gold"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Eyes to Mesmerise"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/eyes-to-mesmerise-rose-gold",
+      "sourceTitle": "Rose Gold - Eyes To Mesmerise - Rose Gold Cream Eyeshadow | Charlotte Tilbury",
+      "sourceKind": "official_brand_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json",
+      "provenance": "official_english",
+      "officialTitle": "Eyes to Mesmerise",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/eyes-to-mesmerise-pillow-talk",
+          "sourceTitle": "Pillow Talk - Eyes To Mesmerise | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кремовый тип и оба точных оттенка Rose Gold/Pillow Talk подтверждены отдельными официальными страницами Eyes to Mesmerise.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "gc003630",
+      "originalName": "Набор помад для губ Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Нет количества, оттенков, формул и названия набора помад. Среди кандидатов Mini Celebrity Lipstick Charms и Iconic Mini Lip Trio; общая категория не определяет комплект.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/hot-lips-mini-lipstick-charms",
+          "sourceTitle": "Hot Lips Mini Lipstick Trio | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/nabory-gubnykh-pomad",
+          "sourceTitle": "Наборы губных помад - купить по низкой цене на Яндекс Маркете",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003636",
+      "originalName": "Набор с помадами в виде губы Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Описание «в виде губы» указывает только на форму упаковки. У бренда есть Hot Lips makeup bag и разные наборы мини-помад; без количества и оттенков форма не определяет комплект или год.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/eu/product/lips-makeup-bag",
+          "sourceTitle": "Hot Lips Lip-shaped Makeup Bag | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/product/hot-lips-mini-lipstick-charms",
+          "sourceTitle": "Hot Lips Mini Lipstick Trio | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0170",
+      "originalName": "Двойной карандаш для губ Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "fair"
+        },
+        {
+          "label": "medium"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Lip Cheat Contour Duo"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/lip-cheat-contour-duo-fair",
+      "sourceTitle": "Lip Cheat Contour Duo: Nude Lip Liner For Fair Skin | Charlotte Tilbury",
+      "sourceKind": "official_brand_page",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json",
+      "provenance": "official_english",
+      "officialTitle": "Lip Cheat Contour Duo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/products/makeup/lips/lip-liner",
+          "sourceTitle": "Lip Liner Pencils: Waterproof & Long-lasting | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Двусторонний карандаш для губ и точные варианты Fair/Medium подтверждают Lip Cheat Contour Duo, а не односторонний Lip Cheat или двойной карандаш для глаз.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "gc004050",
+      "originalName": "Палетка для лица скульптор-хайлайтер мини Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Mini Filmstar Bronze + Glow"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/us/product/mini-filmstar-bronze-glow",
+      "sourceTitle": "Mini Filmstar Bronze &amp; Glow: Contour &amp; Highlighter Palette  | Charlotte Tilbury",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/official-pages.json",
+      "provenance": "official_english",
+      "officialTitle": "Mini Filmstar Bronze + Glow",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точное сочетание мини-компактной палетки, скульптора и хайлайтера прямо описано официальным Mini Filmstar Bronze + Glow. Не присваивается оттенок или граммовка; full-size и четырёхцветная Glowgasm не используются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    },
+    {
+      "productId": "parent-0193",
+      "originalName": "Набор конфетка Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "pillow talk"
+        },
+        {
+          "label": "supernude"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Варианты Pillow Talk и Supernude — разные наборы-конфетки для губ и щёк. Подтверждён Super Nudes Spotlight Lip and Cheek Kit; единое полное имя обоих наборов и конкретный состав Grace не доказаны. Не сводим к общему Lip & Cheek Kit.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://liblab.store/product/nabor-konfetka-blesk-d-gub-karandash-d-gub-haylayter-super-nudes-08-gr-2-ml-5-ml-charlotte/",
+          "sourceTitle": "Набор Charlotte Tilbury Super Nudes блеск карандаш",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/us/products/makeup/collections/super-nudes",
+          "sourceTitle": "Super Nudes Collection: Neutral Nude Makeup | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://liblab.store/product-category/nabor-sredstv/",
+          "sourceTitle": "Наборы косметики купить — подарочные | LibLab Beauty",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc002761",
+      "originalName": "Двусторонняя кисть для макияжа 2 в 1 для контурирования Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Двустороннюю кисть для контурирования нельзя однозначно назвать: официально доступны Hollywood Complexion Brush и Super Nudes Shapewear Brush. Grace не описывает форму концов и не содержит фото/модели.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/eu/secrets/makeup-brush-buying-guide",
+          "sourceTitle": "Which Makeup Brushes Should I Use? | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://www.charlottetilbury.com/ca/secrets/how-to-blend-contour-makeup",
+          "sourceTitle": "How To Blend Contour Makeup | Charlotte Tilbury",
+          "sourceKind": "official_brand_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003638",
+      "originalName": "Набор с уходом пенка тонер крем повязка Charlotte Tilbury",
+      "graceVariants": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Charlotte Tilbury Hydration Revival Skincare Discovery Set"
+      },
+      "sourceUrl": "https://www.charlottetilbury.com/eu/product/magic-gift-of-skin-revival",
+      "sourceTitle": "Hydration Revival Skincare Discovery Set: Skincare Gift Set | Charlotte Tilbury",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-charlotte-tilbury/official-pages.json",
+      "provenance": "official_english",
+      "officialTitle": "Hydration Revival Skincare Discovery Set",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://m.integration.vs.market.yandex.net/card/nabor-charlotte-tilbury-hydration-revival-skincare-discovery-set-4-predmeta/5961263444",
+          "sourceTitle": "Набор Charlotte Tilbury Hydration Revival Skincare Discovery Set, 4 предмета — купить в интернет-магазине La Beaute Parfum на Яндекс Маркете",
+          "sourceKind": "retailer_page",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-charlotte-tilbury/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Charlotte Tilbury",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадает весь заявленный состав из четырёх типов: очищающее пенящееся средство, тонер, крем и повязка. Официальная страница и русская карточка явно связывают эти четыре предмета с Hydration Revival Skincare Discovery Set; год/объёмы/лимитированная упаковка не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; оттенки, объёмы, формулы, комплектация, год выпуска и raw data Grace не переписываются."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T22:07:54.141Z"
+}

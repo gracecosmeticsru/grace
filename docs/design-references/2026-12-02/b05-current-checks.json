@@ -1,19 +1,22 @@
 {
-  "at": "2026-12-02T22:16:58.357Z",
-  "base": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
+  "at": "2026-12-02T22:58:28.720Z",
+  "base": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
   "preview": "http://127.0.0.1:5194/",
   "runtime": "INTERMEDIATE_REVIEWED_MILESTONE_NOT_OWNER_ACCEPTED",
   "sourceHashes": {
-    "data/product-card-copy.json": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "data/product-card-copy.json": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5",
     "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
     "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
     "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
     "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
     "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
     "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
-    "docs/content/b05-card-copy-sources.json": "5f249818c472e28e37013e38a3a1b7c4ba1ecc94ad233e44561345e978d110db",
-    "docs/content/b05-card-copy-inventory.json": "d1d4ad846c7bbb742f66b5bbb09ae069f71c84f9754c97d7d8b897fa1f966e3b",
-    "docs/content/b05-ru-shortcopy-ledger.json": "757d393c72ce463e0befafd60d6fad6f55b0ac71868aa7c2ba5936442ef6c2f2"
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-third-changed-ids.json": "adbc4fce17795758cf7e4fc03dde20f434e73cb64f29b643d01a1810f7e3210d",
+    "docs/content/b05-card-copy-sources.json": "11bb472622893dfa50c812df8eb2dc4047b8c13eeaab6782fb21870999063595",
+    "docs/content/b05-card-copy-inventory.json": "5fdee655ecf231828c24dd8759c6f85c76fe1ce2bdf0160718d7f44c01e45a34",
+    "docs/content/b05-card-copy-supplemental.json": "bf82ffb8bce26649ca8d35878d70b767fd4562313fde78214493865fc234917d",
+    "docs/content/b05-ru-shortcopy-ledger.json": "c5f0c04480a12888454e8df7be7ae8480ea52b4e991f7f832cf1eafb8282a352"
   },
   "checks": {
     "logic": {
@@ -48,21 +51,20 @@
       "evidence": "b05-root/root-home-dom-summary.json"
     },
     "rollback": {
-      "patch": "docs/b05-content-652-719.patch",
-      "sha256": "9996ca5e8761a92ba58b9b98a61b3c8565ba828b56e59568b9e40485cd9e75c2",
+      "patch": "docs/b05-content-783-1779.patch",
+      "sha256": "0f72b106a9d950cd142374374583225af2a5d32d82bed4d0a3454de792cb6e03",
       "files": [
         "data/product-card-copy.json",
         "docs/content/b05-card-copy-inventory.json",
         "docs/content/b05-card-copy-sources.json",
         "docs/content/b05-ru-shortcopy-ledger.json"
       ],
-      "reverseCheck": "PASS on final128487 snapshot; not applied",
-      "scope": "Only second package presentation data and matching provenance registries. Proposal/proof documents remain historical evidence. Do not apply across later edits without checking.",
-      "originalFullB05Patch": {
-        "path": "docs/b05-reels-product-cards.patch",
-        "sha256": "a0fa3a88201357242cd9ccb6fe062a7ac085b972d5b2e9244e1c6ea2effc74f5",
-        "unchanged": true
-      }
+      "reverseCheck": "PASS; not applied",
+      "scope": "Reverses this package presentation map and three matching registries only. Supplemental/proposal/proof documents remain historical evidence.",
+      "previousPatchesUnchanged": [
+        "docs/b05-reels-product-cards.patch",
+        "docs/b05-content-652-719.patch"
+      ]
     },
     "ciRegistration": {
       "status": "PASS",
@@ -105,9 +107,9 @@
     "A13AllCatalog": {
       "status": "NOT RUN",
       "evidence": [
-        "A13:719 shortened +5 unchanged;2 deferred (gc000229,gc001638), initial estimate1843. Whole-catalog RU is not complete.",
-        "Known39 EN-only products /59variants /116rows retain long RU gaps, open separately.",
-        "Independent per-word integrity covers ten final plus five prior correction products only. Separate741-label word-width census is not a full-catalog DOM assertion."
+        "A13 initial1843:1779 shortened+5 unchanged+59 deferred; gc005105 shortened separately outside estimate. Whole A13 remains incomplete.",
+        "Discovery118 additional long-RU products outside1843 and outside59deferred remain open; eight EN-only gaps belong to this118. Supplemental118 proposal101ready/17deferred is not applied.",
+        "Discovery139 products without RU remain an open A9 content concern, not completed by current layout checks."
       ]
     },
     "secondMilestone": {
@@ -170,96 +172,462 @@
       }
     },
     "publication": {
-      "commit": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
-      "pushed": true,
-      "verificationBy": "Coordinator exact-SHA GitHub API verification relayed in task",
-      "runId": 46974370958,
-      "result": "SUCCESS",
-      "url": "https://github.com/gracecosmeticsru/grace/actions/runs/46974370958"
+      "status": "COMMITTED_PUSHED_REMOTE_SHA_VERIFIED_CI_SUCCESS",
+      "commit": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
+      "commitTitle": "Expand verified product copy and fix Russian title wrapping",
+      "branch": "codex/b05-reels-product-cards",
+      "files": 37,
+      "remoteShaMethod": "git ls-remote origin refs/heads/codex/b05-reels-product-cards matched local HEAD",
+      "ci": {
+        "name": "Grace checks",
+        "run": 46984219086,
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
+        "url": "https://github.com/gracecosmeticsru/grace/actions/runs/46984219086"
+      },
+      "copySha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+      "A9": {
+        "verified": 652,
+        "pending": 1089,
+        "hidden": 6
+      },
+      "A13": {
+        "shortened": 719,
+        "unchanged": 5,
+        "deferred": 2
+      },
+      "browserGate": {
+        "passed": 4308,
+        "products": 593,
+        "variants": 642,
+        "knownEnOnlyLongRuGaps": 39
+      },
+      "contextOsCheckpoint": {
+        "last": "0010",
+        "newWritten": false,
+        "reason": "Automatic approval review rejected checkpointTask process before execution with blocked by policy, without a detailed reason. No alternate write attempted."
+      },
+      "limits": [
+        "Intermediate B05 milestone, not complete catalog or owner acceptance.",
+        "Physical Safari not checked; public Cloudflare viewer and accepted comparison tabs not updated."
+      ]
+    },
+    "thirdMilestone": {
+      "rootDataAssertions": "PASS on frozen map",
+      "selectiveSourceReview": "Two exact dependencies only; no claim of independent factual audit of every applied brand",
+      "selfQa": {
+        "targetedOriginal": {
+          "evidence": "docs/content/b05-third-targeted-dom.json",
+          "cases": 44,
+          "pass": 42,
+          "fail": 2,
+          "scope": "21 products on320/761 plus2 wide samples. Failed SPF-крем line break corrected separately; original evidence preserved."
+        },
+        "targetedCorrection": {
+          "evidence": "docs/content/b05-third-spf-hyphen-dom.json",
+          "cases": 2,
+          "pass": 2,
+          "fail": 0,
+          "productId": "gc005122",
+          "before": "Минеральный SPF-крем",
+          "after": "Минеральный SPF‑крем",
+          "previousCandidateMapSHA": "0d713667bacfd912b6649b8eede3c92db6fd5140e79bbc7274940bd5b4b00bcb",
+          "onlyChangedField": "gc005122.ru"
+        },
+        "finalCoveredCases": 44,
+        "allCoveredCasesPass": true,
+        "runtimeErrors": 0,
+        "wordWidthCensus": {
+          "evidence": "docs/content/b05-third-wordwidth-census.json",
+          "ruRecords": 1788,
+          "oversizedWords": 0,
+          "scope": "Loaded actual font; supplementary single-word check, not full actual-card acceptance."
+        },
+        "independentGate": "PENDING"
+      },
+      "independentQa": {
+        "status": "BOUNDED_CHANGED_DATA_PASS_WITH_SEPARATE_DISCOVERY",
+        "actualRouteGate": {
+          "status": "PASS",
+          "expected": 2986,
+          "actual": 2986,
+          "passed": 2986,
+          "failed": 0,
+          "knownGapRows": 8,
+          "knownGapProducts": 8,
+          "knownGapVariants": 8,
+          "errors": 0,
+          "pageErrors": 0,
+          "blockedWrites": 0
+        },
+        "coverage": {
+          "products": 1173,
+          "variants": 1460,
+          "uniqueMeasurements": 2986,
+          "missing": [],
+          "widthCounts": {
+            "320": 1460,
+            "390": 11,
+            "428": 11,
+            "600": 11,
+            "760": 11,
+            "761": 1460,
+            "1440": 11,
+            "1920": 11
+          },
+          "groups": {
+            "changedRU": {
+              "products": 1062,
+              "variants": 1339,
+              "rows": 2720,
+              "failed": 0
+            },
+            "previous39": {
+              "products": 39,
+              "variants": 59,
+              "rows": 130,
+              "failed": 0
+            },
+            "ENonly": {
+              "products": 111,
+              "variants": 121,
+              "rows": 266,
+              "failed": 0
+            },
+            "wideSample": {
+              "products": 11,
+              "variants": 11,
+              "rows": 88,
+              "failed": 0
+            }
+          }
+        },
+        "changedEnglish": {
+          "products": 131,
+          "variants": 141,
+          "measurements": 318,
+          "exactFormattedCopy": true
+        },
+        "previous39": {
+          "products": 39,
+          "variants": 59,
+          "rows": 130,
+          "failed": 0,
+          "status": "ALL_PREVIOUS_GAPS_CLOSED"
+        },
+        "alignment": [
+          {
+            "viewport": 320,
+            "cards": 24,
+            "rows": 12,
+            "pass": true
+          },
+          {
+            "viewport": 390,
+            "cards": 24,
+            "rows": 12,
+            "pass": true
+          },
+          {
+            "viewport": 428,
+            "cards": 24,
+            "rows": 12,
+            "pass": true
+          },
+          {
+            "viewport": 600,
+            "cards": 24,
+            "rows": 12,
+            "pass": true
+          },
+          {
+            "viewport": 760,
+            "cards": 24,
+            "rows": 12,
+            "pass": true
+          },
+          {
+            "viewport": 761,
+            "cards": 24,
+            "rows": 8,
+            "pass": true
+          },
+          {
+            "viewport": 1440,
+            "cards": 24,
+            "rows": 6,
+            "pass": true
+          },
+          {
+            "viewport": 1920,
+            "cards": 24,
+            "rows": 6,
+            "pass": true
+          }
+        ],
+        "hashesStable": true,
+        "protectedScope": {
+          "at": "2026-12-02T22:49:44.129Z",
+          "baseline": "e1a5fa3369cc6d986d5ffbaf65039f515e137223",
+          "pathsCompared": [
+            "app",
+            "components",
+            "lib",
+            "public",
+            "data",
+            "package.json",
+            "package-lock.json",
+            "vite.config.ts"
+          ],
+          "actualDiff": [
+            "data/product-card-copy.json"
+          ],
+          "pass": true,
+          "mapSha": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5"
+        },
+        "newEnOnlyExistingRuGaps": {
+          "products": 8,
+          "variants": 8,
+          "rows": 8,
+          "records": [
+            {
+              "productId": "gc001131",
+              "variant": "gc001131",
+              "viewport": 761,
+              "ru": "Крем-баттер для тела мускус пион личи",
+              "en": "Jelai Body Butter Musk, Peony, Lychee",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc001534",
+              "variant": "gc001534",
+              "viewport": 761,
+              "ru": "Гель для душа Брызги шампанского",
+              "en": "MEA Sweet Champagne Shower Gel",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc001539",
+              "variant": "gc001539",
+              "viewport": 761,
+              "ru": "Гель для душа Нектар дикой вишни",
+              "en": "MEA Wild Cherry Nectar Shower Gel",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc001540",
+              "variant": "gc001540",
+              "viewport": 761,
+              "ru": "Гель для тела Брызги шампанского",
+              "en": "MEA Sweet Champagne Perfumed Body Gel",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc001560",
+              "variant": "gc001560",
+              "viewport": 761,
+              "ru": "Спрей для тела Нектар дикой вишни",
+              "en": "MEA Wild Cherry Nectar Perfumed Body Spray",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc000678",
+              "variant": "gc000678",
+              "viewport": 761,
+              "ru": "Бальзам для губ Виноградный сорбет",
+              "en": "Eat My Grape Sorbet",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc000683",
+              "variant": "gc000683",
+              "viewport": 761,
+              "ru": "Бальзам для губ Малиновый пломбир",
+              "en": "Eat My Raspberry Ice Cream",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            },
+            {
+              "productId": "gc000686",
+              "variant": "gc000686",
+              "viewport": 761,
+              "ru": "Бальзам для губ Облепиховый сорбет",
+              "en": "Eat My Sea Buckthorn Sorbet",
+              "zoneWidth": 156.328125,
+              "lines": 3,
+              "wordBreaks": [],
+              "reason": "Existing unsummarised RU on EN-only changed product; not a new RU-fit requirement"
+            }
+          ],
+          "allIncludedInDiscovery118": true,
+          "status": "EXISTING_RU_NOT_NEW_EN_REGRESSION"
+        },
+        "limits": [
+          "Changed-data actual route gate only; not all catalogue acceptance. Separate full formatter DOM census is discovery only.",
+          "Long unchanged Russian text on EN-only records is a known gap, not failed new English content.",
+          "No physical Safari or owner acceptance. Deferred59 records remain separate."
+        ]
+      },
+      "runtimeAndSourceCatalog": "Unchanged against e1a5fa3; protected diff empty",
+      "physicalSafari": "NOT RUN",
+      "ownerAcceptance": "NOT RUN",
+      "rootFieldProvenance": "PASS: every1062RU/131EN field checked against separate regular/supplemental provenance; not a claim of independent complete factual website research",
+      "formatterRegression": {
+        "status": "PASS",
+        "tests": 10,
+        "method": "Coordinator reran tests/brand-card-title.test.mjs on frozen snapshot; no rerun by document agent"
+      },
+      "discovery": {
+        "status": "DISCOVERY_NOT_ROUTE_ACCEPTANCE",
+        "products": 4520,
+        "variants": 6083,
+        "measurements": 12166,
+        "extraLongRuProducts": 118,
+        "all59DeferredRemainOpen": true,
+        "emptyRuProducts": 139,
+        "scope": "Discovery only; no all-catalogue route acceptance. Eight EN-only long-RU gaps are within118, not new EN regressions."
+      }
     }
   },
   "content": {
     "A9": {
       "initialCandidates": 1747,
-      "verified": 652,
-      "pending": 1089,
+      "verified": 783,
+      "pending": 958,
       "hidden": 6,
-      "addedVerified": 108
+      "addedVerified": 131,
+      "addedFields": {
+        "en": 130,
+        "ru": 1
+      },
+      "reviewedThisPackage": 186,
+      "pendingThisPackage": 55
+    },
+    "supplementalEnglish": {
+      "count": 1,
+      "ids": [
+        "gc000229"
+      ],
+      "outsideA9": true,
+      "provenance": "translated_verified_russian",
+      "evidence": "docs/content/b05-card-copy-supplemental.json"
     },
     "A13": {
-      "reviewed": 724,
-      "changed": 719,
+      "reviewed": 1784,
+      "changed": 1779,
       "unchanged": 5,
       "initialEstimateProducts": 1843,
-      "overlapWithMissingInventory": 314,
-      "missingFieldVerified": 652,
-      "initialEstimateRemaining": 1119,
-      "deferredReviewed": 2,
-      "totalReviewedIncludingDeferred": 726,
-      "newShortened": 498,
-      "correctedExisting": 6,
-      "pendingDependencies": [
-        "gc000229",
-        "gc001638"
-      ]
+      "overlapWithMissingInventory": 721,
+      "missingFieldVerified": 783,
+      "initialEstimateRemaining": 59,
+      "deferredReviewed": 59,
+      "totalReviewedIncludingDeferred": 1843,
+      "supplementalOutsideInitialEstimate": 1,
+      "allShortenedIncludingSupplemental": 1780,
+      "newShortened": 1060,
+      "correctedExisting": 0,
+      "additionalOutsideInitialEstimateIds": [
+        "gc005105"
+      ],
+      "historicalDeferredPreserved": true,
+      "deferredByStatus": {
+        "PENDING_EN_DEPENDENCY": 1,
+        "DEFER_UNTIL_VERIFIED_EN": 45,
+        "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED": 10,
+        "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING": 3
+      }
     },
-    "mapEntries": 1197,
-    "mapSha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "mapEntries": 2130,
+    "mapSha256": "141b1f640c3e4ba70e5bbd82153fb7635e301b2d79886d3ec7c33aaef94734d5",
     "changedFromBaseline": {
-      "RU": 504,
-      "newRU": 498,
-      "existingRUCorrections": 6,
-      "EN": 108,
-      "uniqueProductIds": 568
+      "RU": 1062,
+      "EN": 131,
+      "uniqueProducts": 1173
     },
     "countsAreSeparateAndOverlapping": true
   },
   "remaining": [
-    "A9:1089 pending includes both unresearched and ambiguous/unconfirmed records; six hidden separate.",
-    "A13:719 shortened +5 unchanged;2 deferred (gc000229,gc001638), initial estimate1843. Whole-catalog RU is not complete.",
-    "Known39 EN-only products /59variants /116rows retain long RU gaps, open separately.",
-    "Independent per-word integrity covers ten final plus five prior correction products only. Separate741-label word-width census is not a full-catalog DOM assertion.",
-    "Second commit/push/exact-SHA CI pending coordinator; first milestone is already pushed and green.",
-    "Owner acceptance and physical Safari not performed."
+    "A9:958 pending includes unresearched and ambiguous/unconfirmed records; six hidden separate; supplemental English gc000229 remains outside1747 denominator.",
+    "A13 initial1843:1779 shortened+5 unchanged+59 deferred; gc005105 shortened separately outside estimate. Whole A13 remains incomplete.",
+    "Discovery118 additional long-RU products outside1843 and outside59deferred remain open; eight EN-only gaps belong to this118. Supplemental118 proposal101ready/17deferred is not applied.",
+    "Discovery139 products without RU remain an open A9 content concern, not completed by current layout checks.",
+    "Next A9 proposals81+62 verified and later research are excluded from frozen141b1f snapshot.",
+    "Physical Safari, owner acceptance and third commit/push/exact-SHA CI remain open.",
+    "Canonical ContextOS remains at0010: previous checkpointTask was blocked by policy, not retried or rewritten."
   ],
   "limits": [
-    "Physical Safari and owner acceptance not checked",
-    "Initial428/1440PNG remain pre-A9 layout proof",
-    "4308 combined cases cover bounded changedRU/home/EN-only groups;39 existing long-RU gaps remain open",
-    "Per-word integrity gate covers fifteen correction products; separate741-label census has zero oversized words",
-    "No runtime changes, live orders or Cloudflare publication"
+    "Bounded changed-data real-route gate2986 PASS; all changedRU320/761,11 samples on8widths, alignment8widths",
+    "Previous39 long-RU gaps closed130/130; discovered118 additional long-RU and59 deferred remain open",
+    "139 products without RU found by discovery are not closed by this gate",
+    "No physical Safari, owner acceptance, production/Cloudflare publication or ContextOS checkpoint write"
   ],
   "previousSelfCheckAt": "2026-12-02T20:35:29.201Z",
-  "milestoneEvidence": "docs/design-references/2026-12-03/b05-second/milestone-review.json",
+  "milestoneEvidence": "docs/design-references/2026-12-03/b05-third/milestone-review.json",
   "previousSnapshot": {
-    "at": "2026-12-02T21:18:23.544Z",
+    "at": "2026-12-02T22:16:58.357Z",
     "content": {
       "A9": {
-        "verified": 544,
-        "activePending": 1197,
+        "initialCandidates": 1747,
+        "verified": 652,
+        "pending": 1089,
         "hidden": 6,
-        "initial": 1747
+        "addedVerified": 108
       },
       "A13": {
-        "reviewed": 226,
-        "changed": 221,
+        "reviewed": 724,
+        "changed": 719,
         "unchanged": 5,
         "initialEstimateProducts": 1843,
-        "overlapWithMissingInventory": 141,
-        "missingFieldVerified": 544,
-        "initialEstimateRemaining": 1617
+        "overlapWithMissingInventory": 314,
+        "missingFieldVerified": 652,
+        "initialEstimateRemaining": 1119,
+        "deferredReviewed": 2,
+        "totalReviewedIncludingDeferred": 726,
+        "newShortened": 498,
+        "correctedExisting": 6,
+        "pendingDependencies": [
+          "gc000229",
+          "gc001638"
+        ]
       },
-      "mapEntries": 682,
-      "sha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
-      "fullCoverage": "IN_PROGRESS",
-      "countScope": "Separate counters; map entry count is not A9 verified or A13 changed total."
+      "mapEntries": 1197,
+      "mapSha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+      "changedFromBaseline": {
+        "RU": 504,
+        "newRU": 498,
+        "existingRUCorrections": 6,
+        "EN": 108,
+        "uniqueProductIds": 568
+      },
+      "countsAreSeparateAndOverlapping": true
     },
-    "milestoneEvidence": "b05-intermediate-milestone.json",
-    "scope": "First milestone, published as b65f4262aed22099acd2f4b1de27e6fd13d33463"
+    "milestoneEvidence": "docs/design-references/2026-12-03/b05-second/milestone-review.json",
+    "scope": "Second bounded milestone published as e1a5fa3"
   },
   "contextPublication": {
     "status": "CHECKPOINT_NOT_WRITTEN",
     "lastCheckpoint": "TASK-20261202-005-0010",
-    "reason": "ContextOS: новая контрольная точка после 0010 НЕ ЗАПИСАНА. Штатная операция checkpointTask была отклонена automatic approval review с сообщением «rejected: blocked by policy», без подробной причины; команда не запускалась. Task/registry/checkpoint вручную не менялись и отказ другим способом не обходился. Контент, QA и отдельный rollback подготовлены; это не подтверждает завершение записи ContextOS."
+    "reason": "Previous official checkpointTask was rejected: blocked by policy. No repeat or manual task/registry/checkpoint write performed; ordinary documentation is separate."
   }
 }

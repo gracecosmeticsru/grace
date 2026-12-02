@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "status": "PREFLIGHT_PENDING_NOT_APPLIED",
+  "scope": "Four historical EN dependencies resolved solely by exact verified names in the authorized thirdA9package; original proposals and deferred reasons retained.",
+  "records": [
+    {
+      "productId": "gc003030",
+      "originalName": "Кондиционер для волос Олива хна миндаль Dabur Vatika 200 мл",
+      "originalRu": "Кондиционер для волос Олива хна миндаль",
+      "shortRu": "Кондиционер для волос",
+      "beforeRu": null,
+      "englishAtDraft": "Dabur Vatika",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "Олива хна миндаль",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Кондиционер для волос",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Кондиционер для волос",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "englishAtFinalCheck": "Dabur Vatika",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dabur-vatika-proposals.json",
+        "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-nourish-protect-conditioner",
+        "english": "Dabur Vatika Naturals Nourish & Protect Conditioner",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch04.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:31:31.075Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «Олива хна миндаль» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc003638",
+      "originalName": "Набор с уходом пенка тонер крем повязка Charlotte Tilbury",
+      "originalRu": "Набор с уходом пенка тонер крем повязка",
+      "shortRu": "Набор для ухода за лицом",
+      "beforeRu": null,
+      "englishAtDraft": "Charlotte Tilbury",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "пенка тонер крем повязка; EN только бренд",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Набор для ухода за лицом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Набор для ухода за лицом",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-charlotte-tilbury-proposals.json",
+        "sourceUrl": "https://www.charlottetilbury.com/eu/product/magic-gift-of-skin-revival",
+        "english": "Charlotte Tilbury Hydration Revival Skincare Discovery Set",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:31:31.079Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «пенка тонер крем повязка; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc004050",
+      "originalName": "Палетка для лица скульптор-хайлайтер мини Charlotte Tilbury",
+      "originalRu": "Палетка для лица скульптор-хайлайтер мини",
+      "shortRu": "Мини-палетка для лица",
+      "beforeRu": null,
+      "englishAtDraft": "Charlotte Tilbury",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "мини; скульптор и хайлайтер",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мини-палетка для лица",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мини-палетка для лица",
+            "wordSplits": []
+          }
+        ]
+      },
+      "fitRevision": "Natural wording after actual DOM overflow; no CSS truncation.",
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-charlotte-tilbury-proposals.json",
+        "sourceUrl": "https://www.charlottetilbury.com/us/product/mini-filmstar-bronze-glow",
+        "english": "Charlotte Tilbury Mini Filmstar Bronze + Glow",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:31:31.082Z",
+        "previousReason": "Тип, мини-формат и область лица сохранены. Состав скульптор+хайлайтер требует полной EN-идентичности; до этого не применять."
+      }
+    },
+    {
+      "productId": "gc004170",
+      "originalName": "Парфюмированный крем для рук и тела Чувственная Испания Belita",
+      "originalRu": "Парфюмированный крем для рук и тела Чувственная Испания",
+      "shortRu": "Крем для рук и тела",
+      "beforeRu": null,
+      "englishAtDraft": "Belita",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "Чувственная Испания; EN только бренд",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Крем для рук и тела",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Крем для рук и тела",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-belita-proposals.json",
+        "sourceUrl": "https://belita.by/en/katalog/kremy/sensuous-spain-perfumed-hand-body-cream.html",
+        "english": "Belita Lovely Moments Sensuous Spain Perfumed Hand & Body Cream",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:31:31.085Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «Чувственная Испания; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc005242",
+      "originalName": "Шампунь Объемные и густые волосы с кокосом касторовым маслом и хной Dabur Vatika 200 мл",
+      "originalRu": "Шампунь Объемные и густые волосы с кокосом касторовым маслом и хной",
+      "shortRu": "Шампунь для объёма",
+      "beforeRu": null,
+      "englishAtDraft": "Dabur Vatika",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "объём, но смесь кокоса, касторового масла и хны не идентифицирована точным EN",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Шампунь для объёма",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Шампунь для объёма",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Sole-merger supplied English during this run. Preserve prior dependency until merger reviews the exact identity/source match; do not treat it as still entirely missing.",
+      "englishAtFinalCheck": "Dabur Vatika Naturals Volume & Thickness Shampoo",
+      "dependencyStatusAtFinalCheck": "EN_ADDED_DURING_RUN_PENDING_MERGER_MATCH_REVIEW",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dabur-vatika-proposals.json",
+        "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-volume-thickness-shampoo",
+        "provenance": "official_english",
+        "english": "Dabur Vatika Naturals Volume & Thickness Shampoo",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:36:25.784Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «объём, но смесь кокоса, касторового масла и хны не идентифицирована точным EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc005259",
+      "originalName": "Шампунь восстанавливающий с яичными белками для поврежденных секущихся волос Dabur Vatika 200 мл",
+      "originalRu": "Шампунь восстанавливающий с яичными белками для поврежденных секущихся волос",
+      "shortRu": "Шампунь с яичными белками",
+      "beforeRu": null,
+      "englishAtDraft": "Dabur Vatika",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "яичные белки, но повреждённые секущиеся волосы требуют сохранения в полном EN перед сокращением",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Шампунь с яичными белками",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Шампунь с яичными белками",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Sole-merger supplied English during this run. Preserve prior dependency until merger reviews the exact identity/source match; do not treat it as still entirely missing.",
+      "englishAtFinalCheck": "Dabur Vatika Restoring Shampoo with Egg Whites for Damaged Hair and Split Ends",
+      "dependencyStatusAtFinalCheck": "EN_ADDED_DURING_RUN_PENDING_MERGER_MATCH_REVIEW",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dabur-vatika-proposals.json",
+        "sourceUrl": "https://epicentrk.ua/shop/kropivnitskiy/shampuni/fs/brand-dabur/",
+        "provenance": "translated_verified_russian",
+        "english": "Dabur Vatika Restoring Shampoo with Egg Whites for Damaged Hair and Split Ends",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:36:25.784Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «яичные белки, но повреждённые секущиеся волосы требуют сохранения в полном EN перед сокращением» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc005295",
+      "originalName": "Шампунь с протеинами яиц для тонких и ломких волос Dabur Vatika 200 мл",
+      "originalRu": "Шампунь с протеинами яиц для тонких и ломких волос",
+      "shortRu": "Шампунь с протеинами яиц",
+      "beforeRu": null,
+      "englishAtDraft": "Dabur Vatika",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "протеины яиц, тонкие и ломкие волосы отличают его от gc005259 и требуют полного EN",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Шампунь с протеинами яиц",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Шампунь с протеинами яиц",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Sole-merger supplied English during this run. Preserve prior dependency until merger reviews the exact identity/source match; do not treat it as still entirely missing.",
+      "englishAtFinalCheck": "Dabur Vatika Naturals Shampoo - Egg",
+      "dependencyStatusAtFinalCheck": "EN_ADDED_DURING_RUN_PENDING_MERGER_MATCH_REVIEW",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-dabur-vatika-proposals.json",
+        "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-shampoo-egg",
+        "provenance": "official_english",
+        "english": "Dabur Vatika Naturals Shampoo - Egg",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:36:25.784Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «протеины яиц, тонкие и ломкие волосы отличают его от gc005259 и требуют полного EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    },
+    {
+      "productId": "gc005304",
+      "originalName": "Экспресс Сыворотка для лица и век -Витэкс Изумительная кожа 25+ Belita",
+      "originalRu": "Экспресс Сыворотка для лица и век -Витэкс Изумительная кожа 25+",
+      "shortRu": "Экспресс-сыворотка для лица и век 25+",
+      "beforeRu": null,
+      "englishAtDraft": "Belita",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "области лица и век, индекс 25+; линия Изумительная кожа не сохранена неполным EN",
+      "reason": "Тип и существенный признак сохранены в коротком RU; полная идентичность теперь подтверждена записанным EN и источником. Историческая причина отсрочки сохранена в resolvedDependency.",
+      "identityPreservation": "RU_AND_VERIFIED_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Экспресс-сыворотка для лица и век 25+",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Экспресс-сыворотка для лица и век 25+",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Sole-merger supplied English during this run. Preserve prior dependency until merger reviews the exact identity/source match; do not treat it as still entirely missing.",
+      "englishAtFinalCheck": "Belita The Secret of Shine Amazing Skin Face & Eye Express Serum with Cloudberry Seed Oil & Vitamin C for Age 25+",
+      "dependencyStatusAtFinalCheck": "EN_ADDED_DURING_RUN_PENDING_MERGER_MATCH_REVIEW",
+      "previousMergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_now_applied",
+        "sourceProposal": "docs/content/b05-copy-belita-proposals.json",
+        "sourceUrl": "https://belita.by/en/katalog/intensivnye-sredstva/amazing-skin-face-eye-express-serum-with-cloudberry-seed-oil-vitamin-c-for-age-25.html",
+        "provenance": "official_english",
+        "english": "Belita The Secret of Shine Amazing Skin Face & Eye Express Serum with Cloudberry Seed Oil & Vitamin C for Age 25+",
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "originalReason": "VERIFIED_FULL_EN",
+        "resolvedAt": "2026-12-02T22:36:25.784Z",
+        "previousReason": "Сохранён тип/область применения; отличительный признак «области лица и век, индекс 25+; линия Изумительная кожа не сохранена неполным EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      }
+    }
+  ],
+  "summary": {
+    "reviewed": 8,
+    "applied": 0,
+    "domPreflightPass": 8,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "domPreflightEvidence": ".unlazy/b05-russian-shortcopy/third-resolved-dom-preflight.json"
+}

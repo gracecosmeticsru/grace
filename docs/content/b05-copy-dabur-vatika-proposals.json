@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "brand": "Dabur Vatika",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Missing EN only. Existing RU/catalog/variant data unchanged.",
+  "method": "Exact product type and named line/ingredient review; manufacturer titles or short name phrases preferred, verified Russian translations used where a manufacturer line could not be established.",
+  "evidenceLimitations": [
+    "Official regional catalog confirms product names; current size, formulation and package are not asserted for Grace.",
+    "Two descriptions are translated from externally verified Russian retailer titles without assigning an unproved English commercial line.",
+    "Generic nutrition mask and unidentified oil/serum remain pending."
+  ],
+  "summary": {
+    "total": 25,
+    "reviewed": 25,
+    "verified": 23,
+    "pending": 2,
+    "missingEnFilled": 23,
+    "missingRuFilled": 0,
+    "officialEnglish": 20,
+    "retailerEnglish": 1,
+    "translatedVerifiedRussian": 2
+  },
+  "records": [
+    {
+      "productId": "gc002518",
+      "originalName": "Ватика шампунь питание и защита Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Nourish & Protect Shampoo"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-nourish-protect-shampoo",
+      "sourceTitle": "Vatika Naturals Nourish & Protect Shampoo",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Nourish & Protect Shampoo",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Питание и защита — прямой перевод фирменного Nourish & Protect.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "parent-0271",
+      "originalName": "Шампунь Миндаль мед йогурт Dabur Vatika",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        },
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Moisture Treatment Shampoo"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-moisture-treatment-shampoo",
+      "sourceTitle": "Vatika Naturals Moisture Treatment Shampoo",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Moisture Treatment Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://laxme.ru/catalog/kosmetika/shampuni/304/",
+          "sourceTitle": "Шампунь Ватика Миндаль Мед увлажнение укрепление 200 мл Дабур Vatika Almond Honey Moisture Treatment shampoo Dabur - купить в интернет-магазине",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Миндаль и мёд совпадают с официальной карточкой; йогурт подтверждён в прежнем русском описании.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005242",
+      "originalName": "Шампунь Объемные и густые волосы с кокосом касторовым маслом и хной Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Volume & Thickness Shampoo"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-volume-thickness-shampoo",
+      "sourceTitle": "Vatika Naturals Volume & Thickness Shampoo",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Volume & Thickness Shampoo",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Объём и густота, кокос и касторовое масло совпадают; текущая формула не переносится.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005243",
+      "originalName": "Шампунь с Аргана Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Shampoo - Argan"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-shampoo-argan",
+      "sourceTitle": "Vatika Naturals Shampoo - Argan",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Shampoo - Argan",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Шампунь и аргана прямо совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005244",
+      "originalName": "Шампунь с чесноком Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Shampoo - Garlic"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-shampoo-garlic",
+      "sourceTitle": "Vatika Naturals Shampoo - Garlic",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Shampoo - Garlic",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Шампунь с чесноком прямо совпадает.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005245",
+      "originalName": "Шампунь яйцо и мед Dabur Vatika 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Repair And Restore Shampoo"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-repair-and-restore-shampoo",
+      "sourceTitle": "Vatika Naturals Repair And Restore Shampoo",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Repair And Restore Shampoo",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "В официальном описании этой линии прямо названы яйцо и мёд.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005259",
+      "originalName": "Шампунь восстанавливающий с яичными белками для поврежденных секущихся волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Restoring Shampoo with Egg Whites for Damaged Hair and Split Ends"
+      },
+      "sourceUrl": "https://epicentrk.ua/shop/kropivnitskiy/shampuni/fs/brand-dabur/",
+      "sourceTitle": "≡ Шампунь Dabur в Кропивницком купить в Эпицентре • Цена в Украине",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_catalog",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Шампунь восстанавливающий для поврежденных и секущихся волос Dabur Vatika с яичными белками 200 мл",
+      "evidenceFile": ".unlazy/b05-vatika/web-evidence.json",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Полное описательное русское имя подтверждено каталогом продавца. Перевод сохраняет исходные признаки; не присваивается недоказанная линия Repair & Restore либо Egg Nourishing Protein.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005291",
+      "originalName": "Шампунь с маслом маслин для тусклых и слабых волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Olive Oil Shampoo for Dull, Weak and Brittle Hair"
+      },
+      "sourceUrl": "https://epicentrk.ua/shop/shampuni/fs/brand-dabur/",
+      "sourceTitle": "Шампунь Dabur • Купить в Киеве, Украине • Интернет-магазин Эпицентр",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_catalog",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Шампунь Dabur Vatika с маслом маслины для тусклых слабых и ломких волос 200 мл",
+      "evidenceFile": ".unlazy/b05-vatika/web-evidence.json",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Полное описательное русское имя подтверждено каталогом продавца. Перевод не добавляет Black Olive либо Nourish & Protect без доказанного имени линии.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005295",
+      "originalName": "Шампунь с протеинами яиц для тонких и ломких волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Shampoo - Egg"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-shampoo-egg",
+      "sourceTitle": "Vatika Naturals Shampoo - Egg",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Shampoo - Egg",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Официально Egg Nourishing Protein Shampoo для тонких волос, соответствует исходному имени.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc005296",
+      "originalName": "Шампунь с хной для сухих и поврежденных волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Shampoo - Henna"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-shampoo-henna",
+      "sourceTitle": "Vatika Naturals Shampoo - Henna",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Shampoo - Henna",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Шампунь с хной для повреждённых волос; тип и актив совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003024",
+      "originalName": "Кондиционер Аргана Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Argan Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/dabur-vatika-conditioner-argan",
+      "sourceTitle": "Dabur Vatika Argan Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Dabur Vatika Argan Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кондиционер с арганой прямо совпадает.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003025",
+      "originalName": "Кондиционер с чесноком Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Garlic Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/dabur-vatika-conditioner-garlic",
+      "sourceTitle": "Dabur Vatika Garlic Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Dabur Vatika Garlic Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кондиционер с чесноком прямо совпадает.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003026",
+      "originalName": "Кондиционер Яйцо и Мед Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Repair & Restore Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-repair-restore-conditioner",
+      "sourceTitle": "Vatika Naturals Repair & Restore Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Repair & Restore Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Яйцо и мёд явно указаны в официальной карточке кондиционера этой линии.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003030",
+      "originalName": "Кондиционер для волос Олива хна миндаль Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Nourish & Protect Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-nourish-protect-conditioner",
+      "sourceTitle": "Vatika Naturals Nourish & Protect Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Nourish & Protect Conditioner",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.halallavka.ru/products/zdorovie-i-uhod/kondiczioner-vatika-vatika-v-assortimente-200ml",
+          "sourceTitle": "Кондиционер Vatika (Ватика) в ассортименте, 200мл | Халяль Лавка",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Олива и хна официально, старое русское описание «миндаль, хна, олива — питание и защита» у продавца.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003028",
+      "originalName": "Кондиционер для волос Контроль выпадения волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hair Fall Control Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-hair-fall-control-conditioner",
+      "sourceTitle": "Vatika Naturals Hair Fall Control Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hair Fall Control Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Контроль выпадения — прямое соответствие имени Hair Fall Control; ингредиенты в EN не добавлены.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003046",
+      "originalName": "Кондиционер с протеинами яиц для тонких и ломких волос Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Egg Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/dabur-vatika-conditioner-egg",
+      "sourceTitle": "Dabur Vatika Egg Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Dabur Vatika Egg Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Egg Nourishing Protein Conditioner для тонких волос — точное типовое и ингредиентное соответствие.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003047",
+      "originalName": "Кондиционер увлажняющий со сладким миндалем Dabur Vatika 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Moisture Treatment Conditioner"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-moisture-treatment-conditioner",
+      "sourceTitle": "Vatika Naturals Moisture Treatment Conditioner",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Moisture Treatment Conditioner",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Увлажняющий кондиционер с миндалём: Moisture Treatment и almond явно на официальной странице.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003335",
+      "originalName": "Маска для волос АРГАН Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hot Oil Treatment with Argan Oil"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-hot-oil-treatment-enriched-with-moroccan-argan-oil",
+      "sourceTitle": "Vatika Naturals Hammam Zaith - Hot Oil Treatment, Enriched with Moroccan Argan Oil",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hot Oil Treatment with Argan Oil",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://lotos-herbals.ru/brand/Vatika/",
+          "sourceTitle": "DaburVatika купить в интернет-магазине Lotos-Herbals.ru",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Имя взято из текста производителя: Hot Oil Treatment with Argan Oil. Это маска Hammam Zaith, а не флакон масла.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003336",
+      "originalName": "Маска для волос КОКОС Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hot Oil Treatment with Coconut and Castor"
+      },
+      "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-hammam-zait-with-coconut-castor-towel-pack",
+      "sourceTitle": "Vatika Naturals Hammam Zaith with Coconut & Castor - Towel Pack",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hot Oil Treatment with Coconut and Castor",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.ozon.ru/product/dabur-vatika-maska-dlya-volos-kokos-i-kastorovoe-maslo-dabur-vatika-obem-i-tolshchina-500-ml-725970335/",
+          "sourceTitle": "Dabur Vatika Маска для волос Кокос и касторовое масло / Дабур Ватика, объем и толщина 500 мл купить на OZON по низкой цене (725970335)",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Название самой маски явно указано в описании комплекта. Продавец отдельно подтверждает маску кокос/кастор. Полотенце и комплект в EN не добавляются.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения. Официальный источник — комплект с полотенцем; проверено только явно названное средство внутри него, не наличие полотенца у Grace."
+      }
+    },
+    {
+      "productId": "gc003337",
+      "originalName": "Маска для волос ОЛИВА Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hammam Zaith with Olive & Almond - Hot Oil Treatment for Deep Conditioning"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-with-olive-almond-hot-oil-treatment-for-deep-conditioning",
+      "sourceTitle": "Vatika Naturals Hammam Zaith with Olive & Almond - Hot Oil Treatment for Deep Conditioning",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hammam Zaith with Olive & Almond - Hot Oil Treatment for Deep Conditioning",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://indianspices.ru/katalog/indijskaya-kosmetika/kosmetika-vatika/item/1774-maskadlyavolosvatika.html",
+          "sourceTitle": "Маска для волос Vatika оливковая",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Оливковая маска: отдельный RU источник подтверждает именно маску и миндаль в этой семье.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003338",
+      "originalName": "Маска для волос Питание Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "«Маска Питание» и 500 г не указывают актив/линию. Найдены разные маски с питательным назначением — Egg & Honey Intensive Nourishment и Egg Protein. Фото отсутствует; слово «питание» не позволяет выбрать ингредиенты или точное английское имя.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-with-egg-honey-hot-oil-treatment-for-intensive-nourishment",
+          "sourceTitle": "Vatika Naturals Hammam Zaith with Egg & Honey - Hot Oil Treatment for Intensive Nourishment",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-vatika/official-products.json"
+        },
+        {
+          "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-hot-oil-treatment-infused-with-egg-protein-facilitates-thick-hair-prevents-hair-fall",
+          "sourceTitle": "Vatika Naturals Hammam Zaith - Hot Oil Treatment, Infused with Egg Protein, Facilitates Thick Hair, Prevents Hair Fall",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-vatika/official-products.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003339",
+      "originalName": "Маска для волос Против выпадения волос Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Hair Fall Control Hair Mask"
+      },
+      "sourceUrl": "https://indianspices.ru/katalog/indijskaya-kosmetika/kosmetika-vatika/item/5436-maska-dlya-volos-dabur-vatika-protiv-vypadeniya.html",
+      "sourceTitle": "Маска для волос Dabur Vatika против выпадения",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_product_page",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Dabur Vatika Hair Fall Control",
+      "nameTypeTranslation": "Hair Mask = маска для волос",
+      "evidenceFile": ".unlazy/b05-vatika/web-evidence.json",
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Точная русская карточка «Маска для волос Dabur Vatika против выпадения» прямо даёт английскую линию Hair Fall Control; ингредиенты не добавлены.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003340",
+      "originalName": "Маска для волос С черным тмином Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hot Oil Treatment with Black Seed"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-hot-oil-treatment-lightweight-non-sticky-formula-enriched-with-blackseed",
+      "sourceTitle": "Vatika Naturals Hammam Zaith - Hot Oil Treatment, Lightweight & Non-Sticky Formula Enriched with Blackseed",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hot Oil Treatment with Black Seed",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://indianspices.ru/katalog/indijskaya-kosmetika/kosmetika-vatika/item/1785-maskadlyavolosvatika.html",
+          "sourceTitle": "Маска для волос Vatika Чёрный Тмин",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Имя из текста производителя. Русская карточка явно связывает маску с чёрным тмином и Hammam Zaith.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc003341",
+      "originalName": "Маска для волос С чесноком Dabur Vatika 500 г",
+      "graceSizes": [
+        {
+          "label": "500 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Dabur Vatika Naturals Hot Oil Treatment with Garlic"
+      },
+      "sourceUrl": "https://www.daburinternational.com/ksa/product/vatika-naturals-hammam-zaith-hot-oil-treatment-enriched-with-garlic-for-promoting-hair-growth-eliminates-scalp-dryness-fortifies-hair-strands",
+      "sourceTitle": "Vatika Naturals Hammam Zaith - Hot Oil Treatment, Enriched with Garlic for Promoting Hair Growth, Eliminates Scalp Dryness, Fortifies Hair Strands",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-vatika/official-products.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Vatika Naturals Hot Oil Treatment with Garlic",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://indianspices.ru/katalog/indijskaya-kosmetika/kosmetika-vatika/item/5046-maska-dlya-volos-s-ekstraktom-chesnoka-vatika.html",
+          "sourceTitle": "Маска для волос Vatika с экстрактом чеснока",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Имя из текста производителя; отдельный русский источник подтверждает маску с чесноком.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название продукта/семейства; не совпадение SKU, формулы, региональной версии или комплектации. Объёмы/варианты Grace неизменны. У производителя в маркетинговом тексте встречаются редакционные ошибки; используются только согласованные название, тип и ингредиентные обозначения."
+      }
+    },
+    {
+      "productId": "gc002517",
+      "originalName": "Масло или сыворотка для волос Dabur Vatika 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Неизвестны даже точный тип (масло либо сыворотка), актив и линия. 400 мл совместимы с Enriched Coconut Hair Oil, но объём не доказывает эту идентичность; фото отсутствует.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.daburinternational.com/uae/product/vatika-naturals-enriched-coconut-hair-oil",
+          "sourceTitle": "Vatika Naturals Coconut Hair Oil | dabur-international",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Dabur Vatika",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:46:51.556Z"
+}

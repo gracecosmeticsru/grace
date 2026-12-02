@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "brand": "Belita",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "A9 inventory missing fields only; EN proposals only. Existing RU and catalog data unchanged.",
+  "method": "Exact manufacturer English names from belita.by/en for 19 records; two exact Russian manufacturer names translated from belita-m.by. Manual name identity review, not SKU matching.",
+  "evidenceLimitations": [
+    "One generic micellar record remains pending; mass and brand bucket alone cannot select the product.",
+    "Two Grace names explicitly begin with М Мумие and are verified as Belita-M; the M qualifier is retained in EN while raw catalog brand remains untouched.",
+    "No formula, edition, exact SKU or current stock is established by this name-only research."
+  ],
+  "summary": {
+    "total": 22,
+    "reviewed": 22,
+    "verified": 21,
+    "pending": 1,
+    "missingEnFilled": 21,
+    "missingRuFilled": 0,
+    "officialEnglish": 19,
+    "translatedVerifiedRussian": 2
+  },
+  "records": [
+    {
+      "productId": "gc000276",
+      "originalName": "Секрет сияния Крем-хайлайтер Изумительное сияние с маслом морошки и вит.С Belita 30 мл",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita The Secret of Shine Amazing Shine Cream Highlighter with Cloudberry Seed Oil & Vitamin C"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/highlighters/amazing-shine-cream-highlighter-with-cloudberry-seed-oil-vitamin-c.html",
+      "sourceTitle": "Amazing Shine Cream Highlighter with Cloudberry Seed Oil & Vitamin C",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Amazing Shine Cream Highlighter with Cloudberry Seed Oil & Vitamin C",
+      "sourceSizes": "30 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002431",
+      "originalName": "Мицеллярное средство Belita 150 г",
+      "graceSizes": [
+        {
+          "label": "150 г"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В Grace указано лишь «Мицеллярное средство Belita 150 г» без серии, точного типа и фото. Есть кандидат Belita-M с муцином улитки 150 г, но совпадение массы и общего назначения не подтверждает ни серию, ни отдельного производителя. Имеются также другие мицеллярные продукты Белита; выбирать по догадке нельзя.",
+      "candidateSources": [
+        {
+          "url": "https://seller.mp-o.ru/catalog/kosmetika_i_parfjumeriya/dekorativnaya_kosmetika/kosmetika_dlya_lica/ochicshajucshie_i_tonizirujucshie_sredstva_dlya_lica/",
+          "title": "Белита-М Мицеллярная вода для лица с муцином улитки 150 г",
+          "sourceKind": "retailer_catalog",
+          "matchStatus": "unconfirmed_candidate_only"
+        },
+        {
+          "url": "https://belita.by/en/katalog/sredstva-dlya-ochishcheniya/1759.html",
+          "title": "Marine Collagen Micellar Face & Eye Makeup Remover Gel",
+          "sourceKind": "official_product",
+          "matchStatus": "alternative_type_not_selected"
+        }
+      ],
+      "evidenceSnapshot": ".unlazy/b05-belita/indexed-source-evidence.json",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "Exact manufacturer, named series and micellar product type"
+      }
+    },
+    {
+      "productId": "gc000277",
+      "originalName": "Секрет сияния Тоник-демакияж Эффект сияющей кожи с маслом морошки Belita 195 мл",
+      "graceSizes": [
+        {
+          "label": "195 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita The Secret of Shine Radiant Skin Effect Gentle Face Toner & Make-Up Remover with Cloudberry Seed Oil & Vitamin C"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/sredstva-dlya-ochishcheniya/1726.html",
+      "sourceTitle": "Radiant Skin Effect Gentle Face Toner & Make-Up Remover with Cloudberry Seed Oil & Vitamin C",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Radiant Skin Effect Gentle Face Toner & Make-Up Remover with Cloudberry Seed Oil & Vitamin C",
+      "sourceSizes": "195 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc005304",
+      "originalName": "Экспресс Сыворотка для лица и век -Витэкс Изумительная кожа 25+ Belita",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita The Secret of Shine Amazing Skin Face & Eye Express Serum with Cloudberry Seed Oil & Vitamin C for Age 25+"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/intensivnye-sredstva/amazing-skin-face-eye-express-serum-with-cloudberry-seed-oil-vitamin-c-for-age-25.html",
+      "sourceTitle": "Amazing Skin Face & Eye Express Serum with Cloudberry Seed Oil & Vitamin C for Age 25+",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Amazing Skin Face & Eye Express Serum with Cloudberry Seed Oil & Vitamin C for Age 25+",
+      "sourceSizes": "30 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Grace contains the fragment -Витэкс, but also brand Belita, exact Amazing Skin name, face/eye express-serum type and age 25+. Official source explicitly states Brend: Belita; no raw catalog brand is changed."
+      }
+    },
+    {
+      "productId": "gc000275",
+      "originalName": "Секрет сияния Крем-уход Изумительная кожа дневной с маслом морошки Belita 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita The Secret of Shine Amazing Skin Day Facial Care Cream with Cloudberry Seed Oil & Vitamin C for Age 25+"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/kremy-dnevnye/17281.html",
+      "sourceTitle": "Amazing Skin Day Facial Care Cream with Cloudberry Seed Oil & Vitamin C for Age 25+",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Amazing Skin Day Facial Care Cream with Cloudberry Seed Oil & Vitamin C for Age 25+",
+      "sourceSizes": "50 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000273",
+      "originalName": "Секрет сияния Крем-гель для век Сияющий взгляд против кругов припухл. с маслом Belita",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita The Secret of Shine Radiant Look Eye Cream Gel for Puffy Eyes & Dark Circles with Cloudberry Seed Oil & Vitamin C"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/kremy-dlya-vek/radiant-look-eye-cream-gel-for-puffy-eyes-dark-circles-with-cloudberry-seed-oil-vitamin-c.html",
+      "sourceTitle": "Radiant Look Eye Cream Gel for Puffy Eyes & Dark Circles with Cloudberry Seed Oil & Vitamin C",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Radiant Look Eye Cream Gel for Puffy Eyes & Dark Circles with Cloudberry Seed Oil & Vitamin C",
+      "sourceSizes": "30 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000263",
+      "originalName": "Брюнетки и Блондинки Шампунь для светлых волос Сияющий блонд Belita 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Brunettes and Blondes Glowing Blond Shampoo for Blonde Hair"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/glowing-blond-shampoo-for-blonde-hair.html",
+      "sourceTitle": "Glowing Blond Shampoo for Blonde Hair",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Glowing Blond Shampoo for Blonde Hair",
+      "sourceSizes": "400 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000264",
+      "originalName": "Брюнетки и Блондинки Шампунь для темных окраш. волос Защита цвета и сияние Belita 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Brunettes and Blondes Color Protect and Crystal Glow Shampoo for Dark and Dyed Hair"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/color-protect-and-crystal-glow-shampoo-for-dark-and-dyed-hair.html",
+      "sourceTitle": "Color Protect and Crystal Glow Shampoo for Dark and Dyed Hair",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Color Protect and Crystal Glow Shampoo for Dark and Dyed Hair",
+      "sourceSizes": "400 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000269",
+      "originalName": "Гладкие и ухоженные Шампунь-ламинирование для всех типов волос Belita 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Smooth and Sleek Laminating Shampoo for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/1446.html",
+      "sourceTitle": "Laminating Shampoo for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Laminating Shampoo for All Hair Types",
+      "sourceSizes": "400 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000272",
+      "originalName": "Морской Коллаген Шампунь мицеллярный Эффективное очищение для всех типов волос Belita 520 мл",
+      "graceSizes": [
+        {
+          "label": "520 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Marine Collagen Effective Cleansing Micellar Shampoo for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/effective-cleansing-micellar-shampoo-for-all-hair-types.html",
+      "sourceTitle": "Effective Cleansing Micellar Shampoo for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Effective Cleansing Micellar Shampoo for All Hair Types",
+      "sourceSizes": "520 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002433",
+      "originalName": "М Мумие Шампунь против выпадения Belita 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita-M Mumiyo Anti-Hair Loss Shampoo"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://belita-m.by/produkciya/uhod-za-volosami/shampuni/shampun-protiv-vypadeniya-volos",
+      "sourceTitle": "Шампунь против выпадения волос",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita-M",
+      "sourceMethod": "live_official_product_page",
+      "ruOriginal": "Шампунь против выпадения волос — серия МУМИЁ",
+      "sourceSizes": "not stated in text evidence",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita-M",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Grace starts with М Мумие and ends with Belita. The separate manufacturer Belita-M confirms the exact Mumiyo line and product type. The M qualifier is preserved in the display name; raw brand, product name and variants remain unchanged. Official English version was not available."
+      }
+    },
+    {
+      "productId": "gc000261",
+      "originalName": "Брюнетки и блондинки Бальзам для светлых волос Сияющий блонд Belita 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Brunettes and Blondes Glowing Blond Balm for Blonde Hair"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/balzamy/glowing-blond-balm-for-blonde-hair.html",
+      "sourceTitle": "Glowing Blond Balm for Blonde Hair",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Glowing Blond Balm for Blonde Hair",
+      "sourceSizes": "300 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000262",
+      "originalName": "Брюнетки и Блондинки Бальзам для темных и окраш. волос Поддержание цвета Belita 300 мл",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Brunettes and Blondes Color Sustain Balm for Dark and Dyed Hair"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/balzamy/color-sustain-balm-for-dark-and-dyed-hair.html",
+      "sourceTitle": "Color Sustain Balm for Dark and Dyed Hair",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Color Sustain Balm for Dark and Dyed Hair",
+      "sourceSizes": "300 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000265",
+      "originalName": "Гладкие и ухоженные Бальзам-ламинирование для всех типов волос Belita 380 мл",
+      "graceSizes": [
+        {
+          "label": "380 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Smooth and Sleek Laminating Balm for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/balzamy/1447.html",
+      "sourceTitle": "Laminating Balm for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Laminating Balm for All Hair Types",
+      "sourceSizes": "380 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000267",
+      "originalName": "Гладкие и ухоженные Маска-ламинирование глобокого действия для всех типов волос Belita 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Smooth and Sleek Deep Action Laminating Mask for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/maski/1448.html",
+      "sourceTitle": "Deep Action Laminating Mask for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Deep Action Laminating Mask for All Hair Types",
+      "sourceSizes": "200 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000278",
+      "originalName": "Сила Гиалурона Керапластика Маска-филлер горячее обертывание для поврежденных волос Belita 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Hyaluronic Power Hot Wrap Mask-Filler for Damaged Hair"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/maski/hot-wrap-mask-filler-for-damaged-hair.html",
+      "sourceTitle": "Hot Wrap Mask-Filler for Damaged Hair",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Hot Wrap Mask-Filler for Damaged Hair",
+      "sourceSizes": "200 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Exact line, hot-wrap mask-filler type and damaged-hair target match. Grace subline word Керапластика is not independently rendered as an English official subtitle."
+      }
+    },
+    {
+      "productId": "gc002430",
+      "originalName": "М Мумие Маска против выпадения волос Belita 240 г",
+      "graceSizes": [
+        {
+          "label": "240 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita-M Mumiyo Anti-Hair Loss Mask"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://belita-m.by/produkciya/uhod-za-volosami/balzamy/maska-protiv-vypadeniya-volos",
+      "sourceTitle": "Маска против выпадения волос",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita-M",
+      "sourceMethod": "live_official_product_page",
+      "ruOriginal": "Маска против выпадения волос — серия МУМИЁ",
+      "sourceSizes": "not stated in text evidence",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita-M",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Grace starts with М Мумие and ends with Belita. The separate manufacturer Belita-M confirms the exact Mumiyo line and product type. The M qualifier is preserved in the display name; raw brand, product name and variants remain unchanged. Official English version was not available."
+      }
+    },
+    {
+      "productId": "gc000266",
+      "originalName": "Гладкие и ухоженные BB Бьюти-Бальзам 12 в 1 Несмываемый для всех типов Belita 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Smooth and Sleek BB 12-in-1 Leave-On Beauty Balm for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/spetsialnye-sredstva/1449.html",
+      "sourceTitle": "BB 12-in-1 Leave-On Beauty Balm for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "BB 12-in-1 Leave-On Beauty Balm for All Hair Types",
+      "sourceSizes": "100 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000268",
+      "originalName": "Гладкие и ухоженные Спрей-ламинирование с маслами для всех типов волос Несмываемый Belita 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Smooth and Sleek Laminating Spray with Oils for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/sprei-toniki-losony/1450.html",
+      "sourceTitle": "Laminating Spray with Oils for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Laminating Spray with Oils for All Hair Types",
+      "sourceSizes": "100 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000271",
+      "originalName": "Морской Коллаген Скраб-актив обновляющий для кожи головы Очищение и Микроциркуляция Belita 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Marine Collagen Cleansing & Microcirculation Renovating Active Scalp Scrub"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/spetsialnye-sredstva/cleansing-microcirculation-renovating-active-scalp-scrub.html",
+      "sourceTitle": "Cleansing & Microcirculation Renovating Active Scalp Scrub",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Cleansing & Microcirculation Renovating Active Scalp Scrub",
+      "sourceSizes": "150 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000270",
+      "originalName": "Морской Коллаген Гель мицеллярный для Душа Очищение и Лифтинг Belita 520 мл",
+      "graceSizes": [
+        {
+          "label": "520 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Marine Collagen Cleansing & Lifting Micellar Shower Gel"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/geli-dlya-dusha/1766.html",
+      "sourceTitle": "Cleansing & Lifting Micellar Shower Gel",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Cleansing & Lifting Micellar Shower Gel",
+      "sourceSizes": "520 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc004170",
+      "originalName": "Парфюмированный крем для рук и тела Чувственная Испания Belita",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Belita Lovely Moments Sensuous Spain Perfumed Hand & Body Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/kremy/sensuous-spain-perfumed-hand-body-cream.html",
+      "sourceTitle": "Sensuous Spain Perfumed Hand & Body Cream",
+      "sourceKind": "official_product",
+      "sourceBrand": "Belita",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Sensuous Spain Perfumed Hand & Body Cream",
+      "sourceSizes": "200 ml",
+      "evidenceSnapshot": ".unlazy/b05-belita/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Belita",
+        "rawGraceBrand": "Belita",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand qualifier, exact named line, product type and named target/function using manufacturer product and line pages.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:39:32.360Z"
+}

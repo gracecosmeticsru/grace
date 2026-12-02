@@ -10,7 +10,7 @@ import GraceCollections from './brand-focus';
 import type {CollectionPhoto} from './brand-focus';
 import styles from './brand-focus.module.css';
 import ownerStyles from './homepage-owner.module.css';
-import CategoryIcon from './category-icon';
+import HomepageCategoryIcon from './homepage-category-icon';
 import type {Product} from '@/lib/catalog-types';
 import nodes from '@/data/navigation.json';
 import {readSavedProducts,savedProductId,savedProductKey,shopKeys} from '@/lib/shop-state';
@@ -31,7 +31,7 @@ export default function Storefront({selections,collectionPhotos,highlights,brand
  const [category,setCategory]=useState('skincare');
  return <main id="main"><h1 className="sr-only">Grace Cosmetics — косметика и парфюмерия</h1>
  <Hero/>
- <div className="wrap"><nav className="category-shortcuts" aria-label="Быстрый выбор категории">{nodes.filter(n=>!n.parent).map(n=><Link key={n.path} href={'/catalog/'+n.path}><span className={'shortcut-icon icon-'+n.path}><CategoryIcon name={n.path} size={30}/></span><span>{n.name}</span></Link>)}<Link href="/catalog/skincare/extra/7"><span className="shortcut-icon"><CategoryIcon name="spf" size={30}/></span><span>SPF</span></Link><Link href="/catalog/makeup/more/2"><span className="shortcut-icon"><CategoryIcon name="sets" size={30}/></span><span>Наборы</span></Link></nav>
+ <div className="wrap"><nav className="category-shortcuts" aria-label="Быстрый выбор категории">{nodes.filter(n=>!n.parent).map(n=><Link key={n.path} href={'/catalog/'+n.path}><span className={'shortcut-icon icon-'+n.path}><HomepageCategoryIcon name={n.path} size={30}/></span><span>{n.name}</span></Link>)}<Link href="/catalog/skincare/extra/7"><span className="shortcut-icon"><HomepageCategoryIcon name="spf" size={30}/></span><span>SPF</span></Link><Link href="/catalog/makeup/more/2"><span className="shortcut-icon"><HomepageCategoryIcon name="sets" size={30}/></span><span>Наборы</span></Link></nav>
  <AutumnEditorialPromo/></div>
  <section className={'wrap home-section '+ownerStyles.reels} id="grace-picks"><div className="section-heading"><h2>Из наших рилс</h2></div><ProductRail products={highlights} label="Из наших рилс" controlsLeading={<Link href="/catalog" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>}/><ViewMore href="/catalog" label="Перейти в каталог" className={ownerStyles.mobileOnly}/></section>
  <GraceCollections photos={collectionPhotos}/>

@@ -1,0 +1,173 @@
+{
+  "task": "B03 category line-icon references",
+  "date": "2026-12-02",
+  "status": "RESEARCH_ONLY",
+  "authorization": "Owner: теперь сделай иконки давай посмотрим; relayed by /root. No implementation by this researcher.",
+  "scope": "Seven mobile category icons only; keep existing line style, circles, colors, size, grid, captions, links and behavior. SPF unchanged; no desktop redesign.",
+  "globalDrawingRules": [
+    "Use the existing monochrome contour icon language, not product photos.",
+    "No foreign logos, typography, ingredient text, copied decorative micro-patterns or invented packaging.",
+    "Simplify small visual details while retaining the confirmed outer silhouette and major structural features.",
+    "Local downloaded images are research references only; do not copy them into public/ or the site."
+  ],
+  "references": [
+    {
+      "category": "Макияж",
+      "product": "Patrick Ta Major Headlines Double-Take Creme & Powder Blush Duo — Just Enough",
+      "officialPage": "https://patrickta.com/products/creme-powder-blush-duos?variant=40788633813073",
+      "officialImage": "https://patrickta.com/cdn/shop/files/Major-Headlines-Double-Take-Creme-_-Powder-Blush-Duo-Just-Enough.jpg?v=1787340247&width=800",
+      "localImage": "patrick-blush.jpg",
+      "verification": "Official product page and official CDN image fetched; image visually inspected.",
+      "silhouette": "Открытый прямоугольный компакт: низкая рамка основания; две прямоугольные кюветы друг над другом; сверху поднятая откидная крышка с видимой плоскостью и толщиной кромки.",
+      "detailsToKeep": [
+        "Две отдельные кюветы",
+        "Шарнир/перелом между крышкой и основанием",
+        "Тонкая двойная линия края"
+      ],
+      "omit": [
+        "Надпись Patrick Ta",
+        "Рельефный монограммный знак",
+        "Цвет румян"
+      ],
+      "rationale": "Прямо соответствует открытым двойным румянам владельца; оттенок выбран только как реальный образец формы."
+    },
+    {
+      "category": "Уход за лицом",
+      "product": "Patrick Ta Major Glow All-Over Glow Balm — She's Glossy",
+      "officialPage": "https://patrickta.com/products/major-glow-all-over-glow-balm?variant=32428851363921",
+      "officialImage": "https://patrickta.com/cdn/shop/files/Major-Glow-Balm-ShesGlossy.jpg?v=1787332245&width=800",
+      "localImage": "patrick-balm.jpg",
+      "verification": "Official product page and official CDN image fetched; image visually inspected.",
+      "silhouette": "Широкая низкая прямоугольная банка-бокс, НЕ круглая: массивная плоская крышка занимает почти верхнюю половину; тонкий горизонтальный шов; нижний прозрачный прямоугольный корпус с мягкими углами.",
+      "detailsToKeep": [
+        "Сильно горизонтальная пропорция",
+        "Верхняя плоскость крышки в лёгкой перспективе",
+        "Разделение крышки и корпуса"
+      ],
+      "omit": [
+        "Надписи",
+        "Металлические блики",
+        "Логотип"
+      ],
+      "rationale": "Это реально существующий крупный бальзам для лица/тела; используется только запрошенная форма банки, категория не переименовывается."
+    },
+    {
+      "category": "Парфюмерия",
+      "product": "Louis Vuitton Imagination — standard refillable bottle",
+      "officialPage": "https://us.louisvuitton.com/eng-us/products/Imagination-nvprod7340011v/LP0491",
+      "officialImage": "https://us.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-imagination--LP0491_PM2_Front%20view.jpg",
+      "additionalOfficialSource": "https://de.louisvuitton.com/documents/sustainability/DP-SUSTAINABILITY-EN-V8-010426-CB#page=6",
+      "localImage": null,
+      "verification": "Official product page and its image links confirmed via web. Official sustainability PDF page6 identifies the Imagination photograph; web visual extraction describes transparent pale-blue-green glass, black cylindrical cap and metallic neck. Direct image/PDF HTTP fetch returns403, so no successful local image visual inspection is claimed. Existing Grace product perf-0098 has image:null.",
+      "silhouette": "Спокойный цилиндрический флакон с округлёнными плечами, короткой узкой горловиной и широкой короткой цилиндрической крышкой; тонкая линия тяжёлого стеклянного дна.",
+      "detailsToKeep": [
+        "Отношение широкой бутылки к узкой короткой горловине",
+        "Чёткая короткая крышка",
+        "Закруглённые плечи"
+      ],
+      "omit": [
+        "LV/монограмма",
+        "Название аромата",
+        "Цвет жидкости",
+        "Огранка или декоративные элементы, не подтверждённые источником"
+      ],
+      "rationale": "Узнаваемый стандартный флакон выбран вместо лимитированных художественных выпусков; простая контурная интерпретация без неподтверждённых украшений.",
+      "limitation": "This is the only category without direct local visual inspection; preserve this evidence distinction."
+    },
+    {
+      "category": "Волосы",
+      "product": "Gisou Honey Gloss Ceramide Therapy Hydrating Shampoo 250ml",
+      "officialPage": "https://gisou.com/products/honey-gloss-ceramide-therapy-hydrating-shampoo?variant=53718944481610",
+      "officialImage": "https://cdn.shopify.com/s/files/1/0361/1987/1619/files/01_PDP_DTC_HGCTHS_Shampoo_250ML.png?v=1790085918&width=800",
+      "officialImageProvenance": "Image and alt returned by official public product JSON: https://gisou.com/products/honey-gloss-ceramide-therapy-hydrating-shampoo.js",
+      "localImage": "gisou-shampoo-250.png",
+      "verification": "Official page and product media JSON confirmed; official packshot fetched and visually inspected.",
+      "silhouette": "Высокий мягко-волнистый флакон с округлёнными плечами, двумя неглубокими перетяжками по бокам и короткой крышкой из двух округлых горизонтальных валиков.",
+      "detailsToKeep": [
+        "Мягкая волнистость корпуса",
+        "Двухъярусная округлая крышка",
+        "Закруглённое основание"
+      ],
+      "omit": [
+        "Надписи",
+        "Золотистый/кремовый цвет",
+        "Тюбик вместо реального флакона"
+      ],
+      "rationale": "Gizu интерпретировано как Gisou. На официальной фотографии шампунь во флаконе; соседний тюбик относится к кондиционеру. Сохранить запрошенный тип продукта, не изобретать тюбик шампуня."
+    },
+    {
+      "category": "Тело",
+      "product": "La Sultane de Saba Beurre de Karite Ayurvedique Oriental — Ambre Vanille Patchouli, 300g",
+      "officialPage": "https://www.lasultanedesaba.com/collections/beurre-baume-corps/products/beurre-de-karite-ayurvedique-oriental-ambre-vanille-patchouli",
+      "officialImage": "https://www.lasultanedesaba.com/cdn/shop/files/beurre_epices_AR000136_2.jpg?v=1789568730&width=800",
+      "alternateOfficialImage": "https://www.lasultanedesaba.com/cdn/shop/files/beurre_epices_AR000136_1.png?v=1789568730&width=800",
+      "localImage": "saba-butter-angle.jpg",
+      "verification": "Official page, front packshot and slightly angled official photograph fetched; both images visually inspected.",
+      "silhouette": "Высокая почти квадратная стеклянная банка с мягкими углами, округлёнными плечами, чуть суженной шейкой и широкой круглой крышкой. Лёгкий ракурс3/4: эллипс крышки, узкая боковая грань и изгиб плеча читаются отдельно.",
+      "detailsToKeep": [
+        "Широкая крышка с верхним эллипсом",
+        "Сужение под крышкой",
+        "Плечи/скруглённые нижние углы и боковая грань"
+      ],
+      "omit": [
+        "Декоративная этикетка и текст",
+        "Золотые блики",
+        "Выдуманная плоская круглая банка"
+      ],
+      "rationale": "Точный запрошенный Ayurvedic butter; официальный наклонный кадр позволяет передать изгибы без выдуманной формы."
+    },
+    {
+      "category": "Аксессуары",
+      "product": "MAKEUP BY MARIO F4 Dual-Ended Foundation and Face Brush",
+      "officialPage": "https://www.makeupbymario.com/products/f-4-brush",
+      "officialImage": "https://www.makeupbymario.com/cdn/shop/files/MBM_Foundation_Brush.jpg?v=1719830202&width=640",
+      "localImage": "mario-brush.jpg",
+      "verification": "Official product page and official CDN image fetched; image visually inspected.",
+      "silhouette": "Двусторонняя кисть: узкая прямая центральная ручка; две расширяющиеся обоймы; на концах две широкие округло-скошенные пушистые головки, одна крупнее.",
+      "detailsToKeep": [
+        "Два рабочих конца",
+        "Узкая талия ручки",
+        "Две тонкие границы обойм и2–3 линии ворса"
+      ],
+      "omit": [
+        "Логотип MARIO",
+        "Много отдельных волосков",
+        "Фотореалистичный градиент ворса"
+      ],
+      "rationale": "Подтверждённая узнаваемая кисть бренда, которую можно чисто упростить в существующую контурную иконку."
+    },
+    {
+      "category": "Наборы",
+      "product": "Charlotte's Hollywood Beauty Wonderland Advent Calendar 2026",
+      "officialPage": "https://www.charlottetilbury.com/us/product/beauty-advent-calendar",
+      "officialImage": "https://images.ctfassets.net/wlke2cbybljx/4MUGYMcGkey8DGTCJ0zw3Z/f8a3fa4a0cff3a4ced758524d030682b/uk-advent-pdp-still-generic-white__1_.png?fit=pad&fm=png&h=512&q=80&w=512",
+      "localImage": "charlotte-advent.png",
+      "verification": "Official product page and its Contentful image link fetched; image visually inspected. Product is the currently displayed2026 edition, not the older heart-shaped2024 edition.",
+      "silhouette": "Высокий комод-сундук с арочным/закруглённым верхом, прямыми боками, фронтальной группой маленьких выдвижных ящиков и небольшими выступающими ручками. Лёгкий ракурс показывает боковую грань и глубину сундука.",
+      "detailsToKeep": [
+        "Арочный верх",
+        "Фронтальные ящички и маленькие ручки",
+        "Тонкая боковая грань"
+      ],
+      "omit": [
+        "Товары вокруг и сверху сундука",
+        "CT логотип",
+        "Тексты, звёздный узор и мелкая нумерация"
+      ],
+      "rationale": "Реальный текущий адвент-календарь бренда. Для малого SVG передать структуру сундука и ящиков без заявления о точном количестве ящиков или копирования декора."
+    }
+  ],
+  "unchanged": [
+    "SPF",
+    "Circles",
+    "Icon color",
+    "Icon scale",
+    "Grid",
+    "Captions",
+    "Links",
+    "Behavior",
+    "Desktop layout"
+  ],
+  "codeChanged": false,
+  "userBrowserTouched": false
+}

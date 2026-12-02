@@ -1,0 +1,3 @@
+.original{display:contents}
+.mobile{display:none}
+@media(max-width:760px){.original{display:none}.mobile{display:block}}

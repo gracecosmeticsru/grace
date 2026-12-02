@@ -1,0 +1,233 @@
+{
+  "task": "TASK-20261202-003",
+  "status": "TECHNICAL_PASS_PENDING_OWNER",
+  "base": "a2185c393c010c4d8d6c3b27df831c1c042a97b5",
+  "preview": "http://127.0.0.1:5192/",
+  "self": {
+    "result": "PASS",
+    "at": "2026-12-02T16:56:47.913Z",
+    "sourceHashes": {
+      "components/storefront.tsx": "d90545d30102fb58941eca411ecfb43157c6e47f9627e5deed4a03a5e8d9e091",
+      "components/homepage-category-icon.tsx": "11971a9844dae6dfb28b5b0590b8e9fd70fba6e53e1171ecb17018424d7a3d74",
+      "components/homepage-category-icon.module.css": "8667651cd4110d5e83d966f0d09b1d51144ad3b01852ce6dccdde07b6b10f72a"
+    },
+    "checks": [
+      {
+        "width": 390,
+        "changedDrawings": 7,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false
+      },
+      {
+        "width": 428,
+        "changedDrawings": 7,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false
+      },
+      {
+        "width": 600,
+        "changedDrawings": 7,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false
+      },
+      {
+        "width": 760,
+        "changedDrawings": 7,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false
+      },
+      {
+        "width": 768,
+        "changedDrawings": 0,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false,
+        "pixels": "identical"
+      },
+      {
+        "width": 1440,
+        "changedDrawings": 0,
+        "geometry": "identical",
+        "linksLabels": "identical",
+        "spf": "identical",
+        "overflow": false,
+        "pixels": "identical"
+      },
+      "All8 category links focusable; first Enter navigates to original makeup URL"
+    ],
+    "errors": []
+  },
+  "static": {
+    "result": "PASS",
+    "at": "2026-12-02T16:54:14.054Z",
+    "sourceHashes": {
+      "components/storefront.tsx": "d90545d30102fb58941eca411ecfb43157c6e47f9627e5deed4a03a5e8d9e091",
+      "components/homepage-category-icon.tsx": "11971a9844dae6dfb28b5b0590b8e9fd70fba6e53e1171ecb17018424d7a3d74",
+      "components/homepage-category-icon.module.css": "8667651cd4110d5e83d966f0d09b1d51144ad3b01852ce6dccdde07b6b10f72a"
+    },
+    "checks": [
+      "tsc --noEmit",
+      "scoped eslint",
+      "git diff --check",
+      "Shared icon/header/globalCSS/navigation unchanged"
+    ],
+    "lint": "\nC:\\Users\\pc\\.codex\\worktrees\\grace-mobile-hero\\grace\\components\\storefront.tsx\n  39:418  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element\n\n✖ 1 problem (0 errors, 1 warning)\n\n"
+  },
+  "independent": {
+    "task": "B03 mobile category drawings",
+    "result": "PASS",
+    "ownerAcceptance": "NOT_REQUESTED_BY_QA / separate owner decision",
+    "baselineUrl": "http://127.0.0.1:5191/",
+    "candidateUrl": "http://127.0.0.1:5192/",
+    "candidateBaseHead": "a2185c393c010c4d8d6c3b27df831c1c042a97b5",
+    "time": "2026-12-02T16:53:30.054Z",
+    "runner": "Isolated headless installed Chrome; DPR1; reduced motion; no user tabs touched",
+    "checks": {
+      "checks": 51,
+      "failed": []
+    },
+    "viewports": [
+      {
+        "width": 390,
+        "height": 926,
+        "iconSize": 26,
+        "circleSize": 51,
+        "changedDrawings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "width": 428,
+        "height": 926,
+        "iconSize": 26,
+        "circleSize": 51,
+        "changedDrawings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "width": 600,
+        "height": 926,
+        "iconSize": 26,
+        "circleSize": 51,
+        "changedDrawings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "width": 760,
+        "height": 926,
+        "iconSize": 26,
+        "circleSize": 51,
+        "changedDrawings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "width": 768,
+        "height": 926,
+        "iconSize": 30,
+        "circleSize": 68,
+        "changedDrawings": []
+      },
+      {
+        "width": 1440,
+        "height": 926,
+        "iconSize": 30,
+        "circleSize": 68,
+        "changedDrawings": []
+      }
+    ],
+    "preserved": [
+      "All 8 hrefs and captions",
+      "All circle colors, sizes, borders, spacing and grid",
+      "All rendered SVG colors, stroke widths, sizes and locations",
+      "SPF exact SVG and geometry",
+      "Accepted header and hero content, links, images, visible geometry and computed styles",
+      "Desktop 768 and 1440 original drawings",
+      "Shared CategoryIcon source SHA256",
+      "Desktop catalog menu SVG markup"
+    ],
+    "sharedCategoryIconHash": "f1f1750e3cf72165cdc92ee4077920098c985b3694c278578271de5abe2d3d7b",
+    "visualReview": {
+      "date": "2026-12-02T16:54:11.939Z",
+      "screenshots": [
+        "candidate-icons-428.png",
+        "candidate-icons-1440.png"
+      ],
+      "inspectedReferenceFiles": [
+        "patrick-blush.jpg",
+        "patrick-balm.jpg",
+        "gisou-shampoo-250.png",
+        "saba-butter-angle.jpg",
+        "mario-brush.jpg",
+        "charlotte-advent.png"
+      ],
+      "referenceDirectory": "../b03-references/",
+      "observed": "At rendered 26px, contours retain the double blush pans, wide balm box, wavy Gisou bottle/two-tier cap, Saba jar shoulder/side plane, two-ended brush and drawer chest; no clipped or missing icon observed. Deliberately simplified outlines, not logos or photographic replicas.",
+      "LV": "Direct visual reference comparison NOT RUN: official packshot403 and PDF screenshot unavailable. Description evidence only, not 7/7 visually verified."
+    },
+    "limitations": [
+      "Physical iPhone/Safari not run",
+      "No owner design acceptance implied",
+      "Narrow B03 regression, not complete store QA"
+    ],
+    "evidence": {
+      "full": "candidate.json",
+      "baseline": "baseline.json",
+      "script": "check.cjs",
+      "screenshots": [
+        "candidate-icons-428.png",
+        "candidate-icons-1440.png"
+      ]
+    },
+    "sourceHashes": {
+      "components/storefront.tsx": "d90545d30102fb58941eca411ecfb43157c6e47f9627e5deed4a03a5e8d9e091",
+      "components/homepage-category-icon.tsx": "11971a9844dae6dfb28b5b0590b8e9fd70fba6e53e1171ecb17018424d7a3d74",
+      "components/homepage-category-icon.module.css": "8667651cd4110d5e83d966f0d09b1d51144ad3b01852ce6dccdde07b6b10f72a",
+      "components/category-icon.tsx": "f1f1750e3cf72165cdc92ee4077920098c985b3694c278578271de5abe2d3d7b"
+    },
+    "artifactHashes": {
+      "candidate.json": "06f2fec3e1ab601e35072ac438be03f561f4beca9fd7c1bbfbc58b1c35742ed0",
+      "baseline.json": "64c46fe0d5a4877dd36f8e5afc9ab4fd0ac0c11b7dfb5c78caa2cf7c32b4b1ae",
+      "check.cjs": "1534e906127529eba2ba30bde885a0c2987bccc11bca4a87eda17a70f80805db",
+      "candidate-icons-428.png": "d7a64bad35965985f0b4587dd5e651875c3b490321d888d7779848aaa6990c57",
+      "candidate-icons-1440.png": "afa8ddec5f2d15d5b7f75ba3c97abe42a9ba1088251f33000101e6594c1d9a99"
+    }
+  },
+  "rootVisual": "Coordinator approved26px v2 for QA and viewed actual5192 in IAB428; owner acceptance still pending.",
+  "comparisonNote": "SVG fontSize/lineHeight inheritance is irrelevant without SVG text/font units. Actual desktop768/1440 pixels match the baseline exactly; circle/text/link/geometry preserved."
+}

@@ -1,0 +1,517 @@
+{
+  "at": "2026-12-02T18:42:26.992Z",
+  "reviewer": "/root/homepage_qa",
+  "url": "http://127.0.0.1:5193/",
+  "summary": {
+    "checks": 75,
+    "failed": []
+  },
+  "checks": [
+    {
+      "name": "HTTP 320",
+      "pass": true
+    },
+    {
+      "name": "No overflow 320",
+      "pass": true
+    },
+    {
+      "name": "HTTP 390",
+      "pass": true
+    },
+    {
+      "name": "No overflow 390",
+      "pass": true
+    },
+    {
+      "name": "HTTP 428",
+      "pass": true
+    },
+    {
+      "name": "No overflow 428",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus visible",
+      "pass": true,
+      "details": {
+        "active": true,
+        "focusVisible": true,
+        "outline": "rgb(53, 39, 33) solid 3px",
+        "outlineWidth": 3,
+        "outlineStyle": "solid"
+      }
+    },
+    {
+      "name": "Keyboard link opens unchanged article",
+      "pass": true
+    },
+    {
+      "name": "HTTP 600",
+      "pass": true
+    },
+    {
+      "name": "No overflow 600",
+      "pass": true
+    },
+    {
+      "name": "HTTP 760",
+      "pass": true
+    },
+    {
+      "name": "No overflow 760",
+      "pass": true
+    },
+    {
+      "name": "HTTP 768",
+      "pass": true
+    },
+    {
+      "name": "No overflow 768",
+      "pass": true
+    },
+    {
+      "name": "HTTP 1440",
+      "pass": true
+    },
+    {
+      "name": "No overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "HTTP 1920",
+      "pass": true
+    },
+    {
+      "name": "No overflow 1920",
+      "pass": true
+    },
+    {
+      "name": "Edge to edge 320",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 525.5,
+        "w": 320,
+        "h": 140,
+        "right": 320,
+        "bottom": 665.5
+      }
+    },
+    {
+      "name": "Preserved banner content 320",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 320",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 320",
+      "pass": true,
+      "details": {
+        "actual": 0.269970703125,
+        "expected": 0.27
+      }
+    },
+    {
+      "name": "Text lines not clipped 320",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 320",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 320",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 390",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 560.125,
+        "w": 390,
+        "h": 146.875,
+        "right": 390,
+        "bottom": 707
+      }
+    },
+    {
+      "name": "Preserved banner content 390",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 390",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 390",
+      "pass": true,
+      "details": {
+        "actual": 0.2699919871794872,
+        "expected": 0.27
+      }
+    },
+    {
+      "name": "Text lines not clipped 390",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 390",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 390",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 428",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 586.25,
+        "w": 428,
+        "h": 146.875,
+        "right": 428,
+        "bottom": 733.125
+      }
+    },
+    {
+      "name": "Preserved banner content 428",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 428",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 428",
+      "pass": true,
+      "details": {
+        "actual": 0.2699693341121495,
+        "expected": 0.27
+      }
+    },
+    {
+      "name": "Text lines not clipped 428",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 428",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 428",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 600",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 704.5,
+        "w": 600,
+        "h": 140,
+        "right": 600,
+        "bottom": 844.5
+      }
+    },
+    {
+      "name": "Preserved banner content 600",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 600",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 600",
+      "pass": true,
+      "details": {
+        "actual": 0.27,
+        "expected": 0.27
+      }
+    },
+    {
+      "name": "Text lines not clipped 600",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 600",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 600",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 760",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 814.5,
+        "w": 760,
+        "h": 140,
+        "right": 760,
+        "bottom": 954.5
+      }
+    },
+    {
+      "name": "Preserved banner content 760",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 760",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 760",
+      "pass": true,
+      "details": {
+        "actual": 0.26998355263157897,
+        "expected": 0.27
+      }
+    },
+    {
+      "name": "Text lines not clipped 760",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 760",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 760",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 768",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 778,
+        "w": 768,
+        "h": 180,
+        "right": 768,
+        "bottom": 958
+      }
+    },
+    {
+      "name": "Preserved banner content 768",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 768",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 768",
+      "pass": true,
+      "details": {
+        "actual": 0.2799886067708333,
+        "expected": 0.28
+      }
+    },
+    {
+      "name": "Text lines not clipped 768",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 768",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 768",
+      "pass": true,
+      "details": {
+        "expectedYShift": 0,
+        "actualYShifts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 1440",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 832,
+        "w": 1440,
+        "h": 216,
+        "right": 1440,
+        "bottom": 1048
+      }
+    },
+    {
+      "name": "Preserved banner content 1440",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 1440",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 1440",
+      "pass": true,
+      "details": {
+        "actual": 0.27999131944444444,
+        "expected": 0.28
+      }
+    },
+    {
+      "name": "Text lines not clipped 1440",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 1440",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 1440",
+      "pass": true,
+      "details": {
+        "expectedYShift": 36,
+        "actualYShifts": [
+          36,
+          36,
+          36,
+          36,
+          36,
+          36,
+          36
+        ]
+      }
+    },
+    {
+      "name": "Edge to edge 1920",
+      "pass": true,
+      "details": {
+        "x": 0,
+        "y": 852,
+        "w": 1920,
+        "h": 288,
+        "right": 1920,
+        "bottom": 1140
+      }
+    },
+    {
+      "name": "Preserved banner content 1920",
+      "pass": true
+    },
+    {
+      "name": "Photo cover no distortion 1920",
+      "pass": true
+    },
+    {
+      "name": "Image and copy proportions 1920",
+      "pass": true,
+      "details": {
+        "actual": 0.27999674479166664,
+        "expected": 0.28
+      }
+    },
+    {
+      "name": "Text lines not clipped 1920",
+      "pass": true
+    },
+    {
+      "name": "Accepted B01 B02 B03 unchanged 1920",
+      "pass": true
+    },
+    {
+      "name": "Lower blocks geometry and content unchanged 1920",
+      "pass": true,
+      "details": {
+        "expectedYShift": 108,
+        "actualYShifts": [
+          108,
+          108,
+          108,
+          108,
+          108,
+          108,
+          108
+        ]
+      }
+    },
+    {
+      "name": "No page errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "source": ".unlazy/b04-qa/candidate.json",
+  "limitations": [
+    "Owner design acceptance not included",
+    "Physical Safari not tested"
+  ]
+}

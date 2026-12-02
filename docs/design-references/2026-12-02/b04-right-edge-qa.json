@@ -1,0 +1,1324 @@
+{
+  "task": "Separate owner requested B04 right edge check",
+  "date": "2026-12-02T18:46:28.145Z",
+  "url": "http://127.0.0.1:5193/",
+  "method": "Installed Windows Chrome, isolated headless, ignoreDefaultArgs:[--hide-scrollbars] enables native reserved scrollbar. DPR1 and1.25 are synthetic test contexts, not measured system settings. CSS zoom not injected.",
+  "rootObservedIAB": {
+    "innerWidth": 428,
+    "clientWidth": 413,
+    "scrollWidth": 413,
+    "visualWidth": 412.7999878,
+    "scale": 1,
+    "dpr": 1.0000000149,
+    "bannerRight": 412.8000183,
+    "bannerX": 0,
+    "zoom": "1",
+    "margin": 0,
+    "padding": 0,
+    "transform": "none",
+    "observationSource": "Parent /root read-only live IAB measurement"
+  },
+  "cases": [
+    {
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "visualWidth": 305,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 515.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 0,
+        "h": 5960.953125
+      },
+      "html": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 0,
+        "h": 5960.953125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 320,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 360,
+      "clientWidth": 345,
+      "scrollWidth": 345,
+      "visualWidth": 345,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 542.6875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 0,
+        "h": 5985.8125
+      },
+      "html": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 0,
+        "h": 5985.8125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 360,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 375,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "visualWidth": 360,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 536.5,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 0,
+        "h": 6011.71875
+      },
+      "html": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 0,
+        "h": 6011.71875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 375,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "visualWidth": 375,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 567.8125,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 0,
+        "h": 6077.015625
+      },
+      "html": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 0,
+        "h": 6077.015625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 390,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 414,
+      "clientWidth": 399,
+      "scrollWidth": 399,
+      "visualWidth": 399,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 566.3125,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 0,
+        "h": 6170.75
+      },
+      "html": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 0,
+        "h": 6170.75
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 414,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "visualWidth": 413,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 575.9375,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 0,
+        "h": 6218.78125
+      },
+      "html": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 0,
+        "h": 6218.78125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 428,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 600,
+      "clientWidth": 585,
+      "scrollWidth": 585,
+      "visualWidth": 585,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 694.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 0,
+        "h": 7135.421875
+      },
+      "html": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 0,
+        "h": 7135.421875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 600,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "visualWidth": 745,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 804.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 0,
+        "h": 8102.203125
+      },
+      "html": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 0,
+        "h": 8102.203125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 760,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "visualWidth": 746,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 778,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 0,
+        "h": 6014.890625
+      },
+      "html": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 0,
+        "h": 6014.890625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 761,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "visualWidth": 753,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 778,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 0,
+        "h": 6039.921875
+      },
+      "html": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 0,
+        "h": 6039.921875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 768,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1024,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "visualWidth": 1009,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 832,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 0,
+        "h": 5699.15625
+      },
+      "html": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 0,
+        "h": 5699.15625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1024,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "visualWidth": 1425,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 832,
+        "h": 213.75
+      },
+      "body": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 0,
+        "h": 5622.15625
+      },
+      "html": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 0,
+        "h": 5622.15625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1440,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "visualWidth": 1905,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 852,
+        "h": 285.75
+      },
+      "body": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 0,
+        "h": 5790.609375
+      },
+      "html": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 0,
+        "h": 5790.609375
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1920,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 2560,
+      "clientWidth": 2545,
+      "scrollWidth": 2545,
+      "visualWidth": 2545,
+      "visualScale": 1,
+      "dpr": 1,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 852,
+        "h": 381.75
+      },
+      "body": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 0,
+        "h": 5886.609375
+      },
+      "html": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 0,
+        "h": 5886.609375
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 2560,
+        "height": 926,
+        "syntheticDpr": 1
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "visualWidth": 305,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 515.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 0,
+        "h": 5960.953125
+      },
+      "html": {
+        "x": 0,
+        "right": 305,
+        "w": 305,
+        "y": 0,
+        "h": 5960.953125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 320,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 360,
+      "clientWidth": 345,
+      "scrollWidth": 345,
+      "visualWidth": 345,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 542.6875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 0,
+        "h": 5985.8125
+      },
+      "html": {
+        "x": 0,
+        "right": 345,
+        "w": 345,
+        "y": 0,
+        "h": 5985.8125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 360,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 375,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "visualWidth": 360,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 536.5,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 0,
+        "h": 6011.71875
+      },
+      "html": {
+        "x": 0,
+        "right": 360,
+        "w": 360,
+        "y": 0,
+        "h": 6011.71875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 375,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "visualWidth": 375,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 567.8125,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 0,
+        "h": 6077.015625
+      },
+      "html": {
+        "x": 0,
+        "right": 375,
+        "w": 375,
+        "y": 0,
+        "h": 6077.015625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 390,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 414,
+      "clientWidth": 399,
+      "scrollWidth": 399,
+      "visualWidth": 399,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 566.3125,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 0,
+        "h": 6170.75
+      },
+      "html": {
+        "x": 0,
+        "right": 399,
+        "w": 399,
+        "y": 0,
+        "h": 6170.75
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 414,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "visualWidth": 413,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 575.9375,
+        "h": 146.875
+      },
+      "body": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 0,
+        "h": 6218.78125
+      },
+      "html": {
+        "x": 0,
+        "right": 413,
+        "w": 413,
+        "y": 0,
+        "h": 6218.78125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 428,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 600,
+      "clientWidth": 585,
+      "scrollWidth": 585,
+      "visualWidth": 585,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 694.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 0,
+        "h": 7135.421875
+      },
+      "html": {
+        "x": 0,
+        "right": 585,
+        "w": 585,
+        "y": 0,
+        "h": 7135.421875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 600,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "visualWidth": 745,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 804.1875,
+        "h": 140
+      },
+      "body": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 0,
+        "h": 8102.203125
+      },
+      "html": {
+        "x": 0,
+        "right": 745,
+        "w": 745,
+        "y": 0,
+        "h": 8102.203125
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 760,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "visualWidth": 746,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 778,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 0,
+        "h": 6014.890625
+      },
+      "html": {
+        "x": 0,
+        "right": 746,
+        "w": 746,
+        "y": 0,
+        "h": 6014.890625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 761,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 768,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "visualWidth": 753,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 778,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 0,
+        "h": 6039.921875
+      },
+      "html": {
+        "x": 0,
+        "right": 753,
+        "w": 753,
+        "y": 0,
+        "h": 6039.921875
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 768,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1024,
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "visualWidth": 1009,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 832,
+        "h": 180
+      },
+      "body": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 0,
+        "h": 5699.15625
+      },
+      "html": {
+        "x": 0,
+        "right": 1009,
+        "w": 1009,
+        "y": 0,
+        "h": 5699.15625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1024,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "visualWidth": 1425,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 832,
+        "h": 213.75
+      },
+      "body": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 0,
+        "h": 5622.15625
+      },
+      "html": {
+        "x": 0,
+        "right": 1425,
+        "w": 1425,
+        "y": 0,
+        "h": 5622.15625
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1440,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "visualWidth": 1905,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 852,
+        "h": 285.75
+      },
+      "body": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 0,
+        "h": 5790.609375
+      },
+      "html": {
+        "x": 0,
+        "right": 1905,
+        "w": 1905,
+        "y": 0,
+        "h": 5790.609375
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 1920,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    },
+    {
+      "innerWidth": 2560,
+      "clientWidth": 2545,
+      "scrollWidth": 2545,
+      "visualWidth": 2545,
+      "visualScale": 1,
+      "dpr": 1.25,
+      "gutter": 15,
+      "banner": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 852,
+        "h": 381.75
+      },
+      "body": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 0,
+        "h": 5886.609375
+      },
+      "html": {
+        "x": 0,
+        "right": 2545,
+        "w": 2545,
+        "y": 0,
+        "h": 5886.609375
+      },
+      "contentRightGap": 0,
+      "viewportRightGap": 15,
+      "cssZoom": {
+        "html": "1",
+        "body": "1",
+        "banner": "1"
+      },
+      "photoObjectFit": "cover",
+      "textClipped": [],
+      "requested": {
+        "width": 2560,
+        "height": 926,
+        "syntheticDpr": 1.25
+      },
+      "http": 200,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "result": "PASS",
+    "cases": 28,
+    "failed": [],
+    "gutterValues": [
+      15
+    ],
+    "maxContentRightGap": 0,
+    "cssZoomValues": [
+      "1"
+    ]
+  }
+}

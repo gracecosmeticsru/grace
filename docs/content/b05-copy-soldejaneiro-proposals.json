@@ -1,0 +1,1381 @@
+{
+  "schemaVersion": 1,
+  "brand": "Sol de Janeiro",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Only missing English names for the fixed37-record backlog. No existing Russian field, runtime/source data or variant is changed. Prepared during the544-A9/221-A13 runtime freeze; merge only by the assigned merger after release.",
+  "method": "Exact product type, named scent/number and documented component identity. Official English labels preferred; three exact retailer set names are separately marked. No fuzzy-only acceptance.",
+  "sourceInventory": {
+    "officialFeedUrl": "https://soldejaneiro.com/products.json?limit=250",
+    "retrievedAt": "2026-12-02T21:19:27.429Z",
+    "page1Products": 157,
+    "page2Products": 0
+  },
+  "evidenceLimitations": [
+    "Official product names verify family identity only; current formulas and commercial variants are not transferred. Decant identities are fragrance names, not claims about manufacturer-made minis.",
+    "Three sets use indexed/read retailer English labels. The Sol Tote composition is corroborated by Sephora and Harrods, but no release year or tote design is inferred.",
+    "The lip62 label is bridged by a retailer title and its product photo reading Brazilian Kiss. Red deodorant40 is bridged by explicit retailer colour/line labels; both cases are highlighted for coordinator review.",
+    "Eight records remain pending because multiple documented products or compositions fit the information supplied by Grace."
+  ],
+  "summary": {
+    "total": 37,
+    "reviewed": 37,
+    "verified": 29,
+    "pending": 8,
+    "missingEnFilled": 29,
+    "missingRuFilled": 0,
+    "officialEnglish": 26,
+    "retailerEnglish": 3
+  },
+  "records": [
+    {
+      "productId": "gc002383",
+      "originalName": "Бальзам для губ 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Brazilian Kiss Cupuaçu Lip Butter"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/brazilian-kiss-cupuacu-lip-butter-doce-de-leite",
+      "officialTitle": "Brazilian Kiss Cupuaçu Lip Butter",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 538466713644,
+      "sourceSizes": [
+        "6.2g"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Lip care type is confirmed. Heinemann explicitly calls this lip butter Brazilian Bum Bum 62 Cupuaçu Lip Butter, and its product photo visibly reads BRAZILIAN KISS CUPUAÇU LIP BUTTER / Doce de Leite, exactly the official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "corroboratingSources": [
+        {
+          "url": "https://www.heinemann-shop.com/en/global/sol-de-janeiro/brazilian-bum-bum-62-cupuacu-lip-butter/p/000000000001330089/",
+          "title": "Brazilian Bum Bum 62 Cupuaçu Lip Butter",
+          "sourceKind": "retailer_product_page",
+          "method": "web_page_text_and_product_image",
+          "imageSnapshot": ".unlazy/b05-soldejaneiro/heinemann-lip-butter.jpg"
+        }
+      ],
+      "identityNote": "The retailer 62 label is not asserted to be an official lip-fragrance number. The official lip-butter name is used without adding 62. The lip product is distinct from Jelly Perfume Balm."
+    },
+    {
+      "productId": "gc004162",
+      "originalName": "Парфюмированный бальзам стик 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 62 Jelly Perfume Balm"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-62-jelly-perfume-balm",
+      "officialTitle": "Cheirosa 62™ Jelly Perfume Balm",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7854350794854,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact fragrance number 62 + perfume balm stick type; official description explicitly identifies a twist-up perfume stick, not a lip balm.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc004163",
+      "originalName": "Парфюмированный бальзам стик 68 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 68 Jelly Perfume Balm"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-68-jelly-perfume-balm",
+      "officialTitle": "Cheirosa 68 Jelly Perfume Balm",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7854353481830,
+      "sourceSizes": [
+        "Default Title"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact fragrance number 68 + perfume balm stick type; official description explicitly identifies a twist-up perfume stick, not a lip balm.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc004146",
+      "originalName": "Парфюм 62 миниатюра аромата Sol de Janeiro 8 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro SOL Cheirosa 62 Eau de Parfum"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/sol-cheirosa-62",
+      "officialTitle": "SOL Cheirosa 62™",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 4612203053158,
+      "sourceSizes": [
+        "8ml",
+        "50ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact fragrance number 62 + perfume type + 8ml miniature. Official description identifies Eau de Parfum and lists 8ml.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "8мл"
+        }
+      ],
+      "editionLimitation": "Current official description says a new longer-lasting formula. Only the shared Eau de Parfum name is used; current formula is not transferred to the Grace miniature."
+    },
+    {
+      "productId": "gc001870",
+      "originalName": "Набор для тела 62 лимитка масло мист крем для тела сумка Sol de Janeiro 12 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro The Sol Tote + Body Essentials Set"
+      },
+      "sourceUrl": "https://www.sephora.co.uk/p/sol-de-janeiro-the-sol-tote-body-essentials?curr=GBP",
+      "sourceTitle": "Sol de Janeiro The Sol Tote + Body Essentials Set",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_indexed_product_page",
+      "provenance": "retailer_english",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact four components in Grace: oil, Cheirosa 62 mist, body cream and tote. Sephora and Harrods list Firmeza Oil 12ml, Brazilian Bum Bum Cream 50ml, Cheirosa 62 Mist 90ml and tote; Grace name12ml and variant50мл are consistent component clues, not a total kit volume.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "sourceComponents": [
+        {
+          "name": "Bum Bum Body Firmeza Oil",
+          "size": "12ml"
+        },
+        {
+          "name": "Brazilian Bum Bum Cream",
+          "size": "50ml"
+        },
+        {
+          "name": "Cheirosa 62 Perfume Mist",
+          "size": "90ml"
+        },
+        {
+          "name": "Tote bag"
+        }
+      ],
+      "corroboratingSources": [
+        {
+          "url": "https://www.harrods.com/en-gb/p/sol-de-janeiro-the-sol-tote-plus-body-essentials-set-000000000007799582",
+          "title": "The Sol Tote + Body Essentials Set",
+          "sourceKind": "retailer_product_page",
+          "method": "web_search_indexed_product_page"
+        },
+        {
+          "url": "https://milled.com/soldejaneiro.com/drop-everything-two-exclusive-pre-launch-gifts-tePh2TCWRPE6UhyR",
+          "title": "Limited Edition Sol Tote + Body Essentials Set",
+          "sourceKind": "brand_email_archive_on_third_party",
+          "method": "web_page_text"
+        }
+      ],
+      "editionLimitation": "No release year, tote color, material, design or current availability is inferred. Direct HTTP requests to Sephora/Harrods returned403; names and composition were verified in indexed product pages."
+    },
+    {
+      "productId": "gc001872",
+      "originalName": "Набор для тела мист 59 и крем 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Double Date"
+      },
+      "sourceUrl": "https://www.lookfantastic.com/p/sol-de-janeiro-double-date/16871619/",
+      "sourceTitle": "Exclusive Sol de Janeiro Double Date (Worth £27)",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "direct_http_html_and_web_search",
+      "provenance": "retailer_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/double-date-lookfantastic.html",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact two components: Cheirosa 59 Perfume Mist and Brazilian Bum Bum Cream with Cheirosa 62 scent. This is not the official Mood-Boosting Duo, which pairs mist59 with Delicia Drench butter59.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "sourceComponents": [
+        {
+          "name": "Cheirosa 59 Perfume Mist",
+          "size": "30ml"
+        },
+        {
+          "name": "Brazilian Bum Bum Cream",
+          "size": "50ml"
+        }
+      ],
+      "editionLimitation": "Retailer-specific set name is verified; Grace does not establish exact component sizes or release edition. Worth/pricing language is removed from the display name."
+    },
+    {
+      "productId": "gc003568",
+      "originalName": "Набор из 4 мистов по 91 68 62 59 Sol de Janeiro 30 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Discovery Mist Set"
+      },
+      "sourceUrl": "https://www.lookfantastic.com/p/sol-de-janeiro-discovery-mist-set/17728610/",
+      "sourceTitle": "Sol de Janeiro Discovery Mist Set",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "direct_http_html_and_web_page_text",
+      "provenance": "retailer_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/discovery-lookfantastic.html",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All four explicitly named Grace fragrances match the set: 91,68,62,59, each30ml. This composition differs from the older four-mist set with40 instead of91.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "sourceComponents": [
+        {
+          "name": "Cheirosa 59 Perfume Mist",
+          "size": "30ml"
+        },
+        {
+          "name": "Cheirosa 62 Perfume Mist",
+          "size": "30ml"
+        },
+        {
+          "name": "Cheirosa 68 Perfume Mist",
+          "size": "30ml"
+        },
+        {
+          "name": "Cheirosa 91 Perfume Mist",
+          "size": "30ml"
+        }
+      ],
+      "editionLimitation": "The verified four-fragrance name is used without adding an edition year or promotional sample."
+    },
+    {
+      "productId": "gc003628",
+      "originalName": "Набор парфюмированных мистов для тела и волос 4 Sol de Janeiro 30 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Only four30ml hair/body mists are specified, with no fragrance numbers. At least two documented compositions fit: the Discovery Mist Set with59/62/68/91, and the Cheirosa Perfume Mist Set with40/59/62/68. Cannot transfer the composition of gc003568 to this separate product.",
+      "candidateSources": [
+        {
+          "url": "https://www.lookfantastic.com/p/sol-de-janeiro-discovery-mist-set/17728610/",
+          "title": "Discovery Mist Set",
+          "fragrances": [
+            59,
+            62,
+            68,
+            91
+          ]
+        },
+        {
+          "url": "https://www.asos.com/sol-de-janeiro/sol-de-janeiro-cheirosa-perfume-mist-set-worth-44/prd/207207974",
+          "title": "Cheirosa Perfume Mist Set",
+          "fragrances": [
+            40,
+            59,
+            62,
+            68
+          ]
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc003633",
+      "originalName": "Набор с мистами 5 Sol de Janeiro 30 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Five30ml mists do not identify a unique set. The current official Spritz & Sol contains62/91/59/40/48; an earlier Perfume Mist Discovery Set contains62/68/40/59/87. Grace provides no fragrance list or packaging to distinguish editions.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/spritz-sol",
+          "title": "Spritz & Sol",
+          "fragrances": [
+            62,
+            91,
+            59,
+            40,
+            48
+          ]
+        },
+        {
+          "url": "https://subscriptionboxramblings.com/2024/04/sol-de-janeiro-perfume-mist-discovery-set-now-available-online/",
+          "title": "Perfume Mist Discovery Set",
+          "fragrances": [
+            62,
+            68,
+            40,
+            59,
+            87
+          ],
+          "sourceKind": "third_party_historical_report"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc003968",
+      "originalName": "Отливант Парфюмированный мист для тела и волос Sol De Janeiro \"59\"",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 59 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-59-perfume-mist",
+      "officialTitle": "Cheirosa 59 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6942033313894,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 59 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc003969",
+      "originalName": "Отливант Парфюмированный мист для тела и волос 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 62 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-62-hair-body-fragrance-mist",
+      "officialTitle": "Cheirosa 62™ Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6562357117030,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 62 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc003970",
+      "originalName": "Отливант Парфюмированный мист для тела и волос 68 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 68 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-68-perfume-mist",
+      "officialTitle": "Cheirosa 68 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6715103903846,
+      "sourceSizes": [
+        "240ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 68 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc003971",
+      "originalName": "Отливант Парфюмированный мист для тела и волос Sol De Janeiro \"71\"",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 71 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-71-body-fragrance-mist",
+      "officialTitle": "Cheirosa 71 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 4917752103014,
+      "sourceSizes": [
+        "240ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 71 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc003972",
+      "originalName": "Отливант Парфюмированный мист для тела и волос 76 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 76 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-76-perfume-mist",
+      "officialTitle": "Cheirosa 76 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7215706767462,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 76 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "5 мл"
+        },
+        {
+          "label": "10 мл"
+        },
+        {
+          "label": "20 мл"
+        },
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc003973",
+      "originalName": "Отливант Парфюмированный мист для тела и волос 91 Sol de Janeiro 1 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 91 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-91-perfume-mist",
+      "officialTitle": "Cheirosa 91 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7790428487782,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 91 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "1мл"
+        }
+      ],
+      "decantLimitation": "Official source verifies the fragrance family name only. The Grace item is a decant; no manufacturer-made miniature or original bottle is claimed."
+    },
+    {
+      "productId": "gc004161",
+      "originalName": "Парфюмированные мисты для тела и волос по Sol de Janeiro 30 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The source says only hair/body perfume mists at30ml, with no scent number and no number of bottles. Official30ml products exist for62,68,59,87 and others. It is not possible to determine whether this is one mini, an assortment or a gift set.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/free-30ml-brazilian-crush-cheirosa-62-perfume-mist",
+          "title": "Free30ml Cheirosa62 Perfume Mist"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/cheirosa-68-beija-flor™-perfume-mist-30ml",
+          "title": "Cheirosa68 Perfume Mist30ml"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ]
+    },
+    {
+      "productId": "parent-0252",
+      "originalName": "Парфюмированный мист для волос и тела 87 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 87 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-87-rio-radiance-perfume-mist",
+      "officialTitle": "Cheirosa 87 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6847424233574,
+      "sourceSizes": [
+        "240ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 87 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        },
+        {
+          "label": "90 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc004178",
+      "originalName": "Парфюмированный мист для тела и волос 59 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 59 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-59-perfume-mist",
+      "officialTitle": "Cheirosa 59 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6942033313894,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 59 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ]
+    },
+    {
+      "productId": "parent-0253",
+      "originalName": "Парфюмированный мист для тела и волос 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 62 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-62-hair-body-fragrance-mist",
+      "officialTitle": "Cheirosa 62™ Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6562357117030,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 62 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        },
+        {
+          "label": "90 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc004181",
+      "originalName": "Парфюмированный мист для тела и волос 68 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 68 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-68-perfume-mist",
+      "officialTitle": "Cheirosa 68 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6715103903846,
+      "sourceSizes": [
+        "240ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 68 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ]
+    },
+    {
+      "productId": "parent-0254",
+      "originalName": "Парфюмированный мист для тела и волос 71 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 71 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-71-body-fragrance-mist",
+      "officialTitle": "Cheirosa 71 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 4917752103014,
+      "sourceSizes": [
+        "240ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 71 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        },
+        {
+          "label": "90 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc004184",
+      "originalName": "Парфюмированный мист для тела и волос 76 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 76 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-76-perfume-mist",
+      "officialTitle": "Cheirosa 76 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7215706767462,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 76 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ]
+    },
+    {
+      "productId": "parent-0255",
+      "originalName": "Парфюмированный мист для тела и волос 91 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 91 Perfume Mist"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/cheirosa-91-perfume-mist",
+      "officialTitle": "Cheirosa 91 Perfume Mist",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7790428487782,
+      "sourceSizes": [
+        "240ml",
+        "90ml",
+        "Refill (240ml)"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cheirosa 91 + hair/body perfume mist type. Uses the standard Perfume Mist title; no Intense modifier or Eau de Parfum concentration is introduced.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        },
+        {
+          "label": "90 мл"
+        }
+      ]
+    },
+    {
+      "productId": "parent-0276",
+      "originalName": "Шампунь для волос 62 Sol de Janeiro",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Shampoo"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/brazilian-joia-strengthening-smoothing-shampoo",
+      "officialTitle": "Brazilian Joia™ Strengthening + Smoothing Shampoo",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 4400320905318,
+      "sourceSizes": [
+        "295ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Shampoo type + Cheirosa 62 scent confirmed in the official product page fragrance section.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "295 мл"
+        },
+        {
+          "label": "90 мл"
+        }
+      ],
+      "corroboratingSnapshot": ".unlazy/b05-soldejaneiro/brazilian-joia-strengthening-smoothing-shampoo.html",
+      "editionLimitation": "Official copy calls the formula new and improved; this proposal carries only the product-family name, not current formula claims."
+    },
+    {
+      "productId": "gc003034",
+      "originalName": "Кондиционер для волос 62 Sol de Janeiro 90 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Conditioner"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/brazilian-joia-strengthening-smoothing-conditioner",
+      "officialTitle": "Brazilian Joia™ Strengthening + Smoothing Conditioner",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 4400331817062,
+      "sourceSizes": [
+        "295ml",
+        "90ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Rinse-out conditioner type and Cheirosa 62 scent confirmed on the official page; official 90ml variant matches the name clue. The distinct Milky Leave-In Conditioner has 60/210ml source variants and a leave-in type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "90мл"
+        }
+      ],
+      "corroboratingSnapshot": ".unlazy/b05-soldejaneiro/brazilian-joia-strengthening-smoothing-conditioner.html",
+      "editionLimitation": "Official copy calls the formula new and improved; this proposal carries only the product-family name, not current formula claims."
+    },
+    {
+      "productId": "gc001868",
+      "originalName": "Крем для тела 68 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Beija Flor Elasti-Cream"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/beija-flor-elasti-cream",
+      "officialTitle": "Beija Flor™ Elasti-Cream",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6694127632486,
+      "sourceSizes": [
+        "240ml",
+        "150ml",
+        "75ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official body cream description explicitly identifies Cheirosa 68; type, named scent and 240ml source variant match the Grace clues.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc001869",
+      "originalName": "Крем для тела 91 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Rosa Charmosa Dewy Cream"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/rosa-charmosa-dewy-cream",
+      "officialTitle": "Rosa Charmosa™ Dewy Cream",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7790441431142,
+      "sourceSizes": [
+        "240ml",
+        "75ml"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official body cream description explicitly identifies Cheirosa 91; type, named scent and 240ml source variant match the Grace clues.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc003157",
+      "originalName": "Крем для тела с сиянием 71 Sol de Janeiro 240 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Cheirosa 71 Body Cream"
+      },
+      "sourceUrl": "https://soldejaneiro.com/blogs/body-care/the-return-of-cheirosa-71-body-cream",
+      "officialTitle": "Cheirosa 71 Body Cream",
+      "sourceArticleTitle": "The Return of Cheirosa 71 Body Cream",
+      "sourceKind": "official_brand_article",
+      "sourceMethod": "direct_http_html_and_web_search",
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/cream71-official.html",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official article explicitly names Cheirosa 71 Body Cream and describes a soft golden shimmer, matching Grace cream + 71 + shimmer.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "240 мл"
+        }
+      ],
+      "editionLimitation": "The article describes a limited return, but no year, edition, formula or current availability is added to the Grace name."
+    },
+    {
+      "productId": "gc003494",
+      "originalName": "Молочко для тела 62 крем или лосьон для тела Sol de Janeiro 400 мл",
+      "decision": "pending",
+      "copy": {},
+      "reason": "The Grace description lotion/milk62,400ml fits two current official products: Body Badalada Vitamin-Infused Lotion and Limited Edition Body Badalada Daily Glow Lotion. Both carry Cheirosa62 and400ml. There is no subline name, shimmer clue or photo to choose a formula/edition.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/body-badalada-lotion",
+          "title": "Body Badalada Vitamin-Infused Lotion",
+          "fragrance": 62,
+          "size": "400ml"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/body-badalada-daily-glow-lotion",
+          "title": "Limited Edition Body Badalada Daily Glow Lotion",
+          "fragrance": 62,
+          "size": "400ml"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ]
+    },
+    {
+      "productId": "gc004165",
+      "originalName": "Парфюмированный дезодорант 59 Sol de Janeiro 57 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Rio Deo Aluminum-Free Deodorant Cheirosa 59"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/rio-deo-aluminum-free-deodorant-cheirosa-59",
+      "officialTitle": "Rio Deo Aluminum-Free Deodorant Cheirosa 59",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 7450758676582,
+      "sourceSizes": [
+        "2oz",
+        "2oz Refill"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact deodorant type and Cheirosa 59 number.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc004166",
+      "originalName": "Парфюмированный дезодорант 62 Sol de Janeiro 57 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Rio Deo Aluminum-Free Deodorant Cheirosa 62"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/rio-deo-aluminum-free-deodorant",
+      "officialTitle": "Rio Deo Aluminum-Free Deodorant Cheirosa 62™",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6568890368102,
+      "sourceSizes": [
+        "2oz",
+        "2oz Refill"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact deodorant type and Cheirosa 62 number.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc004167",
+      "originalName": "Парфюмированный дезодорант 68 Sol de Janeiro 57 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Rio Deo Aluminum-Free Deodorant Cheirosa 68"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/rio-deo-aluminum-free-deodorant-cheirosa-68",
+      "officialTitle": "Rio Deo Aluminum-Free Deodorant Cheirosa 68",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6866563465318,
+      "sourceSizes": [
+        "2oz",
+        "2oz Refill"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact deodorant type and Cheirosa 68 number.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc004168",
+      "originalName": "Парфюмированный дезодорант красный Sol de Janeiro 57 г",
+      "decision": "verified",
+      "copy": {
+        "en": "Sol de Janeiro Rio Deo Aluminum-Free Deodorant Cheirosa 40"
+      },
+      "sourceUrl": "https://soldejaneiro.com/products/rio-deo-aluminum-free-deodorant-cheirosa-40",
+      "officialTitle": "Rio Deo Aluminum-Free Deodorant Cheirosa 40",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "direct_http_public_json",
+      "sourceProductId": 6705548558438,
+      "sourceSizes": [
+        "2oz",
+        "2oz Refill"
+      ],
+      "provenance": "official_english",
+      "evidenceSnapshot": ".unlazy/b05-soldejaneiro/official-feed-1.json",
+      "identityBasis": {
+        "brand": "Sol de Janeiro",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "The Grace red deodorant 57g label is explicitly bridged by the ONLY retailer product named красный Bom Dia Deodorant 57g. Sephora explicitly identifies the coral-red Bom Dia line as Cheirosa 40 and lists its 57g Rio Deo; the manufacturer then verifies the English deodorant title.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Name identity only. Grace variants, original names, volume labels, formulation, packaging and edition are not changed. Manufacturer sizes do not prove a commercial SKU match."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "corroboratingSources": [
+        {
+          "url": "https://only.kz/catalog/uhod-za-telom/dezodoranty/sol-de-janeiro-krasnyy-bom-dia-deodorant-57g",
+          "title": "SOL DE JANEIRO красный Bom Dia Deodorant 57g",
+          "sourceKind": "retailer_product_page",
+          "method": "direct_http_html",
+          "snapshot": ".unlazy/b05-soldejaneiro/red-only.html"
+        },
+        {
+          "url": "https://www.sephora.com/buy/coral-red-sol-de-janeiro-cheirosa-40-bom-dia-bright",
+          "title": "Coral Red Sol de Janeiro Cheirosa 40 - Bom Dia Bright",
+          "sourceKind": "retailer_collection_page",
+          "method": "web_page_text"
+        }
+      ],
+      "identityNote": "Number 40 is absent from Grace. Its addition relies on the explicit retailer red/Bom Dia/Cheirosa 40 label bridge, not on guessing from an unseen Grace image. Packaging and actual stock authenticity are not verified."
+    },
+    {
+      "productId": "gc001871",
+      "originalName": "Набор для тела Красный-40 Sol de Janeiro",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Body set 40 / red identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/bom-dia-bright-jet-set",
+          "title": "Bom Dia Bright™ Jet Set",
+          "sourceProductId": 6786635169894,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/bom-dia-bright-set-online-exclusive",
+          "title": "Bom Dia Bright™ Set | Online Exclusive",
+          "sourceProductId": 6644732199014,
+          "sourceKind": "official_product_feed"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc001873",
+      "originalName": "Набор для тела Оранжевый-62 Sol de Janeiro",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Body set 62 / orange identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/bum-bum-jet-set",
+          "title": "Bum Bum Jet Set",
+          "sourceProductId": 1682283528294,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/hydrating-jet-set",
+          "title": "Hydrating Jet Set",
+          "sourceProductId": 7991230627942,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/brazilian-icons-duo-online-exclusive",
+          "title": "Brazilian Icons Duo | Online Exclusive",
+          "sourceProductId": 6745752436838,
+          "sourceKind": "official_product_feed"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc001874",
+      "originalName": "Набор для тела Розовый-68 Sol de Janeiro",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Body set 68 / pink identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/beija-flor-jet-set",
+          "title": "Beija Flor™ Jet Set",
+          "sourceProductId": 6866562220134,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/beija-flor-set-online-exclusive",
+          "title": "Beija Flor™ Duo Set | Online Exclusive",
+          "sourceProductId": 6717965074534,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/bejia-flor-body-routine-set-online-exclusive",
+          "title": "Beija Flor™ Body Routine Set | Online Exclusive",
+          "sourceProductId": 6868617232486,
+          "sourceKind": "official_product_feed"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    },
+    {
+      "productId": "gc001875",
+      "originalName": "Набор для тела Фиолетовый-59 Sol de Janeiro",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Body set 59 / purple identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+      "candidateSources": [
+        {
+          "url": "https://soldejaneiro.com/products/delicia-drench-jet-set",
+          "title": "Delícia Drench™ Jet Set",
+          "sourceProductId": 7432291713126,
+          "sourceKind": "official_product_feed"
+        },
+        {
+          "url": "https://soldejaneiro.com/products/mood-boosting-duo",
+          "title": "Mood-Boosting Duo | Online Exclusive",
+          "sourceProductId": 6945695596646,
+          "sourceKind": "official_product_feed"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "A distinguishing subline, exact set name/composition, fragrance list or original product photo is absent. Internal GC identifiers, price and neighbouring rows are not proof."
+      },
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ]
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:26:24.955Z"
+}

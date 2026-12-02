@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "scope": "Four actual DOM failures only. Original beforeRu/provenance retained in ledger history. No CSS change.",
+  "records": [
+    {
+      "productId": "gc000774",
+      "originalName": "Шампунь для поврежденных и окрашенных волос восстанавливающий Ecolab 250 мл",
+      "originalRu": "Шампунь для поврежденных и окрашенных волос восстанавливающий",
+      "shortRu": "Восстанавливающий шампунь",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Independent DOM at761 CSSpx with15px reserved scrollbar found3lines. Semantic reduction retains source product type/benefit; exact English identity completed where needed.",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "proposal": "docs/content/b05-ru-shortcopy-batch02.json",
+      "applied": true,
+      "beforeCopyExists": false,
+      "previousShortRu": "Восстанавливающий шампунь для волос"
+    },
+    {
+      "productId": "gc000776",
+      "originalName": "Шампунь для чувствительной кожи головы бережный уход Ecolab 250 мл",
+      "originalRu": "Шампунь для чувствительной кожи головы бережный уход",
+      "shortRu": "Бережный шампунь",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Independent DOM at761 CSSpx with15px reserved scrollbar found3lines. Semantic reduction retains source product type/benefit; exact English identity completed where needed.",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "proposal": "docs/content/b05-ru-shortcopy-batch02.json",
+      "applied": true,
+      "beforeCopyExists": false,
+      "previousShortRu": "Шампунь для чувствительной кожи"
+    },
+    {
+      "productId": "gc000795",
+      "originalName": "Маска-пленка с ласточкином гнездом Elizavecca",
+      "originalRu": "Маска-пленка с ласточкином гнездом",
+      "shortRu": "Маска-плёнка для лица",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Independent DOM at761 CSSpx with15px reserved scrollbar found3lines. Semantic reduction retains source product type/benefit; exact English identity completed where needed.",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "proposal": "docs/content/b05-ru-shortcopy-batch02.json",
+      "applied": true,
+      "beforeCopyExists": false,
+      "previousShortRu": "Маска с ласточкиным гнездом"
+    },
+    {
+      "productId": "gc000890",
+      "originalName": "Питательный крем для чувствительной и склонной к аллергическим реакциям кожи Eveline Cosmetics 200 мл",
+      "originalRu": "Питательный крем для чувствительной и склонной к аллергическим реакциям кожи",
+      "shortRu": "Питательный крем для лица",
+      "beforeRu": null,
+      "source": "existing_catalog_russian_name",
+      "reason": "Independent DOM at761 CSSpx with15px reserved scrollbar found3lines. Semantic reduction retains source product type/benefit; exact English identity completed where needed.",
+      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "proposal": "docs/content/b05-ru-shortcopy-batch02.json",
+      "applied": true,
+      "beforeCopyExists": false,
+      "previousShortRu": "Крем для чувствительной кожи"
+    }
+  ],
+  "summary": {
+    "reviewed": 4,
+    "fitPass": 4,
+    "overflow": 0
+  },
+  "measuredAt": "2026-12-02T21:38:20.884Z"
+}

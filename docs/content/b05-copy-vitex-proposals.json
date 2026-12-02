@@ -1,0 +1,834 @@
+{
+  "schemaVersion": 1,
+  "brand": "Vitex",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "A9 inventory missing fields only; EN proposals only. Existing RU and catalog data unchanged.",
+  "method": "Official English product pages first; exact externally verified Russian title translated where English was unavailable. Manual name identity review, not SKU matching.",
+  "evidenceLimitations": [
+    "Current official catalog omits some legacy products; retailer/distributor indexed titles are explicitly labeled.",
+    "Generic micellar and eye-care records remain pending. Volumes and formulas are not verified or changed."
+  ],
+  "summary": {
+    "total": 29,
+    "reviewed": 29,
+    "verified": 27,
+    "pending": 2,
+    "missingEnFilled": 27,
+    "missingRuFilled": 0,
+    "officialEnglish": 15,
+    "translatedVerifiedRussian": 12
+  },
+  "records": [
+    {
+      "productId": "gc002066",
+      "originalName": "Идеальное Отбеливание сыворотка-корректор для лица интенсивная Vitex 30 мл",
+      "graceSizes": [
+        {
+          "label": "30мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Ideal Whitening Intensive Facial Corrector Serum"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://beautyvit.ru/catalog/ukhod/dlya_litsa/syvorotki_essentsii/intensivnaya_syvorotka_korrektor_dlya_litsa_idealnoe_otbelivanie_30ml/",
+      "sourceTitle": "Интенсивная сыворотка-корректор для лица Идеальное Отбеливание 30мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Интенсивная сыворотка-корректор для лица Идеальное Отбеливание 30мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002074",
+      "originalName": "Секреты Азии Идеальная кожа Маска-корректор против морщин для лица шеи и декольте Vitex 100 мл",
+      "graceSizes": [
+        {
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Perfect Skin Anti-Wrinkle Mask-Corrector for Face, Neck and Decollete"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://ekb.belrus-shop.ru/sekrety-azii-idealnaya-koga-maska-korrektor-protiv-morschin-dlya-litsa-shei-i-dekolte-100ml",
+      "sourceTitle": "Маска-корректор против морщин для лица, шеи и декольте Витэкс Секреты Азии Идеальная кожа 100 мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Маска-корректор против морщин для лица, шеи и декольте Витэкс Секреты Азии Идеальная кожа 100 мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002532",
+      "originalName": "Косметолог и Я 2* МАСКА-КОРРЕКТОР для лица шеи и декольте ПРОТИВ МОРЩИН Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Anti-Wrinkle Mask-Corrector for Face, Neck and Decollete in Sachet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/facial-care/anti-wrinkle-mask-corrector-for-face-neck-and-d-collet-in-sachet.html",
+      "sourceTitle": "Anti-Wrinkle Mask-Corrector for Face, Neck and Decollete in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Anti-Wrinkle Mask-Corrector for Face, Neck and Decollete in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002052",
+      "originalName": "Блеск и Питание Спрей-сияние для волос масло арганы и жидкий шелк Vitex 75 мл",
+      "graceSizes": [
+        {
+          "label": "75мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Glitter and Nutrition Argan Oil Shine Spray for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/sprei-toniki-losony/argan-oil-shine-spray-for-all-hair-types.html",
+      "sourceTitle": "Argan Oil Shine Spray for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Argan Oil Shine Spray for All Hair Types",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Grace includes liquid silk in the series wording. The current official spray title is Argan Oil Shine Spray; no additional ingredient claim is transferred."
+      }
+    },
+    {
+      "productId": "gc002053",
+      "originalName": "Блеск и Питание Шампунь-сияние масло арганы и жидкий шелк Vitex 400 мл",
+      "graceSizes": [
+        {
+          "label": "400мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Glitter and Nutrition Argan Oil + Liquid Silk Shine Shampoo for All Hair Types"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/argan-oil-liquid-silk-shine-shampoo-for-all-hair-types.html",
+      "sourceTitle": "Argan Oil + Liquid Silk Shine Shampoo for All Hair Types",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Argan Oil + Liquid Silk Shine Shampoo for All Hair Types",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002073",
+      "originalName": "Секреты Азии Идеальная кожа Гель-масло гидрофильное для глубокого очищения кожи Vitex 75 мл",
+      "graceSizes": [
+        {
+          "label": "75мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Perfect Skin Hydrophilic Gel-Oil for Deep Skin Cleansing"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://www.wbc-c.ru/shop/facials/goods/i-have-combo-skin-secrets-of-asian-ideal-skin-the-hydrophilic-gel-oil-dgl-cleanse-75ml",
+      "sourceTitle": "Витэкс Секреты Азии Идеальная Кожа Гель-масло Гидрофильное для глубокого очищения 75мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Витэкс Секреты Азии Идеальная Кожа Гель-масло Гидрофильное для глубокого очищения 75мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002072",
+      "originalName": "Пенка для умывания Грейпфрут и зеленый чай очищающая для жирной кожи Vitex 275 мл",
+      "graceSizes": [
+        {
+          "label": "275мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Grapefruit and Green Tea Cleansing Face Foam for Oily Skin"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://sct.ru/detail/255668",
+      "sourceTitle": "Пенка для умывания Biтэкс, Грейпфрут и зеленый чай, для жирной кожи, 275 мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Пенка для умывания Biтэкс, Грейпфрут и зеленый чай, для жирной кожи, 275 мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002075",
+      "originalName": "Мицеллярное средство Vitex 150 мл",
+      "graceSizes": [
+        {
+          "label": "150мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Исходное название содержит только «Мицеллярное средство» и объём 150 мл. Нет серии, точного типа (вода/молочко/демакияж), фото или изготовительского кода. У Vitex есть несколько средств этого объёма; объём не определяет имя.",
+      "candidateSources": [
+        {
+          "url": "https://www.flip.kz/catalog/mitsellyarnaya-voda-viteks",
+          "title": "Perfect Skin Мицеллярный демакияж Очищение и сужение пор 150 мл"
+        },
+        {
+          "url": "https://belitavitex.co.uk/shop/face-care-products/face-micellar-milk/",
+          "title": "Hyaluron LIFT Мицеллярное молочко для лица 150 мл"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "Unique manufacturer product name and line"
+      }
+    },
+    {
+      "productId": "gc002049",
+      "originalName": "Баня Сауна Массаж Крем антицеллюлитный массажный Vitex 200 мл",
+      "graceSizes": [
+        {
+          "label": "200мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Sauna, Massage Anti-Cellulite Massage Cream"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/ukhod-za-telom/701.html",
+      "sourceTitle": "Sauna, massage Anti-cellulite massage CREAM",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Sauna, massage Anti-cellulite massage CREAM",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002064",
+      "originalName": "Идеальное Отбеливание крем ночной для лица Vitex 50 мл",
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Ideal Whitening Smart Whitening Night Facial Cream against Freckles and Pigment Spots"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/kremy-nochnye/1103.html",
+      "sourceTitle": "Smart Whitening Night Facial Cream against Freckles and Pigment Spots",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Smart Whitening Night Facial Cream against Freckles and Pigment Spots",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002076",
+      "originalName": "Секреты Азии Идеальная кожа Пенка-крем для лица очищающая Vitex 175 мл",
+      "graceSizes": [
+        {
+          "label": "175мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Facial Cleansing Cream Foam"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://belita.by/katalog/sredstva-dlya-ochishcheniya/ochishchayushchaya-krem-penka-dlya-litsa.html",
+      "sourceTitle": "ОЧИЩАЮЩАЯ КРЕМ-ПЕНКА для лица со щеточкой",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "ruOriginal": "ОЧИЩАЮЩАЯ КРЕМ-ПЕНКА для лица со щеточкой",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Official Russian text explicitly states two versions: foaming dispenser and silicone massage brush. The common cleansing cream-foam name is verified; Grace does not state the dispenser, so neither version is added."
+      }
+    },
+    {
+      "productId": "gc002080",
+      "originalName": "Секреты Азии Пенка-Крем очищающая для лица со щеткой Vitex 175 мл",
+      "graceSizes": [
+        {
+          "label": "175мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Facial Cleansing Cream Foam with Massage Brush"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/sredstva-dlya-ochishcheniya/facial-cleansing-cream-foam-with-massage-brush.html",
+      "sourceTitle": "FACIAL CLEANSING CREAM FOAM with massage brush",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "FACIAL CLEANSING CREAM FOAM with massage brush",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002081",
+      "originalName": "Средство для кожи вокруг глаз Vitex",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В Grace указано лишь «Средство для кожи вокруг глаз Vitex», без типа, серии, возраста, объёма и фото. Кремы, сыворотки и крем-гели разных серий не могут быть выбраны по этой записи.",
+      "candidateSources": [
+        {
+          "url": "https://www.krasotkapro.ru/catalog/brand/viteks/",
+          "title": "Vitex Skin AHA Clinic Крем-компресс для кожи вокруг глаз"
+        },
+        {
+          "url": "https://www.krasotkapro.ru/catalog/ukhod_za_litsom_1/brand-is-viteks/",
+          "title": "Vitex LikeMe Крем-гель для лица и кожи вокруг глаз"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "missingEvidence": "Unique manufacturer product name and line"
+      }
+    },
+    {
+      "productId": "gc002050",
+      "originalName": "Баня Сауна Массаж Маска для очистки пор лица и тела Vitex 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Sauna, Massage Pore-Cleansing Mask for Face and Body"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://www.wbc-c.ru/shop/body-care/goods/item_12674",
+      "sourceTitle": "Витэкс Баня-Сауна-Массаж МАСКА для очищения пор (лицо + тело) 200 мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Витэкс Баня-Сауна-Массаж МАСКА для очищения пор (лицо + тело) 200 мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002065",
+      "originalName": "Идеальное Отбеливание маска для лица Vitex 100 мл",
+      "graceSizes": [
+        {
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Ideal Whitening Facial Whitening Mask"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://beautyvit.ru/catalog/ukhod/dlya_litsa/maski_dlya_lica/otbelivayushchaya_maska_dlya_litsa_idealnoe_otbelivanie_100ml/",
+      "sourceTitle": "Отбеливающая маска для лица Идеальное Отбеливание 100мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Отбеливающая маска для лица Идеальное Отбеливание 100мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002069",
+      "originalName": "КосметологиЯ Крем-Маска для лица отбеливающая Обновление и Сияние Vitex 75 мл",
+      "graceSizes": [
+        {
+          "label": "75 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Rejuvenation and Radiance Whitening Facial Cream-Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/maski-2/rejuvenation-and-radiance-whitening-facial-cream-mask.html",
+      "sourceTitle": "Rejuvenation and Radiance Whitening Facial Cream-Mask",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Rejuvenation and Radiance Whitening Facial Cream-Mask",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002070",
+      "originalName": "КосметологиЯ Маска для лица термальная согревающая Упругость и Питание Vitex 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Elasticity and Nourishment Thermal Heating Facial Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/facial-care/elasticity-and-nourishment-thermal-heating-facial-mask-in-sachet.html",
+      "sourceTitle": "Elasticity and Nourishment Thermal Heating Facial Mask in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Elasticity and Nourishment Thermal Heating Facial Mask in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "The official English page covers the same named thermal heating mask in sachet; only the name identity is used. Grace 100 ml packaging and formula are not verified; the sachet qualifier is not transferred."
+      }
+    },
+    {
+      "productId": "gc002071",
+      "originalName": "КосметологиЯ Маска-желе для лица охлаждающая Живительное увлажнение Vitex 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Life-Giving Moisturizing Cooling Facial Mask-Jelly"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/maski-2/life-giving-moisturizing-cooling-facial-mask-jelly-.html",
+      "sourceTitle": "Life-Giving Moisturizing Cooling Facial Mask-Jelly",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Life-Giving Moisturizing Cooling Facial Mask-Jelly",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000029",
+      "originalName": "Косметолог и Я 2* МАСКА для лица ОБНОВЛЯЮЩАЯ Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Renewal Face Mask for Skin with Enlarged Pores and Signs of Couperosis in Sachet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/maski-2/renewal-face-mask-for-skin-with-enlarged-pores-and-signs-of-couperosis-in-sachet.html",
+      "sourceTitle": "Renewal Face Mask for Skin with Enlarged Pores and Signs of Couperosis in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Renewal Face Mask for Skin with Enlarged Pores and Signs of Couperosis in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc000030",
+      "originalName": "Косметолог и Я 2* МАСКА для лица СОГРЕВАЮЩАЯ Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Elasticity and Nourishment Thermal Heating Facial Mask in Sachet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/facial-care/elasticity-and-nourishment-thermal-heating-facial-mask-in-sachet.html",
+      "sourceTitle": "Elasticity and Nourishment Thermal Heating Facial Mask in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Elasticity and Nourishment Thermal Heating Facial Mask in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002531",
+      "originalName": "Косметолог и Я 2* маска-желе для лица ОХЛАЖДАЮЩАЯ Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Life-Giving Moisturizing Cooling Facial Mask-Jelly in Sachet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/facial-care/life-giving-moisturizing-cooling-facial-mask-jelly-in-sachet.html",
+      "sourceTitle": "Life-Giving Moisturizing Cooling Facial Mask-Jelly in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Life-Giving Moisturizing Cooling Facial Mask-Jelly in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002533",
+      "originalName": "Косметолог и Я 2* МАСКА-ПИЛИНГ для лица АКТИВНАЯ Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Active Facial Peeling Mask"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://uteka.ru/product/viteks-kosmetologiya-maska-piling-aktivnayakrem-uspokaivayushhiy-412199/",
+      "sourceTitle": "Витэкс КосметологиЯ Маска-пилинг активная+крем успокаивающий, SPF15, 7 мл, 2 шт.",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Витэкс КосметологиЯ Маска-пилинг активная+крем успокаивающий, SPF15, 7 мл, 2 шт.",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Source identifies the active peeling mask paired with a soothing cream. Only the mask explicitly named in Grace is retained; no cream, SPF or kit contents are added."
+      }
+    },
+    {
+      "productId": "gc002067",
+      "originalName": "Идеальное Отбеливание тоник-пилинг для лица отбеливающий Vitex 150 мл",
+      "graceSizes": [
+        {
+          "label": "150мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Ideal Whitening Smart Whitening Facial Peel Tonic against Freckles and Pigment Spots"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/toniki-losony/smart-whitening-facial-peel-tonic-against-freckles-and-pigment-spots.html",
+      "sourceTitle": "Smart Whitening Facial Peel Tonic against Freckles and Pigment Spots",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Smart Whitening Facial Peel Tonic against Freckles and Pigment Spots",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002077",
+      "originalName": "Секреты Азии Идеальная кожа Пилинг-эксфолиант для лица безабразивный Vitex 75 мл",
+      "graceSizes": [
+        {
+          "label": "75мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Non-Abrasive Facial Peeling Exfoliant"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://beautyvit.ru/catalog/ukhod/dlya_litsa/piling_ochishchenie/piling_eksfoliant_dlya_litsa_sekrety_azii_bezabrazivnyy_75_ml/",
+      "sourceTitle": "Пилинг-эксфолиант для лица Секреты Азии Безабразивный 75 мл",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Пилинг-эксфолиант для лица Секреты Азии Безабразивный 75 мл",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002534",
+      "originalName": "Косметолог и Я 2* МАСКА-СКРАБ для лица ПОЛИРУЮЩАЯ Vitex 7 мл",
+      "graceSizes": [
+        {
+          "label": "7мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex COSMETOLOGIST&ME Polishing Facial Mask-Scrub with Activated Carbon in Sachet"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/facial-care/polishing-facial-mask-scrub-with-activated-carbon-in-sachet.html",
+      "sourceTitle": "Polishing Facial Mask-Scrub with Activated Carbon in sachet",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Polishing Facial Mask-Scrub with Activated Carbon in sachet",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002068",
+      "originalName": "Кашемир Шампунь суперочищение Vitex 500 мл",
+      "graceSizes": [
+        {
+          "label": "500мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Cashmere Supercleansing Shampoo with Cashmere and AHA-Fruit Acids"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://belita.by/en/katalog/shampuni/1012.html",
+      "sourceTitle": "Supercleansing SHAMPOO with cashmere and AHA-fruit acids for greasy hair and quickly greased hair",
+      "sourceKind": "official_product",
+      "sourceMethod": "live_official_product_page",
+      "officialTitle": "Supercleansing SHAMPOO with cashmere and AHA-fruit acids for greasy hair and quickly greased hair",
+      "evidenceSnapshot": ".unlazy/b05-vitex/official-product-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Only product-name identity is verified. Formula, edition, exact SKU and current availability are not established."
+      }
+    },
+    {
+      "productId": "gc002079",
+      "originalName": "Секреты Азии Идеальные волосы Шампунь для волос Роскошное сияние и гладкость Vitex 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Luxurious Shine and Smoothness Hair Shampoo"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://belkosmetika.kz/linii-kosmetiki/asian-secrets",
+      "sourceTitle": "Шампунь для волос «Роскошное сияние и гладкость» — Asian secrets",
+      "sourceKind": "distributor_catalog",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Шампунь для волос «Роскошное сияние и гладкость» — Asian secrets",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Regional distributor catalog; official manufacturer English title for this item absent from the current catalog was not located."
+      }
+    },
+    {
+      "productId": "gc002078",
+      "originalName": "Секреты Азии Идеальные волосы Бальзам для волос Роскошное сияние и гладкость Vitex 300 мл",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex Asian Secrets Luxurious Shine and Smoothness Hair Balm"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://belkosmetika.kz/linii-kosmetiki/asian-secrets",
+      "sourceTitle": "Бальзам для волос «Роскошное сияние и гладкость» — Asian secrets",
+      "sourceKind": "distributor_catalog",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Бальзам для волос «Роскошное сияние и гладкость» — Asian secrets",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Regional distributor catalog; official manufacturer English title for this item absent from the current catalog was not located."
+      }
+    },
+    {
+      "productId": "gc002543",
+      "originalName": "Кисть косметическая для бровей синтетический ворс Vitex 12 Двухсторонняя",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Vitex No. 12 Double-Ended Synthetic Eyebrow Brush"
+      },
+      "provenance": "translated_verified_russian",
+      "sourceUrl": "https://olcha.uz/ru/product/view/kist-dlya-brovei-vitex-dvuxstoronnyaya-sinteticeskii-vors-12-viteks1m-ut-00000477o16bn",
+      "sourceTitle": "Кисть для бровей VITEX двухсторонняя (синтетический ворс) №12",
+      "sourceKind": "retailer_product",
+      "sourceMethod": "web_indexed_product_or_catalog_page",
+      "ruOriginal": "Кисть для бровей VITEX двухсторонняя (синтетический ворс) №12",
+      "evidenceSnapshot": ".unlazy/b05-vitex/indexed-source-evidence.json",
+      "identityBasis": {
+        "brand": "Vitex",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manually matched brand, named line and product type/function; no price or SKU inference.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Exact brush number, use, double-ended form and synthetic bristles match; unrelated retailer stock code is not transferred."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:35:42.102Z"
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "scope": "Two exact English identities needed to safely shorten four DOM-failing RU descriptions.",
+  "records": [
+    {
+      "productId": "gc000795",
+      "originalName": "Маска-пленка с ласточкином гнездом Elizavecca",
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Gold CF-Nest Collagen Jella Pack Mask"
+      },
+      "provenance": "official_english",
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=678",
+      "officialTitle": "Elizavecca Gold CF-Nest Collagen Jella Pack Mask",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "web_open_exact_product_name_table",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Official table exact English name; page explicitly says peel-off and swiftlet nest extract. Exact original Russian type and distinguishing ingredient.",
+        "sizeStatus": "size_not_verified"
+      },
+      "dependency": "Apply paired RU in b05-ru-shortcopy-narrow-corrections.json; no generic-only identity."
+    },
+    {
+      "productId": "gc000890",
+      "originalName": "Питательный крем для чувствительной и склонной к аллергическим реакциям кожи Eveline Cosmetics 200 мл",
+      "decision": "verified",
+      "copy": {
+        "en": "Eveline Cosmetics Extra Soft Allergique Nourishing Face and Body Cream"
+      },
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Eveline Крем для кожи лица и тела питательный Extra Allergique 200 мл",
+      "sourceUrl": "https://dionashop.kz/catalog/kremy_dlya_litsa/eveline_krem_dlya_kozhi_litsa_i_tela_pitatelnyy_extra_allergique_200_ml/",
+      "sourceKind": "retailer_product_page",
+      "sourceMethod": "web_search_indexed_product_page; direct web open unavailable",
+      "corroboratingSources": [
+        {
+          "url": "https://www.parfum-lider.ru/catalog/brand/eveline_cosmetics/?PAGEN_1=1&section=23",
+          "observed": "Extra Soft Allergique Питательный крем для кожи лица и тела для чувствительной и склонной к аллергическим реакциям кожи",
+          "method": "web_search_indexed_retailer_catalog"
+        },
+        {
+          "url": "https://www.dm.si/p/d/2195393/eveline-cosmetics-hranljiva-krema-za-obraz-in-telo-extra-soft-allergique",
+          "observed": "EVELINE COSMETICS ... Extra Soft Allergique, 200 ml",
+          "method": "web_search_indexed_retailer_product"
+        }
+      ],
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Matching brand, exact nourishing sensitive/allergy-prone purpose and face/body cream type. Authorized translation of verified Russian title; not asserted manufacturer-English.",
+        "sizeStatus": "size_not_verified"
+      },
+      "dependency": "Paired with source-supported RU nourishing face cream; original sensitive/allergy-prone wording remains full accessible source."
+    }
+  ],
+  "summary": {
+    "reviewed": 2,
+    "verified": 2,
+    "pending": 0
+  }
+}

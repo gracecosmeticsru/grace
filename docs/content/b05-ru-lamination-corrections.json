@@ -1,0 +1,264 @@
+{
+  "at": "2026-12-02T21:57:00.664Z",
+  "scope": "Four lamination-label fixes plus one parent-observed internal-word break in repairing shampoo; five Russian presentation labels only. English/catalog/runtime unchanged.",
+  "previousSnapshot": {
+    "mapSha256": "7b326080e5f526e1a026fa78b3334318526ac1ec6f806c4f40ca1bc66684a6a4",
+    "mapFile": ".unlazy/b05-content-packages/map-652-719-before-lamination.json",
+    "ledgerSha256": "fee6c971c60bec5e83fb21d9db1641ccad25bfdf6224cb46db9fda41d1ad593d",
+    "milestoneHashes": {
+      "data/product-card-copy.json": "7b326080e5f526e1a026fa78b3334318526ac1ec6f806c4f40ca1bc66684a6a4",
+      "docs/content/b05-card-copy-sources.json": "5f249818c472e28e37013e38a3a1b7c4ba1ecc94ad233e44561345e978d110db",
+      "docs/content/b05-card-copy-inventory.json": "d1d4ad846c7bbb742f66b5bbb09ae069f71c84f9754c97d7d8b897fa1f966e3b",
+      "docs/content/b05-ru-shortcopy-ledger.json": "fee6c971c60bec5e83fb21d9db1641ccad25bfdf6224cb46db9fda41d1ad593d"
+    },
+    "independentGate": ".unlazy/b05-qa/second-milestone/summary.json",
+    "independentResult": "4284/4292 PASS;8 failures on these4products at320/761;39 unrelated English-only long-RU gaps remain out of scope"
+  },
+  "records": [
+    {
+      "productId": "gc000265",
+      "originalName": "Гладкие и ухоженные Бальзам-ламинирование для всех типов волос Belita 380 мл",
+      "originalRu": "Гладкие и ухоженные Бальзам-ламинирование для всех типов волос",
+      "beforeRu": null,
+      "previousShortRu": "Бальзам-ламинирование волос",
+      "shortRu": "Ламинирующий бальзам",
+      "semanticBasis": "The source explicitly names hair lamination and the same product type. The noun construction is converted to the equivalent adjective; no new ingredient or benefit.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-lamination-five-dom.json"
+      }
+    },
+    {
+      "productId": "gc000267",
+      "originalName": "Гладкие и ухоженные Маска-ламинирование глобокого действия для всех типов волос Belita 200 мл",
+      "originalRu": "Гладкие и ухоженные Маска-ламинирование глобокого действия для всех типов волос",
+      "beforeRu": null,
+      "previousShortRu": "Маска-ламинирование волос",
+      "shortRu": "Ламинирующая маска",
+      "semanticBasis": "The source explicitly names hair lamination and the same product type. The noun construction is converted to the equivalent adjective; no new ingredient or benefit.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-lamination-five-dom.json"
+      }
+    },
+    {
+      "productId": "gc000268",
+      "originalName": "Гладкие и ухоженные Спрей-ламинирование с маслами для всех типов волос Несмываемый Belita 100 мл",
+      "originalRu": "Гладкие и ухоженные Спрей-ламинирование с маслами для всех типов волос Несмываемый",
+      "beforeRu": null,
+      "previousShortRu": "Спрей-ламинирование волос",
+      "shortRu": "Ламинирующий спрей",
+      "semanticBasis": "The source explicitly names hair lamination and the same product type. The noun construction is converted to the equivalent adjective; no new ingredient or benefit.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-lamination-five-dom.json"
+      }
+    },
+    {
+      "productId": "gc000269",
+      "originalName": "Гладкие и ухоженные Шампунь-ламинирование для всех типов волос Belita 400 мл",
+      "originalRu": "Гладкие и ухоженные Шампунь-ламинирование для всех типов волос",
+      "beforeRu": null,
+      "previousShortRu": "Шампунь-ламинирование волос",
+      "shortRu": "Ламинирующий шампунь",
+      "semanticBasis": "The source explicitly names hair lamination and the same product type. The noun construction is converted to the equivalent adjective; no new ingredient or benefit.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-lamination-five-dom.json"
+      }
+    },
+    {
+      "productId": "gc000774",
+      "originalName": "Шампунь для поврежденных и окрашенных волос восстанавливающий Ecolab 250 мл",
+      "originalRu": "Шампунь для поврежденных и окрашенных волос восстанавливающий",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий шампунь",
+      "shortRu": "Шампунь для восстановления",
+      "semanticBasis": "The original explicitly names a repairing shampoo for damaged and color-treated hair; English preserves those details. Adjective rephrased as equivalent purpose. Parent screenshot revealed an internal word break despite two-line height PASS.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-lamination-five-dom.json"
+      }
+    }
+  ],
+  "summary": {
+    "products": 5,
+    "RUchanges": 5,
+    "ENchanges": 0,
+    "cases": 40,
+    "passed": 40,
+    "errors": 0,
+    "brokenWords": 0,
+    "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK"
+  },
+  "currentMapSha256": "96304175c7bde3f0237edca186d2de430b1afc52b0d8b77de9b28f145fe017db",
+  "delta": [
+    {
+      "productId": "gc000774",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь для восстановления"
+    },
+    {
+      "productId": "gc000265",
+      "field": "ru",
+      "before": "Бальзам-ламинирование волос",
+      "after": "Ламинирующий бальзам"
+    },
+    {
+      "productId": "gc000267",
+      "field": "ru",
+      "before": "Маска-ламинирование волос",
+      "after": "Ламинирующая маска"
+    },
+    {
+      "productId": "gc000268",
+      "field": "ru",
+      "before": "Спрей-ламинирование волос",
+      "after": "Ламинирующий спрей"
+    },
+    {
+      "productId": "gc000269",
+      "field": "ru",
+      "before": "Шампунь-ламинирование волос",
+      "after": "Ламинирующий шампунь"
+    }
+  ],
+  "visualReview": {
+    "files": [
+      ".unlazy/b05-russian-shortcopy/repairing-shampoo-320.png",
+      ".unlazy/b05-russian-shortcopy/repairing-shampoo-761.png"
+    ],
+    "result": "Viewed both actual card screenshots: RU breaks between words only, no clipped Russian text."
+  }
+}

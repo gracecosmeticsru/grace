@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "at": "2026-12-02T22:16:58.357Z",
+  "status": "INTERMEDIATE_REVIEWED_NOT_OWNER_ACCEPTED",
+  "baselineCommit": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
+  "previousPublication": {
+    "commit": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
+    "pushed": true,
+    "verificationBy": "Coordinator exact-SHA GitHub API verification relayed in task",
+    "runId": 46974370958,
+    "result": "SUCCESS",
+    "url": "https://github.com/gracecosmeticsru/grace/actions/runs/46974370958"
+  },
+  "preview": "http://127.0.0.1:5194/",
+  "content": {
+    "A9": {
+      "initialCandidates": 1747,
+      "verified": 652,
+      "pending": 1089,
+      "hidden": 6,
+      "addedVerified": 108
+    },
+    "A13": {
+      "reviewed": 724,
+      "changed": 719,
+      "unchanged": 5,
+      "initialEstimateProducts": 1843,
+      "overlapWithMissingInventory": 314,
+      "missingFieldVerified": 652,
+      "initialEstimateRemaining": 1119,
+      "deferredReviewed": 2,
+      "totalReviewedIncludingDeferred": 726,
+      "newShortened": 498,
+      "correctedExisting": 6,
+      "pendingDependencies": [
+        "gc000229",
+        "gc001638"
+      ]
+    },
+    "mapEntries": 1197,
+    "mapSha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "changedFromBaseline": {
+      "RU": 504,
+      "newRU": 498,
+      "existingRUCorrections": 6,
+      "EN": 108,
+      "uniqueProductIds": 568
+    },
+    "countsAreSeparateAndOverlapping": true
+  },
+  "verification": {
+    "initial": {
+      "status": "FAIL",
+      "passed": 4284,
+      "failed": 8,
+      "total": 4292,
+      "preserved": true
+    },
+    "correction": {
+      "products": 5,
+      "RUfieldsOnly": true,
+      "cases": 40,
+      "passed": 40,
+      "perWordIntegrityScope": "Five corrected products only"
+    },
+    "combined": {
+      "status": "PASS_WITH_EXISTING_RU_GAPS",
+      "rows": 4308,
+      "unchangedRowsReused": 4228,
+      "newRows": 80,
+      "priorFailuresClosed": true,
+      "knownLongRuGaps": {
+        "products": 39,
+        "variants": 59,
+        "rows": 116,
+        "file": "known-gaps.json",
+        "status": "OPEN_SEPARATE_FROM_EN_CHANGE"
+      },
+      "products": 593,
+      "variants": 642,
+      "addedProducts": [
+        "gc000951",
+        "gc000883"
+      ],
+      "wholeWordScope": "Per-word integrity covers this ten plus prior five corrections; no claim of full-catalog word-integrity gate."
+    },
+    "batch02": "Historical1600-case gate had4 real failures; their corrected records pass formerFAIL32 in the second gate. Original evidence retained.",
+    "homeClassic": "26products/54variants on320 and761:108cases PASS",
+    "root": "Data/provenance/assertions PASS on final128487 snapshot; selective source review remains scoped, not all652 factual source audit",
+    "runtimeAndSourceCatalog": "No diff against baseline; same protected source hashes as independent recheck",
+    "physicalSafari": "NOT RUN",
+    "ownerAcceptance": "NOT RUN",
+    "additionalWordCorrection": {
+      "products": 10,
+      "RUfieldsOnly": true,
+      "cases": 80,
+      "passed": 80,
+      "perWordIntegrityScope": "Ten corrected products plus prior five corrections; not entire catalogue",
+      "screenshotsReviewed": 20
+    },
+    "rootWordCensus": {
+      "rows": 741,
+      "oversizedBefore": 10,
+      "oversizedAfter": 0,
+      "scope": "Rendered RU overrides only, not all source catalogue or physical browser layout",
+      "beforeEvidence": "docs/design-references/2026-12-03/b05-second/root-wordwidth-census-before10.json",
+      "afterEvidence": "docs/content/b05-ru-wordwidth-census.json"
+    }
+  },
+  "proofs": [
+    {
+      "source": ".unlazy/b05-qa/second-milestone/summary.json",
+      "target": "docs/design-references/2026-12-03/b05-second/initial-summary.json",
+      "sha256": "f998a2ab358f9b3da9fabbf5b88cd7ee2fafb0d485756ed50f7ad2434160904f",
+      "bytes": 8965
+    },
+    {
+      "source": ".unlazy/b05-qa/second-milestone/failures.json",
+      "target": "docs/design-references/2026-12-03/b05-second/initial-failures.json",
+      "sha256": "077614f66ba4638e9dc6b37e5d95395f4724760d22ae3546c6995916ee2a8004",
+      "bytes": 15617
+    },
+    {
+      "source": ".unlazy/b05-qa/second-milestone/recheck-summary.json",
+      "target": "docs/design-references/2026-12-03/b05-second/recheck-summary.json",
+      "sha256": "fad87583b8c1c0e2efbac9d6b340d83c2e397b165026f26b4cbd6e615a2a1bf3",
+      "bytes": 5757
+    },
+    {
+      "source": ".unlazy/b05-qa/second-milestone/known-gaps.json",
+      "target": "docs/design-references/2026-12-03/b05-second/known-gaps.json",
+      "sha256": "c0e4d9be204acc4efd64371bba8b27e947d4621e90e79c347329d4ea1be07bb5",
+      "bytes": 34822
+    },
+    {
+      "source": ".unlazy/b05-qa/a13-batch02/summary.json",
+      "target": "docs/design-references/2026-12-03/b05-second/batch02-initial-summary.json",
+      "sha256": "ff254cd67af7ef5ba47d83dab45c9a2e6b64ac376b0825d4666af84de9a2287b",
+      "bytes": 8328
+    },
+    {
+      "source": ".unlazy/b05-content-packages/root-verify-652-719.json",
+      "target": "docs/design-references/2026-12-03/b05-second/root-verify-652-719.json",
+      "sha256": "5bf4c2f1ece701c4958ca31ee3aec7151ace3f556520360b1026f228140d125c",
+      "bytes": 1113
+    },
+    {
+      "source": ".unlazy/b05-content-packages/root-source-review-second.json",
+      "target": "docs/design-references/2026-12-03/b05-second/root-source-review-second.json",
+      "sha256": "829139f16e23cd5c4a8db6fbd03743118b970b2dbb7332f50151e2cb695b24db",
+      "bytes": 4108
+    },
+    {
+      "source": ".unlazy/b05-qa/second-milestone/word-ten-summary.json",
+      "target": "docs/design-references/2026-12-03/b05-second/word-ten-summary.json",
+      "sha256": "ade7eebb8fa3aff826cda43addd4166bcf0f4d7f3cdb8d8326c0a98f8a95a7a5",
+      "bytes": 8342
+    },
+    {
+      "source": ".unlazy/b05-russian-shortcopy/root-wordwidth-census-before10.json",
+      "target": "docs/design-references/2026-12-03/b05-second/root-wordwidth-census-before10.json",
+      "sha256": "19457e2a4d9f21cc128dbabe70d339118aa9f6d54e640e7be9292639b8f160bd",
+      "bytes": 2978
+    },
+    {
+      "source": ".unlazy/b05-content-packages/root-verify-652-719.json",
+      "target": "docs/design-references/2026-12-03/b05-second/root-verify-final-652-719.json",
+      "sha256": "a719f32d89493178ca1612e951836abbcb73405c910f68f7ce9a9b69f8997f30",
+      "bytes": 1113
+    }
+  ],
+  "fullEvidenceLocal": {
+    "initialResult": {
+      "path": ".unlazy/b05-qa/second-milestone/result.json",
+      "sha256": "417b7d2ba6e07ec32aaad1399c2b37d940fa9b890f2e14183f282d607d40c0d0"
+    },
+    "recheckResult": {
+      "path": ".unlazy/b05-qa/second-milestone/recheck-result.json",
+      "sha256": "f04eddcf34c8e98897f4ad17339257f709d7548579491048b01ad7d8d8ef6dd3"
+    },
+    "wordTenResult": {
+      "path": ".unlazy/b05-qa/second-milestone/word-ten-result.json",
+      "sha256": "c638c6c8b05e009dfb328578fe83f81169df91c3e7f926b97e9af4427c8715bf"
+    }
+  },
+  "rollback": {
+    "patch": "docs/b05-content-652-719.patch",
+    "sha256": "9996ca5e8761a92ba58b9b98a61b3c8565ba828b56e59568b9e40485cd9e75c2",
+    "files": [
+      "data/product-card-copy.json",
+      "docs/content/b05-card-copy-inventory.json",
+      "docs/content/b05-card-copy-sources.json",
+      "docs/content/b05-ru-shortcopy-ledger.json"
+    ],
+    "reverseCheck": "PASS on final128487 snapshot; not applied",
+    "scope": "Only second package presentation data and matching provenance registries. Proposal/proof documents remain historical evidence. Do not apply across later edits without checking.",
+    "originalFullB05Patch": {
+      "path": "docs/b05-reels-product-cards.patch",
+      "sha256": "a0fa3a88201357242cd9ccb6fe062a7ac085b972d5b2e9244e1c6ea2effc74f5",
+      "unchanged": true
+    }
+  },
+  "open": [
+    "A9:1089 pending includes both unresearched and ambiguous/unconfirmed records; six hidden separate.",
+    "A13:719 shortened +5 unchanged;2 deferred (gc000229,gc001638), initial estimate1843. Whole-catalog RU is not complete.",
+    "Known39 EN-only products /59variants /116rows retain long RU gaps, open separately.",
+    "Independent per-word integrity covers ten final plus five prior correction products only. Separate741-label word-width census is not a full-catalog DOM assertion.",
+    "Second commit/push/exact-SHA CI pending coordinator; first milestone is already pushed and green.",
+    "Owner acceptance and physical Safari not performed."
+  ],
+  "excluded": [
+    "B06+, logo, Cloudflare,1C,production and order refactoring",
+    "Unapplied Belita,Dabur,Jelai,MEA,Janeke, broad EatMy/EatMy-last12,Charlotte,Gisou,RUbatch04/05",
+    "graphify-out and .unlazy private/full harness files"
+  ],
+  "historyNotes": [
+    "Frozen content descriptor and source review retained at their original timestamps; their pending-recheck wording is superseded by this later independent correction recheck.",
+    "Initial FAIL is preserved; combined result reuses4252 unchanged rows after exact field/hash comparison and replaces40 affected rows.",
+    "Draft hold on additional oversized words resolved by ten RU-only corrections, independent80/80 and final combined4308. Earlier4292/40-case proof files preserved. Two added products gc000951/gc000883 extend the set by16 cases;4228 unchanged rows reused."
+  ],
+  "contextPublication": {
+    "status": "CHECKPOINT_NOT_WRITTEN",
+    "lastCheckpoint": "TASK-20261202-005-0010",
+    "reason": "ContextOS: новая контрольная точка после 0010 НЕ ЗАПИСАНА. Штатная операция checkpointTask была отклонена automatic approval review с сообщением «rejected: blocked by policy», без подробной причины; команда не запускалась. Task/registry/checkpoint вручную не менялись и отказ другим способом не обходился. Контент, QA и отдельный rollback подготовлены; это не подтверждает завершение записи ContextOS."
+  }
+}

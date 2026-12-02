@@ -1,0 +1,206 @@
+{
+  "startedAt": "2026-12-02T22:14:32.711Z",
+  "scope": "Ten corrected RU labels only,80 real DOM cases. Merge with prior4292 plus accepted five-row correction gate; whole-word check on this ten only. Two products may extend coverage.",
+  "sourceBefore": {
+    "data/product-card-copy.json": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2"
+  },
+  "oldMapSha256": "96304175c7bde3f0237edca186d2de430b1afc52b0d8b77de9b28f145fe017db",
+  "priorEvidenceHashes": {
+    "result": "417b7d2ba6e07ec32aaad1399c2b37d940fa9b890f2e14183f282d607d40c0d0",
+    "summary": "f998a2ab358f9b3da9fabbf5b88cd7ee2fafb0d485756ed50f7ad2434160904f",
+    "knownGaps": "c0e4d9be204acc4efd64371bba8b27e947d4621e90e79c347329d4ea1be07bb5",
+    "fiveResult": "f04eddcf34c8e98897f4ad17339257f709d7548579491048b01ad7d8d8ef6dd3",
+    "fiveSummary": "fad87583b8c1c0e2efbac9d6b340d83c2e397b165026f26b4cbd6e615a2a1bf3"
+  },
+  "fieldChanges": [
+    {
+      "id": "gc000951",
+      "field": "ru",
+      "before": "Восстанавливающий крем с центеллой",
+      "after": "Крем с центеллой"
+    },
+    {
+      "id": "gc000883",
+      "field": "ru",
+      "before": "Восстанавливающий крем с оливой",
+      "after": "Крем «Био Оливки»"
+    },
+    {
+      "id": "gc000237",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь «Плазма‑Марино»"
+    },
+    {
+      "id": "gc000245",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам для губ",
+      "after": "Экспресс-бальзам для губ"
+    },
+    {
+      "id": "gc000348",
+      "field": "ru",
+      "before": "Восстанавливающий ночной крем",
+      "after": "Ночной крем для восстановления"
+    },
+    {
+      "id": "gc000693",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам",
+      "after": "Бальзам для питания волос"
+    },
+    {
+      "id": "gc000699",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь для восстановления"
+    },
+    {
+      "id": "gc000701",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь «Аргана & белый жасмин»"
+    },
+    {
+      "id": "gc001402",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам для волос",
+      "after": "Питательный бальзам для волос"
+    },
+    {
+      "id": "gc001403",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь для восстановления"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Frozen old and new hashes exact",
+      "pass": true
+    },
+    {
+      "name": "Exactly ten RU fields changed; no EN or extra record change",
+      "pass": true
+    },
+    {
+      "name": "All protected runtime and raw catalog match previous gate",
+      "pass": true
+    },
+    {
+      "name": "Recheck snapshot stable",
+      "pass": true
+    },
+    {
+      "name": "Old FAIL and known-gaps evidence left intact",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "errors": [],
+  "pageErrors": [],
+  "blockedWrites": [],
+  "screenshots": [
+    "word-ten-title-gc000951-320.png",
+    "word-ten-page-gc000951-320.png",
+    "word-ten-title-gc000951-761.png",
+    "word-ten-page-gc000951-761.png",
+    "word-ten-title-gc000883-320.png",
+    "word-ten-title-gc000883-761.png",
+    "word-ten-title-gc000237-320.png",
+    "word-ten-page-gc000237-320.png",
+    "word-ten-title-gc000237-761.png",
+    "word-ten-page-gc000237-761.png",
+    "word-ten-title-gc000245-320.png",
+    "word-ten-title-gc000245-761.png",
+    "word-ten-title-gc000348-320.png",
+    "word-ten-title-gc000348-761.png",
+    "word-ten-title-gc000693-320.png",
+    "word-ten-title-gc000693-761.png",
+    "word-ten-title-gc000699-320.png",
+    "word-ten-title-gc000699-761.png",
+    "word-ten-title-gc000701-320.png",
+    "word-ten-title-gc000701-761.png",
+    "word-ten-title-gc001402-320.png",
+    "word-ten-title-gc001402-761.png",
+    "word-ten-title-gc001403-320.png",
+    "word-ten-title-gc001403-761.png"
+  ],
+  "sourceAfter": {
+    "data/product-card-copy.json": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2"
+  },
+  "recheckSummary": {
+    "status": "PASS",
+    "expected": 80,
+    "actual": 80,
+    "passed": 80,
+    "failed": 0,
+    "missing": []
+  },
+  "combined": {
+    "status": "PASS_WITH_EXISTING_RU_GAPS",
+    "rows": 4308,
+    "unchangedRowsReused": 4228,
+    "newRows": 80,
+    "priorFailuresClosed": true,
+    "knownLongRuGaps": {
+      "products": 39,
+      "variants": 59,
+      "rows": 116,
+      "file": "known-gaps.json",
+      "status": "OPEN_SEPARATE_FROM_EN_CHANGE"
+    },
+    "products": 593,
+    "variants": 642,
+    "addedProducts": [
+      "gc000951",
+      "gc000883"
+    ],
+    "wholeWordScope": "Per-word integrity covers this ten plus prior five corrections; no claim of full-catalog word-integrity gate."
+  },
+  "completedAt": "2026-12-02T22:14:41.452Z",
+  "harnessCorrection": "For newly added gc000951/gc000883, old batch02 evidence lacks title/href fields. Initial undefined-field comparison falsely failed identity. Re-evaluated saved live DOM against byte-unchanged raw full name, contained volume label, variant membership and exact product+variant URL. No browser measurements or product code changed.",
+  "visualReview": {
+    "viewed": [
+      "word-ten-title-gc000951-320.png",
+      "word-ten-title-gc000951-761.png",
+      "word-ten-title-gc000883-320.png",
+      "word-ten-title-gc000883-761.png",
+      "word-ten-title-gc000237-320.png",
+      "word-ten-title-gc000237-761.png",
+      "word-ten-title-gc000245-320.png",
+      "word-ten-title-gc000245-761.png",
+      "word-ten-title-gc000348-320.png",
+      "word-ten-title-gc000348-761.png",
+      "word-ten-title-gc000693-320.png",
+      "word-ten-title-gc000693-761.png",
+      "word-ten-title-gc000699-320.png",
+      "word-ten-title-gc000699-761.png",
+      "word-ten-title-gc000701-320.png",
+      "word-ten-title-gc000701-761.png",
+      "word-ten-title-gc001402-320.png",
+      "word-ten-title-gc001402-761.png",
+      "word-ten-title-gc001403-320.png",
+      "word-ten-title-gc001403-761.png"
+    ],
+    "count": 20,
+    "conclusion": "All ten Russian labels visually complete at320 and761 with no clipped words or ellipsis. Плазма‑Марино remains on one line as an atomic nonbreaking-hyphen name. Existing English clamps unchanged."
+  },
+  "limitations": [
+    "Known39 EN-only long-RU products/59variants remain OPEN separately.",
+    "Per-word integrity verified independently for these ten plus prior five corrections; the coordinator741-label census is separate evidence, not this full DOM gate.",
+    "Physical Safari and owner acceptance not claimed."
+  ]
+}

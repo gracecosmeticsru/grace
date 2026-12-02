@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "brand": "ma:nyo",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Missing EN only. Existing RU and catalog/variant data unchanged.",
+  "method": "Manual exact type/name review with bilingual catalog or retailer bridges; no fuzzy auto-verification.",
+  "evidenceLimitations": [
+    "manyo.us is operated by Manyo Factory US LLC per its terms. manyo.ru calls itself the official regional shop and states direct manufacturer supply; it is separately labelled regional_brand_store, not independently established manufacturer ownership.",
+    "Older names are retained when explicitly present in source evidence. Current formula and generation changes are not transferred.",
+    "Some regional/retailer sources were available only via public search index; live successful pages are separately saved in .unlazy/b05-manyo/pages.json."
+  ],
+  "summary": {
+    "total": 23,
+    "reviewed": 23,
+    "verified": 22,
+    "pending": 1,
+    "missingEnFilled": 22,
+    "missingRuFilled": 0,
+    "sourceKinds": {
+      "regional_brand_store": 11,
+      "retailer_product_page": 3,
+      "official_product_feed": 8
+    }
+  },
+  "records": [
+    {
+      "productId": "gc003151",
+      "originalName": "Крем для рук и ногтейс ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Hand and Nail Treatment Cream"
+      },
+      "sourceUrl": "https://www.manyo.ru/page96904116.html",
+      "sourceTitle": "Топ средств для ухода за кожей в отопительный сезон",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Hand and Nail Treatment Cream",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Руки и ногти названы прямо; эта категория отличается от парфюмированных кремов для рук.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://kokodu.ru/product/manyo-hand-and-nail-treatment-cream-60-ml-krem-uvlaznyayushhii-dlya-ruk-i-nogtei-68fa672d6b94203ecb61aa64",
+          "sourceTitle": "Manyo Hand and Nail Treatment Cream 60 ml Крем увлажняющий для рук и ногтей - купить по выгодной цене в KOKODU🍌КОКОДУ - КОРЕЙСКАЯ КОСМЕТИКА И КОСМЕЦЕВТИКА МЕЛИТОПОЛЬ",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc002708",
+      "originalName": "Гидрофильное масло на основе комплекса трав ma:nyo 200 мл",
+      "graceSizes": [
+        {
+          "label": "200мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Herb Green Cleansing Oil"
+      },
+      "sourceUrl": "https://www.manyo.ru/herb-green-cleansing-oil200",
+      "sourceTitle": "Herb Green CLEANSING OIL 200",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Herb Green Cleansing Oil",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Гидрофильное масло и комплекс трав совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://manyo.com.ua/ru/herb-green-cleansing-oil/",
+          "sourceTitle": "Гидрофильное масло Manyo Herb Green Cleansing Oil 200 мл",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003542",
+      "originalName": "Мягкая пенка с содой для глубокого очищения пор ma:nyo 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Cleansing Soda Foam"
+      },
+      "sourceUrl": "https://koreashop-beauty.ru/manyo/myagkaya_penka_s_sodoj_dlya_glubokogo_ochishcheniya_por_manyo_factory_cleansing_soda_foam",
+      "sourceTitle": "Мягкая пенка с содой для глубокого очищения пор MANYO FACTORY Cleansing Soda Foam",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_product_page",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "retailer_english_legacy",
+      "verifiedEnglishTitle": "Cleansing Soda Foam",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Полное русское название Grace дословно приведено в карточке продавца со старым английским именем. Не подменяется Purifying или новой Deep Pore.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются. Старое Cleansing Soda Foam сохранено по точному полному RU заголовку продавца; Purifying и Deep Pore не объявляются той же формулой."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/myagkaya_penka_s_sodoy_dlya_glubokogo_ochishcheniya_por_manyo_factory_cleansing_soda_foam/",
+          "sourceTitle": "MANYO FACTORY Cleansing Soda Foam - Мягкая пенка с содой для глубокого очищения пор",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc004034",
+      "originalName": "Очищающий гель с бифидобактериями ma:nyo 400 мл",
+      "graceSizes": [
+        {
+          "label": "400МЛ"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Complex Ampoule Gel Cleanser"
+      },
+      "sourceUrl": "https://manyo.us/products/bifida-complex-ampoule-gel-cleanser",
+      "sourceTitle": "Bifida Complex Ampoule Gel Cleanser",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 9587379011822,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Bifida Complex Ampoule Gel Cleanser",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Очищающий гель с бифидобактериями; региональный RU→EN мост Amelie.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://amelieskin.kz/collection/manyo",
+          "sourceTitle": "MA:NYO | Amelie Shop",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc004208",
+      "originalName": "Пенка для глубокого очищения пор с керамидами ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Pure & Deep Cleansing Foam"
+      },
+      "sourceUrl": "https://manyo.us/products/pure-soybean-cleansing-foam",
+      "sourceTitle": "Pure & Deep Cleansing Foam",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 9106058019054,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Pure & Deep Cleansing Foam",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Пенка для глубокого очищения пор, наличие керамида подтверждено региональной карточкой; текущая формула не переносится.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.manyo.ru/pureanddeep-cleansing-foam",
+          "sourceTitle": "PURE&DEEP CLEANSING FOAM",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc002237",
+      "originalName": "Ампульный укрепляющий тонер с бифидобактериями ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Ampoule Toner"
+      },
+      "sourceUrl": "https://manyo.us/products/bifida-biome-ampoule-toner",
+      "sourceTitle": "Bifida Biome Ampoule Toner",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 6945917010071,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Bifida Biome Ampoule Toner",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Ампульный тонер с бифидобактериями; точная русская формулировка у продавца.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://glowbeauty.kz/collection/manyo",
+          "sourceTitle": "ma:nyo – купить по лучшей цене | Glow Beauty",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc002989",
+      "originalName": "Кислотный очищающий тонер ma:nyo 210 мл",
+      "graceSizes": [
+        {
+          "label": "210 МЛ"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Galactomy Clearskin Toner"
+      },
+      "sourceUrl": "https://manyo.us/products/galactomy-clearskin-toner",
+      "sourceTitle": "Galactomy Clearskin Toner",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 6945916649623,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Galactomy Clearskin Toner",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Кислотный очищающий тонер; точное русское название и 210 мл подтверждены продавцом.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.unboxshop.ru/catalog/for_face/toners/manyo_galactomy_clearskin_toner.html",
+          "sourceTitle": "Manyo Очищающий пилинг-тонер с комплексом кислот, Galactomy Clearskin Toner",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003522",
+      "originalName": "Мультивитаминный тоник для тусклой кожи ma:nyo 210 мл",
+      "graceSizes": [
+        {
+          "label": "210 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Galac Whitening Vita Toner"
+      },
+      "sourceUrl": "https://www.manyo.ru/galac-whitening-vita-toner",
+      "sourceTitle": "GALAC WHITENING VITA TONER",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Galac Whitening Vita Toner",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Мультивитаминный тоник для тусклой кожи; RU→EN прямо связан в Amelie.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://amelieskin.kz/collection/manyo",
+          "sourceTitle": "MA:NYO | Amelie Shop",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc004027",
+      "originalName": "Очищающие пэды с галактомисисом ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Galactomy Clearskin Pad"
+      },
+      "sourceUrl": "https://www.manyo.ru/galactomy-clearskin-pad",
+      "sourceTitle": "GALACTOMY CLEARSKIN PAD",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Galactomy Clearskin Pad",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Очищающие пэды с галактомисисом; тип и актив совпадают.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      }
+    },
+    {
+      "productId": "gc004039",
+      "originalName": "Очищающий тоник для чувствительной кожи ma:nyo 210 мл",
+      "graceSizes": [
+        {
+          "label": "210 МЛ"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Cica Herb Toner"
+      },
+      "sourceUrl": "https://www.manyo.ru/sale-bifida-cica-herb-toner",
+      "sourceTitle": "Sale Bifida Cica Herb Toner 210 мл",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Bifida Cica Herb Toner",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Очищающий тоник для чувствительной кожи; точный RU→EN мост в product listing.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/ochishchayushchiy-tonik-dlya-chuvstvitelnoy-kozhi-ma-nyo-bifida-cica-herb-toner/103193670102",
+          "sourceTitle": "Очищающий тоник для чувствительной кожи Ma: nyo Bifida Cica Herb Toner — купить в интернет-магазине Lotus Beauty на Яндекс Маркете",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005045",
+      "originalName": "Увлажняющие пэды с бифидокомплексом ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Ampoule Pad"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=5294817",
+      "sourceTitle": "Пэды для лица с бифидокомплексом увлажняющие «Bifida Biome Ampoule Pad», 150 мл — Ma:Nyo",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_product_page",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Bifida Biome Ampoule Pad",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Увлажняющие пэды с бифидокомплексом; точное имя производителя в карточке продавца.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://redesign.osima.kz/ru/catalog/uxod-za-licom/pedy/manyo-bifida-biome-ampoule-pad",
+          "sourceTitle": "ПЭДЫ Увлажняющие пэды с бифидокомплексом Manyo Bifida Biome...",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005105",
+      "originalName": "Увлажняющий тоник на термальной воде ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Thermal Water Moisturizing Skin"
+      },
+      "sourceUrl": "https://www.manyo.ru/thermal-water-skin",
+      "sourceTitle": "THERMAL WATER MOISTURIZING SKIN",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Thermal Water Moisturizing Skin",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Тонер на термальной воде; не соседний лосьон Thermal Water Moisturizing Lotion.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://goldapple.kz/19000198801-thermal-water-moisturizing-lotion",
+          "sourceTitle": "Ma:nyo Тонер для лица Thermal Water Moisturizing Skin 155 мл — купить в Алматы и Шымкенте",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005129",
+      "originalName": "Ультраувлажняющий тонер-эссенция для обезвоженной кожи ma:nyo 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Panthetoin Essence Toner"
+      },
+      "sourceUrl": "https://manyo.us/products/panthetoin-essence-toner",
+      "sourceTitle": "Panthetoin Essence Toner",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 8047328624878,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Panthetoin Essence Toner",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Ультраувлажняющий тонер-эссенция для обезвоженной кожи: точный RU→EN мост у продавца.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=5026428",
+          "sourceTitle": "Ультраувлажняющий тонер-эссенция для обезвоженной кожи «Panthetoin Essence Toner» — Ma:Nyo",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005138",
+      "originalName": "Успокаивающая липосомная эссенция против воспалений ma:nyo 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Heather Calming Essence"
+      },
+      "sourceUrl": "https://unboxshop.ru/catalog/for_face/syvorotki/manyo_heather_calming_essence.html",
+      "sourceTitle": "Manyo Успокаивающая липосомальная эссенция против воспалений, Heather Calming Essence",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "retailer_product_page",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "retailer_english",
+      "verifiedEnglishTitle": "Heather Calming Essence",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Липосомная успокаивающая эссенция; полное RU→EN название совпадает в карточке Unbox. Отдельная жидкая эссенция, не Heather Calming Essence Pad.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.manyo.ru/heather-calming-essence",
+          "sourceTitle": "Heather Calming Essence",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005189",
+      "originalName": "Ферментированная бустер-эссенция для осветления кожи ma:nyo 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Galactomy Niacin Essence"
+      },
+      "sourceUrl": "https://www.manyo.ru/galactomy-niacin-essence50",
+      "sourceTitle": "Galactomy Niacin Essence 2.0 50",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english_legacy",
+      "verifiedEnglishTitle": "Galactomy Niacin Essence",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Сохранено старое имя Galactomy Niacin Essence, прямо названное в тексте регионального каталога и соответствующее полной формулировке Grace у продавца. Не добавлены 2.0/3.0 и новая концентрация.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются. Новое имя 2.0 на странице не означает совпадения поколений; старое имя явно есть в её тексте."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.unboxshop.ru/catalog/for_face/syvorotki/manyo_galactomy_niacin_essence.html",
+          "sourceTitle": "Manyo Ферментированная бустер-эссенция с ниацинамидом и галактомисисом, Galactomy Niacin Essence",
+          "sourceMethod": "public_web_index"
+        }
+      ],
+      "aliasVerified": true,
+      "currentOfficialTitle": "Galac Niacin 2.0 Essence",
+      "aliasSourceUrl": "https://www.manyo.ru/galactomy-niacin-essence50"
+    },
+    {
+      "productId": "gc001482",
+      "originalName": "Сыворотка для лица ma:nyo 30 мл",
+      "graceSizes": [
+        {
+          "label": "30 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Указаны только сыворотка для лица и 30 мл; фото отсутствует. Производитель предлагает разные семейства и поколения сывороток такого размера, включая Galac Niacin 2.0 и 3.0. Линия и действующий компонент не указаны; цена не используется для выбора.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.manyo.ru/galactomy-niacin-essence50",
+          "sourceTitle": "Galactomy Niacin Essence 2.0 50",
+          "sourceMethod": "public_web_index"
+        },
+        {
+          "sourceUrl": "https://manyo.us/products/galac-niacin-3-0-essence",
+          "sourceTitle": "Galac Niacin 3.0 Essence"
+        }
+      ],
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003519",
+      "originalName": "Мультивитаминная сыворотка для тусклой кожи ma:nyo 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Galac Whitening Vita Serum"
+      },
+      "sourceUrl": "https://www.manyo.ru/galac-vita-serum",
+      "sourceTitle": "GALAC WHITENING VITA SERUM",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Galac Whitening Vita Serum",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Мультивитаминная сыворотка для тусклой кожи; точный RU→EN мост.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/manyo-factory-galac-whitening-vita-serum-multivitaminnaya-syvorotka-dlya-tuskloy-kozhi-50-ml/103193670097",
+          "sourceTitle": "Manyo Factory Galac Whitening Vita Serum мультивитаминная сыворотка для тусклой кожи, 50 мл — купить в интернет-магазине Lotus Beauty на Яндекс Маркете",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003703",
+      "originalName": "Омолаживающая ампула с лизатом бифидобактерий сыворотка для лица ma:nyo 50 мл",
+      "graceSizes": [
+        {
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Complex Ampoule"
+      },
+      "sourceUrl": "https://manyo.us/products/bifida-biome-night-repair-serum",
+      "sourceTitle": "Bifida Biome Complex Ampoule (Serum)",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 6945916911767,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Bifida Biome Complex Ampoule",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Омолаживающая ампула с лизатом бифидобактерий: полное RU→EN имя в Amelie. Только название, формула нового каталога не переносится.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://amelieskin.kz/collection/manyo",
+          "sourceTitle": "MA:NYO | Amelie Shop",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003133",
+      "originalName": "Крем для лица с коллагеном ma:nyo 50 мл",
+      "graceSizes": [
+        {
+          "label": "50мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo V.Collagen Heart Fit Cream"
+      },
+      "sourceUrl": "https://manyo.ru/vcollagen-heart-fit-cream",
+      "sourceTitle": "VCOLLAGEN HEART FIT CREAM",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "V.Collagen Heart Fit Cream",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Крем для лица с коллагеном, 50 мл; тип и линейка подтверждены региональной карточкой.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://hoolly.ru/kremy-dlya-litsa/manyo",
+          "sourceTitle": "Купить кремы для лица Ma:nyo в интернет-магазине Hoolly.ru",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003996",
+      "originalName": "Охлаждающий крем с лактобактериями ma:nyo 80 мл",
+      "graceSizes": [
+        {
+          "label": "80 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Aqua Barrier Cream"
+      },
+      "sourceUrl": "https://manyo.us/products/bifida-biome-aqua-barrier-cream",
+      "sourceTitle": "Bifida Biome Aqua Barrier Cream",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 7460609949934,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Bifida Biome Aqua Barrier Cream",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Охлаждающий крем с лактобактериями: точная русская подпись к этому EN в Amelie.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://amelieskin.kz/collection/manyo",
+          "sourceTitle": "MA:NYO | Amelie Shop",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc003119",
+      "originalName": "Крем для век с бифидобактериями ma:nyo",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Concentrate Eye Cream"
+      },
+      "sourceUrl": "https://manyo.us/products/bifida-biome-concentrate-eye-cream",
+      "sourceTitle": "Bifida Biome Concentrate Eye Cream",
+      "sourceKind": "official_product_feed",
+      "sourceMethod": "public_shopify_feed",
+      "sourceProductId": 7133077766295,
+      "evidenceFile": ".unlazy/b05-manyo/official-feed.json",
+      "provenance": "official_english",
+      "verifiedEnglishTitle": "Bifida Biome Concentrate Eye Cream",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Крем для век с бифидобактериями: точный RU→EN мост Amelie и Flip.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.flip.kz/catalog?prod=4545919",
+          "sourceTitle": "Крем для век с бифидобактериями омолаживающий «Bifida Biome Concentrate Eye Cream», 30 мл — Ma:Nyo",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc004318",
+      "originalName": "Питательный лосьон с комплексом пробиотиков ma:nyo 300 мл",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Bifida Biome Ampoule Lotion"
+      },
+      "sourceUrl": "https://www.manyo.ru/bifida-biome-ampoule-lotion",
+      "sourceTitle": "Bifida Biome Ampoule Lotion",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Bifida Biome Ampoule Lotion",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Питательный лосьон с пробиотиками: тип/линейка подтверждены региональным каталогом.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      },
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://mykoreashop.ru/vse-brendy/manyo-1/manyo",
+          "sourceTitle": "Корейская косметика Manyo Ma:nyo | Магазин MyKoreaShop",
+          "sourceMethod": "public_web_index"
+        }
+      ]
+    },
+    {
+      "productId": "gc005082",
+      "originalName": "Увлажняющий лосьон с термальной водой ma:nyo 155 мл",
+      "graceSizes": [
+        {
+          "label": "155МЛ"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "ma:nyo Thermal Water Moisturizing Lotion"
+      },
+      "sourceUrl": "https://www.manyo.ru/thermal-water-lotion",
+      "sourceTitle": "THERMAL WATER MOISTURIZING LOTION",
+      "sourceMethod": "public_web_index",
+      "sourceKind": "regional_brand_store",
+      "evidenceFile": ".unlazy/b05-manyo/web-evidence.json",
+      "provenance": "regional_brand_english",
+      "verifiedEnglishTitle": "Thermal Water Moisturizing Lotion",
+      "identityBasis": {
+        "brand": "ma:nyo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Увлажняющий лосьон с термальной водой; отдельный продукт от тонера Thermal Water Moisturizing Skin.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, актуальной формулы, комплектации или объёма. Исходные варианты не изменяются."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:42:56.843Z"
+}

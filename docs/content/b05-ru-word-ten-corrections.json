@@ -1,0 +1,492 @@
+{
+  "at": "2026-12-02T22:09:35.994Z",
+  "scope": "Exactly ten source-grounded Russian labels containing the oversized word Восстанавливающий; preserve source product identity and original EN. No new content packages.",
+  "previousSnapshot": {
+    "mapSha256": "96304175c7bde3f0237edca186d2de430b1afc52b0d8b77de9b28f145fe017db",
+    "mapFile": ".unlazy/b05-content-packages/map-652-719-before-word-ten.json",
+    "ledgerSha256": "9c017e9de0408c3c22c05e25f8c4fbf301b56074090c61e5fb195227112f5ec7",
+    "milestoneHashes": {
+      "data/product-card-copy.json": "96304175c7bde3f0237edca186d2de430b1afc52b0d8b77de9b28f145fe017db",
+      "docs/content/b05-card-copy-sources.json": "5f249818c472e28e37013e38a3a1b7c4ba1ecc94ad233e44561345e978d110db",
+      "docs/content/b05-card-copy-inventory.json": "d1d4ad846c7bbb742f66b5bbb09ae069f71c84f9754c97d7d8b897fa1f966e3b",
+      "docs/content/b05-ru-shortcopy-ledger.json": "9c017e9de0408c3c22c05e25f8c4fbf301b56074090c61e5fb195227112f5ec7"
+    },
+    "wordCensus": ".unlazy/b05-russian-shortcopy/root-wordwidth-census-before-ten.json"
+  },
+  "records": [
+    {
+      "productId": "gc000951",
+      "originalName": "Восстанавливающий ампульный крем для лица с центеллой Farm Stay 250 мл",
+      "originalRu": "Восстанавливающий ампульный крем для лица с центеллой",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий крем с центеллой",
+      "shortRu": "Крем с центеллой",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 1,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000883",
+      "originalName": "Био Оливки крем эксклюзивный интенсивно восстанавливающий Eveline Cosmetics 200 мл",
+      "originalRu": "Био Оливки крем эксклюзивный интенсивно восстанавливающий",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий крем с оливой",
+      "shortRu": "Крем «Био Оливки»",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 1,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000237",
+      "originalName": "Шампунь восстановительный Плазма-Марино Belita Professional 1000 мл",
+      "originalRu": "Шампунь восстановительный Плазма-Марино",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий шампунь",
+      "shortRu": "Шампунь «Плазма‑Марино»",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "typographyNote": "Existing compound line name retained; nonbreaking hyphen U+2011 prevents the browser placing Плазма- and Марино on separate lines while the complete name fits. Original product name not changed.",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000245",
+      "originalName": "Бальзам для губ восстановление экспресс-уход Belita Sweet lips 15 мл",
+      "originalRu": "Бальзам для губ восстановление экспресс-уход",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий бальзам для губ",
+      "shortRu": "Экспресс-бальзам для губ",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000348",
+      "originalName": "Ботаник-крем восстанавливающий ночной Bio World Botanica 50 мл",
+      "originalRu": "Ботаник-крем восстанавливающий ночной",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий ночной крем",
+      "shortRu": "Ночной крем для восстановления",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000693",
+      "originalName": "Бальзам для волос восстанавливающий Глубокое питание и Блеск для сильно повреждённых Ecolab Argana SPA",
+      "originalRu": "Бальзам для волос восстанавливающий Глубокое питание и Блеск для сильно повреждённых",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий бальзам",
+      "shortRu": "Бальзам для питания волос",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000699",
+      "originalName": "Шампунь для волос Питание+Восстановление Ecolab Ecolatier Organic Farm GREEN «COCONUT Oil» 250 мл",
+      "originalRu": "Шампунь для волос Питание+Восстановление",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий шампунь",
+      "shortRu": "Шампунь для восстановления",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc000701",
+      "originalName": "Шампунь для поврежденных волос Восстановление и Аргана&Белый жасмин Ecolab Ecolatier Urban 600 мл",
+      "originalRu": "Шампунь для поврежденных волос Восстановление и Аргана&Белый жасмин",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий шампунь",
+      "shortRu": "Шампунь «Аргана & белый жасмин»",
+      "semanticBasis": "Source label Аргана&Белый жасмин retained as a quoted product-line name, not a claim that these are verified ingredients; hair shampoo type retained.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc001402",
+      "originalName": "Бальзам для волос Питание и восстановление для повр Liv Delano Oriental Touch 350 г",
+      "originalRu": "Бальзам для волос Питание и восстановление для повр",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий бальзам для волос",
+      "shortRu": "Питательный бальзам для волос",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    },
+    {
+      "productId": "gc001403",
+      "originalName": "Шампунь Питание и восстановление для сильно поврежденных волос Liv Delano Oriental touch 400 г",
+      "originalRu": "Шампунь Питание и восстановление для сильно поврежденных волос",
+      "beforeRu": null,
+      "previousShortRu": "Восстанавливающий шампунь",
+      "shortRu": "Шампунь для восстановления",
+      "semanticBasis": "Individually chosen existing type, named line, ingredient or purpose from originalRu/originalName; no new effect. Existing English unchanged.",
+      "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK",
+      "fit": {
+        "method": "Actual rendered catalog cards; loaded font DOM ranges and per-word Range line integrity; classic15px scrollbar; self-check only",
+        "variants": 1,
+        "cases": 8,
+        "maxLines": 2,
+        "viewports": [
+          320,
+          390,
+          428,
+          600,
+          760,
+          761,
+          1440,
+          1920
+        ],
+        "titleWidths": [
+          130,
+          165,
+          184,
+          270,
+          350,
+          156.328125,
+          230,
+          230
+        ],
+        "brokenWords": [],
+        "horizontalOverflow": false,
+        "evidence": "docs/content/b05-ru-word-ten-dom.json"
+      }
+    }
+  ],
+  "summary": {
+    "products": 10,
+    "RUchanges": 10,
+    "ENchanges": 0,
+    "cases": 80,
+    "passed": 80,
+    "errors": 0,
+    "brokenWords": 0,
+    "wordCensusRU": 741,
+    "oversizedWords": 0,
+    "fitstatus": "SELF_DOM_PASS_PENDING_INDEPENDENT_RECHECK"
+  },
+  "currentMapSha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+  "delta": [
+    {
+      "productId": "gc000951",
+      "field": "ru",
+      "before": "Восстанавливающий крем с центеллой",
+      "after": "Крем с центеллой"
+    },
+    {
+      "productId": "gc000883",
+      "field": "ru",
+      "before": "Восстанавливающий крем с оливой",
+      "after": "Крем «Био Оливки»"
+    },
+    {
+      "productId": "gc000237",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь «Плазма‑Марино»"
+    },
+    {
+      "productId": "gc000245",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам для губ",
+      "after": "Экспресс-бальзам для губ"
+    },
+    {
+      "productId": "gc000348",
+      "field": "ru",
+      "before": "Восстанавливающий ночной крем",
+      "after": "Ночной крем для восстановления"
+    },
+    {
+      "productId": "gc000693",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам",
+      "after": "Бальзам для питания волос"
+    },
+    {
+      "productId": "gc000699",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь для восстановления"
+    },
+    {
+      "productId": "gc000701",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь «Аргана & белый жасмин»"
+    },
+    {
+      "productId": "gc001402",
+      "field": "ru",
+      "before": "Восстанавливающий бальзам для волос",
+      "after": "Питательный бальзам для волос"
+    },
+    {
+      "productId": "gc001403",
+      "field": "ru",
+      "before": "Восстанавливающий шампунь",
+      "after": "Шампунь для восстановления"
+    }
+  ],
+  "visualReview": {
+    "files": [
+      ".unlazy/b05-russian-shortcopy/word-ten-gc000237-761.png",
+      ".unlazy/b05-russian-shortcopy/word-ten-gc000348-761.png",
+      ".unlazy/b05-russian-shortcopy/word-ten-gc001402-761.png"
+    ],
+    "result": "Viewed actual card screenshots: full Russian names and words visible, no clipped Russian text."
+  }
+}

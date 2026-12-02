@@ -1,28 +1,19 @@
 {
-  "at": "2026-12-02T21:18:23.544Z",
-  "base": "3100a6cd8ace6b71e99cdd64d03f3091ec67d8ac",
+  "at": "2026-12-02T22:16:58.357Z",
+  "base": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
   "preview": "http://127.0.0.1:5194/",
   "runtime": "INTERMEDIATE_REVIEWED_MILESTONE_NOT_OWNER_ACCEPTED",
   "sourceHashes": {
-    ".github/workflows/checks.yml": "185de357d4964fa28465026119ffc6948480469d9c4fb1715161aa6f80f707ff",
-    "components/guest-checkout.tsx": "a90a8c22ee4fddfec849859822fc756903749d319dc48ce17f9dcaf558c62355",
-    "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
-    "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
-    "components/personal-pages.tsx": "5cb2d441ab8aca8cd1d8dda7a084ed4180fcd0cc7074e230dc3524c0165749d8",
-    "components/product-detail.tsx": "f0760821cf68ded12aa927bb2485158ae35642744aef99a8b8372f5b44f76aa3",
-    "components/saved-products.tsx": "ee58f19993ca4d1a545c142aee719552dd29ca1104f620d1045548ed96f7db21",
-    "components/store-shell.tsx": "6407da9132630b3cf91bb9acd647508bc737b4a9fcceb43ba40f71ac31a4ed7b",
-    "components/storefront.tsx": "09506064e6d3962524c8d90912f95c3e0c6034e879d682c1d26892b2048552c5",
-    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
-    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "data/product-card-copy.json": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
     "lib/brand-card-title.ts": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
     "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
-    "tests/brand-card-title.test.mjs": "5fb8edf8515e93ccd2011b4187f986b88840a773c3b2518acf7b2c319eb18f54",
-    "tests/catalog-api.test.mjs": "5e648fbd1f95ef00d277d97371c252c195eee8c38b30bf39f2ad2ab050c8c1bf",
-    "tests/catalog-variants.test.mjs": "f7cda1e60a5f5565e18f6b34a7c21d3e48483e8347150b2cb0088b3c629eabb0",
     "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
-    "data/product-card-copy.json": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
-    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+    "docs/content/b05-card-copy-sources.json": "5f249818c472e28e37013e38a3a1b7c4ba1ecc94ad233e44561345e978d110db",
+    "docs/content/b05-card-copy-inventory.json": "d1d4ad846c7bbb742f66b5bbb09ae069f71c84f9754c97d7d8b897fa1f966e3b",
+    "docs/content/b05-ru-shortcopy-ledger.json": "757d393c72ce463e0befafd60d6fad6f55b0ac71868aa7c2ba5936442ef6c2f2"
   },
   "checks": {
     "logic": {
@@ -57,10 +48,21 @@
       "evidence": "b05-root/root-home-dom-summary.json"
     },
     "rollback": {
-      "status": "PASS",
-      "command": "git apply --reverse --check docs/b05-reels-product-cards.patch",
-      "applied": false,
-      "scope": "Current CI/runtime/test/presentation-data patch at frozen544/221;682 mapentries, reverse--check only."
+      "patch": "docs/b05-content-652-719.patch",
+      "sha256": "9996ca5e8761a92ba58b9b98a61b3c8565ba828b56e59568b9e40485cd9e75c2",
+      "files": [
+        "data/product-card-copy.json",
+        "docs/content/b05-card-copy-inventory.json",
+        "docs/content/b05-card-copy-sources.json",
+        "docs/content/b05-ru-shortcopy-ledger.json"
+      ],
+      "reverseCheck": "PASS on final128487 snapshot; not applied",
+      "scope": "Only second package presentation data and matching provenance registries. Proposal/proof documents remain historical evidence. Do not apply across later edits without checking.",
+      "originalFullB05Patch": {
+        "path": "docs/b05-reels-product-cards.patch",
+        "sha256": "a0fa3a88201357242cd9ccb6fe062a7ac085b972d5b2e9244e1c6ea2effc74f5",
+        "unchanged": true
+      }
     },
     "ciRegistration": {
       "status": "PASS",
@@ -102,45 +104,162 @@
     },
     "A13AllCatalog": {
       "status": "NOT RUN",
-      "shortened": 221,
-      "reviewedUnchanged": 5,
-      "canvasOnlyOther": 200,
-      "initialEstimate": 1843
+      "evidence": [
+        "A13:719 shortened +5 unchanged;2 deferred (gc000229,gc001638), initial estimate1843. Whole-catalog RU is not complete.",
+        "Known39 EN-only products /59variants /116rows retain long RU gaps, open separately.",
+        "Independent per-word integrity covers ten final plus five prior correction products only. Separate741-label word-width census is not a full-catalog DOM assertion."
+      ]
+    },
+    "secondMilestone": {
+      "initial": {
+        "status": "FAIL",
+        "passed": 4284,
+        "failed": 8,
+        "total": 4292,
+        "preserved": true
+      },
+      "correction": {
+        "products": 5,
+        "RUfieldsOnly": true,
+        "cases": 40,
+        "passed": 40,
+        "perWordIntegrityScope": "Five corrected products only"
+      },
+      "combined": {
+        "status": "PASS_WITH_EXISTING_RU_GAPS",
+        "rows": 4308,
+        "unchangedRowsReused": 4228,
+        "newRows": 80,
+        "priorFailuresClosed": true,
+        "knownLongRuGaps": {
+          "products": 39,
+          "variants": 59,
+          "rows": 116,
+          "file": "known-gaps.json",
+          "status": "OPEN_SEPARATE_FROM_EN_CHANGE"
+        },
+        "products": 593,
+        "variants": 642,
+        "addedProducts": [
+          "gc000951",
+          "gc000883"
+        ],
+        "wholeWordScope": "Per-word integrity covers this ten plus prior five corrections; no claim of full-catalog word-integrity gate."
+      },
+      "batch02": "Historical1600-case gate had4 real failures; their corrected records pass formerFAIL32 in the second gate. Original evidence retained.",
+      "homeClassic": "26products/54variants on320 and761:108cases PASS",
+      "root": "Data/provenance/assertions PASS on final128487 snapshot; selective source review remains scoped, not all652 factual source audit",
+      "runtimeAndSourceCatalog": "No diff against baseline; same protected source hashes as independent recheck",
+      "physicalSafari": "NOT RUN",
+      "ownerAcceptance": "NOT RUN",
+      "additionalWordCorrection": {
+        "products": 10,
+        "RUfieldsOnly": true,
+        "cases": 80,
+        "passed": 80,
+        "perWordIntegrityScope": "Ten corrected products plus prior five corrections; not entire catalogue",
+        "screenshotsReviewed": 20
+      },
+      "rootWordCensus": {
+        "rows": 741,
+        "oversizedBefore": 10,
+        "oversizedAfter": 0,
+        "scope": "Rendered RU overrides only, not all source catalogue or physical browser layout",
+        "beforeEvidence": "docs/design-references/2026-12-03/b05-second/root-wordwidth-census-before10.json",
+        "afterEvidence": "docs/content/b05-ru-wordwidth-census.json"
+      }
+    },
+    "publication": {
+      "commit": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
+      "pushed": true,
+      "verificationBy": "Coordinator exact-SHA GitHub API verification relayed in task",
+      "runId": 46974370958,
+      "result": "SUCCESS",
+      "url": "https://github.com/gracecosmeticsru/grace/actions/runs/46974370958"
     }
   },
   "content": {
     "A9": {
-      "verified": 544,
-      "activePending": 1197,
+      "initialCandidates": 1747,
+      "verified": 652,
+      "pending": 1089,
       "hidden": 6,
-      "initial": 1747
+      "addedVerified": 108
     },
     "A13": {
-      "reviewed": 226,
-      "changed": 221,
+      "reviewed": 724,
+      "changed": 719,
       "unchanged": 5,
       "initialEstimateProducts": 1843,
-      "overlapWithMissingInventory": 141,
-      "missingFieldVerified": 544,
-      "initialEstimateRemaining": 1617
+      "overlapWithMissingInventory": 314,
+      "missingFieldVerified": 652,
+      "initialEstimateRemaining": 1119,
+      "deferredReviewed": 2,
+      "totalReviewedIncludingDeferred": 726,
+      "newShortened": 498,
+      "correctedExisting": 6,
+      "pendingDependencies": [
+        "gc000229",
+        "gc001638"
+      ]
     },
-    "mapEntries": 682,
-    "sha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
-    "fullCoverage": "IN_PROGRESS",
-    "countScope": "Separate counters; map entry count is not A9 verified or A13 changed total."
+    "mapEntries": 1197,
+    "mapSha256": "128487b2d2000a428e85e8cb3f2afde2c0d9da9068cf5136a1daaa8ce7b7247c",
+    "changedFromBaseline": {
+      "RU": 504,
+      "newRU": 498,
+      "existingRUCorrections": 6,
+      "EN": 108,
+      "uniqueProductIds": 568
+    },
+    "countsAreSeparateAndOverlapping": true
   },
   "remaining": [
-    "A9:1197 research candidates remain",
-    "A13:all-catalog semanticshortcopy and exact DOM fit remain open; initial estimate1843, reviewed226",
-    "Owner acceptance B05",
-    "Commit/push and exact GitHub run verification"
+    "A9:1089 pending includes both unresearched and ambiguous/unconfirmed records; six hidden separate.",
+    "A13:719 shortened +5 unchanged;2 deferred (gc000229,gc001638), initial estimate1843. Whole-catalog RU is not complete.",
+    "Known39 EN-only products /59variants /116rows retain long RU gaps, open separately.",
+    "Independent per-word integrity covers ten final plus five prior correction products only. Separate741-label word-width census is not a full-catalog DOM assertion.",
+    "Second commit/push/exact-SHA CI pending coordinator; first milestone is already pushed and green.",
+    "Owner acceptance and physical Safari not performed."
   ],
   "limits": [
-    "Physical Safari not checked; owner acceptance pending",
+    "Physical Safari and owner acceptance not checked",
     "Initial428/1440PNG remain pre-A9 layout proof",
-    "221shortened is not221DOMverified;26families/54variants inspected in real DOM",
-    "No live orders or Cloudflare publication"
+    "4308 combined cases cover bounded changedRU/home/EN-only groups;39 existing long-RU gaps remain open",
+    "Per-word integrity gate covers fifteen correction products; separate741-label census has zero oversized words",
+    "No runtime changes, live orders or Cloudflare publication"
   ],
   "previousSelfCheckAt": "2026-12-02T20:35:29.201Z",
-  "milestoneEvidence": "b05-intermediate-milestone.json"
+  "milestoneEvidence": "docs/design-references/2026-12-03/b05-second/milestone-review.json",
+  "previousSnapshot": {
+    "at": "2026-12-02T21:18:23.544Z",
+    "content": {
+      "A9": {
+        "verified": 544,
+        "activePending": 1197,
+        "hidden": 6,
+        "initial": 1747
+      },
+      "A13": {
+        "reviewed": 226,
+        "changed": 221,
+        "unchanged": 5,
+        "initialEstimateProducts": 1843,
+        "overlapWithMissingInventory": 141,
+        "missingFieldVerified": 544,
+        "initialEstimateRemaining": 1617
+      },
+      "mapEntries": 682,
+      "sha256": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+      "fullCoverage": "IN_PROGRESS",
+      "countScope": "Separate counters; map entry count is not A9 verified or A13 changed total."
+    },
+    "milestoneEvidence": "b05-intermediate-milestone.json",
+    "scope": "First milestone, published as b65f4262aed22099acd2f4b1de27e6fd13d33463"
+  },
+  "contextPublication": {
+    "status": "CHECKPOINT_NOT_WRITTEN",
+    "lastCheckpoint": "TASK-20261202-005-0010",
+    "reason": "ContextOS: новая контрольная точка после 0010 НЕ ЗАПИСАНА. Штатная операция checkpointTask была отклонена automatic approval review с сообщением «rejected: blocked by policy», без подробной причины; команда не запускалась. Task/registry/checkpoint вручную не менялись и отказ другим способом не обходился. Контент, QA и отдельный rollback подготовлены; это не подтверждает завершение записи ContextOS."
+  }
 }

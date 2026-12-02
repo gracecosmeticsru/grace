@@ -1,0 +1,88 @@
+{
+  "status": "SELECTIVE_SOURCE_REVIEW_PASS",
+  "date": "2026-12-03",
+  "scope": "Independent source checks of pending Eat My, Sol de Janeiro and Aravia proposals; not a claim that every source or SKU was reverified.",
+  "checks": [
+    {
+      "package": "b05-copy-eatmy-first8-proposals.json",
+      "checked": 8,
+      "result": "All eight English flavor labels present in the two official English catalog pages; published Bisquit and Capuccino spellings retained.",
+      "sources": [
+        "https://eatmybrand.ru/balm-desserts-eng",
+        "https://eatmybrand.ru/balm-ice-cream-eng"
+      ]
+    },
+    {
+      "productId": "gc001870",
+      "result": "Sephora confirms the named Sol Tote set, oil12ml, mist90ml, cream50ml; only product-name identity accepted, no edition or SKU claim.",
+      "sources": [
+        "https://www.sephora.co.uk/p/sol-de-janeiro-the-sol-tote-body-essentials?curr=GBP"
+      ]
+    },
+    {
+      "productId": "gc001872",
+      "result": "Double Date retailer page explicitly lists mist59 and cream62.",
+      "sources": [
+        "https://www.lookfantastic.com/p/sol-de-janeiro-double-date/16871619/"
+      ]
+    },
+    {
+      "productId": "gc003568",
+      "result": "Discovery Mist Set retailer page explicitly lists59/62/68/91; no inference for other anonymous sets.",
+      "sources": [
+        "https://www.lookfantastic.com/p/sol-de-janeiro-discovery-mist-set/17728610/"
+      ]
+    },
+    {
+      "productId": "gc004168",
+      "result": "Retailer red Bom Dia deodorant name corroborated by Sephora coral-red Cheirosa40 collection and official Rio Deo40 page. This establishes line/name only, not current formula or package.",
+      "sources": [
+        "https://only.kz/catalog/uhod-za-telom/dezodoranty/sol-de-janeiro-krasnyy-bom-dia-deodorant-57g",
+        "https://www.sephora.com/buy/coral-red-sol-de-janeiro-cheirosa-40-bom-dia-bright",
+        "https://soldejaneiro.com/products/rio-deo-aluminum-free-deodorant-cheirosa-40"
+      ]
+    },
+    {
+      "productId": "gc002383",
+      "result": "Heinemann page confirms the62 Cupuacu lip-butter retailer label. Coordinator separately inspected the saved product image: Brazilian Kiss, Cupuacu Lip Butter and Doce de Leite are legible, corroborating the official-name bridge.",
+      "imageEvidence": ".unlazy/b05-soldejaneiro/heinemann-lip-butter.jpg",
+      "sources": [
+        "https://www.heinemann-shop.com/en/global/sol-de-janeiro/brazilian-bum-bum-62-cupuacu-lip-butter/p/000000000001330089/"
+      ]
+    },
+    {
+      "productIds": [
+        "gc000181",
+        "gc000194"
+      ],
+      "result": "Official Aravia source titles confirm Anti-Age Toner and the exact Russian super-moisturizing/restoring cream name with10%urea and prebiotics. Translation permission applies; no source formulation copied into Grace data.",
+      "sources": [
+        "https://aravia.ru/catalog/toner_omolazhivayushchiy_s_niatsinamidom_anti_age_toner_150_ml_aravia_professional/",
+        "https://aravia.ru/catalog/krem_dlya_litsa_superuvlazhnenie_i_vosstanovlenie_s_mochevinoy_10_i_prebiotikami_150_ml/"
+      ]
+    },
+    {
+      "productId": "gc000795",
+      "result": "Official product page gives Gold CF-Nest Collagen Jella Pack Mask and describes peel-off format with swiftlet nest; both name and original product-type identity confirmed.",
+      "sources": [
+        "https://www.elizavecca.com/goods/goods_view.php?goodsNo=678"
+      ]
+    },
+    {
+      "productId": "gc000890",
+      "result": "Retailer title and product code description confirm nourishing face/body cream for sensitive and allergy-prone skin. This is retailer corroboration, not official English naming or formula verification.",
+      "sources": [
+        "https://dionashop.kz/catalog/kremy_dlya_litsa/eveline_krem_dlya_kozhi_litsa_i_tela_pitatelnyy_extra_allergique_200_ml/"
+      ]
+    }
+  ],
+  "unchanged": [
+    "data/products.json",
+    "variants",
+    "prices",
+    "stock",
+    "accepted homepage blocks",
+    "logo"
+  ],
+  "remainingGate": "Independent DOM gate of the frozen652/719 package; whole A9 and A13 still incomplete."
+}

@@ -1,0 +1,730 @@
+{
+  "schemaVersion": 1,
+  "scope": "Eight Eat My identity dependencies for A13 RU batch01; authorized A9 English completion only. Proposal files only; catalog/runtime/main registries frozen.",
+  "createdAt": "2026-12-02T21:26:47.411Z",
+  "status": "READY_FOR_MERGER_REVIEW_PENDING_PAIRED_APPLY_AND_DOM_QA",
+  "applied": false,
+  "summary": {
+    "assigned": 8,
+    "reviewed": 8,
+    "officialEnglish": 8,
+    "translated": 0,
+    "unresolved": 0,
+    "applied": 0
+  },
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "ead0dff1a3268d1277851b825e2fdc364ea9437b0a5835f768ea04d672767ed7",
+    "formatter": "240e6c038fa01a4ce9d46f1632d11ad5fe5ab2f28cd0967e5f6b7de9793931f4"
+  },
+  "records": [
+    {
+      "productId": "gc000674",
+      "originalName": "Бальзам для губ Апельсиновый сорбет Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000674"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Orange Sorbet"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "sourceProductId": "9246780586622",
+      "sourceProductName": "Orange sorbet",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-ice-cream-eng.html",
+      "sourceSnapshotSha256": "d03e8a96d42db6196bd5c32e0ff71ea4b659d1ef975b0df1a543e6dbb0a88d55",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-orange-sorbet",
+        "type": "official_brand_product_page",
+        "title": "Апельсиновый сорбет",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/orange-sorbet.html",
+        "snapshotSha256": "0e5c9a5e84e5ae862959099144d49c78db581f3f8d7ab1d8711b2a53cea486bb"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Orange",
+                "Sorbet"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Orange",
+                "Sorbet"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000677",
+      "originalName": "Бальзам для губ Бисквит с клубничным джемом Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000677"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Strawberry Jam Bisquit"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "sourceProductId": "6716780586303",
+      "sourceProductName": "Strawberry jam bisquit",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-desserts-eng.html",
+      "sourceSnapshotSha256": "c7f82633009908bcb64f9583aa6f1dfe5b975c5aa560f29c69a95302f8e05a7c",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-strawberry-jam-bisquit",
+        "type": "official_brand_product_page",
+        "title": "Бисквит с клубничным джемом",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/strawberry-jam-bisquit.html",
+        "snapshotSha256": "5b3a0e618ad55f659da52be7f53c1fb07200d0d8eeb0eff8d84770b4391a57d1"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": "Official source spelling (bisquit/capuccino) retained without silently substituting an unofficial corrected name.",
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Strawberry",
+                "Jam Bisquit"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Strawberry",
+                "Jam Bisquit"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000680",
+      "originalName": "Бальзам для губ Земляника со сливками Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000680"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Strawberries & Cream"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "sourceProductId": "6716780586304",
+      "sourceProductName": "Strawberries & cream",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-desserts-eng.html",
+      "sourceSnapshotSha256": "c7f82633009908bcb64f9583aa6f1dfe5b975c5aa560f29c69a95302f8e05a7c",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-strawberries-cream",
+        "type": "official_brand_product_page",
+        "title": "Земляника со сливками",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/strawberries-cream.html",
+        "snapshotSha256": "6e016e7a5eecb7378539079ca789f07c78e9900fa02ac8f87d500c170fa72aa9"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Strawberries",
+                "& Cream"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Strawberries",
+                "& Cream"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000684",
+      "originalName": "Бальзам для губ Манговая панна котта Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000684"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Mango Panna Cotta"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "sourceProductId": "6716780586309",
+      "sourceProductName": "Mango panna cotta",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-desserts-eng.html",
+      "sourceSnapshotSha256": "c7f82633009908bcb64f9583aa6f1dfe5b975c5aa560f29c69a95302f8e05a7c",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-mango-panna-cotta",
+        "type": "official_brand_product_page",
+        "title": "Манговая панна котта",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/mango-panna-cotta.html",
+        "snapshotSha256": "772c1fa79382ade388ecd29b94838b234b3d0e16acb000e8d86667907dca9546"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Mango",
+                "Panna Cotta"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Mango",
+                "Panna Cotta"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000685",
+      "originalName": "Бальзам для губ Миндальный круассан Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000685"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Almond Croissant"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "sourceProductId": "6716780586300",
+      "sourceProductName": "Almond croissant",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-desserts-eng.html",
+      "sourceSnapshotSha256": "c7f82633009908bcb64f9583aa6f1dfe5b975c5aa560f29c69a95302f8e05a7c",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-almond-croissant",
+        "type": "official_brand_product_page",
+        "title": "Миндальный круассан",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/almond-croissant.html",
+        "snapshotSha256": "18cd21a8fcd8407cdbe2a84aa2928fe30a9d2b6765f5941628c55f2cba117f1b"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Almond",
+                "Croissant"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Almond",
+                "Croissant"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000687",
+      "originalName": "Бальзам для губ Пломбир с медом и фундуком Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000687"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Hazelnut Honey Sundae"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "sourceProductId": "9246780586626",
+      "sourceProductName": "Hazelnut honey sundae",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-ice-cream-eng.html",
+      "sourceSnapshotSha256": "d03e8a96d42db6196bd5c32e0ff71ea4b659d1ef975b0df1a543e6dbb0a88d55",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-hazelnut-honey-sundae",
+        "type": "official_brand_product_page",
+        "title": "Пломбир с мёдом и фундуком",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": null,
+        "snapshotSha256": null
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "медом/мёдом and comma/и are orthographic conjunction differences; both honey and hazelnut retained.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Hazelnut",
+                "Honey Sundae"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Hazelnut",
+                "Honey Sundae"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000690",
+      "originalName": "Бальзам для губ Шоколадный капучино Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000690"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Choco Capuccino"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-desserts-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Desserts balm ENG",
+      "sourceProductId": "6716780586302",
+      "sourceProductName": "Choco capuccino",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-desserts-eng.html",
+      "sourceSnapshotSha256": "c7f82633009908bcb64f9583aa6f1dfe5b975c5aa560f29c69a95302f8e05a7c",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-choco-cappuccino",
+        "type": "official_brand_product_page",
+        "title": "Шоколадный капучино",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/choco-cappuccino.html",
+        "snapshotSha256": "6cf4e182638d5e2f89828f43a4d5991b95c7977c3e395a5bda2d8642900c8271"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": "Official source spelling (bisquit/capuccino) retained without silently substituting an unofficial corrected name.",
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Choco",
+                "Capuccino"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Choco",
+                "Capuccino"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    },
+    {
+      "productId": "gc000691",
+      "originalName": "Бальзам для губ Шоколадный пломбир Eat My",
+      "originalBrand": "Eat My",
+      "variantIds": [
+        "gc000691"
+      ],
+      "before": null,
+      "copy": {
+        "en": "Eat My Chocolate Ice Cream"
+      },
+      "status": "VERIFIED_OFFICIAL_EN_PROPOSAL_NOT_APPLIED",
+      "sourceUrl": "https://eatmybrand.ru/balm-ice-cream-eng",
+      "sourceType": "official_brand_english_catalog",
+      "sourceTitle": "EAT MY Ice cream balm ENG",
+      "sourceProductId": "9246780586620",
+      "sourceProductName": "Chocolate ice cream",
+      "sourceSnapshot": ".unlazy/b05-russian-shortcopy/eatmy8/balm-ice-cream-eng.html",
+      "sourceSnapshotSha256": "d03e8a96d42db6196bd5c32e0ff71ea4b659d1ef975b0df1a543e6dbb0a88d55",
+      "russianSource": {
+        "url": "https://eatmybrand.ru/balm-chocolate-ice-cream",
+        "type": "official_brand_product_page",
+        "title": "Шоколадный пломбир",
+        "observedProductType": "Бальзам для губ",
+        "sourceRead": "web tool opened the full product page; title and lip-balm type confirmed",
+        "snapshot": ".unlazy/b05-russian-shortcopy/eatmy8/chocolate-ice-cream.html",
+        "snapshotSha256": "b79b8b08b5d5ca4d6faf2fb51ed59a2a6fe10618226fd9c1ae8283c79090bc3b"
+      },
+      "identityMethod": "Exact brand + lip-balm product type + complete flavor name matched to official RU product page; official EN series title and corresponding product entry establish the English label. No fuzzy matching or ingredient inference.",
+      "identityNormalization": "Case only; complete flavor name preserved.",
+      "englishMethod": "official_english_name_with_existing_brand_prefix",
+      "translated": false,
+      "editingNote": "Brand prefix Eat My retained from Grace; official flavor words preserved, capitalization only. Balm type is supplied by the paired Russian description. No volume or added product claims.",
+      "spellingNote": null,
+      "pairedRussianProposal": "Бальзам для губ",
+      "dependency": "Apply this EN value together with this product's RU shortening in b05-ru-shortcopy-batch01.json. Without EN, defer the RU shortening so the flavor remains visible.",
+      "finalDomQa": "PENDING_AFTER_MERGE",
+      "fit": {
+        "status": "CANVAS_PASS_PENDING_MERGED_DOM",
+        "measurements": [
+          {
+            "width": 161.328125,
+            "ru": 14,
+            "en": 15,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Chocolate",
+                "Ice Cream"
+              ]
+            }
+          },
+          {
+            "width": 137.5,
+            "ru": 11,
+            "en": 13,
+            "description": {
+              "count": 1,
+              "lines": [
+                "Бальзам для губ"
+              ]
+            },
+            "title": {
+              "count": 2,
+              "lines": [
+                "Eat My Chocolate",
+                "Ice Cream"
+              ]
+            }
+          }
+        ]
+      },
+      "decision": "verified",
+      "provenance": "official_english",
+      "sourceKind": "official_brand_english_catalog",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "basis": "Exact official English flavour and matching official Russian lip-balm page; paired with Russian product type.",
+        "sizeStatus": "size_not_verified"
+      }
+    }
+  ],
+  "acceptanceLimits": [
+    "These are source-confirmed text proposals, not applied site changes.",
+    "Eight short RU labels depend on their distinct EN labels being merged in the same change; future A9 promises do not close this dependency.",
+    "Final rendered card comparison, line fit, and owner acceptance remain open after merge."
+  ],
+  "fitEvidence": {
+    "file": ".unlazy/b05-russian-shortcopy/eatmy8-fit.json",
+    "measuredAt": "2026-12-02T21:27:39.991Z",
+    "pass": 8,
+    "overflow": 0,
+    "finalMergedDom": "NOT_TESTED"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "at": "2026-12-02T22:00:39.282Z",
+  "baseline": "b65f4262aed22099acd2f4b1de27e6fd13d33463",
+  "A9": {
+    "initialCandidates": 1747,
+    "verified": 652,
+    "pending": 1089,
+    "hidden": 6,
+    "addedVerified": 108
+  },
+  "A13": {
+    "reviewed": 724,
+    "changed": 719,
+    "unchanged": 5,
+    "initialEstimateProducts": 1843,
+    "overlapWithMissingInventory": 314,
+    "missingFieldVerified": 652,
+    "initialEstimateRemaining": 1119,
+    "deferredReviewed": 2,
+    "totalReviewedIncludingDeferred": 726,
+    "newShortened": 498,
+    "correctedExisting": 4,
+    "pendingDependencies": [
+      "gc000229",
+      "gc001638"
+    ]
+  },
+  "changedRu": 502,
+  "changedEn": 108,
+  "copyEntries": 1197,
+  "verifiedSourceRecords": 652,
+  "rawProducts": 4526,
+  "rawVariants": 6089,
+  "copySha256": "96304175c7bde3f0237edca186d2de430b1afc52b0d8b77de9b28f145fe017db",
+  "limits": [
+    "Data structure, diffs, source presence and provenance consistency checked; not a claim all external factual matches were independently re-researched.",
+    "Independent browser gate runs separately."
+  ]
+}

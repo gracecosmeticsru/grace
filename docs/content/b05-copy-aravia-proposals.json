@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 1,
+  "brand": "Aravia",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Missing EN only. Existing RU and catalog/variant data unchanged.",
+  "method": "Per-product manual identity review against official public catalog titles; no fuzzy auto-verification.",
+  "evidenceLimitations": [
+    "Official catalog titles and snippets are indexed public pages, retained locally for review. Name identity only; current size/packaging/formula not transferred.",
+    "Four generic source names remain pending with concrete official alternatives."
+  ],
+  "summary": {
+    "total": 24,
+    "reviewed": 24,
+    "verified": 20,
+    "pending": 4,
+    "missingEnFilled": 20,
+    "missingRuFilled": 0,
+    "officialEnglish": 16,
+    "translatedVerifiedRussian": 4
+  },
+  "records": [
+    {
+      "productId": "gc000181",
+      "originalName": "Тонер для лица омолаживающий с ниацинамидом Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Anti-Age Toner"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/toner_omolazhivayushchiy_s_niatsinamidom_anti_age_toner_150_ml_aravia_professional/",
+      "sourceTitle": "Тонер омолаживающий с ниацинамидом Anti-Age Toner, 150 мл, Артикул: 9101 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Anti-Age Toner"
+    },
+    {
+      "productId": "gc000199",
+      "originalName": "Тоник балансирующий для сужения пор для жирной и проблемной кожи Aravia 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Pore-Balance Toner"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/tonik_balansiruyushchiy_dlya_suzheniya_por_dlya_zhirnoy_i_problemnoy_kozhi_pore_balance_toner_250_ml/",
+      "sourceTitle": "Тоник балансирующий для сужения пор для жирной и проблемной кожи Pore-Balance Toner, 250 мл, Артикул: 6211 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Pore-Balance Toner"
+    },
+    {
+      "productId": "parent-0222",
+      "originalName": "Крем для лица интенсивно увлажняющий с 10 % мочевиной Aravia",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        },
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Intensive Moisture Cream"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_dlya_litsa_intensivno_uvlazhnyayushchiy_s_mochevinoy_intensive_moisture_cream_150_ml/",
+      "sourceTitle": "Крем для лица интенсивно увлажняющий с мочевиной Intensive Moisture Cream, 150 мл, Артикул: 4042 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Intensive Moisture Cream"
+    },
+    {
+      "productId": "gc000163",
+      "originalName": "Крем-парафин Цветочный нектар с цветочным и пчелиным воском Aravia 300 мл",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Flower Nectar Cream Paraffin with Floral Wax and Beeswax"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_parafin_tsvetochnyy_nektar_s_tsvetochnym_i_pchelinym_voskom_210_ml/",
+      "sourceTitle": "Крем-парафин «Цветочный нектар» с цветочным и пчелиным воском, 210 мл, Артикул: 4101 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта. Текущий официальный объём отличается от исходного или не указан в Grace; объём карточки не меняется."
+      },
+      "ruOriginal": "Крем-парафин «Цветочный нектар» с цветочным и пчелиным воском"
+    },
+    {
+      "productId": "gc000193",
+      "originalName": "Крем для лица интенсивное увлажнение с мочевиной туба Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Intensive Moisture Cream"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_dlya_litsa_intensivno_uvlazhnyayushchiy_s_mochevinoy_intensive_moisture_cream_150_ml_korobka/",
+      "sourceTitle": "Крем для лица интенсивно увлажняющий с мочевиной Intensive Moisture Cream, 150 мл, Артикул: 4085 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта. Официальное название Intensive Moisture Cream подтверждено; слово «туба» не используется для подмены вида упаковки."
+      },
+      "officialTitle": "Intensive Moisture Cream"
+    },
+    {
+      "productId": "gc000194",
+      "originalName": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Super-Moisturizing and Restoring Face Cream with 10% Urea and Prebiotics"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_dlya_litsa_superuvlazhnenie_i_vosstanovlenie_s_mochevinoy_10_i_prebiotikami_150_ml/",
+      "sourceTitle": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками, 150 мл, Артикул: 4070 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "ruOriginal": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками"
+    },
+    {
+      "productId": "gc000195",
+      "originalName": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками туба Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Super-Moisturizing and Restoring Face Cream with 10% Urea and Prebiotics"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_dlya_litsa_superuvlazhnenie_i_vosstanovlenie_s_mochevinoy_10_i_prebiotikami_150ml/",
+      "sourceTitle": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками,150мл, Артикул: 4087 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "ruOriginal": "Крем для лица суперувлажнение и восстановление с мочевиной 10% и пребиотиками"
+    },
+    {
+      "productId": "gc002635",
+      "originalName": "Гель для лица Очищающий для жирной и проблемной кожи Aravia 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Anti-Acne Gel Cleanser"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/gel_ochishchayushchiy_dlya_zhirnoy_i_problemnoy_kozhi_litsa_anti_acne_gel_cleanser_250_ml/",
+      "sourceTitle": "Гель для умывания Anti-Acne, для жирной и проблемной кожи лица, 250 мл",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Anti-Acne Gel Cleanser"
+    },
+    {
+      "productId": "gc000170",
+      "originalName": "Маска для лица лифтинговая с муцином улитки Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Snail-Lifting Mask"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/maska_liftingovaya_s_mutsinom_ulitki_snail_lifting_mask_150_ml/",
+      "sourceTitle": "Маска лифтинговая с муцином улитки Snail-Lifting Mask, 150 мл, Артикул: 6016 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Snail-Lifting Mask"
+    },
+    {
+      "productId": "gc000171",
+      "originalName": "Маска для лица себорегулирующая Aravia 300 мл",
+      "graceSizes": [
+        {
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Essential Mask"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/maska_seboreguliruyushchaya_essential_mask_300_ml_aravia_professional/",
+      "sourceTitle": "Маска себорегулирующая Essential Mask, 300 мл, Артикул: 6001 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Essential Mask"
+    },
+    {
+      "productId": "gc000172",
+      "originalName": "Маска-уход для проблемной и жирной кожи лица Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Anti-Acne Intensive"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/maska_ukhod_dlya_problemnoy_i_zhirnoy_kozhi_anti_acne_intensive_150_ml_aravia_professional/",
+      "sourceTitle": "Маска-уход для проблемной и жирной кожи Anti-Acne Intensive, 150 мл, Артикул: 6012 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Anti-Acne Intensive"
+    },
+    {
+      "productId": "gc000175",
+      "originalName": "Очищающая маска с активированным углём Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Purifying Detox Mask"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/maska_ochishchayushchaya_s_aktivirovannym_uglyem_purifying_detox_mask_150_ml_aravia_professional/",
+      "sourceTitle": "Маска очищающая с активированным углём Purifying Detox Mask, 150 мл, Артикул: 6004 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Purifying Detox Mask"
+    },
+    {
+      "productId": "gc000196",
+      "originalName": "Пилинг для всех типов кожи Aravia 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "В исходном названии отсутствует линия: официально существуют KERATO-Skin Control, Anti-Age Renew Biopeel и ANY-Time Control для всех типов кожи, все по 100 мл. Фото и иной отличительный признак в Grace отсутствуют.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_gel_kerato_skin_control_100_ml_aravia_professional/",
+          "sourceTitle": "Пилинг-гель для всех типов кожи KERATO-Skin Control, 100 мл, Артикул: 6310 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_biorevitalizant_dlya_vsekh_tipov_kozhi_anti_age_renew_biopeel_100_ml/",
+          "sourceTitle": "Пилинг-биоревитализант для всех типов кожи Anti-Age Renew Biopeel, 100 мл, Артикул: 6329 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_gel_any_time_control_vsesezonnyy_dlya_vsekh_tipov_kozhi_100_ml/",
+          "sourceTitle": "Пилинг-гель ANY-Time Control всесезонный, 100 мл, Артикул: 6307 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000197",
+      "originalName": "Пилинг для жирной кожи Aravia 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Название «для жирной кожи» и 100 мл не различает OILY-Skin Control и Anti-Acne Renew Biopeel. Линия и форма пилинга в Grace не указаны; фото отсутствует.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_gel_oily_skin_control_100_ml_aravia_professional/",
+          "sourceTitle": "Пилинг-гель для жирной кожи OILY-Skin Control, 100 мл, Артикул: 6308 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_biorevitalizant_dlya_zhirnoy_i_problemnoy_kozhi_anti_acne_renew_biopeel_100_ml/",
+          "sourceTitle": "Пилинг-биоревитализант для жирной и проблемной кожи Anti-Acne Renew Biopeel, 100 мл, Артикул: 6328 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000198",
+      "originalName": "Пилинг для зрелой кожи Aravia 100 мл",
+      "graceSizes": [
+        {
+          "label": "100мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Название «для зрелой кожи» и 100 мл не различает REPAIR-Skin Control и Lifting Renew Biopeel. Линия и форма пилинга в Grace не указаны; фото отсутствует.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_gel_repair_skin_control_100_ml_aravia_professional/",
+          "sourceTitle": "Пилинг-гель для зрелой кожи REPAIR-Skin Control, 100 мл, Артикул: 6309 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/piling_biorevitalizant_dlya_zreloy_kozhi_lifting_renew_biopeel_100_ml/",
+          "sourceTitle": "Пилинг-биоревитализант для зрелой кожи Lifting Renew Biopeel, 100 мл, Артикул: 6330 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000185",
+      "originalName": "Тоник очищающий против черных точек и комедонов Aravia 250 мл",
+      "graceSizes": [
+        {
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Black Head Off Toner"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/tonik_ochishchayushchiy_protiv_chernykh_tochek_i_komedonov_dlya_zhirnoy_i_problemnoy_kozhi_black_hea/",
+      "sourceTitle": "Тоник очищающий против черных точек и комедонов для жирной и проблемной кожи Black Head Off Toner, 250 мл, Артикул: 6212 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Black Head Off Toner"
+    },
+    {
+      "productId": "gc000188",
+      "originalName": "Шампунь для придания объёма тонким и склонным к жирности волосам Aravia 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Volume Pure Shampoo"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/shampun_dlya_pridaniya_obyema_tonkim_i_sklonnym_k_zhirnosti_volosam_volume_pure_shampoo_400_ml/",
+      "sourceTitle": "Шампунь для придания объёма тонким и склонным к жирности волосам Volume Pure Shampoo бессульфатный, 420 мл, Артикул: В002 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта. Текущий официальный объём отличается от исходного или не указан в Grace; объём карточки не меняется."
+      },
+      "officialTitle": "Volume Pure Shampoo"
+    },
+    {
+      "productId": "gc000190",
+      "originalName": "Шампунь увлажняющий для восстановления сухих обезвоженных волос Aravia 400 мл",
+      "graceSizes": [
+        {
+          "label": "400 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Hydra Pure Shampoo"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/shampun_uvlazhnyayushchiy_dlya_vosstanovleniya_sukhikh_obezvozhennykh_volos_hydra_pure_shampoo_400_m/",
+      "sourceTitle": "Шампунь увлажняющий для восстановления сухих, обезвоженных волос Hydra Pure Shampoo бессульфатный, 420 мл, Артикул: В001 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта. Текущий официальный объём отличается от исходного или не указан в Grace; объём карточки не меняется."
+      },
+      "officialTitle": "Hydra Pure Shampoo"
+    },
+    {
+      "productId": "gc000144",
+      "originalName": "Бальзам-кондиционер для придания объема тонким и склонным к жирности волосам Aravia",
+      "graceSizes": [
+        {
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Volume Save Conditioner"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/balzam_konditsioner_dlya_pridaniya_obema_tonkim_i_sklonnym_k_zhirnosti_volosam_volume_save_condition/",
+      "sourceTitle": "Бальзам-кондиционер для придания объема тонким и склонным к жирности волосам Volume Save Conditioner, 420 мл, Артикул: В006 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта. Текущий официальный объём отличается от исходного или не указан в Grace; объём карточки не меняется."
+      },
+      "officialTitle": "Volume Save Conditioner"
+    },
+    {
+      "productId": "gc002338",
+      "originalName": "Восстанавливающая маска для поврежденных и окрашенных волос Aravia 300 мл",
+      "graceSizes": [
+        {
+          "label": "300мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Color Revive Mask"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/maska_vosstanavlivayushchaya_dlya_povrezhdennykh_i_okrashennykh_volos_color_revive_mask_300_ml/",
+      "sourceTitle": "Маска восстанавливающая для поврежденных и окрашенных волос Color Revive Mask, 300 мл, Артикул: В016 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Color Revive Mask"
+    },
+    {
+      "productId": "gc003137",
+      "originalName": "Крем для рук Омолаживающий со скваланом и муцином улитки Aravia 150 мл",
+      "graceSizes": [
+        {
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Anti-age Complex Cream"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_dlya_ruk_omolazhivayushchiy_so_skvalanom_i_mutsinom_ulitki_anti_age_complex_cream_150_ml/",
+      "sourceTitle": "Крем для рук омолаживающий со скваланом и муцином улитки Anti-age Complex Cream, 150 мл, Артикул: 4073 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Anti-age Complex Cream"
+    },
+    {
+      "productId": "gc000143",
+      "originalName": "Бальзам для ног с эфирными маслами смягчающий Aravia 100 мл",
+      "graceSizes": [
+        {
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Soften Balm"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/balzam_dlya_nog_smyagchayushchiy_s_efirnymi_maslami_soften_balm_100_ml_aravia_professional/",
+      "sourceTitle": "Бальзам для ног смягчающий с эфирными маслами Soften Balm, 100 мл, Артикул: 4033 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "official_english",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "officialTitle": "Soften Balm"
+    },
+    {
+      "productId": "gc000160",
+      "originalName": "Крем после депиляции успокаивающий с азуленом Aravia 200 мл",
+      "graceSizes": [
+        {
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Aravia Soothing Cream with Azulene"
+      },
+      "sourceUrl": "https://aravia.ru/catalog/krem_uspokaivayushchiy_s_azulenom_200ml_aravia_professional/",
+      "sourceTitle": "Крем успокаивающий с азуленом, 200мл, Артикул: 1064 – купить в официальном интернет-магазине Aravia",
+      "sourceKind": "official_product_page",
+      "sourceMethod": "public_web_index",
+      "evidenceFile": ".unlazy/b05-aravia/web-evidence.json",
+      "provenance": "translated_verified_russian",
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Совпадают тип продукта и отличительные слова исходного названия с официальной карточкой. Английское имя взято из заголовка/текста производителя либо точно переведено из подтверждённого русского.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Название семейства; не подтверждение SKU, упаковки, состава или совпадения коммерческого варианта."
+      },
+      "ruOriginal": "Крем успокаивающий с азуленом"
+    },
+    {
+      "productId": "gc004600",
+      "originalName": "Средство для депиляции Aravia 150 г",
+      "graceSizes": [
+        {
+          "label": "150 г"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "reason": "Указаны только средство для депиляции и 150 г. У производителя есть по меньшей мере пасты «Натуральная» и «Медовая» в картридже такого размера. Тип, линия и название Grace неизвестны; фото отсутствует.",
+      "candidateSources": [
+        {
+          "sourceUrl": "https://aravia.ru/catalog/pasta_dlya_shugaringa_v_kartridzhe_naturalnaya_150_g_aravia_professional/",
+          "sourceTitle": "Паста для шугаринга в картридже «Натуральная»,150 г, Артикул: 1012 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/pasta_dlya_shugaringa_v_kartridzhe_medovaya_150_g_aravia_professional/",
+          "sourceTitle": "Паста для шугаринга в картридже «Медовая»,150 г, Артикул: 1011 – купить в официальном интернет-магазине Aravia",
+          "sourceKind": "official_product_page",
+          "sourceMethod": "public_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Aravia",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T21:33:35.401Z"
+}

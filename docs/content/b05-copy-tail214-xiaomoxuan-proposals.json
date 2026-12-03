@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "brand": "Xiaomoxuan",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 1,
+    "pending": 2,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002559",
+      "originalName": "Восстанавливающая маска для волос с чайным деревом Xiaomoxuan",
+      "originalBrand": "Xiaomoxuan",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002559",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://xiaomoxuanusa.com/",
+      "sourceTitle": "Collagen Mask / Tea Tree Mask Silky Smooth",
+      "sourceKind": "regional_brand_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-208-211.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Xiaomoxuan",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Restoring tea-tree mask lacks Collagen versus Silky Smooth marker. Regional brand store lists both Tea Tree Hair Mask with collagen and Tea Tree Mask Silky Smooth. Ingredient/repair purpose do not choose one.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Restoring tea-tree mask lacks Collagen versus Silky Smooth marker. Regional brand store lists both Tea Tree Hair Mask with collagen and Tea Tree Mask Silky Smooth. Ingredient/repair purpose do not choose one.",
+      "missingFacts": [
+        "line",
+        "formula"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004385",
+      "originalName": "Xiaomoxuan — аромат не идентифицирован",
+      "originalBrand": "Xiaomoxuan",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004385",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Xiaomoxuan",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace explicitly states the Xiaomoxuan fragrance is unidentified; no scent/model or other identity feature is present.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace explicitly states the Xiaomoxuan fragrance is unidentified; no scent/model or other identity feature is present.",
+      "missingFacts": [
+        "fragrance name",
+        "original product title/type"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "gc005282",
+      "originalName": "Шампунь для поврежденных волос чайное дерево Xiaomoxuan 300 мл",
+      "originalBrand": "Xiaomoxuan",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005282",
+          "label": "300МЛ"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Xiaomoxuan Tea Tree Shampoo"
+      },
+      "sourceUrl": "https://xiaomoxuanusa.com/products/xiaomoxuan-tea-tree-shampoo-300ml",
+      "sourceTitle": "Xiaomoxuan Tea Tree Shampoo300ml",
+      "sourceKind": "regional_brand_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-208-211.json",
+      "provenance": "regional_store_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Xiaomoxuan",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact tea-tree shampoo for damaged hair300ml. Source explicitly names TEA TREE SHAMPOO for damaged hair; not the separately collagen-branded shampoo.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

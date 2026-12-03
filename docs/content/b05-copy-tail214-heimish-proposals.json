@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "brand": "Heimish",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 5,
+    "reviewed": 5,
+    "verified": 4,
+    "pending": 1,
+    "missingEnFilled": 4,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002570",
+      "originalName": "Восстанавливающие гидрогелевые патчи с пробиотиками Heimish",
+      "originalBrand": "Heimish",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002570",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Heimish Matcha Biome Hydrogel Eye Patch"
+      },
+      "sourceUrl": "https://heimish.us/products/matcha-biome-hydrogel-eye-patch-60pcs",
+      "sourceTitle": "Matcha Biome Hydrogel Eye Patch 1.4g/0.05oz *60pcs",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/heimish-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Heimish",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies repairing probiotic hydrogel patches. Official feed names Matcha Biome and explicitly describes Matcha probiotics repairing irritated skin; this is ingredient+form identity.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc002716",
+      "originalName": "Гидрофильный бальзам для глубокого очищения кожи от Heimish 50 мл",
+      "originalBrand": "Heimish",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002716",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://heimish.us/products.json?limit=250",
+      "sourceTitle": "Heimish product feed",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/heimish-feed.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Heimish",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace gives cleansing balm without Mandarin/signature qualifier. Official collection contains both All Clean Balm and Mandarin; generic cleansing purpose does not establish which family variant was decanted or stocked.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace gives cleansing balm without Mandarin/signature qualifier. Official collection contains both All Clean Balm and Mandarin; generic cleansing purpose does not establish which family variant was decanted or stocked.",
+      "missingFacts": [
+        "balm scent/edition or full packaging title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004030",
+      "originalName": "Очищающий бальзам для снятия макияжа с мандарином Heimish 120 мл",
+      "originalBrand": "Heimish",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004030",
+          "label": "120 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Heimish All Clean Balm Mandarin"
+      },
+      "sourceUrl": "https://heimish.us/products/all-clean-balm-mandarin",
+      "sourceTitle": "All Clean Balm Mandarin 120ml/4.05fl.oz",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/heimish-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Heimish",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Explicit mandarin cleansing balm in Grace matches official name and type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc004197",
+      "originalName": "Патчи для глаз с экстрактом болгарской розы Heimish",
+      "originalBrand": "Heimish",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004197",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Heimish Bulgarian Rose Water Hydrogel Eye Patch"
+      },
+      "sourceUrl": "https://heimish.us/products/bulgarian-rose-water-hydrogel-eye-patch-60ea",
+      "sourceTitle": "Bulgarian Rose Water Hydrogel Eye Patch 1.4g/0.05oz *60pcs",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/heimish-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Heimish",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Explicit Bulgarian rose eye patches match official named ingredient and form.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc004313",
+      "originalName": "Питательный крем с розой Heimish 55 мл",
+      "originalBrand": "Heimish",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004313",
+          "label": "55мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Heimish Bulgarian Rose Satin Cream"
+      },
+      "sourceUrl": "https://qudo.bg/marka/heimish/",
+      "sourceTitle": "Heimish – Bulgarian Rose Satin Cream, 55ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Heimish",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace rose nourishing cream matches the retailer rose cream; legacy55ml name is used without declaring renewal50ml formula equality.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

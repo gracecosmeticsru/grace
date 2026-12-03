@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "brand": "Q+A",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 5,
+    "reviewed": 5,
+    "verified": 5,
+    "pending": 0,
+    "missingEnFilled": 5,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001656",
+      "originalName": "Гель для душа с салициловой кислотой Q+A 250 мл",
+      "originalBrand": "Q+A",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001656",
+          "label": "250 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Q+A Salicylic Acid Body Wash"
+      },
+      "sourceUrl": "https://www.qandaskin.com/products/salicylic-acid-body-wash",
+      "sourceTitle": "Salicylic Acid Body Wash",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/qa-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Q+A",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact ingredient and product form in Grace match the official named product. Body serum/face serum and wash/cream remain distinct; no formula equality is asserted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc001657",
+      "originalName": "Крем для лица на основе корня имбиря Q+A 75 мл",
+      "originalBrand": "Q+A",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001657",
+          "label": "75 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Q+A Ginger Root Daily Moisturiser"
+      },
+      "sourceUrl": "https://us.qandaskin.com/blogs/questions-and-answers/q-which-is-the-perfect-q-a-moisturiser-for-me",
+      "sourceTitle": "Ginger Root Daily Moisturiser",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-108-111.json",
+      "provenance": "official_english_legacy",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Q+A",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official historical moisturizer guide names the ginger-root cream explicitly. Legacy name is retained; no current replacement formula is substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc001658",
+      "originalName": "Крем с гиалуроновой кислотой Q+A 75 мл",
+      "originalBrand": "Q+A",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001658",
+          "label": "75мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Q+A Hyaluronic Acid Hydrating Moisturiser"
+      },
+      "sourceUrl": "https://www.qandaskin.com/products/hyaluronic-acid-hydrating-moisturiser",
+      "sourceTitle": "Hyaluronic Acid Hydrating Moisturiser",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/qa-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Q+A",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact ingredient and product form in Grace match the official named product. Body serum/face serum and wash/cream remain distinct; no formula equality is asserted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc001660",
+      "originalName": "Сыворотка с азелаиновой кислотой Q+A 30 мл",
+      "originalBrand": "Q+A",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001660",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Q+A Azelaic Acid Balancing Serum"
+      },
+      "sourceUrl": "https://www.qandaskin.com/products/azelaic-acid-balancing-serum",
+      "sourceTitle": "Azelaic Acid Balancing Serum",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/qa-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Q+A",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact ingredient and product form in Grace match the official named product. Body serum/face serum and wash/cream remain distinct; no formula equality is asserted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc001661",
+      "originalName": "Тонер с гликолевой кислотой Q+A 100 мл",
+      "originalBrand": "Q+A",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001661",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Q+A Glycolic Acid Daily Toner"
+      },
+      "sourceUrl": "https://www.apoteket.se/produkt/q-plus-a-ansiktsrengoring-100-ml-flaska-1565484/",
+      "sourceTitle": "Q+A Glycolic Acid Daily Toner100ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-112-115.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Q+A",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact glycolic toner type in the legacy100ml presentation is explicitly named Daily Toner by the pharmacy retailer. Current Exfoliating Toner150ml is not treated as a proven rename/formula-equivalent.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

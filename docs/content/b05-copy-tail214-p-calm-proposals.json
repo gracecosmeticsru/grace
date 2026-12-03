@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "brand": "P.Calm",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 1,
+    "reviewed": 1,
+    "verified": 0,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc003679",
+      "originalName": "Ночная маска для лица с мини гаджетом P.Calm 50 мл",
+      "originalBrand": "P.Calm",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003679",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.flip.kz/catalog?prod=5296334",
+      "sourceTitle": "P.Calm Cicalacto Exosome45 Sleeping Mask with LED",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-088-091.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://xn----7sbajahheyaepn1ca0aveqcb0fxl.xn--p1acf/document/vp-ru-d-krra01a4633325/",
+          "title": "Product declaration including P.Calm Retinol Collagen Overnight Mask",
+          "evidence": ".unlazy/b05-remaining-tail214/web-088-091.json",
+          "kind": "regulatory_document_index",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "P.Calm",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace specifies a night mask with a mini gadget50ml but omits the mask line and gadget type. A Cicalacto Exosome45 Sleeping Mask with LED and a Retinol Collagen Overnight Mask exist; generic night-mask wording does not prove which formula/device bundle is supplied.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace specifies a night mask with a mini gadget50ml but omits the mask line and gadget type. A Cicalacto Exosome45 Sleeping Mask with LED and a Retinol Collagen Overnight Mask exist; generic night-mask wording does not prove which formula/device bundle is supplied.",
+      "missingFacts": [
+        "mask line or active ingredient",
+        "mini device type and bundle title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "brand": "Rasasi",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 2,
+    "pending": 0,
+    "missingEnFilled": 0,
+    "missingRuFilled": 2,
+    "domPreflightPass": 2
+  },
+  "records": [
+    {
+      "productId": "perf-0129",
+      "originalName": "Rasasi Rumz Al Rasasi 9325 Pour Elle",
+      "originalBrand": "Rasasi",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0129-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0129-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0129-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0129-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0129-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с кедром"
+      },
+      "sourceUrl": "https://zacshop.com/collections/best-seller/products/rumz-rasasi-9325-for-women-pour-elle-eau-de-parfum-100ml",
+      "sourceTitle": "Rumz Rasasi 9325 for Women Pour Elle - Eau de Parfum - 50ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-144-147.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rasasi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact number 9325 and Pour Elle distinguish this from Pour Lui and other Rumz numbers. Page title/body specify EDP50 and cedar. URL slug says100 but page says50; not claimed as SKU proof. Other note lists differ; the common cedar note only is used.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0129",
+        "proposedRu": "Парфюмерная вода с кедром",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://zacshop.com/collections/best-seller/products/rumz-rasasi-9325-for-women-pour-elle-eau-de-parfum-100ml",
+        "sourceTitle": "Rumz Rasasi 9325 for Women Pour Elle - Eau de Parfum - 50ml",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-144-147.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0130",
+      "originalName": "Rasasi Rumz Al Rasasi 9325 Pour Lui",
+      "originalBrand": "Rasasi",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0130-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0130-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0130-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0130-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0130-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с кедром"
+      },
+      "sourceUrl": "https://www.plaza.com.mv/products/rumz-al-rasasi-pour-lui-9325",
+      "sourceTitle": "Rumz Al Rasasi Pour Lui 9325, Eau De Parfum50ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-180-183.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Rasasi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact 9325 Pour Lui brand/type; explicit EDP and cedar wood. Preserves masculine version, not Pour Elle. Retailers disagree on some top notes; cedar is common and the only note used.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0130",
+        "proposedRu": "Парфюмерная вода с кедром",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://www.plaza.com.mv/products/rumz-al-rasasi-pour-lui-9325",
+        "sourceTitle": "Rumz Al Rasasi Pour Lui 9325, Eau De Parfum50ml",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-180-183.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

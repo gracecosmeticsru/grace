@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "brand": "Initio",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 2,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 2,
+    "domPreflightPass": 2
+  },
+  "records": [
+    {
+      "productId": "perf-0067",
+      "originalName": "Initio Musk Therapy",
+      "originalBrand": "Initio",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0067-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0067-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0067-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0067-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0067-bce3f950",
+          "label": "Флакон 90 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Духи с белым мускусом"
+      },
+      "sourceUrl": "https://us.initioparfums.com/products/hedonist-initiation",
+      "sourceTitle": "Hedonist Initiation Set - MUSK THERAPY",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Initio",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official set lists the exact Musk Therapy fragrance as Extrait de Parfum with White Musk/Pink Musk; only fragrance identity and note are used, not set content or size.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0067",
+        "proposedRu": "Духи с белым мускусом",
+        "type": "Parfum / Extrait",
+        "sourceUrl": "https://us.initioparfums.com/products/hedonist-initiation",
+        "sourceTitle": "Hedonist Initiation Set - MUSK THERAPY",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+        "basis": "explicit_named_component_in_official_product_set",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с белым мускусом",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0068",
+      "originalName": "Initio Oud For Greatness",
+      "originalBrand": "Initio",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0068-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0068-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0068-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0068-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0068-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0068-bce3f950",
+          "label": "Флакон 90 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://us.initioparfums.com/collections/oud-for-greatness",
+      "sourceTitle": "OUD FOR GREATNESS",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Initio",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Official Oud for Greatness exists as EDP and hair perfume, including overlapping50ml sizes. Grace does not state product type and groups50/90ml bottles; a shared name alone cannot establish every grouped form.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Official Oud for Greatness exists as EDP and hair perfume, including overlapping50ml sizes. Grace does not state product type and groups50/90ml bottles; a shared name alone cannot establish every grouped form.",
+      "missingFacts": [
+        "EDP versus hair perfume for the group",
+        "original packaging/type"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "perf-0069",
+      "originalName": "Initio Rehab",
+      "originalBrand": "Initio",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0069-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0069-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0069-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0069-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0069-bce3f950",
+          "label": "Флакон 90 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Духи с нотой лаванды"
+      },
+      "sourceUrl": "https://us.initioparfums.com/products/hedonist-initiation",
+      "sourceTitle": "Hedonist Initiation Set - REHAB",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Initio",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official component listing explicitly identifies Rehab Extrait de Parfum and Lavender; no kit is substituted for the Grace bottle.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0069",
+        "proposedRu": "Духи с нотой лаванды",
+        "type": "Parfum / Extrait",
+        "sourceUrl": "https://us.initioparfums.com/products/hedonist-initiation",
+        "sourceTitle": "Hedonist Initiation Set - REHAB",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-000-007.json",
+        "basis": "explicit_named_component_in_official_product_set",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой лаванды",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "brand": "State of Mind",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 3,
+    "pending": 0,
+    "missingEnFilled": 0,
+    "missingRuFilled": 3,
+    "domPreflightPass": 3
+  },
+  "records": [
+    {
+      "productId": "perf-0133",
+      "originalName": "State of Mind Secret of success",
+      "originalBrand": "State of Mind",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0133-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0133-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0133-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0133-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0133-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с чаем"
+      },
+      "sourceUrl": "https://us.stateofmind.fr/products/secret-of-success",
+      "sourceTitle": "Secret of Success — Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-148-151.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "State of Mind",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact full name, explicit Concentration Eau de Parfum and Sencha Tea top note. Avoids inconsistent family labels on the page.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0133",
+        "proposedRu": "Парфюмерная вода с чаем",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://us.stateofmind.fr/products/secret-of-success",
+        "sourceTitle": "Secret of Success — Eau de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-148-151.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0134",
+      "originalName": "State of Mind Sense of Humour",
+      "originalBrand": "State of Mind",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0134-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0134-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0134-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0134-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0134-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Цитрусовая парфюмерная вода"
+      },
+      "sourceUrl": "https://stateofmind.fr/SenseOfHumor",
+      "sourceTitle": "Sense of Humor Perfume — Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-152-155.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "State of Mind",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named fragrance; British Humour spelling in Grace versus official Humor. Explicit concentration Eau de Parfum and Green Citrus family; not inferred from cologne comparison.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0134",
+        "proposedRu": "Цитрусовая парфюмерная вода",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://stateofmind.fr/SenseOfHumor",
+        "sourceTitle": "Sense of Humor Perfume — Eau de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-152-155.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0135",
+      "originalName": "State of Mind Voluptuous Seduction",
+      "originalBrand": "State of Mind",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0135-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0135-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0135-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0135-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0135-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с розой"
+      },
+      "sourceUrl": "https://stateofmind.fr/VoluptuousSeduction",
+      "sourceTitle": "Voluptuous Seduction Perfume — Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-176-179.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "State of Mind",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact full name, explicit Concentration Eau de Parfum; rose is the defining floral note.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0135",
+        "proposedRu": "Парфюмерная вода с розой",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://stateofmind.fr/VoluptuousSeduction",
+        "sourceTitle": "Voluptuous Seduction Perfume — Eau de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-176-179.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

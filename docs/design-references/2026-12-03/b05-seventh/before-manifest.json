@@ -1,0 +1,57 @@
+{
+  "baseline": "9c53a415543750e55da695f471cf13a6a7bf5f78",
+  "createdAt": "2026-12-03T00:43:01.205Z",
+  "files": [
+    {
+      "file": "data/product-card-copy.json",
+      "snapshot": "product-card-copy.json",
+      "sha256": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e"
+    },
+    {
+      "file": "docs/content/b05-card-copy-sources.json",
+      "snapshot": "b05-card-copy-sources.json",
+      "sha256": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde"
+    },
+    {
+      "file": "docs/content/b05-card-copy-inventory.json",
+      "snapshot": "b05-card-copy-inventory.json",
+      "sha256": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6"
+    },
+    {
+      "file": "docs/content/b05-ru-shortcopy-ledger.json",
+      "snapshot": "b05-ru-shortcopy-ledger.json",
+      "sha256": "b28f31abe91f6df5aabde70238da567fcb9154160562d0d032440aaf6e144563"
+    },
+    {
+      "file": "docs/content/b05-card-copy-supplemental.json",
+      "snapshot": "b05-card-copy-supplemental.json",
+      "sha256": "bf82ffb8bce26649ca8d35878d70b767fd4562313fde78214493865fc234917d"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "file": "data/products.json",
+      "sha256": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2"
+    },
+    {
+      "file": "data/hidden-products.json",
+      "sha256": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+    },
+    {
+      "file": "lib/brand-card-title.ts",
+      "sha256": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa"
+    },
+    {
+      "file": "components/variant-product-card.tsx",
+      "sha256": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b"
+    },
+    {
+      "file": "components/variant-product-card.module.css",
+      "sha256": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+    },
+    {
+      "file": "lib/variant-product.ts",
+      "sha256": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e"
+    }
+  ]
+}

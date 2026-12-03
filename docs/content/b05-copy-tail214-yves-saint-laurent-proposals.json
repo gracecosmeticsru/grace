@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "brand": "Yves Saint Laurent",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 5,
+    "reviewed": 5,
+    "verified": 2,
+    "pending": 3,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002387",
+      "originalName": "Бальзам для губ мини Yves Saint Laurent",
+      "originalBrand": "Yves Saint Laurent",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002387",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Yves Saint Laurent",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+      "missingFacts": [
+        "lip product line",
+        "shade/edition"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "gc002483",
+      "originalName": "Блеск мини Yves Saint Laurent",
+      "originalBrand": "Yves Saint Laurent",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002483",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Yves Saint Laurent",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+      "missingFacts": [
+        "lip product line",
+        "shade/edition"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "parent-0059",
+      "originalName": "Румяна пудровые Yves Saint Laurent",
+      "originalBrand": "Yves Saint Laurent",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002087",
+          "label": "42"
+        },
+        {
+          "id": "gc002088",
+          "label": "44"
+        },
+        {
+          "id": "gc002089",
+          "label": "87"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Yves Saint Laurent Make Me Blush 24H Buildable Blurring Powder Blush"
+      },
+      "sourceUrl": "https://www.yslbeautyus.com/makeup/face/blush-bronzer/make-me-blush-24h-buildable-blurring-powder-blush/WW-51348YSL.html",
+      "sourceTitle": "Make Me Blush24H Buildable Blurring Powder Blush",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-208-211.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Yves Saint Laurent",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Powder format and all three Grace shades42/44/87 exactly listed on official family.24H is part of official product name, not volume. Variant labels retained.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0063",
+      "originalName": "Жидкие румяна Yves Saint Laurent",
+      "originalBrand": "Yves Saint Laurent",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002799",
+          "label": "44"
+        },
+        {
+          "id": "gc002798",
+          "label": "80"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Yves Saint Laurent Make Me Blush Blurring Liquid Blush"
+      },
+      "sourceUrl": "https://www.yslbeautyus.com/makeup/face/blush-bronzer/make-me-blush-blurring-liquid-blush/WW-51286YSL.html",
+      "sourceTitle": "Make Me Blush Blurring Liquid Blush",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-208-211.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Yves Saint Laurent",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Liquid format and both Grace shades44/80 exactly listed in official family; distinguished from powder by explicit source type. Variant labels retained.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "perf-0152",
+      "originalName": "Yves Saint Laurent Black Opium",
+      "originalBrand": "Yves Saint Laurent",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0152-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0152-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0152-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0152-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0152-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0152-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0152-bce3f950",
+          "label": "Флакон 90 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0152-e69f99d8",
+          "label": "Флакон 150 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.yslbeautyus.com/fragrance/scent-families/warm-spicy/",
+      "sourceTitle": "Black Opium Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-172-175.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Yves Saint Laurent",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace Black Opium has no concentration or edition. Current EDP candidate is confirmed, but the incomplete source name does not distinguish it from historical EDT and other Black Opium versions. Need bottle label/concentration before a specific RU type or note can be assigned.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace Black Opium has no concentration or edition. Current EDP candidate is confirmed, but the incomplete source name does not distinguish it from historical EDT and other Black Opium versions. Need bottle label/concentration before a specific RU type or note can be assigned.",
+      "missingFacts": [
+        "concentration",
+        "edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

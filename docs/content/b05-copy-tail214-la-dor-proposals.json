@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "brand": "La'dor",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 2,
+    "pending": 1,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002415",
+      "originalName": "Безсульфатный профессиональный шампунь для волос с кератином La'dor 530 мл",
+      "originalBrand": "La'dor",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002415",
+          "label": "530 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "La'dor Keratin LPP Shampoo"
+      },
+      "sourceUrl": "https://lador.es/es/champu/lador-keratin-lpp-shampoo-530-ml-champu-reparador-con-queratina.html",
+      "sourceTitle": "Champú Reparador con Queratina La'dor Keratin LPP Shampoo",
+      "sourceKind": "regional_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+      "provenance": "regional_store_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "La'dor",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace uniquely states professional sulphate-free keratin shampoo. Regional brand store labels Keratin LPP and confirms keratin/sulphate-free form. Size is corroborative only.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003667",
+      "originalName": "Ночная восстанавливающая сыворотка для волос La'dor",
+      "originalBrand": "La'dor",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003667",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://en.lador.co.kr/category/hair-product/78/",
+      "sourceTitle": "Hair Products",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-052-059.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "La'dor",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace states only overnight repairing hair serum. Snail Sleeping Hair/Clinic Ampoule is a candidate but Grace does not state snail, product line or original title. Do not select the named snail formula merely from overnight repair purpose.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace states only overnight repairing hair serum. Snail Sleeping Hair/Clinic Ampoule is a candidate but Grace does not state snail, product line or original title. Do not select the named snail formula merely from overnight repair purpose.",
+      "missingFacts": [
+        "Snail Sleeping or other original line",
+        "ingredient/package title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004272",
+      "originalName": "Пилинг для кожи головы La'dor 15 мл",
+      "originalBrand": "La'dor",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004272",
+          "label": "15 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "La'dor Scalp Scaling Spa Ampoule"
+      },
+      "sourceUrl": "https://en.lador.co.kr/product/scalp-scaling-spa-ampoule-15ml/50",
+      "sourceTitle": "Scalp Scaling Spa Ampoule 15ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-052-059.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "La'dor",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly specifies scalp peeling15ml; official product has this scalp-scaling form and unit presentation, unlike named scalp shampoos/treatments. Name identity only, not formula or SKU equality.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

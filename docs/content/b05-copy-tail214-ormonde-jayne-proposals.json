@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "brand": "Ormonde Jayne",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 2,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 2,
+    "domPreflightPass": 2
+  },
+  "records": [
+    {
+      "productId": "gc003805",
+      "originalName": "Отливант ORMONDE JAYNE LEVANT edp 1ml",
+      "originalBrand": "Ormonde Jayne",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003805",
+          "label": "1мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Цветочная парфюмерная вода"
+      },
+      "sourceUrl": "https://ormondejayne.com/products/levant",
+      "sourceTitle": "Levant Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-136-139.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ormonde Jayne",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies Levant EDP. Official product detail says Eau de Parfum·Floral, despite generic collection banner mentioning Parfum. Exact product classification is used.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "gc003805",
+        "proposedRu": "Цветочная парфюмерная вода",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://ormondejayne.com/products/levant",
+        "sourceTitle": "Levant Eau de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-136-139.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0122",
+      "originalName": "Ormonde Jayne Montabaco",
+      "originalBrand": "Ormonde Jayne",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0122-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0122-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0122-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0122-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0122-fb48047d",
+          "label": "Флакон 88 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0122-67c5f615",
+          "label": "Флакон 120 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://ormondejayne.com/collections/all-parfums",
+      "sourceTitle": "All Parfums",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-096-099.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ormonde Jayne",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace only states Montabaco and groups88/120ml. Official catalog distinguishes Montabaco Intensivo, Rio, Cuba and Aruba; original Montabaco edition/concentration is not established by this abbreviated name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace only states Montabaco and groups88/120ml. Official catalog distinguishes Montabaco Intensivo, Rio, Cuba and Aruba; original Montabaco edition/concentration is not established by this abbreviated name.",
+      "missingFacts": [
+        "original Montabaco edition/concentration",
+        "full bottle title for grouped variants"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "perf-0123",
+      "originalName": "Ormonde Jayne Montabaco Intensivo",
+      "originalBrand": "Ormonde Jayne",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0123-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0123-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0123-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0123-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0123-fb48047d",
+          "label": "Флакон 88 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Древесная парфюмерная вода"
+      },
+      "sourceUrl": "https://ormondejayne.com/products/montabaco-intensivo",
+      "sourceTitle": "Montabaco Intensivo Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-140-143.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ormonde Jayne",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact full Intensivo name and 88 ml product page explicitly state Eau de Parfum and Amberesque/Woody. Product-specific classification supersedes ambiguous generic collection heading Parfum; no unqualified Montabaco card is treated as Intensivo.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0123",
+        "proposedRu": "Древесная парфюмерная вода",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://ormondejayne.com/products/montabaco-intensivo",
+        "sourceTitle": "Montabaco Intensivo Eau de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-140-143.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Древесная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "brand": "Jane Iredale",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 2,
+    "pending": 2,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc004705",
+      "originalName": "Спонж для пудры Jane Iredale",
+      "originalBrand": "Jane Iredale",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004705",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Jane Iredale",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Jane Iredale powder sponge lacks its model, material or shape. A generic sponge label does not establish Flocked versus other applicators.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Jane Iredale powder sponge lacks its model, material or shape. A generic sponge label does not establish Flocked versus other applicators.",
+      "missingFacts": [
+        "sponge model/material/shape"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "parent-0003",
+      "originalName": "Тональная основа Jane Iredale",
+      "originalBrand": "Jane Iredale",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001073",
+          "label": "GT1"
+        },
+        {
+          "id": "gc001074",
+          "label": "GT2"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Jane Iredale Glow Time Pro BB Cream SPF 25"
+      },
+      "sourceUrl": "https://janeiredale.co.uk/products/glow-time-pro-bb-cream-spf-25",
+      "sourceTitle": "Glow Time Pro™ BB Cream SPF 25",
+      "sourceKind": "regional_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-016-023.json",
+      "provenance": "regional_store_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Jane Iredale",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Both complete model shade codes GT1/GT2 in Grace match this named foundation family. The GT prefix distinguishes it from plain-number foundations.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0056",
+      "originalName": "Рефил для компактной пудры Jane Iredale",
+      "originalBrand": "Jane Iredale",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004500",
+          "label": "Amber"
+        },
+        {
+          "id": "gc004501",
+          "label": "Bisque"
+        },
+        {
+          "id": "gc004502",
+          "label": "Golden glow"
+        },
+        {
+          "id": "gc004503",
+          "label": "Ivory"
+        },
+        {
+          "id": "gc004504",
+          "label": "Light Beige"
+        },
+        {
+          "id": "gc004505",
+          "label": "Natural"
+        },
+        {
+          "id": "gc004506",
+          "label": "Radiant"
+        },
+        {
+          "id": "gc004507",
+          "label": "Satin"
+        },
+        {
+          "id": "gc004508",
+          "label": "Suntan"
+        },
+        {
+          "id": "gc004509",
+          "label": "warm sienna"
+        },
+        {
+          "id": "gc004510",
+          "label": "Warm silk"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Jane Iredale PurePressed Base Mineral Foundation Refill"
+      },
+      "sourceUrl": "https://janeiredale.com/products/the-skincare-makeup-system",
+      "sourceTitle": "The Skincare Makeup System",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-008-015.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Jane Iredale",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official component selector names PurePressed Base Mineral Foundation Refill and enumerates all11 Grace named shades. Grace explicitly specifies compact refill; loose Amazing Base is excluded by form.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0330",
+      "originalName": "Кейс для компактной пудры Jane Iredale",
+      "originalBrand": "Jane Iredale",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002977",
+          "label": "Gold"
+        },
+        {
+          "id": "gc002978",
+          "label": "White"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Jane Iredale",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "The compact case is identified only by Gold/White colours. Colour does not establish case model or edition.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "The compact case is identified only by Gold/White colours. Colour does not establish case model or edition.",
+      "missingFacts": [
+        "compact case model",
+        "edition/packaging label"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    }
+  ]
+}

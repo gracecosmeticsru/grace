@@ -1,0 +1,896 @@
+{
+  "schemaVersion": 1,
+  "brand": "Louis Vuitton",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 5,
+    "reviewed": 5,
+    "verified": 5,
+    "pending": 0,
+    "missingEnFilled": 0,
+    "missingRuFilled": 5,
+    "domPreflightPass": 5
+  },
+  "records": [
+    {
+      "productId": "perf-0097",
+      "originalName": "Louis Vuitton Afternoon Swim",
+      "originalBrand": "Louis Vuitton",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0097-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0097-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0097-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0097-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0097-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0097-184ccd2b",
+          "label": "Флакон 200 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Цитрусовая парфюмерная вода"
+      },
+      "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/afternoon-swim-nvprod3630151v/LP0314",
+      "sourceTitle": "Afternoon Swim",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-028-035.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Louis Vuitton",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Louis Vuitton fragrance. Official page explicitly confirms Eau de Parfum, bergamot/orange. No formula or variant changes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0097",
+        "proposedRu": "Цитрусовая парфюмерная вода",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/afternoon-swim-nvprod3630151v/LP0314",
+        "sourceTitle": "Afternoon Swim",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-028-035.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цитрусовая парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0098",
+      "originalName": "Louis Vuitton Imagination",
+      "originalBrand": "Louis Vuitton",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0098-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0098-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0098-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0098-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0098-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0098-184ccd2b",
+          "label": "Флакон 200 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с чаем"
+      },
+      "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/parfum-imagination-nvprod7340011v/LP0476",
+      "sourceTitle": "Parfum Imagination",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Louis Vuitton",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Louis Vuitton fragrance. Official page explicitly confirms Eau de Parfum, black tea. No formula or variant changes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0098",
+        "proposedRu": "Парфюмерная вода с чаем",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/parfum-imagination-nvprod7340011v/LP0476",
+        "sourceTitle": "Parfum Imagination",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0099",
+      "originalName": "Louis Vuitton Météore",
+      "originalBrand": "Louis Vuitton",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0099-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0099-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0099-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0099-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0099-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0099-184ccd2b",
+          "label": "Флакон 200 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Пряная парфюмерная вода"
+      },
+      "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/parfum-meteore-nvprod7340018v/LP0495",
+      "sourceTitle": "Parfum Météore",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Louis Vuitton",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Louis Vuitton fragrance. Official page explicitly confirms Eau de Parfum, spicy pepper/mandarin. No formula or variant changes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0099",
+        "proposedRu": "Пряная парфюмерная вода",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://fr.louisvuitton.com/fra-fr/produits/parfum-meteore-nvprod7340018v/LP0495",
+        "sourceTitle": "Parfum Météore",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0100",
+      "originalName": "Louis Vuitton Pacific Chill",
+      "originalBrand": "Louis Vuitton",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0100-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0100-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0100-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0100-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0100-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0100-184ccd2b",
+          "label": "Флакон 200 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с мятой"
+      },
+      "sourceUrl": "https://uk.louisvuitton.com/eng-gb/products/pacific-chill-perfume-nvprod7220018v/LP0461",
+      "sourceTitle": "Pacific Chill Perfume",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Louis Vuitton",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Louis Vuitton fragrance. Official page explicitly confirms Eau de Parfum, peppermint. No formula or variant changes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0100",
+        "proposedRu": "Парфюмерная вода с мятой",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://uk.louisvuitton.com/eng-gb/products/pacific-chill-perfume-nvprod7220018v/LP0461",
+        "sourceTitle": "Pacific Chill Perfume",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-044-051.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с мятой",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0101",
+      "originalName": "Louis Vuitton Symphony",
+      "originalBrand": "Louis Vuitton",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0101-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0101-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0101-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0101-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0101-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0101-184ccd2b",
+          "label": "Флакон 200 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Духи с нотой имбиря"
+      },
+      "sourceUrl": "https://ca.louisvuitton.com/eng-ca/products/symphony-nvprod7340024v/LP0527",
+      "sourceTitle": "Symphony",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-036-043.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Louis Vuitton",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Louis Vuitton fragrance. Official page explicitly confirms Les Extraits perfume extrait, ginger. No formula or variant changes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0101",
+        "proposedRu": "Духи с нотой имбиря",
+        "type": "Parfum / Extrait",
+        "sourceUrl": "https://ca.louisvuitton.com/eng-ca/products/symphony-nvprod7340024v/LP0527",
+        "sourceTitle": "Symphony",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-036-043.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с нотой имбиря",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

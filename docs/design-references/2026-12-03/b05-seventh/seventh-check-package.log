@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "products": 138,
+  "variants": 420,
+  "changedRU": 74,
+  "changedEN": 83,
+  "sourceFiles": 103,
+  "artifactHashes": 33,
+  "sharedFiles": 5,
+  "protectedUnchanged": true,
+  "wholeMapEquality": true,
+  "reversePatchCheck": true,
+  "rollbackPerformed": false,
+  "independentQaRecorded": 960
+}
+
+warning: in the working copy of 'data/product-card-copy.json', LF will be replaced by CRLF the next time Git touches it

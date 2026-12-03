@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "brand": "Nasomatto",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 1,
+    "reviewed": 1,
+    "verified": 1,
+    "pending": 0,
+    "missingEnFilled": 0,
+    "missingRuFilled": 1,
+    "domPreflightPass": 1
+  },
+  "records": [
+    {
+      "productId": "perf-0121",
+      "originalName": "Nasomatto Black Afgano",
+      "originalBrand": "Nasomatto",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0121-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0121-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0121-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0121-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0121-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Духи с нотой кедра"
+      },
+      "sourceUrl": "https://nasomatto.com/products/black-afgano",
+      "sourceTitle": "Black Afgano Extrait de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-084-087.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [
+        {
+          "url": "https://www.nordstrom.com/s/black-afgano-extrait-de-parfum/9341660",
+          "title": "NASOMATTO Black Afgano Extrait de Parfum",
+          "evidence": ".unlazy/b05-remaining-tail214/web-136-139.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Nasomatto",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact fragrance and Extrait type are official. Cedar note comes from the separately recorded Nordstrom product listing; manufacturer does not disclose a conventional note pyramid. No intoxicating/health effect claims are imported.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0121",
+        "proposedRu": "Духи с нотой кедра",
+        "type": "Parfum / Extrait",
+        "sourceUrl": "https://nasomatto.com/products/black-afgano",
+        "sourceTitle": "Black Afgano Extrait de Parfum",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-084-087.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с нотой кедра",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

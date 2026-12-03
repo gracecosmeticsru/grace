@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "brand": "Real Barrier",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 2,
+    "pending": 0,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002233",
+      "originalName": "Ампула с защитным комплексом сыворотка для лица Real Barrier 30 мл",
+      "originalBrand": "Real Barrier",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002233",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Real Barrier Extreme Cream Ampoule"
+      },
+      "sourceUrl": "https://koreiskie-shtuchki.ru/katalog/brendy/real-barrier/",
+      "sourceTitle": "Ампула с защитным комплексом Real Barrier Extreme Cream Ampoule30мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-112-115.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Real Barrier",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer exact bilingual label matches Grace protective-complex ampoule30ml. Does not substitute current50ml formula.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005185",
+      "originalName": "Успокаивающий тоник для увлажнения кожи Real Barrier 190 мл",
+      "originalBrand": "Real Barrier",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005185",
+          "label": "190 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Real Barrier Aqua Soothing Toner"
+      },
+      "sourceUrl": "https://bbcream.ru/koreyskaya-kosmetika-dlya-lica/tonery/real-barrier/",
+      "sourceTitle": "Успокаивающий тоник для увлажнения кожи / Real Barrier Aqua Soothing Toner190мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-112-115.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Real Barrier",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact bilingual product title and190ml match Grace; the source separately lists Extreme Essence/Porebium toners.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

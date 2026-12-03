@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "status": "VERIFIED_REVISION_REQUIRING_MERGER_APPLICATION",
+  "scope": "One separately authorized local-label revision outside tail214. Original Chupa Chups pending proposal and source-history record remain unchanged; sidecar supersedes only gc000589.",
+  "supersedes": {
+    "file": "docs/content/b05-copy-chupa-chups-proposals.json",
+    "sha256": "873761402fd94b7e5e39d261baaaee584570ba1413df69be2c236f2ba5158cb9",
+    "productId": "gc000589",
+    "beforeDecision": "pending",
+    "beforeRecordSha256": "f7cc435bd86edc11f5b670070d80521dc38b5fda340544206b8e25d0fd1dfd2c",
+    "sourceHistoryRecordSha256": "d20aeff8551ef83f87fa0882c2b85fa8dfdf905e0ff89637f3fc4b949183561e"
+  },
+  "summary": {
+    "reviewed": 1,
+    "verified": 1,
+    "pending": 0,
+    "missingEnFilled": 1,
+    "ruChanged": 0,
+    "a13UniqueCountDelta": 0,
+    "a9VerifiedDelta": 1,
+    "a9PendingDelta": -1,
+    "applied": 0
+  },
+  "effectiveTail214Unchanged": {
+    "reviewed": 214,
+    "verified": 123,
+    "pending": 91
+  },
+  "coordinatorExpectedOverallAfterAuthorizedSevenRevisions": {
+    "verified": 1323,
+    "pending": 418,
+    "hidden": 6,
+    "status": "EXPECTED_AFTER_MERGER_NOT_APPLIED_BY_THIS_WORKER"
+  },
+  "records": [
+    {
+      "productId": "gc000589",
+      "originalName": "Тональная основа-кушон в оттенке 3.0 Chupa Chups 14 г",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000589",
+          "label": "14 г"
+        }
+      ],
+      "decision": "verified",
+      "missingFields": [
+        "en"
+      ],
+      "copy": {
+        "en": "Chupa Chups Candy Glow Cushion Peach"
+      },
+      "preservedExistingCopy": {
+        "ru": "Тональный кушон 3.0"
+      },
+      "sourceUrl": "https://github.com/gracecosmeticsru/grace/blob/9c53a415543750e55da695f471cf13a6a7bf5f78/public/images/products/gc000589.webp",
+      "sourceTitle": "Existing packaging label: Chupa Chups Candy Glow Cushion Peach",
+      "sourceKind": "repository_tracked_existing_product_image",
+      "sourceMethod": "local_packaging_image_visual_read_plus_exact_git_blob_match",
+      "provenance": "existing_product_label",
+      "evidenceFile": ".unlazy/b05-final-first-pass/chupa-local-label-evidence.json",
+      "imageSha256": "774cfb8d1554e0606073b70fe211344e94dca519094b444694d8a4de31e8d451",
+      "mappingSha256": "369f77de914e8587afa9b017086fef80a893530fc30151ae3eabe9c999d7fd29",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Existing exact-variant image shows Chupa Chups and Candy Glow Cushion Peach. Peach is read directly from the printed label and resolves the previous missing line/edition marker. The raw name independently supplies foundation cushion and shade3.0.",
+        "shadeSource": "Raw catalog only; photograph does not confirm shade3.0.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Prepared existing image, not newly verified manufacturer source. No physical authenticity, package back label, barcode, shade colour or SKU assertion."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Тональный кушон 3.0",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Тональный кушон 3.0",
+            "wordSplits": []
+          }
+        ]
+      },
+      "numericPreflight": [
+        {
+          "variantId": "gc000589",
+          "label": "14 г",
+          "before": {
+            "description": "Тональный кушон 3.0",
+            "title": "Chupa Chups"
+          },
+          "after": {
+            "description": "Тональный кушон 3.0",
+            "title": "Chupa Chups Candy Glow Cushion Peach"
+          },
+          "sourceOfShade": "Raw catalog name only; shade3.0 is not readable on the front packaging image.",
+          "completeAccessibleName": "Тональная основа-кушон в оттенке 3.0 Chupa Chups 14 г · Тональный кушон 3.0 · Chupa Chups Candy Glow Cushion Peach"
+        }
+      ],
+      "a13UniqueCountDelta": 0,
+      "applicationStatus": "not_applied"
+    }
+  ]
+}

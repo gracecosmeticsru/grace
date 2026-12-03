@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "brand": "Miss Tais",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 3,
+    "pending": 1,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001588",
+      "originalName": "Карандаш контурный Чехия Miss Tais 776",
+      "originalBrand": "Miss Tais",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001588",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Miss Tais Lip Pencil 776"
+      },
+      "sourceUrl": "https://misstais.com/product/karandash-dlya-gub-chehiya-776/",
+      "sourceTitle": "Miss Tais776 карандаш для губ Оригинал (Чехия)",
+      "sourceKind": "regional_distributor_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-064-067.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Miss Tais карандаш для губ",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Miss Tais",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Brand specialist store provides the exact776 lip pencil and752 in the same product selector. Both Grace single-item codes are explicitly represented, so lip rather than eye use is established. The published product family has no additional model name. Single-product shade code is retained in EN because Standard label does not carry it.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc001589",
+      "originalName": "MISS TAIS ПРОФЕССИОНАЛЬНЫЙ КАРАНДАШ ДЛЯ ГУБ №752",
+      "originalBrand": "Miss Tais",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001589",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Miss Tais Lip Pencil"
+      },
+      "sourceUrl": "https://misstais.com/product/karandash-dlya-gub-chehiya-776/",
+      "sourceTitle": "Miss Tais776 карандаш для губ Оригинал (Чехия)",
+      "sourceKind": "regional_distributor_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-064-067.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Miss Tais карандаш для губ",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Miss Tais",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Brand specialist store provides the exact776 lip pencil and752 in the same product selector. Both Grace single-item codes are explicitly represented, so lip rather than eye use is established. The published product family has no additional model name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc002887",
+      "originalName": "Карандаш для глаз Miss Tais № 701 черный",
+      "originalBrand": "Miss Tais",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002887",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Miss Tais Eye Pencil 701"
+      },
+      "sourceUrl": "https://misstais.com/%D0%B1%D1%80%D0%B5%D0%BD%D0%B4/miss-tais/",
+      "sourceTitle": "Miss Tais701 карандаш для глаз Оригинал (Чехия)",
+      "sourceKind": "regional_distributor_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-068-071.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Miss Tais701 карандаш для глаз",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Miss Tais",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Store brand catalog explicitly lists701 as an eye pencil. Grace likewise says eye pencil701black; no colour or model is invented. Single-product shade code is retained in EN because Standard label does not carry it.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0168",
+      "originalName": "Карандаш для губ Miss Tais",
+      "originalBrand": "Miss Tais",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001582",
+          "label": "35"
+        },
+        {
+          "id": "gc001583",
+          "label": "765"
+        },
+        {
+          "id": "gc001584",
+          "label": "769"
+        },
+        {
+          "id": "gc001585",
+          "label": "771"
+        },
+        {
+          "id": "gc001586",
+          "label": "780"
+        },
+        {
+          "id": "gc001587",
+          "label": "782"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://misstais.com/product/karandash-dlya-gub-chehiya-776/",
+      "sourceTitle": "Miss Tais lip-pencil shade selector",
+      "sourceKind": "regional_distributor_store",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-064-067.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Miss Tais",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "The7xx lip-pencil shades are supported by the specialist store, but Grace also groups shade35. No exact35 product-family bridge was located; the whole grouped card cannot be closed from only the other shades.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "The7xx lip-pencil shades are supported by the specialist store, but Grace also groups shade35. No exact35 product-family bridge was located; the whole grouped card cannot be closed from only the other shades.",
+      "missingFacts": [
+        "shade35 original product/model",
+        "confirmation all grouped shades belong to one pencil family"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

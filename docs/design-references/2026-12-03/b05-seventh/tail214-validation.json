@@ -1,0 +1,8714 @@
+{
+  "at": "2026-12-03T00:35:18.488Z",
+  "status": "PASS",
+  "checks": 2163,
+  "summary": {
+    "reviewed": 214,
+    "verified": 122,
+    "pending": 92,
+    "en": 68,
+    "ru": 54
+  },
+  "handoffFile": ".unlazy/b05-remaining-tail214/handoff214.json",
+  "handoffSha256": "c3e27957b63b194c7f95d50a8b1d338d83cfb22284adf5a3f0da3f8cef88f031",
+  "sharedHashes": {
+    "data/products.json": {
+      "before": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "after": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "unchanged": true
+    },
+    "data/product-card-copy.json": {
+      "before": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+      "after": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+      "unchanged": false
+    },
+    "docs/content/b05-card-copy-sources.json": {
+      "before": "6ac9205b434982020f85b43bbc2677091741b38deb33e947016c7deadf37d688",
+      "after": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+      "unchanged": false
+    },
+    "docs/content/b05-card-copy-inventory.json": {
+      "before": "2f50d131f2b4dc29b9b8701aedd5bf8b0b447b479b702dcc82258d9a98943adc",
+      "after": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6",
+      "unchanged": false
+    }
+  },
+  "results": [
+    {
+      "name": "exact assignment count214",
+      "status": "PASS"
+    },
+    {
+      "name": "assignment file unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "no initial proposal overlaps",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Heimish",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Heimish",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash HFC",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header HFC",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Holy Land",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Holy Land",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Hormone Paris",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Hormone Paris",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Hourglass",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Hourglass",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash HUDA BEAUTY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header HUDA BEAUTY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Initio",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Initio",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash iS Clinical",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header iS Clinical",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Jane Iredale",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Jane Iredale",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash JayJun",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header JayJun",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash JEV",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header JEV",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Jigott",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Jigott",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash JMSolution",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header JMSolution",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Jo Malone London",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Jo Malone London",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash JOMTAM",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header JOMTAM",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Kamali",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Kamali",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash KAQIYA",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header KAQIYA",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Kerasys",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Kerasys",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Keyan",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Keyan",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Kilian",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Kilian",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Konsung",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Konsung",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash La'dor",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header La'dor",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Laneige",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Laneige",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Lanvin",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Lanvin",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Lattafa",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Lattafa",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Laura Mercier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Laura Mercier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Le Labo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Le Labo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Louis Vuitton",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Louis Vuitton",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Lunar",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Lunar",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Luxvisage",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Luxvisage",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Maison Alhambra",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Maison Alhambra",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Maison Francis Kurkdjian",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Maison Francis Kurkdjian",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Maison Margiela",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Maison Margiela",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Makeup by Mario",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Makeup by Mario",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Marc Jacobs",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Marc Jacobs",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Marc-Antoine Barrois",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Marc-Antoine Barrois",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Million Pauline",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Million Pauline",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Miss Tais",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Miss Tais",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Missha",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Missha",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Montale",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Montale",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash MR Oral",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header MR Oral",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Nasomatto",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Nasomatto",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash NEEDLY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header NEEDLY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash No Sweat",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header No Sweat",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash OMG",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header OMG",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash OMGA",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header OMGA",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Ormonde Jayne",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Ormonde Jayne",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash P.Calm",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header P.Calm",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Paradiso",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Paradiso",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Parfums de Marly",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Parfums de Marly",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Parisa Cosmetics",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Parisa Cosmetics",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Pixi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Pixi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Prada",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Prada",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Pupa",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Pupa",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Pyunkang Yul",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Pyunkang Yul",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Q+A",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Q+A",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Rasasi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Rasasi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Real Barrier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Real Barrier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash REFY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header REFY",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash REJURAN",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header REJURAN",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Relouis",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Relouis",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Revlon",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Revlon",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Richard",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Richard",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Rivaj",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Rivaj",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Roja Parfums",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Roja Parfums",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash rom&nd",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header rom&nd",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Rorec",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Rorec",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash ROSE INC",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header ROSE INC",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash SABBI",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header SABBI",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash SafSu",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header SafSu",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Sasimi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Sasimi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Sephora",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Sephora",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Seven Cool",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Seven Cool",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Shinewell",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Shinewell",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Siwak-F",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Siwak-F",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash SKIN&LAB",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header SKIN&LAB",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash SKIN1004",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header SKIN1004",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Skindigm",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Skindigm",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash So'Natural",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header So'Natural",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash State of Mind",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header State of Mind",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Sulwhasoo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Sulwhasoo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Summer Fridays",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Summer Fridays",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Tawas",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Tawas",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash The Ordinary",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header The Ordinary",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Thomas Kosmala",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Thomas Kosmala",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Tinchew",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Tinchew",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Tiziana Terenzi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Tiziana Terenzi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Tony Moly",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Tony Moly",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Too Cool For School",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Too Cool For School",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Triumph",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Triumph",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Trussardi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Trussardi",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Tsubaki",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Tsubaki",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Velvet",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Velvet",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Versace",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Versace",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Vertus",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Vertus",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Vilhelm Parfumerie",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Vilhelm Parfumerie",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Violet",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Violet",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Vivienne Sabo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Vivienne Sabo",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Westman Atelier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Westman Atelier",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash What We Do Is Secret",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header What We Do Is Secret",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Wokali",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Wokali",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Xiaomoxuan",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Xiaomoxuan",
+      "status": "PASS"
+    },
+    {
+      "name": "brand hash Yves Saint Laurent",
+      "status": "PASS"
+    },
+    {
+      "name": "brand header Yves Saint Laurent",
+      "status": "PASS"
+    },
+    {
+      "name": "214 records once",
+      "status": "PASS"
+    },
+    {
+      "name": "all and only assigned IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "six hidden excluded",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002570",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002716",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002716",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002716",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002716",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002716",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004030",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004197",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004313",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0061",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0062",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0064",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0065",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0066",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001062",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001062",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001062",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001062",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001062",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004460",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004460",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004460",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004460",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004460",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005237",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005237",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005237",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005237",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005237",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0177",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004059",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0055",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0068",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0069",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003281",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004705",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004705",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004705",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004705",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004705",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0003",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0056",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0330",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0330",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0330",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0330",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0330",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001111",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001152",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001152",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001152",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001152",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001152",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003066",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003066",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003066",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003066",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003066",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001154",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004305",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005124",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005125",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0070",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003103",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001174",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001174",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001174",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001174",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001174",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001175",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001175",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001175",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001175",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001175",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001204",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001204",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001204",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001204",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001204",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004331",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004331",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004331",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004331",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004331",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004188",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004189",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004190",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004338",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004338",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004338",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004338",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004338",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification gc003879",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0020",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0073",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0074",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0075",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002549",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002549",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002549",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002549",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002549",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002415",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003667",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004272",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003350",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003350",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003350",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003350",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003350",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification gc003799",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003897",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0092",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0093",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0093",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0093",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0093",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0093",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0094",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0094",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0094",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0094",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0094",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0095",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004425",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004425",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004425",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004425",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004425",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0096",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0097",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0098",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0099",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0101",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005219",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005219",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005219",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005219",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005219",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0091",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0102",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0054",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0183",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003551",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003585",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003585",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003585",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003585",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003585",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0011",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0011",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0011",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0011",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0011",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0171",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0182",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0117",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003527",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003528",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003529",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001588",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001589",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002887",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0168",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001590",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0120",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002838",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002838",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002838",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002838",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002838",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002839",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002839",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002839",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002839",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002839",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0121",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003554",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002777",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002402",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002402",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002402",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002402",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002402",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002396",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002396",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002396",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002396",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002396",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification gc003805",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0122",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0123",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003679",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004330",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0124",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0125",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0127",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0128",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004137",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0067",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0100",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0104",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002937",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002937",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002937",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002937",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002937",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003116",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003553",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003648",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005145",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001656",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001657",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001658",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001660",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001661",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0129",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0130",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002233",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005185",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005191",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005191",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005191",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005191",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005191",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004308",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001723",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002651",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0116",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0169",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0005",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0005",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0005",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0005",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0005",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0131",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003002",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003002",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003002",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003002",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003002",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0132",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0190",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001764",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003373",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003373",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003373",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003373",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003373",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003616",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003616",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003616",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003616",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003616",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001771",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001772",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002996",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002996",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002996",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002996",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002996",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003313",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003247",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003247",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003247",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003247",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003247",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003637",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003637",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003637",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003637",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003637",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004068",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004068",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004068",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004068",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004068",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004545",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004545",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004545",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004545",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004545",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001862",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc001863",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002827",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002836",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002315",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002566",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003740",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005146",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002231",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002231",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002231",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002231",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002231",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003549",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004314",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002660",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003115",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0133",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0134",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0135",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001885",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001886",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003571",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003571",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003571",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003571",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003571",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0071",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002774",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001944",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001944",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001944",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001944",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001944",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001946",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc002720",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003168",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0136",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001947",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0137",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0138",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004254",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc004255",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc001952",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004245",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004245",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004245",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004245",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004245",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002874",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0126",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0178",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0140",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0141",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0142",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002569",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003039",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc003606",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005058",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005275",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002010",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002781",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0143",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0144",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0145",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0146",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0147",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0148",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0149",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0150",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc003608",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc003608",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc003608",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc003608",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc003608",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0179",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0179",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0179",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0179",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0179",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0080",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "RU word contract perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "RU DOM pass perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "RU source classification perf-0151",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc004649",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc002559",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc004385",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc004385",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc004385",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc004385",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc004385",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements gc005282",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002387",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002387",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002387",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002387",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002387",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity gc002483",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants gc002483",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields gc002483",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts gc002483",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists gc002483",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0059",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "verified has source and copy parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "verified name basis parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "known evidence method parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no Cyrillic parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "EN no measurements parent-0063",
+      "status": "PASS"
+    },
+    {
+      "name": "raw identity perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "raw variants perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "only missing fields perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "pending has no copy and concrete missing facts perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "evidence exists perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "source URL preserved perf-0152",
+      "status": "PASS"
+    },
+    {
+      "name": "no other proposal ID overlap",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "no source registry ID overlap",
+      "status": "PASS"
+    },
+    {
+      "name": "numeric117 variants no lost numbers",
+      "status": "PASS"
+    },
+    {
+      "name": "actual font566 DOM measurements no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "DOM source stability",
+      "status": "PASS"
+    },
+    {
+      "name": "raw catalog unchanged throughout worker",
+      "status": "PASS"
+    },
+    {
+      "name": "no target missing field concurrently overridden",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "shared noncatalog hashes changed concurrently",
+      "status": "OBSERVED_EXTERNAL_CHANGE_NOT_WORKER_WRITE",
+      "detail": {
+        "data/products.json": {
+          "before": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+          "after": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+          "unchanged": true
+        },
+        "data/product-card-copy.json": {
+          "before": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+          "after": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+          "unchanged": false
+        },
+        "docs/content/b05-card-copy-sources.json": {
+          "before": "6ac9205b434982020f85b43bbc2677091741b38deb33e947016c7deadf37d688",
+          "after": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+          "unchanged": false
+        },
+        "docs/content/b05-card-copy-inventory.json": {
+          "before": "2f50d131f2b4dc29b9b8701aedd5bf8b0b447b479b702dcc82258d9a98943adc",
+          "after": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6",
+          "unchanged": false
+        }
+      }
+    },
+    {
+      "name": "historical180 handoff unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "final totals122/92 and68/54",
+      "status": "PASS"
+    }
+  ]
+}

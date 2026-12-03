@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "brand": "Luxvisage",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 1,
+    "pending": 1,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0091",
+      "originalName": "Люкс визаж Пудра-скульптор Luxvisage",
+      "originalBrand": "Luxvisage",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001423",
+          "label": "01"
+        },
+        {
+          "id": "gc001424",
+          "label": "02"
+        },
+        {
+          "id": "gc001425",
+          "label": "03"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Luxvisage Ideal Sculpting Contour Powder"
+      },
+      "sourceUrl": "https://www.r-ulybka.ru/upload/Certificate/1021253.pdf",
+      "sourceTitle": "Декларация о соответствии: пудра-скульптор LUXVISAGE IDEAL SCULPTING, тона01/02/03",
+      "sourceKind": "manufacturer_declaration_hosted_by_retailer",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-060-063.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Пудра-скульптор LUXVISAGE IDEAL SCULPTING",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Luxvisage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer declaration explicitly names the contour-powder family with all three Grace shades. Powder-sculptor form distinguishes it from cream contours/bronzer; no shade remapping.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0144",
+      "originalName": "Блеск-плампер для губ Luxvisage",
+      "originalBrand": "Luxvisage",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001477",
+          "label": "302"
+        },
+        {
+          "id": "gc001478",
+          "label": "306"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.ebay.com/itm/313871432051",
+      "sourceTitle": "Luxvisage Lip gloss - plumper LIP volumizer hot vanilla -8 Shades",
+      "sourceKind": "marketplace_candidate_index",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-060-063.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://market.yandex.ru/category/bleski-dlya-gub-luxe-viza",
+          "title": "LUXVISAGE lip products",
+          "evidence": ".unlazy/b05-remaining-tail214/web-044-051.json",
+          "kind": "marketplace_candidate_index",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Luxvisage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "302/306 and gloss-plumper type suggest Lip Volumizer Hot Vanilla, but numeric302 is also used in Oil Shot volume-and-relax. Grace omits range, vanilla or named shades; numeric shade overlap does not prove a full product name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "302/306 and gloss-plumper type suggest Lip Volumizer Hot Vanilla, but numeric302 is also used in Oil Shot volume-and-relax. Grace omits range, vanilla or named shades; numeric shade overlap does not prove a full product name.",
+      "missingFacts": [
+        "Hot Vanilla versus Oil Shot range",
+        "named shades or packaging title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

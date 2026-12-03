@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "VERIFIED_REVISION_REQUIRING_MERGER_APPLICATION",
+  "scope": "One separately authorized local-evidence correction to frozen214; the original103 brand proposals and handoff remain immutable.",
+  "supersedes": {
+    "file": "docs/content/b05-copy-tail214-lunar-proposals.json",
+    "productId": "gc005219",
+    "decision": "pending",
+    "frozenHandoff": ".unlazy/b05-remaining-tail214/handoff214.json",
+    "frozenHandoffSha256": "c3e27957b63b194c7f95d50a8b1d338d83cfb22284adf5a3f0da3f8cef88f031"
+  },
+  "summary": {
+    "reviewed": 1,
+    "verified": 1,
+    "pending": 0,
+    "missingEnFilled": 1,
+    "existingRuCorrected": 1,
+    "newMissingRuFilled": 0,
+    "a13UniqueCountDelta": 0,
+    "applied": 0
+  },
+  "effectiveTail214": {
+    "reviewed": 214,
+    "verified": 123,
+    "pending": 91,
+    "missingEnFilled": 69,
+    "missingRuFilled": 54,
+    "existingRuCorrections": 1
+  },
+  "records": [
+    {
+      "productId": "gc005219",
+      "originalName": "Хайлайтер с сияющими частицами Lunar 01",
+      "originalBrand": "Lunar",
+      "graceVariants": [
+        {
+          "id": "gc005219",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "missingFields": [
+        "en"
+      ],
+      "copy": {
+        "en": "Influence Beauty Lunar Highlighter",
+        "ru": "Сияющий хайлайтер 01"
+      },
+      "existingFieldCorrection": {
+        "field": "ru",
+        "before": "Сияющий хайлайтер",
+        "after": "Сияющий хайлайтер 01",
+        "authorization": "Coordinator explicitly authorized preserving source shade01 in short RU when full EN replaces Lunar01.",
+        "a13UniqueCountDelta": 0
+      },
+      "sourceUrl": "https://github.com/gracecosmeticsru/grace/blob/9c53a415543750e55da695f471cf13a6a7bf5f78/public/images/products/gc005219.webp",
+      "sourceTitle": "Existing packaging label: INFLUENCE BEAUTY — LUNAR — HIGHLIGHTER",
+      "sourceKind": "repository_tracked_existing_product_image",
+      "sourceMethod": "local_packaging_image_visual_read_plus_exact_git_blob_match",
+      "provenance": "existing_product_label",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/lunar-local-evidence-revision.json",
+      "imageSha256": "e976455fa1c8782a5a89e77e0fb0a62f6e47c4731ffb8effe470f4757a25a42c",
+      "mappingSha256": "369f77de914e8587afa9b017086fef80a893530fc30151ae3eabe9c999d7fd29",
+      "identityBasis": {
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Existing exact-variant image shows all three label elements INFLUENCE BEAUTY, LUNAR, HIGHLIGHTER. The raw name independently supplies highlighter type and shade01. The image does not verify shade01 or supplier SKU.",
+        "rawBrandPreserved": true,
+        "displayBrand": "Influence Beauty",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Prepared existing image, not newly verified manufacturer source. No physical authenticity, package back label, barcode, shade colour or SKU assertion."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Сияющий хайлайтер 01",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Сияющий хайлайтер 01",
+            "wordSplits": []
+          }
+        ]
+      },
+      "numericPreflight": [
+        {
+          "variantId": "gc005219",
+          "label": "Стандарт",
+          "before": {
+            "description": "Сияющий хайлайтер",
+            "title": "Lunar 01"
+          },
+          "enOnlyUnsafeCandidate": {
+            "description": "Сияющий хайлайтер",
+            "title": "Influence Beauty Lunar Highlighter"
+          },
+          "after": {
+            "description": "Сияющий хайлайтер 01",
+            "title": "Influence Beauty Lunar Highlighter"
+          },
+          "sourceOfShade": "Raw catalog name only; shade01 is not legible in the front packshot.",
+          "completeAccessibleName": "Хайлайтер с сияющими частицами Lunar 01 · Сияющий хайлайтер 01 · Influence Beauty Lunar Highlighter"
+        }
+      ],
+      "applicationStatus": "not_applied"
+    }
+  ]
+}

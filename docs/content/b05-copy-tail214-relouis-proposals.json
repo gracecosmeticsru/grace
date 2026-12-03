@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "brand": "Relouis",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 3,
+    "pending": 1,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001723",
+      "originalName": "Основа под тени для век Relouis",
+      "originalBrand": "Relouis",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001723",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://relouis.by/product/osnova-pod-teni-dlya-vek-relouis-pro-color-designer-eyeshadow-base/",
+      "sourceTitle": "RELOUIS PRO Color Designer Eyeshadow Base",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-116-119.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Relouis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace only names an eyeshadow base. The current Pro Color Designer Eyeshadow Base is a candidate with an official packaging-renewal note, but no Pro/Color Designer line or package identifier exists in Grace to connect this specific card.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace only names an eyeshadow base. The current Pro Color Designer Eyeshadow Base is a candidate with an official packaging-renewal note, but no Pro/Color Designer line or package identifier exists in Grace to connect this specific card.",
+      "missingFacts": [
+        "original base line/title",
+        "package identifier or original product source"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc002651",
+      "originalName": "Гель для ускорения и роста ресниц Длинные ресницы Relouis 1 шт",
+      "originalBrand": "Relouis",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002651",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Relouis Long Lashes Eyelash Growth Gel"
+      },
+      "sourceUrl": "https://relouis.by/product_category/sredstva-dlya-brovej/",
+      "sourceTitle": "ДЛИННЫЕ РЕСНИЦЫ ГЕЛЬ ДЛЯ УСКОРЕНИЯ РОСТА РЕСНИЦ",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-116-119.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Длинные ресницы — гель для ускорения роста ресниц",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Relouis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace includes the exact Long Lashes Russian product name and gel purpose; manufacturer catalog confirms both.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0116",
+      "originalName": "Карандаш контурный для глаз с витамином Е Relouis",
+      "originalBrand": "Relouis",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001701",
+          "label": "01"
+        },
+        {
+          "id": "gc001702",
+          "label": "02"
+        },
+        {
+          "id": "gc001703",
+          "label": "03"
+        },
+        {
+          "id": "gc001704",
+          "label": "04"
+        },
+        {
+          "id": "gc001705",
+          "label": "05"
+        },
+        {
+          "id": "gc001706",
+          "label": "07"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Relouis Eye Pencil with Vitamin E"
+      },
+      "sourceUrl": "https://relouis.by/product/karandash-dlya-glaz-s-vitaminom-e-relouis/",
+      "sourceTitle": "КАРАНДАШ ДЛЯ ГЛАЗ С ВИТАМИНОМ Е",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-116-119.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Relouis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact vitaminE eye-pencil line matches Grace. Manufacturer declaration lists01-10 and separately02/03/05/06/07, covering all grouped Grace shade codes. The official product-category labels also give EYE PENCIL WITH VITAMIN E.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0169",
+      "originalName": "Карандаш для губ с витамином Е Relouis",
+      "originalBrand": "Relouis",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001685",
+          "label": "1"
+        },
+        {
+          "id": "gc001686",
+          "label": "10"
+        },
+        {
+          "id": "gc001687",
+          "label": "11"
+        },
+        {
+          "id": "gc001688",
+          "label": "12"
+        },
+        {
+          "id": "gc001689",
+          "label": "13"
+        },
+        {
+          "id": "gc001690",
+          "label": "16"
+        },
+        {
+          "id": "gc001691",
+          "label": "18"
+        },
+        {
+          "id": "gc001692",
+          "label": "19"
+        },
+        {
+          "id": "gc001693",
+          "label": "2"
+        },
+        {
+          "id": "gc001694",
+          "label": "21"
+        },
+        {
+          "id": "gc001695",
+          "label": "3"
+        },
+        {
+          "id": "gc001696",
+          "label": "4"
+        },
+        {
+          "id": "gc001697",
+          "label": "5"
+        },
+        {
+          "id": "gc001698",
+          "label": "6"
+        },
+        {
+          "id": "gc001699",
+          "label": "7"
+        },
+        {
+          "id": "gc001700",
+          "label": "9"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Relouis Lip Contour Pencil with Vitamin E"
+      },
+      "sourceUrl": "https://relouis.by/declarations/",
+      "sourceTitle": "Карандаш контурный для губ с витамином Е, тона01-22",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-116-119.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Карандаш контурный для губ с витамином Е",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Relouis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer declaration explicitly identifies vitaminE lip contour pencil01-22. Grace shades all fall within this named family and ingredient/form match; no Jojoba/Artistic line is substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

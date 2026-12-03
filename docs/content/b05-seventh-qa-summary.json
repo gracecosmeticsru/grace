@@ -1,0 +1,1857 @@
+{
+  "startedAt": "2026-12-03T01:06:58.660Z",
+  "head": "9c53a415543750e55da695f471cf13a6a7bf5f78",
+  "url": "http://127.0.0.1:5194",
+  "method": "Actual catalog route per variant; independent Chrome with native15px gutter, loaded actual fonts and hydration. All420 changed variants at320/761; critical variants on6 additional widths. Read-only actual DOM Range numeric visibility and same-row alignment. No injected DOM/styles or user windows.",
+  "sourceBefore": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2"
+  },
+  "expectedRows": 960,
+  "expectedProducts": 138,
+  "expectedVariants": 420,
+  "failures": [],
+  "knownGaps": [],
+  "alignment": [
+    {
+      "viewport": 320,
+      "cards": 24,
+      "rows": 12,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.546875,
+          "ruTop": 678.875,
+          "enTop": 716.265625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.546875,
+          "ruTop": 678.875,
+          "enTop": 716.265625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 867.0625,
+          "ruTop": 1050.390625,
+          "enTop": 1087.78125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 867.0625,
+          "ruTop": 1050.390625,
+          "enTop": 1087.78125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1238.578125,
+          "ruTop": 1421.90625,
+          "enTop": 1459.296875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1238.578125,
+          "ruTop": 1421.90625,
+          "enTop": 1459.296875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1610.09375,
+          "ruTop": 1793.421875,
+          "enTop": 1830.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1610.09375,
+          "ruTop": 1793.421875,
+          "enTop": 1830.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 1981.609375,
+          "ruTop": 2164.9375,
+          "enTop": 2202.328125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 1981.609375,
+          "ruTop": 2164.9375,
+          "enTop": 2202.328125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 2353.125,
+          "ruTop": 2536.453125,
+          "enTop": 2573.84375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 2353.125,
+          "ruTop": 2536.453125,
+          "enTop": 2573.84375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 2724.640625,
+          "ruTop": 2907.96875,
+          "enTop": 2945.359375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 2724.640625,
+          "ruTop": 2907.96875,
+          "enTop": 2945.359375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 3096.15625,
+          "ruTop": 3279.484375,
+          "enTop": 3316.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 3096.15625,
+          "ruTop": 3279.484375,
+          "enTop": 3316.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 3467.671875,
+          "ruTop": 3651,
+          "enTop": 3688.390625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 3467.671875,
+          "ruTop": 3651,
+          "enTop": 3688.390625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 3839.1875,
+          "ruTop": 4022.515625,
+          "enTop": 4059.90625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 3839.1875,
+          "ruTop": 4022.515625,
+          "enTop": 4059.90625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 4210.703125,
+          "ruTop": 4394.03125,
+          "enTop": 4431.421875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 4210.703125,
+          "ruTop": 4394.03125,
+          "enTop": 4431.421875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 4582.21875,
+          "ruTop": 4765.546875,
+          "enTop": 4802.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 4582.21875,
+          "ruTop": 4765.546875,
+          "enTop": 4802.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "cards": 24,
+      "rows": 12,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.546875,
+          "ruTop": 725.546875,
+          "enTop": 762.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.546875,
+          "ruTop": 725.546875,
+          "enTop": 762.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 913.734375,
+          "ruTop": 1143.734375,
+          "enTop": 1181.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 913.734375,
+          "ruTop": 1143.734375,
+          "enTop": 1181.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1331.921875,
+          "ruTop": 1561.921875,
+          "enTop": 1599.3125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1331.921875,
+          "ruTop": 1561.921875,
+          "enTop": 1599.3125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1750.109375,
+          "ruTop": 1980.109375,
+          "enTop": 2017.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1750.109375,
+          "ruTop": 1980.109375,
+          "enTop": 2017.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 2168.296875,
+          "ruTop": 2398.296875,
+          "enTop": 2435.6875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 2168.296875,
+          "ruTop": 2398.296875,
+          "enTop": 2435.6875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 2586.484375,
+          "ruTop": 2816.484375,
+          "enTop": 2853.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 2586.484375,
+          "ruTop": 2816.484375,
+          "enTop": 2853.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 3004.671875,
+          "ruTop": 3234.671875,
+          "enTop": 3272.0625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 3004.671875,
+          "ruTop": 3234.671875,
+          "enTop": 3272.0625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 3422.859375,
+          "ruTop": 3652.859375,
+          "enTop": 3690.25,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 3422.859375,
+          "ruTop": 3652.859375,
+          "enTop": 3690.25,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 3841.046875,
+          "ruTop": 4071.046875,
+          "enTop": 4108.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 3841.046875,
+          "ruTop": 4071.046875,
+          "enTop": 4108.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 4259.234375,
+          "ruTop": 4489.234375,
+          "enTop": 4526.625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 4259.234375,
+          "ruTop": 4489.234375,
+          "enTop": 4526.625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 4677.421875,
+          "ruTop": 4907.421875,
+          "enTop": 4944.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 4677.421875,
+          "ruTop": 4907.421875,
+          "enTop": 4944.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 5095.609375,
+          "ruTop": 5325.609375,
+          "enTop": 5363,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 5095.609375,
+          "ruTop": 5325.609375,
+          "enTop": 5363,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        }
+      ]
+    },
+    {
+      "viewport": 428,
+      "cards": 24,
+      "rows": 12,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.546875,
+          "ruTop": 750.875,
+          "enTop": 788.265625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.546875,
+          "ruTop": 750.875,
+          "enTop": 788.265625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 939.0625,
+          "ruTop": 1194.390625,
+          "enTop": 1231.78125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 939.0625,
+          "ruTop": 1194.390625,
+          "enTop": 1231.78125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1382.578125,
+          "ruTop": 1637.90625,
+          "enTop": 1675.296875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1382.578125,
+          "ruTop": 1637.90625,
+          "enTop": 1675.296875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1826.09375,
+          "ruTop": 2081.421875,
+          "enTop": 2118.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1826.09375,
+          "ruTop": 2081.421875,
+          "enTop": 2118.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 2269.609375,
+          "ruTop": 2524.9375,
+          "enTop": 2562.328125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 2269.609375,
+          "ruTop": 2524.9375,
+          "enTop": 2562.328125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 2713.125,
+          "ruTop": 2968.453125,
+          "enTop": 3005.84375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 2713.125,
+          "ruTop": 2968.453125,
+          "enTop": 3005.84375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 3156.640625,
+          "ruTop": 3411.96875,
+          "enTop": 3449.359375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 3156.640625,
+          "ruTop": 3411.96875,
+          "enTop": 3449.359375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 3600.15625,
+          "ruTop": 3855.484375,
+          "enTop": 3892.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 3600.15625,
+          "ruTop": 3855.484375,
+          "enTop": 3892.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 4043.671875,
+          "ruTop": 4299,
+          "enTop": 4336.390625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 4043.671875,
+          "ruTop": 4299,
+          "enTop": 4336.390625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 4487.1875,
+          "ruTop": 4742.515625,
+          "enTop": 4779.90625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 4487.1875,
+          "ruTop": 4742.515625,
+          "enTop": 4779.90625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 4930.703125,
+          "ruTop": 5186.03125,
+          "enTop": 5223.421875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 4930.703125,
+          "ruTop": 5186.03125,
+          "enTop": 5223.421875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 5374.21875,
+          "ruTop": 5629.546875,
+          "enTop": 5666.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 5374.21875,
+          "ruTop": 5629.546875,
+          "enTop": 5666.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        }
+      ]
+    },
+    {
+      "viewport": 600,
+      "cards": 24,
+      "rows": 12,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.546875,
+          "ruTop": 865.546875,
+          "enTop": 902.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.546875,
+          "ruTop": 865.546875,
+          "enTop": 902.9375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 1053.734375,
+          "ruTop": 1423.734375,
+          "enTop": 1461.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 1053.734375,
+          "ruTop": 1423.734375,
+          "enTop": 1461.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1611.921875,
+          "ruTop": 1981.921875,
+          "enTop": 2019.3125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1611.921875,
+          "ruTop": 1981.921875,
+          "enTop": 2019.3125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 2170.109375,
+          "ruTop": 2540.109375,
+          "enTop": 2577.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 2170.109375,
+          "ruTop": 2540.109375,
+          "enTop": 2577.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 2728.296875,
+          "ruTop": 3098.296875,
+          "enTop": 3135.6875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 2728.296875,
+          "ruTop": 3098.296875,
+          "enTop": 3135.6875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 3286.484375,
+          "ruTop": 3656.484375,
+          "enTop": 3693.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 3286.484375,
+          "ruTop": 3656.484375,
+          "enTop": 3693.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 3844.671875,
+          "ruTop": 4214.671875,
+          "enTop": 4252.0625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 3844.671875,
+          "ruTop": 4214.671875,
+          "enTop": 4252.0625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 4402.859375,
+          "ruTop": 4772.859375,
+          "enTop": 4810.25,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 4402.859375,
+          "ruTop": 4772.859375,
+          "enTop": 4810.25,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 4961.046875,
+          "ruTop": 5331.046875,
+          "enTop": 5368.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 4961.046875,
+          "ruTop": 5331.046875,
+          "enTop": 5368.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 5519.234375,
+          "ruTop": 5889.234375,
+          "enTop": 5926.625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 5519.234375,
+          "ruTop": 5889.234375,
+          "enTop": 5926.625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 6077.421875,
+          "ruTop": 6447.421875,
+          "enTop": 6484.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 6077.421875,
+          "ruTop": 6447.421875,
+          "enTop": 6484.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 6635.609375,
+          "ruTop": 7005.609375,
+          "enTop": 7043,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 6635.609375,
+          "ruTop": 7005.609375,
+          "enTop": 7043,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        }
+      ]
+    },
+    {
+      "viewport": 760,
+      "cards": 24,
+      "rows": 12,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.546875,
+          "ruTop": 972.203125,
+          "enTop": 1009.59375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.546875,
+          "ruTop": 972.203125,
+          "enTop": 1009.59375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 1160.390625,
+          "ruTop": 1637.046875,
+          "enTop": 1674.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 1160.390625,
+          "ruTop": 1637.046875,
+          "enTop": 1674.4375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1825.234375,
+          "ruTop": 2301.890625,
+          "enTop": 2339.28125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1825.234375,
+          "ruTop": 2301.890625,
+          "enTop": 2339.28125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 2490.078125,
+          "ruTop": 2966.734375,
+          "enTop": 3004.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 2490.078125,
+          "ruTop": 2966.734375,
+          "enTop": 3004.125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 3154.921875,
+          "ruTop": 3631.578125,
+          "enTop": 3668.96875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 3154.921875,
+          "ruTop": 3631.578125,
+          "enTop": 3668.96875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 3819.765625,
+          "ruTop": 4296.421875,
+          "enTop": 4333.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 3819.765625,
+          "ruTop": 4296.421875,
+          "enTop": 4333.8125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 4484.609375,
+          "ruTop": 4961.265625,
+          "enTop": 4998.65625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 4484.609375,
+          "ruTop": 4961.265625,
+          "enTop": 4998.65625,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 5149.453125,
+          "ruTop": 5626.109375,
+          "enTop": 5663.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 5149.453125,
+          "ruTop": 5626.109375,
+          "enTop": 5663.5,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 5814.296875,
+          "ruTop": 6290.953125,
+          "enTop": 6328.34375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 5814.296875,
+          "ruTop": 6290.953125,
+          "enTop": 6328.34375,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 6479.140625,
+          "ruTop": 6955.796875,
+          "enTop": 6993.1875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 6479.140625,
+          "ruTop": 6955.796875,
+          "enTop": 6993.1875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 7143.984375,
+          "ruTop": 7620.640625,
+          "enTop": 7658.03125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 7143.984375,
+          "ruTop": 7620.640625,
+          "enTop": 7658.03125,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 7808.828125,
+          "ruTop": 8285.484375,
+          "enTop": 8322.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 7808.828125,
+          "ruTop": 8285.484375,
+          "enTop": 8322.875,
+          "ruHeight": 37.390625,
+          "enHeight": 44
+        }
+      ]
+    },
+    {
+      "viewport": 761,
+      "cards": 24,
+      "rows": 8,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 542.59375,
+          "ruTop": 763.03125,
+          "enTop": 810.625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 542.59375,
+          "ruTop": 763.03125,
+          "enTop": 810.625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 542.59375,
+          "ruTop": 763.03125,
+          "enTop": 810.625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 970.921875,
+          "ruTop": 1191.359375,
+          "enTop": 1238.953125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 970.921875,
+          "ruTop": 1191.359375,
+          "enTop": 1238.953125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 970.921875,
+          "ruTop": 1191.359375,
+          "enTop": 1238.953125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1399.25,
+          "ruTop": 1619.6875,
+          "enTop": 1667.28125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1399.25,
+          "ruTop": 1619.6875,
+          "enTop": 1667.28125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 1399.25,
+          "ruTop": 1619.6875,
+          "enTop": 1667.28125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 1827.578125,
+          "ruTop": 2048.015625,
+          "enTop": 2095.609375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 1827.578125,
+          "ruTop": 2048.015625,
+          "enTop": 2095.609375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 1827.578125,
+          "ruTop": 2048.015625,
+          "enTop": 2095.609375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 2255.90625,
+          "ruTop": 2476.34375,
+          "enTop": 2523.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 2255.90625,
+          "ruTop": 2476.34375,
+          "enTop": 2523.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 2255.90625,
+          "ruTop": 2476.34375,
+          "enTop": 2523.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 2684.234375,
+          "ruTop": 2904.671875,
+          "enTop": 2952.265625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 2684.234375,
+          "ruTop": 2904.671875,
+          "enTop": 2952.265625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 2684.234375,
+          "ruTop": 2904.671875,
+          "enTop": 2952.265625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 3112.5625,
+          "ruTop": 3333,
+          "enTop": 3380.59375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 3112.5625,
+          "ruTop": 3333,
+          "enTop": 3380.59375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 3112.5625,
+          "ruTop": 3333,
+          "enTop": 3380.59375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 3540.890625,
+          "ruTop": 3761.328125,
+          "enTop": 3808.921875,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 3540.890625,
+          "ruTop": 3761.328125,
+          "enTop": 3808.921875,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 3540.890625,
+          "ruTop": 3761.328125,
+          "enTop": 3808.921875,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        }
+      ]
+    },
+    {
+      "viewport": 1440,
+      "cards": 24,
+      "rows": 6,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        }
+      ]
+    },
+    {
+      "viewport": 1920,
+      "cards": 24,
+      "rows": 6,
+      "pass": true,
+      "measurements": [
+        {
+          "id": "gc005055",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005056",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002705",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002707",
+          "cardTop": 495.59375,
+          "ruTop": 814.25,
+          "enTop": 861.84375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000137",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002671",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002344",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003513",
+          "cardTop": 1022.140625,
+          "ruTop": 1340.796875,
+          "enTop": 1388.390625,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003755",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003984",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004968",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc000065",
+          "cardTop": 1548.6875,
+          "ruTop": 1867.34375,
+          "enTop": 1914.9375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003747",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004773",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004779",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004780",
+          "cardTop": 2075.234375,
+          "ruTop": 2393.890625,
+          "enTop": 2441.484375,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002849",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002851",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005071",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005171",
+          "cardTop": 2601.78125,
+          "ruTop": 2920.4375,
+          "enTop": 2968.03125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc002687",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc003733",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc005137",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        },
+        {
+          "id": "gc004199",
+          "cardTop": 3128.328125,
+          "ruTop": 3446.984375,
+          "enTop": 3494.578125,
+          "ruHeight": 47.59375,
+          "enHeight": 44.203125
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "pageErrors": [],
+  "blockedWrites": [],
+  "screenshots": [
+    "example-parent-0088-gc004590-761.png",
+    "example-gc005219-gc005219-1440.png",
+    "example-perf-0182-perf-0182-e7ab2aa7-761.png",
+    "example-gc004576-gc004576-428.png",
+    "example-gc005093-gc005093-320.png"
+  ],
+  "limitations": [
+    "This gate verifies only the seventh applied content delta; earlier accepted packages are not repeated.",
+    "Existing unchanged long Russian on EN-only records is reported separately, not silently counted as fixed.",
+    "English retains the existing two-line clamp: exact full DOM and ARIA do not establish that every word is simultaneously visible.",
+    "No physical Safari or owner acceptance;418 unresolved A9 and35 open A13 remain."
+  ],
+  "actualChanges": {
+    "ru": [
+      "gc000640",
+      "gc001339",
+      "gc002418",
+      "gc002777",
+      "gc002902",
+      "gc003799",
+      "gc003805",
+      "gc003879",
+      "gc004030",
+      "gc004304",
+      "gc004327",
+      "gc004576",
+      "gc004651",
+      "gc004654",
+      "gc004996",
+      "gc005093",
+      "gc005146",
+      "gc005219",
+      "parent-0088",
+      "parent-0104",
+      "parent-0171",
+      "parent-0326",
+      "parent-0327",
+      "perf-0020",
+      "perf-0061",
+      "perf-0062",
+      "perf-0063",
+      "perf-0064",
+      "perf-0065",
+      "perf-0066",
+      "perf-0067",
+      "perf-0069",
+      "perf-0070",
+      "perf-0071",
+      "perf-0073",
+      "perf-0074",
+      "perf-0075",
+      "perf-0092",
+      "perf-0095",
+      "perf-0096",
+      "perf-0097",
+      "perf-0098",
+      "perf-0099",
+      "perf-0100",
+      "perf-0101",
+      "perf-0102",
+      "perf-0120",
+      "perf-0121",
+      "perf-0123",
+      "perf-0124",
+      "perf-0125",
+      "perf-0126",
+      "perf-0127",
+      "perf-0128",
+      "perf-0129",
+      "perf-0130",
+      "perf-0131",
+      "perf-0133",
+      "perf-0134",
+      "perf-0135",
+      "perf-0136",
+      "perf-0137",
+      "perf-0138",
+      "perf-0140",
+      "perf-0144",
+      "perf-0147",
+      "perf-0148",
+      "perf-0149",
+      "perf-0150",
+      "perf-0151",
+      "perf-0177",
+      "perf-0178",
+      "perf-0182",
+      "perf-0183"
+    ],
+    "en": [
+      "gc000589",
+      "gc000640",
+      "gc001111",
+      "gc001339",
+      "gc001588",
+      "gc001589",
+      "gc001590",
+      "gc001656",
+      "gc001657",
+      "gc001658",
+      "gc001660",
+      "gc001661",
+      "gc001764",
+      "gc001771",
+      "gc001772",
+      "gc001862",
+      "gc001863",
+      "gc002233",
+      "gc002315",
+      "gc002415",
+      "gc002418",
+      "gc002566",
+      "gc002570",
+      "gc002651",
+      "gc002660",
+      "gc002720",
+      "gc002774",
+      "gc002777",
+      "gc002887",
+      "gc002902",
+      "gc003039",
+      "gc003115",
+      "gc003116",
+      "gc003527",
+      "gc003549",
+      "gc003551",
+      "gc003553",
+      "gc003554",
+      "gc003606",
+      "gc003648",
+      "gc003740",
+      "gc004030",
+      "gc004059",
+      "gc004137",
+      "gc004197",
+      "gc004254",
+      "gc004255",
+      "gc004272",
+      "gc004304",
+      "gc004305",
+      "gc004308",
+      "gc004313",
+      "gc004327",
+      "gc004330",
+      "gc004576",
+      "gc004651",
+      "gc004654",
+      "gc004996",
+      "gc005093",
+      "gc005124",
+      "gc005125",
+      "gc005146",
+      "gc005185",
+      "gc005219",
+      "gc005275",
+      "gc005282",
+      "parent-0003",
+      "parent-0056",
+      "parent-0059",
+      "parent-0063",
+      "parent-0067",
+      "parent-0071",
+      "parent-0080",
+      "parent-0091",
+      "parent-0100",
+      "parent-0104",
+      "parent-0116",
+      "parent-0140",
+      "parent-0169",
+      "parent-0171",
+      "parent-0190",
+      "parent-0326",
+      "parent-0327"
+    ],
+    "other": []
+  },
+  "protectedDiff": "data/product-card-copy.json",
+  "completedAt": "2026-12-03T01:09:45.733Z",
+  "sourceAfter": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2"
+  },
+  "hashesStable": true,
+  "coverage": {
+    "products": 138,
+    "variants": 420,
+    "uniqueMeasurements": 960,
+    "missing": [],
+    "widthCounts": {
+      "320": 420,
+      "390": 20,
+      "428": 20,
+      "600": 20,
+      "760": 20,
+      "761": 420,
+      "1440": 20,
+      "1920": 20
+    }
+  },
+  "summary": {
+    "status": "PASS",
+    "expected": 960,
+    "actual": 960,
+    "passed": 960,
+    "failed": 0,
+    "knownGapRows": 0,
+    "knownGapProducts": 0,
+    "knownGapVariants": 0,
+    "errors": 0,
+    "pageErrors": 0,
+    "blockedWrites": 0,
+    "englishClippedRows": 311,
+    "numericBaselineComparisons": 268
+  }
+}

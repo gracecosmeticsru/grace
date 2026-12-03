@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "brand": "Tsubaki",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 5,
+    "reviewed": 5,
+    "verified": 3,
+    "pending": 2,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002569",
+      "originalName": "Восстанавливающая экспресс-маска для поврежденных волос с маслом камелии Tsubaki 180 мл",
+      "originalBrand": "Tsubaki",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002569",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.watsons.co.th/en/tsubaki-tsubaki-premium-ex-repair-mask-180-g./p/BP_289229",
+      "sourceTitle": "TSUBAKI Premium EX Repair Mask180g",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-200-203.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://www.lotuss.com/en/smartx/product/51874794",
+          "title": "TSUBAKI Premium Repair Mask180g",
+          "evidence": ".unlazy/b05-remaining-tail214/web-200-203.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Tsubaki",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Repair mask with camellia180 identifies a candidate, but retailers show both Premium Repair Mask and Premium EX Repair Mask180 with the same general camellia/repair description. Grace has no EX or edition marker, and current wording does not prove a rename. Need label before choosing full product name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Repair mask with camellia180 identifies a candidate, but retailers show both Premium Repair Mask and Premium EX Repair Mask180 with the same general camellia/repair description. Grace has no EX or edition marker, and current wording does not prove a rename. Need label before choosing full product name.",
+      "missingFacts": [
+        "edition",
+        "line"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc003039",
+      "originalName": "Кондиционер для восстановления волос и охлаждения кожи головы Tsubaki 450 мл",
+      "originalBrand": "Tsubaki",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003039",
+          "label": "450 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "TSUBAKI Premium Cool & Repair Conditioner"
+      },
+      "sourceUrl": "https://www.watsons.co.id/en/tsubaki-tsubaki-premium-cool-repair-conditioner-450ml/p/BP_45147",
+      "sourceTitle": "Tsubaki Premium Cool & Repair Conditioner450ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-196-199.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [
+        {
+          "url": "https://verification.fda.gov.ph/cosmetic_product_notificationview.php?ACCOUNTCODE=NN-1000012789770&export=pdf#page=1",
+          "title": "TSUBAKI PREMIUM COOL & REPAIR CONDITIONER",
+          "evidence": ".unlazy/b05-remaining-tail214/web-196-199.json",
+          "kind": "regulatory_product_registration",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Tsubaki",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact cooling plus repair purpose, conditioner and450ml agree. FineToday registration independently confirms the full English product name; no SKU or formula transfer.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003606",
+      "originalName": "Набор из шампуня и кондиционера для восстановления волос и охлаждения кожи головы Tsubaki 450 мл",
+      "originalBrand": "Tsubaki",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003606",
+          "label": "450мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "TSUBAKI Cool & Repair Shampoo and Conditioner Set"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/nabor-dlya-vosstanovleniya-i-i-okhlazhdeniya-kozhi-golovy-tsubaki-cool--repair-shampun-450mlkonditsioner-450ml/5745748534",
+      "sourceTitle": "Набор Tsubaki Cool & Repair: шампунь450мл + кондиционер450мл",
+      "sourceKind": "marketplace_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-200-203.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Набор для восстановления и охлаждения кожи головы Tsubaki Cool & Repair: шампунь 450мл + кондиционер 450мл",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Tsubaki",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact set contains the two explicitly named Grace components with cooling/repair purpose. Source corroborates450+450; no assumed gift bag, year or other components. Translates confirmed RU set name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005058",
+      "originalName": "Увлажняющий кондиционер для волос с маслом камелии Tsubaki 450 мл",
+      "originalBrand": "Tsubaki",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005058",
+          "label": "450 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://shopee.ph/list/tsubaki/conditioner",
+      "sourceTitle": "TSUBAKI moisturizing/repair conditioner variants",
+      "sourceKind": "marketplace_catalog",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-196-199.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Tsubaki",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Moisturizing conditioner with camellia450ml is not a distinct edition: listings include Premium Moist & Repair, EX Moist and other repairing moisturizers with camellia. Grace has no Premium/EX or exact line marker; need bottle/source product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Moisturizing conditioner with camellia450ml is not a distinct edition: listings include Premium Moist & Repair, EX Moist and other repairing moisturizers with camellia. Grace has no Premium/EX or exact line marker; need bottle/source product label.",
+      "missingFacts": [
+        "line",
+        "edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc005275",
+      "originalName": "Шампунь для восстановления волос и охлаждения кожи головы Tsubaki 450 мл",
+      "originalBrand": "Tsubaki",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005275",
+          "label": "450 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "TSUBAKI Premium Cool & Repair Shampoo"
+      },
+      "sourceUrl": "https://isetankl.com.my/collections/health-wellness/products/premium-cool-repair-shampoo-450ml-new-packaging-1",
+      "sourceTitle": "Premium Cool & Repair Shampoo450ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-196-199.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [
+        {
+          "url": "https://verification.fda.gov.ph/cosmetic_product_notificationview.php?ACCOUNTCODE=NN-1000015545784&export=pdf#page=1",
+          "title": "TSUBAKI PREMIUM COOL & REPAIR SHAMPOO",
+          "evidence": ".unlazy/b05-remaining-tail214/web-196-199.json",
+          "kind": "regulatory_product_registration",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Tsubaki",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact shampoo, cooling/repair purpose and450ml; regulator confirms FineToday full English name. Isetan body accidentally says conditioner once, so shampoo identity is anchored in title plus independent registration; no formula details imported.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

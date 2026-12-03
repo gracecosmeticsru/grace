@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "brand": "Too Cool For School",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 0,
+    "pending": 2,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001952",
+      "originalName": "Маска-крем для лица сужающая поры Too Cool For School 100 мл",
+      "originalBrand": "Too Cool For School",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001952",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://kosmetikakoreavera.com/wp-content/uploads/2020/09/%D0%BF%D1%80%D0%B0%D0%B9%D1%81-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B0.pdf#page=127",
+      "sourceTitle": "Too Cool For School Morocco Ghassoul Cream Pack100g",
+      "sourceKind": "retailer_catalog",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-192-195.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Too Cool For School",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Pore-tightening cream mask100ml suggests Morocco Ghassoul Cream Pack, but Grace lacks its distinguishing ghassoul/clay/microgranules or line. Supplier candidate is100g, not proof by similar benefit; need label or full source title.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Pore-tightening cream mask100ml suggests Morocco Ghassoul Cream Pack, but Grace lacks its distinguishing ghassoul/clay/microgranules or line. Supplier candidate is100g, not proof by similar benefit; need label or full source title.",
+      "missingFacts": [
+        "line",
+        "ingredient"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004245",
+      "originalName": "Пенка для умывания Too Cool For School 150 мл",
+      "originalBrand": "Too Cool For School",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004245",
+          "label": "150мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Too Cool For School",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Too Cool For School cleansing foam gives only150ml and no line or named ingredient.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Too Cool For School cleansing foam gives only150ml and no line or named ingredient.",
+      "missingFacts": [
+        "cleansing foam line",
+        "ingredient/full pack title"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    }
+  ]
+}

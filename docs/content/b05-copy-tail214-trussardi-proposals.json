@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "brand": "Trussardi",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 1,
+    "pending": 2,
+    "missingEnFilled": 0,
+    "missingRuFilled": 1,
+    "domPreflightPass": 1
+  },
+  "records": [
+    {
+      "productId": "perf-0140",
+      "originalName": "Trussardi Delicate Rose",
+      "originalBrand": "Trussardi",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0140-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0140-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0140-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0140-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0140-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0140-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0140-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Туалетная вода с розой"
+      },
+      "sourceUrl": "https://www.trussardiparfums.com/en/trussardi-1911-delicate-rose.html",
+      "sourceTitle": "Trussardi Delicate Rose Eau de Toilette",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-156-159.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trussardi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Delicate Rose official product title specifies EDT; Centifolia rose listed in heart notes.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0140",
+        "proposedRu": "Туалетная вода с розой",
+        "type": "Eau de Toilette",
+        "sourceUrl": "https://www.trussardiparfums.com/en/trussardi-1911-delicate-rose.html",
+        "sourceTitle": "Trussardi Delicate Rose Eau de Toilette",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-156-159.json",
+        "basis": "explicit_product_title_or_product_detail",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Туалетная вода с розой",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0141",
+      "originalName": "Trussardi Donna",
+      "originalBrand": "Trussardi",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0141-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0141-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0141-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0141-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0141-f96f25b0",
+          "label": "Флакон 50 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0141-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.trussardiparfums.com/en/womans-fragrances.html",
+      "sourceTitle": "Donna Eau de Parfum / Donna Eau de Toilette",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-172-175.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trussardi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace only names Trussardi Donna. Official catalogue has both Donna Eau de Parfum and Donna Eau de Toilette. Shared bottle sizes do not determine concentration; need label or exact supplier item.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace only names Trussardi Donna. Official catalogue has both Donna Eau de Parfum and Donna Eau de Toilette. Shared bottle sizes do not determine concentration; need label or exact supplier item.",
+      "missingFacts": [
+        "concentration_or_edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "perf-0142",
+      "originalName": "Trussardi Feminine",
+      "originalBrand": "Trussardi",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0142-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0142-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0142-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0142-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0142-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0142-3dad62fb",
+          "label": "Флакон 60 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0142-bce3f950",
+          "label": "Флакон 90 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.trussardiparfums.com/en/womans-fragrances.html",
+      "sourceTitle": "Trussardi New Feminine Eau de Parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-172-175.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trussardi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace says Feminine without concentration or edition. Official catalogue calls the current item New Feminine Eau de Parfum, while a secondary listing uses Feminine for30/60/90. No exact Grace-to-edition bridge; sizes alone are insufficient. Need label or source product title.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace says Feminine without concentration or edition. Official catalogue calls the current item New Feminine Eau de Parfum, while a secondary listing uses Feminine for30/60/90. No exact Grace-to-edition bridge; sizes alone are insufficient. Need label or source product title.",
+      "missingFacts": [
+        "concentration_or_edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

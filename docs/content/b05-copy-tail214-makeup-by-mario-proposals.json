@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "brand": "Makeup by Mario",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 2,
+    "pending": 2,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc003551",
+      "originalName": "Мягкий фиксирующий спрей для макияжа Makeup by Mario 100 мл",
+      "originalBrand": "Makeup by Mario",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003551",
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Makeup by Mario SurrealSkin Soft Setting Spray"
+      },
+      "sourceUrl": "https://www.makeupbymario.com/products/surrealskin-soft-setting-spray",
+      "sourceTitle": "SurrealSkin Soft Setting Spray",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/mario-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Makeup by Mario",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifically says soft setting spray100ml; official product type and the full-size variant agree.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003585",
+      "originalName": "Набор для губ мини Makeup by Mario",
+      "originalBrand": "Makeup by Mario",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003585",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Makeup by Mario",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "The mini lip set has no component names, shades, item count or edition.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "The mini lip set has no component names, shades, item count or edition.",
+      "missingFacts": [
+        "set component list",
+        "edition/full set title"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "parent-0011",
+      "originalName": "Тональная основа Makeup by Mario",
+      "originalBrand": "Makeup by Mario",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004901",
+          "label": "0.5N"
+        },
+        {
+          "id": "gc004902",
+          "label": "1C"
+        },
+        {
+          "id": "gc004903",
+          "label": "2N"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.makeupbymario.com/products.json?limit=250",
+      "sourceTitle": "MAKEUP BY MARIO product feed",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/mario-feed.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Makeup by Mario",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "The official feed contains both SurrealSkin Foundation and SurrealSkin Natural Finish Foundation with .5N/1C/2N. Grace says foundation and these codes only, so the formula/edition is unresolved.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "The official feed contains both SurrealSkin Foundation and SurrealSkin Natural Finish Foundation with .5N/1C/2N. Grace says foundation and these codes only, so the formula/edition is unresolved.",
+      "missingFacts": [
+        "original versus Natural Finish foundation edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "parent-0171",
+      "originalName": "Двусторонний карандаш для губ Makeup by Mario 1,1 г",
+      "originalBrand": "Makeup by Mario",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002758",
+          "label": "Dmitry"
+        },
+        {
+          "id": "gc002759",
+          "label": "Smokey Pink"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Makeup by Mario Ultra Suede Sculpting Lip Pencil"
+      },
+      "sourceUrl": "https://www.makeupbymario.com/products/ultra-suede-sculpting-lip-pencil-1",
+      "sourceTitle": "Ultra Suede Sculpting Lip Pencil",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/mario-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Makeup by Mario",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Both full named shades Dmitry and Smokey Pink belong to the lip-pencil product itself in the official feed; Grace dual-ended lip pencil agrees with product form.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

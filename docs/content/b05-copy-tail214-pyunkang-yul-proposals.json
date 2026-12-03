@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "brand": "Pyunkang Yul",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 3,
+    "pending": 1,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc003116",
+      "originalName": "Крем восстанавливающий с маслом ши Pyunkang Yul 50 мл",
+      "originalBrand": "Pyunkang Yul",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003116",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pyunkang Yul Intensive Repair Cream"
+      },
+      "sourceUrl": "https://mayakorea.ru/catalog/litso/krem_dlya_litsa/pyl_pyunkang_yul_krem_vosstanavlivayushchiy_s_maslom_shi_intensive_repair_cream_50ml/",
+      "sourceTitle": "Крем восстанавливающий с маслом ши Pyunkang Yul Intensive Repair Cream",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-104-107.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pyunkang Yul",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace Russian title includes the distinctive shea ingredient and repairing cream form; retailer gives the paired English title and50ml.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003553",
+      "originalName": "Мягкое гидрофильное масло для глубокого очищения Pyunkang Yul",
+      "originalBrand": "Pyunkang Yul",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003553",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pyunkang Yul Deep Cleansing Oil"
+      },
+      "sourceUrl": "https://glossskin.ru/shop/?filter_brend=Pyunkang+Yul",
+      "sourceTitle": "Pyunkang Yul Deep Cleansing Oil",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-104-107.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pyunkang Yul",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer catalog explicitly pairs the same product wording Мягкое гидрофильное масло для глубокого очищения with this English name. No formula claims are imported.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003648",
+      "originalName": "Нежное очищающее средство 3-в-1 средство для умывания Pyunkang Yul",
+      "originalBrand": "Pyunkang Yul",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003648",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pyunkang Yul Low pH Cleansing Water"
+      },
+      "sourceUrl": "https://glossskin.ru/shop/?filter_brend=Pyunkang+Yul",
+      "sourceTitle": "Pyunkang Yul Low pH Cleansing Water",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-104-107.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pyunkang Yul",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer catalog explicitly pairs the same product wording Нежное очищающее средство3-в-1 with this English name. No formula claims are imported.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005145",
+      "originalName": "Успокаивающая сыворотка для лечения купероза Pyunkang Yul",
+      "originalBrand": "Pyunkang Yul",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005145",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://ulitkashop.ru/kuperoz",
+      "sourceTitle": "Pyunkang Yul Calming Moisture Serum",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-104-107.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://www.anael.kz/rosacea",
+          "title": "Pyunkang Yul Moisture Serum",
+          "evidence": ".unlazy/b05-remaining-tail214/web-104-107.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Pyunkang Yul",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace describes a calming serum for couperose without a line, ingredient or volume. Retailers place both Moisture Serum and Calming Moisture Serum in that use category. Purpose alone cannot choose the model.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace describes a calming serum for couperose without a line, ingredient or volume. Retailers place both Moisture Serum and Calming Moisture Serum in that use category. Purpose alone cannot choose the model.",
+      "missingFacts": [
+        "Moisture versus Calming Moisture line",
+        "original ingredient/package title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

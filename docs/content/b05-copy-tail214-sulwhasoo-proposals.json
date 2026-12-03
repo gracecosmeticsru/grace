@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "brand": "Sulwhasoo",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 0,
+    "pending": 2,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001885",
+      "originalName": "Маска-пленка Sulwhasoo 30 мл",
+      "originalBrand": "Sulwhasoo",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001885",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://int.sulwhasoo.com/products/clarifying-mask",
+      "sourceTitle": "Clarifying Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-184-187.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://www.sulwhasoo.com/category/%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9/40/",
+          "title": "Pore Purifying Peel-Off Mask / Overnight Recharging Mask",
+          "evidence": ".unlazy/b05-remaining-tail214/web-184-187.json",
+          "kind": "official_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Sulwhasoo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace only identifies Sulwhasoo peel-off mask30ml. Official sources show Clarifying Mask and a newer Pore Purifying Peel-Off Mask. No line/edition or ingredient identifies which30ml mini; need packaging/source name.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace only identifies Sulwhasoo peel-off mask30ml. Official sources show Clarifying Mask and a newer Pore Purifying Peel-Off Mask. No line/edition or ingredient identifies which30ml mini; need packaging/source name.",
+      "missingFacts": [
+        "line",
+        "edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc001886",
+      "originalName": "Ночная маска Sulwhasoo 30 мл",
+      "originalBrand": "Sulwhasoo",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001886",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://id.sulwhasoo.com/products/clarifying-mask",
+      "sourceTitle": "Related product Overnight vitalizing mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-184-187.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://www.sulwhasoo.com/category/%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9/40/",
+          "title": "Overnight Recharging Mask",
+          "evidence": ".unlazy/b05-remaining-tail214/web-184-187.json",
+          "kind": "official_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Sulwhasoo",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Grace only says night mask30ml. Official range includes Overnight Vitalizing Mask and Overnight Recharging Mask; neither line nor edition is in Grace. Mini size is not an identity bridge.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Grace only says night mask30ml. Official range includes Overnight Vitalizing Mask and Overnight Recharging Mask; neither line nor edition is in Grace. Mini size is not an identity bridge.",
+      "missingFacts": [
+        "line",
+        "edition"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

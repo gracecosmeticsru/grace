@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "scope": "Explicit identity-completion dependencies outside the frozen1747 A9 baseline; do not change A9 counts.",
   "summary": {
-    "verified": 1,
-    "pending": 0
+    "verified": 14,
+    "pending": 8
   },
   "records": {
     "gc000229": {
@@ -50,6 +50,2261 @@
       "appliedAt": "2026-12-02T22:32:49.461Z",
       "rootReview": ".unlazy/b05-content-packages/root-source-review-third-dependencies.json",
       "pairedRu": "Гель для душа"
+    },
+    "gc000640": {
+      "productId": "gc000640",
+      "originalName": "Ухой шампуньс цветочным ароматом Batiste Blush 200 мл",
+      "originalBrand": "Batiste",
+      "graceVariants": [
+        {
+          "id": "gc000640",
+          "label": "200мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "decision": "verified",
+      "copy": {
+        "ru": "Сухой шампунь для волос",
+        "en": "Batiste Blush Dry Shampoo"
+      },
+      "englishProvenance": "official_english",
+      "sourceUrl": "https://www.batistehair.com/products/dry-shampoo/fragrance-blush",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "sources": [
+        {
+          "sourceUrl": "https://www.batistehair.com/products/dry-shampoo/fragrance-blush",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_open",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-023.json"
+        }
+      ],
+      "identityBasis": "Exact Batiste Blush name and floral scent match; official page establishes dry-shampoo type, resolving malformed Russian «Ухой». No formula/generation claim.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc000640",
+            "variantId": "gc000640",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сухой шампунь для волос",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              114.609375,
+              34.140625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc000640",
+            "variantId": "gc000640",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сухой шампунь для волос",
+            "lines": 2,
+            "height": 47.59375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              145.859375,
+              43.453125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Сухой шампунь для волос",
+        "en": "Batiste Blush Dry Shampoo"
+      },
+      "provenance": "official_english",
+      "status": "verified",
+      "field": "en",
+      "value": "Batiste Blush Dry Shampoo",
+      "pairedRu": "Сухой шампунь для волос",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc001087": {
+      "productId": "gc001087",
+      "originalName": "Щетка для волос Черный-Фиолетовый Janeke mini",
+      "originalBrand": "Janeke",
+      "graceVariants": [
+        {
+          "id": "gc001087",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Не подтверждена именно чёрно-фиолетовая мини-щётка. В официальном каталоге Mini Superbrush имеет другие перечисленные цвета; похожие Superbrush Small и обычный Superbrush не доказывают эту модель.",
+      "missingIdentityEvidence": [
+        "фото упаковки с точным названием Mini/Small и кодом модели",
+        "подтверждённое обозначение чёрно-фиолетового цвета"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://janeke1830.it/prodotto/mini-superbrush/",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "previously_saved_http_200",
+          "evidenceFile": ".unlazy/b05-janeke/official-catalog.json"
+        },
+        {
+          "sourceUrl": "https://janeke1830.it/wp-json/wc/store/v1/products",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "previously_saved_http_200",
+          "evidenceFile": ".unlazy/b05-janeke/official-catalog.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc001087",
+            "variantId": "gc001087",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Щетка для волос Черный-Фиолетовый",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              98.375,
+              124.65625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc001087",
+            "variantId": "gc001087",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Щетка для волос Черный-Фиолетовый",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              125.203125,
+              64.40625,
+              94.234375
+            ],
+            "wordSplits": [],
+            "tokenSplits": [
+              {
+                "token": "Черный-Фиолетовый",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc001090": {
+      "productId": "gc001090",
+      "originalName": "Щетка для волос Черный-Фиолетовый Janeke trevel",
+      "originalBrand": "Janeke",
+      "graceVariants": [
+        {
+          "id": "gc001090",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Обозначение trevel и цвет не устанавливают модель. Найден чёрно-фиолетовый Superbrush без подтверждения travel; нельзя объединять с mini либо добавлять Small по сходству.",
+      "missingIdentityEvidence": [
+        "точное название и код дорожной модели",
+        "фото упаковки/размер или ссылка поставщика именно этой щётки"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://makeup.kz/categorys/340645/",
+          "sourceKind": "retailer_catalog_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-009.json"
+        },
+        {
+          "sourceUrl": "https://janeke1830.it/wp-json/wc/store/v1/products",
+          "sourceKind": "official_product_feed",
+          "sourceMethod": "previously_saved_http_200",
+          "evidenceFile": ".unlazy/b05-janeke/official-catalog.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc001090",
+            "variantId": "gc001090",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Щетка для волос Черный-Фиолетовый",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              98.375,
+              124.65625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc001090",
+            "variantId": "gc001090",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Щетка для волос Черный-Фиолетовый",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              125.203125,
+              64.40625,
+              94.234375
+            ],
+            "wordSplits": [],
+            "tokenSplits": [
+              {
+                "token": "Черный-Фиолетовый",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc001339": {
+      "productId": "gc001339",
+      "originalName": "Levrana Гель для душа Цитрусовая свежесть Mini, 50 мл",
+      "originalBrand": "Levrana",
+      "graceVariants": [
+        {
+          "id": "gc001339",
+          "label": "50 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Мини-гель для душа",
+        "en": "Levrana Citrus Freshness Mini Shower Gel"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://www.pharmacosmetica.ru/eshop/gel-dlya-dusha-citrusovaya-svezhest-mini-50-ml_id_323015.html",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://www.pharmacosmetica.ru/eshop/gel-dlya-dusha-citrusovaya-svezhest-mini-50-ml_id_323015.html",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-005.json"
+        },
+        {
+          "sourceUrl": "https://megamarket.ru/catalog/details/gel-dlya-dusha-levrana-citrusovaya-svezhest-mini-50-ml-100029630160/",
+          "sourceKind": "marketplace_exact_name",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-005.json"
+        }
+      ],
+      "identityBasis": "Exact named Citrus Freshness shower gel and mini format confirmed by saved retailer pages; translated confirmed Russian title. Not the similarly named deodorant.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc001339",
+            "variantId": "gc001339",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Мини-гель для душа",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              120.34375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc001339",
+            "variantId": "gc001339",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Мини-гель для душа",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              153.15625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Мини-гель для душа",
+        "en": "Levrana Citrus Freshness Mini Shower Gel"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Levrana Citrus Freshness Mini Shower Gel",
+      "pairedRu": "Мини-гель для душа",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc002403": {
+      "productId": "gc002403",
+      "originalName": "Барьерная сыворотка-бустер с церамидами Celimax Dual Barrier Skin Wearable Cream 30 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc002403",
+          "label": "30 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Официальная линейка содержит два разных продукта: Dual Barrier Skin Wearable Cream и Dual Barrier Boosting Serum. RU описывает сыворотку-бустер, EN называет крем. Объём30мл не разрешает противоречие.",
+      "missingIdentityEvidence": [
+        "фото исходной упаковки или артикул/штрихкод",
+        "подтверждение крема либо сыворотки-бустера"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://celimax.us/collections/dual-barrier-line",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-001.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc002403",
+            "variantId": "gc002403",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Барьерная сыворотка-бустер с церамидами",
+            "lines": 3,
+            "height": 56.109375,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              63.609375,
+              114.265625,
+              75.15625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc002403",
+            "variantId": "gc002403",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Барьерная сыворотка-бустер с церамидами",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              80.953125,
+              145.421875,
+              95.65625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc002418": {
+      "productId": "gc002418",
+      "originalName": "Парфюмированный спрей-мист для тела Скандинавское утро Belita Lovely Moments 190 мл",
+      "originalBrand": "Belita",
+      "graceVariants": [
+        {
+          "id": "gc002418",
+          "label": "190 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Мист для тела",
+        "en": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://beloruscosmetic.ru/sub-pafum-spray/",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "sources": [
+        {
+          "sourceUrl": "https://beloruscosmetic.ru/sub-pafum-spray/",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_open",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-023.json"
+        },
+        {
+          "sourceUrl": "https://belitavitex.kz/catalog/parfyumeriya/",
+          "sourceKind": "retailer_catalog",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-019.json"
+        }
+      ],
+      "identityBasis": "Exact Russian product type, named scent Скандинавское утро and Lovely Moments line appear together in retailer catalogue. Full scent translated literally, not replaced with fragrance notes or another brand.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc002418",
+            "variantId": "gc002418",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Мист для тела",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              82.390625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc002418",
+            "variantId": "gc002418",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Мист для тела",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              104.859375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Мист для тела",
+        "en": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist",
+      "pairedRu": "Мист для тела",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc002902": {
+      "productId": "gc002902",
+      "originalName": "Карандаш для губ натуральный коричневый Art-Visage Lip liner 45 1,3 г",
+      "originalBrand": "Art-Visage",
+      "graceVariants": [
+        {
+          "id": "gc002902",
+          "label": "1,3 г",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+      "decision": "verified",
+      "copy": {
+        "ru": "Карандаш для губ",
+        "en": "Art-Visage Lip Liner 45 Natural Brown"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://art-visage.ru/product/AVkarandashdlyagub_lipliner",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "sources": [
+        {
+          "sourceUrl": "https://art-visage.ru/product/AVkarandashdlyagub_lipliner",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_open",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-023.json"
+        }
+      ],
+      "identityBasis": "Official LIP LINER exact shade45 is «натуральный коричневый». Translate full shade into EN while retaining45; shorter RU keeps lip application. No arbitrary shade renaming.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc002902",
+            "variantId": "gc002902",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Карандаш для губ",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              105.640625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc002902",
+            "variantId": "gc002902",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Карандаш для губ",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              134.453125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Карандаш для губ",
+        "en": "Art-Visage Lip Liner 45 Natural Brown"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Art-Visage Lip Liner 45 Natural Brown",
+      "pairedRu": "Карандаш для губ",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc003461": {
+      "productId": "gc003461",
+      "originalName": "Мини-набор парфюм и помада 44 Yves Saint Laurent Libre 7,5 мл",
+      "originalBrand": "Yves Saint Laurent",
+      "graceVariants": [
+        {
+          "id": "gc003461",
+          "label": "7.5мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Подтверждён набор Libre с помадой44 Loveshine; сохранён поиск также показывает прежний набор с Rouge Volupté Shine44. В Grace не названа линия помады/выпуск, поэтому нельзя выбрать одну комплектацию по аромату и номеру.",
+      "missingIdentityEvidence": [
+        "линия помады Loveshine либо Rouge Volupté Shine",
+        "код/фото коробки и полная комплектация"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://www.sephora.com/product/mini-libre-loveshine-duo-gift-set-P526338?skuId=3015450",
+          "sourceKind": "retailer_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-010.json"
+        },
+        {
+          "sourceUrl": "https://editorialist.com/shop/yves-saint-laurent-fragrance-sets/",
+          "sourceKind": "aggregator_candidate_not_acceptance",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-022.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003461",
+            "variantId": "gc003461",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Мини-набор парфюм и помада 44",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              125.1875,
+              71.828125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003461",
+            "variantId": "gc003461",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Мини-набор парфюм и помада 44",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              93.5,
+              134.75,
+              18.734375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc003685": {
+      "productId": "gc003685",
+      "originalName": "Ночная маска-плёнка с ретинолом и витамином С Medicube Kojic Acid Turmeric Night Wrapping Mask 75 мл",
+      "originalBrand": "Medicube",
+      "graceVariants": [
+        {
+          "id": "gc003685",
+          "label": "75мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "decision": "pending",
+      "copy": {},
+      "reason": "RU заявляет ретинол и витаминC, EN — Kojic Acid Turmeric Night Wrapping Mask. Официальный каталог подтверждает название Kojic Acid Turmeric Overnight Wrapping Mask, но не связывает ошибочную RU-строку с конкретной упаковкой Grace. Общий ночной формат не разрешает конфликт.",
+      "missingIdentityEvidence": [
+        "фото тюбика или точный артикул",
+        "подтверждение исходного названия и активной линии"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://medicube.us/collections/mask",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-002.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003685",
+            "variantId": "gc003685",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Ночная маска-плёнка с ретинолом и витамином С",
+            "lines": 3,
+            "height": 56.109375,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              126.984375,
+              84.484375,
+              76.90625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003685",
+            "variantId": "gc003685",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Ночная маска-плёнка с ретинолом и витамином С",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              108.359375,
+              151.046875,
+              111.359375
+            ],
+            "wordSplits": [],
+            "tokenSplits": [
+              {
+                "token": "маска-плёнка",
+                "lines": 2
+              }
+            ]
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc003886": {
+      "productId": "gc003886",
+      "originalName": "Отливант La Sultan de Saba Путешествие на Бали",
+      "originalBrand": "La Sultane de Saba",
+      "graceVariants": [
+        {
+          "id": "gc003886-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "gc003886-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "gc003886-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "gc003886-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Bali/Voyage Balinais является общей линейкой: есть Eau de Parfum и парфюмированный мист Lotus & Frangipani. Grace указывает только отливант и путешествие наБали; категория fragrance и объём отливанта не доказывают исходную концентрацию/форму.",
+      "missingIdentityEvidence": [
+        "название и фото исходного флакона, из которого сделан отливант",
+        "подтверждение Eau de Parfum либо другого продукта линии"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://www.lasultanedesaba.com/products/perfume-lotus-and-frangipani-flower-fragrance",
+          "sourceKind": "official_brand_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-020.json"
+        },
+        {
+          "sourceUrl": "https://www.lasultanedesaba.com/products/brume-parfumee-hydratante-lotus-fleur-de-frangipanier",
+          "sourceKind": "official_brand_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-020.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003886",
+            "variantId": "gc003886-48d46f94",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              55.125,
+              126.703125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003886",
+            "variantId": "gc003886-23087991",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              55.125,
+              126.703125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003886",
+            "variantId": "gc003886-aaa8b000",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              55.125,
+              126.703125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc003886",
+            "variantId": "gc003886-56458cb8",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              55.125,
+              126.703125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003886",
+            "variantId": "gc003886-48d46f94",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              70.140625,
+              120.328125,
+              37.1875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003886",
+            "variantId": "gc003886-23087991",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              70.140625,
+              120.328125,
+              37.1875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003886",
+            "variantId": "gc003886-aaa8b000",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              70.140625,
+              120.328125,
+              37.1875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc003886",
+            "variantId": "gc003886-56458cb8",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Отливант Путешествие на Бали",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              70.140625,
+              120.328125,
+              37.1875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004304": {
+      "productId": "gc004304",
+      "originalName": "Питательная увлажняющая сыворотка для волос с маслами дамасской розы и арганы Mise En Scene Mise-en-scène",
+      "originalBrand": "Mise En Scene",
+      "graceVariants": [
+        {
+          "id": "gc004304",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Сыворотка для волос",
+        "en": "Mise En Scene Perfect Serum Rose Perfume"
+      },
+      "englishProvenance": "retailer_english",
+      "sourceUrl": "https://www.liptail.com/collections/brands-mise-en-scene/products/mise-en-scene-perfect-serum-rose-perfume-80ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://www.liptail.com/collections/brands-mise-en-scene/products/mise-en-scene-perfect-serum-rose-perfume-80ml",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-011.json"
+        },
+        {
+          "sourceUrl": "https://k-skinmall.com/products/mise-en-scene-perfect-serum-rose-perfume-80ml",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-011.json"
+        }
+      ],
+      "identityBasis": "Specific hair-serum type plus Damask Rose and Argan oils match the retailer named Rose Perfume family. No current formula, package generation or volume is asserted; full name retains rose distinction.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004304",
+            "variantId": "gc004304",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сыворотка для волос",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              124.46875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004304",
+            "variantId": "gc004304",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сыворотка для волос",
+            "lines": 2,
+            "height": 47.59375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              111.21875,
+              43.453125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Сыворотка для волос",
+        "en": "Mise En Scene Perfect Serum Rose Perfume"
+      },
+      "provenance": "retailer_english",
+      "status": "verified",
+      "field": "en",
+      "value": "Mise En Scene Perfect Serum Rose Perfume",
+      "pairedRu": "Сыворотка для волос",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004327": {
+      "productId": "gc004327",
+      "originalName": "Подарочный набор крем для тела + масло для душа Ecolatier Organic Coconut 200 мл",
+      "originalBrand": "Ecolatier",
+      "graceVariants": [
+        {
+          "id": "gc004327",
+          "label": "200 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Набор для тела и душа",
+        "en": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://novex.ru/catalog/product/np-ecolatier-organic-soconut-maslo-d-d-kr-d-t/",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://novex.ru/catalog/product/np-ecolatier-organic-soconut-maslo-d-d-kr-d-t/",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-012.json"
+        }
+      ],
+      "identityBasis": "Exact Organic Coconut named two-item set with body cream and shower oil matches raw composition. Package volumes not added to names and no other set item inferred.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004327",
+            "variantId": "gc004327",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Набор для тела и душа",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              100.515625,
+              30.453125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004327",
+            "variantId": "gc004327",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Набор для тела и душа",
+            "lines": 2,
+            "height": 47.59375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              127.921875,
+              38.765625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Набор для тела и душа",
+        "en": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set",
+      "pairedRu": "Набор для тела и душа",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004576": {
+      "productId": "gc004576",
+      "originalName": "Румяна матовые Натуральный розовый Vivienne Sabo Macaron 04 5 г",
+      "originalBrand": "Vivienne Sabo",
+      "graceVariants": [
+        {
+          "id": "gc004576",
+          "label": "5 г",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+      "decision": "verified",
+      "copy": {
+        "ru": "Матовые румяна 04",
+        "en": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://www.ozon.ru/product/vivienne-sabo-matovye-rumyana-dlya-litsa-macaron-ton-04-naturalnyy-rozovyy-1692479338/",
+      "sourceKind": "marketplace_exact_name",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://www.ozon.ru/product/vivienne-sabo-matovye-rumyana-dlya-litsa-macaron-ton-04-naturalnyy-rozovyy-1692479338/",
+          "sourceKind": "marketplace_exact_name",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-004.json"
+        }
+      ],
+      "identityBasis": "Exact Macaron04 and raw shade Натуральный розовый confirmed together by retailer listing. Literal Natural Pink preserves full shade instead of substituting dusty pink found in another marketplace result; official English shade was not found.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004576",
+            "variantId": "gc004576",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Матовые румяна",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              97.984375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004576",
+            "variantId": "gc004576",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Матовые румяна",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              124.703125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Матовые румяна",
+        "en": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+      "pairedRu": "Матовые румяна 04",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z",
+      "displayRevision": {
+        "productId": "gc004576",
+        "beforeProposedRu": "Матовые румяна",
+        "afterRu": "Матовые румяна 04",
+        "englishUnchanged": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+        "sourceProposal": ".unlazy/b05-a13-final21/proposals.json",
+        "sourceProposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+        "source": "exact shade04 in raw name and confirmed source",
+        "reason": "Preserve previously visible04 despite longerENclamp; root explicitly approved.",
+        "proof": ".unlazy/b05-content-packages/seventh-two-visible-shades.json",
+        "applied": false
+      }
+    },
+    "gc004651": {
+      "productId": "gc004651",
+      "originalName": "Скраб сахарный для тела Ананас и Медовая Дыня Hempz Herbal Sugar Scrub 176 г",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc004651",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Сахарный скраб для тела",
+        "en": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub"
+      },
+      "englishProvenance": "retailer_english",
+      "sourceUrl": "https://www.kroger.com/p/hempz-sweet-pineapple-honey-melon-herbal-sugar-scrub/0067628005357",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://www.kroger.com/p/hempz-sweet-pineapple-honey-melon-herbal-sugar-scrub/0067628005357",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-013.json"
+        }
+      ],
+      "identityBasis": "Exact Sweet Pineapple & Honey Melon named sugar scrub matches raw scent and type. Fragrance is preserved as name, not newly asserted ingredient; old/current volume equivalence is not asserted.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004651",
+            "variantId": "gc004651",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сахарный скраб для тела",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              119.359375,
+              25.53125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004651",
+            "variantId": "gc004651",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сахарный скраб для тела",
+            "lines": 2,
+            "height": 47.59375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              151.90625,
+              32.484375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Сахарный скраб для тела",
+        "en": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub"
+      },
+      "provenance": "retailer_english",
+      "status": "verified",
+      "field": "en",
+      "value": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub",
+      "pairedRu": "Сахарный скраб для тела",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004654": {
+      "productId": "gc004654",
+      "originalName": "Скраб сахарный для тела Тройное Увлажнение Hempz Sugar Scrub 176 г",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc004654",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Сахарный скраб для тела",
+        "en": "Hempz Triple Moisture Sugar Scrub"
+      },
+      "englishProvenance": "retailer_english",
+      "sourceUrl": "https://www.cosmoprofbeauty.com/USA-035469.html",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://www.cosmoprofbeauty.com/USA-035469.html",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-014.json"
+        },
+        {
+          "sourceUrl": "https://wvagmainwebsite.azurewebsites.net/wp-content/uploads/hemp-registered-products.pdf#page=34",
+          "sourceKind": "government_listing",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-014.json"
+        }
+      ],
+      "identityBasis": "Exact Triple Moisture Sugar Scrub product family confirmed. Omit unnecessary newly found Fresh Citrus qualification; keep original named Triple Moisture line, no formula/generation claim.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004654",
+            "variantId": "gc004654",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сахарный скраб для тела",
+            "lines": 2,
+            "height": 37.40625,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              119.359375,
+              25.53125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004654",
+            "variantId": "gc004654",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Сахарный скраб для тела",
+            "lines": 2,
+            "height": 47.59375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              151.90625,
+              32.484375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Сахарный скраб для тела",
+        "en": "Hempz Triple Moisture Sugar Scrub"
+      },
+      "provenance": "retailer_english",
+      "status": "verified",
+      "field": "en",
+      "value": "Hempz Triple Moisture Sugar Scrub",
+      "pairedRu": "Сахарный скраб для тела",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004684": {
+      "productId": "gc004684",
+      "originalName": "Солнцезащитный крем с коллагеном для жирной кожи MEDI-PEEL SPF50+ PA+++",
+      "originalBrand": "MEDI-PEEL",
+      "graceVariants": [
+        {
+          "id": "gc004684",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Точное RU-описание встречается у Red Lacto Collagen Sun Cream, но найденные источники имеют PA++++, а Grace PA+++. Также встречается обновлённое Pore Lifting Sunscreen. Без маркировки нельзя молча изменить рейтинг или назначить поколение.",
+      "missingIdentityEvidence": [
+        "фото маркировки SPF/PA и полного названия",
+        "артикул/штрихкод для определения версии Red Lacto либо другой линии"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://ooptom.ru/catalog/originalnaya_koreyskaya_kosmetika/dlya_litsa/solntsezashchitnyy_krem_s_kollagenom_dlya_zhirnoy_kozhi_medi_peel_red_lacto_collagen_sun_cream_spf50.html",
+          "sourceKind": "retailer_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-015.json"
+        },
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/solntsezashchitnyy_krem_s_kollagenom_medi_peel_red_lacto_collagen_sun_cream_spf50_pa_/",
+          "sourceKind": "retailer_candidate",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-015.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004684",
+            "variantId": "gc004684",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Солнцезащитный крем с коллагеном для жирной кожи",
+            "lines": 3,
+            "height": 56.109375,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              103.609375,
+              111.3125,
+              103.96875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004684",
+            "variantId": "gc004684",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Солнцезащитный крем с коллагеном для жирной кожи",
+            "lines": 3,
+            "height": 71.390625,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              131.859375,
+              141.671875,
+              132.328125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc004996": {
+      "productId": "gc004996",
+      "originalName": "Триумф Аксессуары Кисть для нанесения косметических масо Triumph HM-01",
+      "originalBrand": "Triumph",
+      "graceVariants": [
+        {
+          "id": "gc004996",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+      "decision": "verified",
+      "copy": {
+        "ru": "Кисть для масок",
+        "en": "Triumph HM-01 Silicone Mask Brush"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://market.yandex.ru/card/kist-dlya-naneseniya-masok-silikonovaya-triumph-hm-01-1-sht/103830621346",
+      "sourceKind": "marketplace_exact_model",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/kist-dlya-naneseniya-masok-silikonovaya-triumph-hm-01-1-sht/103830621346",
+          "sourceKind": "marketplace_exact_model",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-006.json"
+        }
+      ],
+      "identityBasis": "Exact brand and HM-01 code identify a silicone mask applicator. This resolves truncated «масо» via external source rather than guessing masks versus oils. Raw catalogue name remains unchanged.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc004996",
+            "variantId": "gc004996",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Кисть для масок",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              95.375
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc004996",
+            "variantId": "gc004996",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Кисть для масок",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              121.390625
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Кисть для масок",
+        "en": "Triumph HM-01 Silicone Mask Brush"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Triumph HM-01 Silicone Mask Brush",
+      "pairedRu": "Кисть для масок",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "gc005093": {
+      "productId": "gc005093",
+      "originalName": "Увлажняющий солнцезащитный крем на химических фильтрах Blithe SPF50+ PA",
+      "originalBrand": "Blithe",
+      "graceVariants": [
+        {
+          "id": "gc005093",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Крем от солнца SPF50+",
+        "en": "Blithe UV Protector Honest Sunscreen SPF50+"
+      },
+      "englishProvenance": "retailer_english",
+      "sourceUrl": "https://osima.kz/catalog/uxod-za-licom/spf/blithe-sunscreen-for-ph-balance-mild-protection",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://osima.kz/catalog/uxod-za-licom/spf/blithe-sunscreen-for-ph-balance-mild-protection",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-016.json"
+        },
+        {
+          "sourceUrl": "https://glossskin.ru/shop/?filter_brend=BLITHE",
+          "sourceKind": "retailer_catalog",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-016.json"
+        }
+      ],
+      "identityBasis": "Exact hydrating chemical-filter description bridges to Honest Sunscreen; retailer separately lists Airy as physical-filter product, preventing wrong assignment. Keep raw SPF50+; raw incomplete PA has no level and no new PA level is asserted.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "fitRevision": {
+        "before": "Крем с химическими фильтрами",
+        "intermediate": "Увлажняющий SPF-крем",
+        "after": "Крем от солнца",
+        "reason": "First phrase needs three lines; intermediate SPF-крем wraps at the hyphen. The natural short type/area phrase fits without any token split; verified exact Honest Sunscreen model and SPF50+ remain in EN."
+      },
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc005093",
+            "variantId": "gc005093",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем от солнца",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              90.921875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc005093",
+            "variantId": "gc005093",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем от солнца",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              115.71875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Крем от солнца",
+        "en": "Blithe UV Protector Honest Sunscreen SPF50+"
+      },
+      "provenance": "retailer_english",
+      "status": "verified",
+      "field": "en",
+      "value": "Blithe UV Protector Honest Sunscreen SPF50+",
+      "pairedRu": "Крем от солнца SPF50+",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z",
+      "displayRevision": {
+        "productId": "gc005093",
+        "beforeProposedRu": "Крем от солнца",
+        "afterRu": "Крем от солнца SPF50+",
+        "englishUnchanged": "Blithe UV Protector Honest Sunscreen SPF50+",
+        "sourceProposal": ".unlazy/b05-a13-final21/proposals.json",
+        "sourceProposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+        "sourceUrl": "https://osima.kz/catalog/uxod-za-licom/spf/blithe-sunscreen-for-ph-balance-mild-protection",
+        "source": "exact original and verified SPF50+ rating; no PA value invented",
+        "reason": "Finite all-new-EN Range preflight found previously visible50+ clipped after completeEN. Root authorized preserving such source numbers in shortRU without CSS changes.",
+        "proof": ".unlazy/b05-content-packages/seventh-visible-numbers-before-spf-fix.json",
+        "applied": false
+      }
+    },
+    "gc005180": {
+      "productId": "gc005180",
+      "originalName": "Успокаивающий очищающий бальзам для чувствительной кожи Banila Co BANILA",
+      "originalBrand": "Banila Co",
+      "graceVariants": [
+        {
+          "id": "gc005180",
+          "label": "Стандарт",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "pending",
+      "copy": {},
+      "reason": "Одинаковое успокаивающее назначение для чувствительной кожи встречается у прежнего Purifying и нового Cica Relief Calming. Один и тот же retailerURL содержит старый заголовок и обновлённое название; это не подтверждает выпуск конкретного товара Grace.",
+      "missingIdentityEvidence": [
+        "полная надпись Purifying либо Cica Relief Calming на упаковке",
+        "фото/артикул исходного бальзама"
+      ],
+      "sources": [
+        {
+          "sourceUrl": "https://hollyshop.ru/catalog/product/uspokaivayushchiy_balzam_dlya_ochishcheniya_i_snyatiya_makiyazha_banila_co_clean_it_zero_cleansing_b/",
+          "sourceKind": "retailer_candidate_conflicting_versions",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-017.json"
+        }
+      ],
+      "scope": "Existing A13 dependency; one bounded pass exhausted; no new queue or hidden products.",
+      "applied": false,
+      "manualPairReview": true,
+      "fitStatus": "UNCHANGED_PENDING_IDENTITY",
+      "layoutPreflight": {
+        "mode": "unchanged_pending_identity",
+        "status": "DIAGNOSTIC_ONLY_IDENTITY_UNRESOLVED",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "gc005180",
+            "variantId": "gc005180",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Успокаивающий очищающий бальзам для чувствительной кожи",
+            "lines": 4,
+            "height": 74.8125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              96.890625,
+              124.6875,
+              117.375,
+              30.25
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "gc005180",
+            "variantId": "gc005180",
+            "decision": "pending",
+            "measurementMode": "unchanged_pending_identity",
+            "text": "Успокаивающий очищающий бальзам для чувствительной кожи",
+            "lines": 5,
+            "height": 118.984375,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              123.3125,
+              93.5625,
+              92,
+              118.78125,
+              38.5
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "status": "pending",
+      "overrideApplied": false,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "firstPassRecordedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "parent-0326": {
+      "productId": "parent-0326",
+      "originalName": "Крем для рук с маслом макадамии и карите Aravia Cream Oil",
+      "originalBrand": "Aravia",
+      "graceVariants": [
+        {
+          "id": "gc000154",
+          "label": "100 мл",
+          "format": null
+        },
+        {
+          "id": "gc000159",
+          "label": "550 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Крем-масло для рук",
+        "en": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://aravia-prof.ru/press-tsentr/projects/aravia_recycle/aravia_recycle.pdf#page=1",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://aravia-prof.ru/press-tsentr/projects/aravia_recycle/aravia_recycle.pdf#page=1",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-018.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/manikyur_pedikyur/",
+          "sourceKind": "official_brand_catalog",
+          "sourceMethod": "previously_saved_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": "Official brand campaign and catalogue explicitly name Cream Oil hand cream with macadamia and shea/карите. Distinguishes it from grape-seed/jojoba family; source sizes are not inserted into displayed name.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "parent-0326",
+            "variantId": "gc000154",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              117.921875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "parent-0326",
+            "variantId": "gc000159",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              117.921875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "parent-0326",
+            "variantId": "gc000154",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              150.078125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "parent-0326",
+            "variantId": "gc000159",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              150.078125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Крем-масло для рук",
+        "en": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter",
+      "pairedRu": "Крем-масло для рук",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
+    },
+    "parent-0327": {
+      "productId": "parent-0327",
+      "originalName": "Крем для рук с маслом виноградной косточки и жожоба Aravia Cream Oil",
+      "originalBrand": "Aravia",
+      "graceVariants": [
+        {
+          "id": "gc000156",
+          "label": "100 мл",
+          "format": null
+        },
+        {
+          "id": "gc000157",
+          "label": "550 мл",
+          "format": null
+        }
+      ],
+      "before": null,
+      "previousDependency": "DEFER_UNTIL_VERIFIED_EN",
+      "decision": "verified",
+      "copy": {
+        "ru": "Крем-масло для рук",
+        "en": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils"
+      },
+      "englishProvenance": "translated_verified_russian",
+      "sourceUrl": "https://aravia-prof.ru/press-tsentr/projects/aravia_recycle/aravia_recycle.pdf#page=1",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "sources": [
+        {
+          "sourceUrl": "https://aravia-prof.ru/press-tsentr/projects/aravia_recycle/aravia_recycle.pdf#page=1",
+          "sourceKind": "official_brand_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-a13-final21/web-018.json"
+        },
+        {
+          "sourceUrl": "https://aravia.ru/catalog/manikyur_pedikyur/kremy_dlya_ruk/skin_requirements-is-uvlazhnenie-/",
+          "sourceKind": "official_brand_catalog",
+          "sourceMethod": "previously_saved_web_index",
+          "evidenceFile": ".unlazy/b05-aravia/web-evidence.json"
+        }
+      ],
+      "identityBasis": "Official brand campaign explicitly names Cream Oil hand cream with grape-seed and jojoba; official catalogue also names550ml. Exact oil pair retained in EN, not merged with macadamia/sheа family.",
+      "shorteningReason": "Сохранён тип и область применения; полное подтверждённое имя EN сохраняет удалённый из RU отличительный признак. Исходные варианты, объёмы и данные не изменяются.",
+      "scope": "A13 supplemental identity completion outside A9; do not increment original1747 A9 counts.",
+      "applied": true,
+      "manualPairReview": true,
+      "fitStatus": "ACTUAL_FONT_DOM_PASS_PENDING_INDEPENDENT_REVIEW",
+      "layoutPreflight": {
+        "mode": "proposed_copy",
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "parent-0327",
+            "variantId": "gc000156",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              117.921875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "id": "parent-0327",
+            "variantId": "gc000157",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 18.703125,
+            "lineHeight": 18.7,
+            "rectWidths": [
+              117.921875
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "parent-0327",
+            "variantId": "gc000156",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              150.078125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "id": "parent-0327",
+            "variantId": "gc000157",
+            "decision": "verified",
+            "measurementMode": "proposed_copy",
+            "text": "Крем-масло для рук",
+            "lines": 1,
+            "height": 23.796875,
+            "lineHeight": 23.8,
+            "rectWidths": [
+              150.078125
+            ],
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ],
+        "evidence": ".unlazy/b05-a13-final21/actual-font-dom.json"
+      },
+      "originalProposalCopy": {
+        "ru": "Крем-масло для рук",
+        "en": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils"
+      },
+      "provenance": "translated_verified_russian",
+      "status": "verified",
+      "field": "en",
+      "value": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils",
+      "pairedRu": "Крем-масло для рук",
+      "overrideApplied": true,
+      "proposalFile": ".unlazy/b05-a13-final21/proposals.json",
+      "proposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "beforeEn": null,
+      "beforeCopyExists": false,
+      "appliedAt": "2026-12-03T01:01:00.315Z"
     }
   }
 }

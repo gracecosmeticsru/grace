@@ -1,0 +1,1084 @@
+{
+  "state": "PREPARED_NOT_APPLIED_ROOT_SEMANTIC_REVIEW_COMPLETE",
+  "baseline": "9c53a415543750e55da695f471cf13a6a7bf5f78",
+  "mapBeforeSha": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+  "plannedMap": {
+    "file": ".unlazy/b05-content-packages/seventh-planned-map.json",
+    "sha256": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1"
+  },
+  "review": {
+    "file": ".unlazy/b05-content-packages/seventh-review.json",
+    "sha256": "00774b5a69cf8e33ee229703f7903845b6ea0b277d27b24ad8f5edfea8cdb0fd"
+  },
+  "sources": {
+    "tail": {
+      "path": ".unlazy/b05-remaining-tail214/handoff214.json",
+      "sha256": "c3e27957b63b194c7f95d50a8b1d338d83cfb22284adf5a3f0da3f8cef88f031"
+    },
+    "final21": {
+      "path": ".unlazy/b05-a13-final21/proposals.json",
+      "sha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee"
+    },
+    "lunar": {
+      "path": "docs/content/b05-copy-tail214-lunar-local-evidence-revision.json",
+      "sha256": "9ade68b774b276e34f99adfd1ce38d1036a90c6c2a979fb686894cde6fbdd5f9"
+    },
+    "chupa": {
+      "path": "docs/content/b05-copy-chupa-chups-local-label-revision.json",
+      "sha256": "0cf95ee84440b99de9eb62afd99243c9132556b08005d1f4496b60016d77ef40"
+    },
+    "knownPending70": {
+      "path": "docs/content/b05-copy-unidentified71-proposals.json",
+      "sha256": "dfd33dfda54e64e82a1b9c4ca4906877584c0f02b63ee757f3fff0d4d298bf46"
+    }
+  },
+  "counts": {
+    "tailBaseVerified": 122,
+    "tailBasePending": 92,
+    "tailExpectedAfterLocalLabelRevision": 123,
+    "final21Verified": 13,
+    "final21Pending": 8,
+    "tailRuDependencies": 5,
+    "additionalExistingChanel": 1,
+    "knownPendingResearchOnly": 70,
+    "tailEffectiveVerified": 123,
+    "tailEffectivePending": 91,
+    "existingRuCorrection": 1,
+    "expectedA9AfterSingleLunarRevision": {
+      "verified": 1322,
+      "pending": 419,
+      "hidden": 6,
+      "initial1747Unchanged": true
+    },
+    "expectedA13AfterReviewedClosures": {
+      "originalShortened": 1811,
+      "originalUnchanged": 5,
+      "originalDeferred": 27,
+      "supplementalShortened": 111,
+      "supplementalDeferred": 8,
+      "totalShortened": 1922,
+      "totalOpen": 35
+    },
+    "supplementalENOutsideA9": {
+      "previous": 1,
+      "new": 13,
+      "expectedVerified": 14,
+      "pendingResearch": 8
+    },
+    "expectedA9AfterLastPackage": {
+      "verified": 1323,
+      "pending": 418,
+      "hidden": 6,
+      "initialCandidates": 1747,
+      "tailAdded": 123,
+      "chupaAddedOutsideTail": 1
+    },
+    "expectedA13": {
+      "originalShortened": 1811,
+      "originalUnchanged": 5,
+      "originalDeferred": 27,
+      "supplementalShortened": 111,
+      "supplementalDeferred": 8,
+      "totalShortened": 1922,
+      "totalOpen": 35,
+      "newShortened": 19,
+      "existingLunarCorrectionCountDelta": 0
+    }
+  },
+  "coverage": {
+    "ruProducts": 74,
+    "enProducts": 83,
+    "products": 138,
+    "ruVariants": 311,
+    "enVariants": 134,
+    "variants": 420
+  },
+  "changes": {
+    "ru": [
+      {
+        "productId": "gc005219",
+        "before": "Сияющий хайлайтер",
+        "after": "Сияющий хайлайтер 01"
+      },
+      {
+        "productId": "parent-0088",
+        "before": null,
+        "after": "Бальзам-румяна"
+      },
+      {
+        "productId": "gc004030",
+        "before": null,
+        "after": "Бальзам для демакияжа"
+      },
+      {
+        "productId": "perf-0061",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0062",
+        "before": null,
+        "after": "Парфюмерная вода с ирисом"
+      },
+      {
+        "productId": "perf-0063",
+        "before": null,
+        "after": "Парфюмерная вода с вишней"
+      },
+      {
+        "productId": "perf-0064",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0065",
+        "before": null,
+        "after": "Парфюмерная вода с персиком"
+      },
+      {
+        "productId": "perf-0066",
+        "before": null,
+        "after": "Мускусная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0177",
+        "before": null,
+        "after": "Духи с нотой жасмина"
+      },
+      {
+        "productId": "perf-0067",
+        "before": null,
+        "after": "Духи с белым мускусом"
+      },
+      {
+        "productId": "perf-0069",
+        "before": null,
+        "after": "Духи с нотой лаванды"
+      },
+      {
+        "productId": "perf-0070",
+        "before": null,
+        "after": "Одеколон с ежевикой"
+      },
+      {
+        "productId": "perf-0071",
+        "before": null,
+        "after": "Одеколон с грушей"
+      },
+      {
+        "productId": "gc003879",
+        "before": null,
+        "after": "Парфюмерная вода с коньяком"
+      },
+      {
+        "productId": "perf-0020",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0073",
+        "before": null,
+        "after": "Парфюмерная вода с кофе"
+      },
+      {
+        "productId": "perf-0074",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0075",
+        "before": null,
+        "after": "Парфюмерная вода с ландышем"
+      },
+      {
+        "productId": "gc003799",
+        "before": null,
+        "after": "Парфюмерная вода с сиренью"
+      },
+      {
+        "productId": "perf-0092",
+        "before": null,
+        "after": "Парфюмерная вода с сиренью"
+      },
+      {
+        "productId": "perf-0095",
+        "before": null,
+        "after": "Амбровая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0096",
+        "before": null,
+        "after": "Парфюмерная вода с сандалом"
+      },
+      {
+        "productId": "perf-0097",
+        "before": null,
+        "after": "Цитрусовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0098",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0099",
+        "before": null,
+        "after": "Пряная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0100",
+        "before": null,
+        "after": "Парфюмерная вода с мятой"
+      },
+      {
+        "productId": "perf-0101",
+        "before": null,
+        "after": "Духи с нотой имбиря"
+      },
+      {
+        "productId": "perf-0102",
+        "before": null,
+        "after": "Фруктовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0183",
+        "before": null,
+        "after": "Туалетная вода"
+      },
+      {
+        "productId": "parent-0171",
+        "before": null,
+        "after": "Карандаш для губ"
+      },
+      {
+        "productId": "perf-0182",
+        "before": null,
+        "after": "Туалетная вода"
+      },
+      {
+        "productId": "perf-0178",
+        "before": null,
+        "after": "Парфюмерная вода с липой"
+      },
+      {
+        "productId": "perf-0120",
+        "before": null,
+        "after": "Древесная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0121",
+        "before": null,
+        "after": "Духи с нотой кедра"
+      },
+      {
+        "productId": "gc002777",
+        "before": null,
+        "after": "Дезодорант"
+      },
+      {
+        "productId": "gc003805",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0123",
+        "before": null,
+        "after": "Древесная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0124",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0125",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0126",
+        "before": null,
+        "after": "Гурманская парфюмерная вода"
+      },
+      {
+        "productId": "perf-0127",
+        "before": null,
+        "after": "Парфюмерная вода с фиалкой"
+      },
+      {
+        "productId": "perf-0128",
+        "before": null,
+        "after": "Мускусная парфюмерная вода"
+      },
+      {
+        "productId": "parent-0104",
+        "before": null,
+        "after": "Хайлайтер"
+      },
+      {
+        "productId": "perf-0129",
+        "before": null,
+        "after": "Парфюмерная вода с кедром"
+      },
+      {
+        "productId": "perf-0130",
+        "before": null,
+        "after": "Парфюмерная вода с кедром"
+      },
+      {
+        "productId": "perf-0131",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "gc005146",
+        "before": null,
+        "after": "Сыворотка для лица"
+      },
+      {
+        "productId": "perf-0133",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0134",
+        "before": null,
+        "after": "Цитрусовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0135",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0136",
+        "before": null,
+        "after": "Парфюмерная вода с мускусом"
+      },
+      {
+        "productId": "perf-0137",
+        "before": null,
+        "after": "Духи с нотой груши"
+      },
+      {
+        "productId": "perf-0138",
+        "before": null,
+        "after": "Духи с нотой персика"
+      },
+      {
+        "productId": "perf-0140",
+        "before": null,
+        "after": "Туалетная вода с розой"
+      },
+      {
+        "productId": "perf-0144",
+        "before": null,
+        "after": "Парфюмерная вода с малиной"
+      },
+      {
+        "productId": "perf-0147",
+        "before": null,
+        "after": "Туалетная вода с лимоном"
+      },
+      {
+        "productId": "perf-0148",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "perf-0149",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "perf-0150",
+        "before": null,
+        "after": "Кожаная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0151",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "gc000640",
+        "before": null,
+        "after": "Сухой шампунь для волос"
+      },
+      {
+        "productId": "gc001339",
+        "before": null,
+        "after": "Мини-гель для душа"
+      },
+      {
+        "productId": "gc002418",
+        "before": null,
+        "after": "Мист для тела"
+      },
+      {
+        "productId": "gc002902",
+        "before": null,
+        "after": "Карандаш для губ"
+      },
+      {
+        "productId": "gc004304",
+        "before": null,
+        "after": "Сыворотка для волос"
+      },
+      {
+        "productId": "gc004327",
+        "before": null,
+        "after": "Набор для тела и душа"
+      },
+      {
+        "productId": "gc004576",
+        "before": null,
+        "after": "Матовые румяна 04"
+      },
+      {
+        "productId": "gc004651",
+        "before": null,
+        "after": "Сахарный скраб для тела"
+      },
+      {
+        "productId": "gc004654",
+        "before": null,
+        "after": "Сахарный скраб для тела"
+      },
+      {
+        "productId": "gc004996",
+        "before": null,
+        "after": "Кисть для масок"
+      },
+      {
+        "productId": "gc005093",
+        "before": null,
+        "after": "Крем от солнца SPF50+"
+      },
+      {
+        "productId": "parent-0326",
+        "before": null,
+        "after": "Крем-масло для рук"
+      },
+      {
+        "productId": "parent-0327",
+        "before": null,
+        "after": "Крем-масло для рук"
+      }
+    ],
+    "en": [
+      {
+        "productId": "gc001111",
+        "before": null,
+        "after": "JayJun Roselle Tea Eye Gel Patch"
+      },
+      {
+        "productId": "gc000589",
+        "before": null,
+        "after": "Chupa Chups Candy Glow Cushion Peach"
+      },
+      {
+        "productId": "gc001589",
+        "before": null,
+        "after": "Miss Tais Lip Pencil"
+      },
+      {
+        "productId": "gc001590",
+        "before": null,
+        "after": "Missha Super Aqua Ultra Hyalron Peeling Gel"
+      },
+      {
+        "productId": "gc001656",
+        "before": null,
+        "after": "Q+A Salicylic Acid Body Wash"
+      },
+      {
+        "productId": "gc001657",
+        "before": null,
+        "after": "Q+A Ginger Root Daily Moisturiser"
+      },
+      {
+        "productId": "gc001660",
+        "before": null,
+        "after": "Q+A Azelaic Acid Balancing Serum"
+      },
+      {
+        "productId": "gc001764",
+        "before": null,
+        "after": "Rorec Aloe Vera Cleansing Foam with Massage Brush"
+      },
+      {
+        "productId": "gc001771",
+        "before": null,
+        "after": "Rose Inc Skin Enhance Luminous Tinted Serum 010"
+      },
+      {
+        "productId": "gc001772",
+        "before": null,
+        "after": "Rose Inc Skin Enhance Luminous Tinted Serum 020"
+      },
+      {
+        "productId": "gc001862",
+        "before": null,
+        "after": "Shinewell Bamboo Charcoal Facial Blotting Papers"
+      },
+      {
+        "productId": "gc001863",
+        "before": null,
+        "after": "Shinewell Green Tea Facial Blotting Papers"
+      },
+      {
+        "productId": "gc002233",
+        "before": null,
+        "after": "Real Barrier Extreme Cream Ampoule"
+      },
+      {
+        "productId": "gc002315",
+        "before": null,
+        "after": "SKIN&LAB Retinol Repair Serum"
+      },
+      {
+        "productId": "gc002415",
+        "before": null,
+        "after": "La'dor Keratin LPP Shampoo"
+      },
+      {
+        "productId": "gc002566",
+        "before": null,
+        "after": "SKIN&LAB Niacinamide Recovery Serum"
+      },
+      {
+        "productId": "gc002570",
+        "before": null,
+        "after": "Heimish Matcha Biome Hydrogel Eye Patch"
+      },
+      {
+        "productId": "gc002651",
+        "before": null,
+        "after": "Relouis Long Lashes Eyelash Growth Gel"
+      },
+      {
+        "productId": "gc003039",
+        "before": null,
+        "after": "TSUBAKI Premium Cool & Repair Conditioner"
+      },
+      {
+        "productId": "gc003116",
+        "before": null,
+        "after": "Pyunkang Yul Intensive Repair Cream"
+      },
+      {
+        "productId": "gc003549",
+        "before": null,
+        "after": "SKIN1004 Centella Toning Toner"
+      },
+      {
+        "productId": "gc003551",
+        "before": null,
+        "after": "Makeup by Mario SurrealSkin Soft Setting Spray"
+      },
+      {
+        "productId": "gc003553",
+        "before": null,
+        "after": "Pyunkang Yul Deep Cleansing Oil"
+      },
+      {
+        "productId": "gc003606",
+        "before": null,
+        "after": "TSUBAKI Cool & Repair Shampoo and Conditioner Set"
+      },
+      {
+        "productId": "gc003648",
+        "before": null,
+        "after": "Pyunkang Yul Low pH Cleansing Water"
+      },
+      {
+        "productId": "gc003740",
+        "before": null,
+        "after": "SKIN&LAB Bakuchiol Eye Serum"
+      },
+      {
+        "productId": "gc004197",
+        "before": null,
+        "after": "Heimish Bulgarian Rose Water Hydrogel Eye Patch"
+      },
+      {
+        "productId": "gc004305",
+        "before": null,
+        "after": "JMSolution Water Luminous Avocado Oil Ampoule Mask"
+      },
+      {
+        "productId": "gc004308",
+        "before": null,
+        "after": "REJURAN Turnover Cream Enhanced"
+      },
+      {
+        "productId": "gc004330",
+        "before": null,
+        "after": "Relouis Paradiso Black Vinyl Eyeliner"
+      },
+      {
+        "productId": "gc005124",
+        "before": null,
+        "after": "JMSolution Active Birds Nest Moisture Mask Prime"
+      },
+      {
+        "productId": "gc005125",
+        "before": null,
+        "after": "JMSolution Active Jellyfish Vital Mask Prime"
+      },
+      {
+        "productId": "gc005185",
+        "before": null,
+        "after": "Real Barrier Aqua Soothing Toner"
+      },
+      {
+        "productId": "gc005219",
+        "before": null,
+        "after": "Influence Beauty Lunar Highlighter"
+      },
+      {
+        "productId": "gc005275",
+        "before": null,
+        "after": "TSUBAKI Premium Cool & Repair Shampoo"
+      },
+      {
+        "productId": "gc005282",
+        "before": null,
+        "after": "Xiaomoxuan Tea Tree Shampoo"
+      },
+      {
+        "productId": "parent-0056",
+        "before": null,
+        "after": "Jane Iredale PurePressed Base Mineral Foundation Refill"
+      },
+      {
+        "productId": "parent-0116",
+        "before": null,
+        "after": "Relouis Eye Pencil with Vitamin E"
+      },
+      {
+        "productId": "gc001658",
+        "before": null,
+        "after": "Q+A Hyaluronic Acid Hydrating Moisturiser"
+      },
+      {
+        "productId": "gc004030",
+        "before": null,
+        "after": "Heimish All Clean Balm Mandarin"
+      },
+      {
+        "productId": "gc004313",
+        "before": null,
+        "after": "Heimish Bulgarian Rose Satin Cream"
+      },
+      {
+        "productId": "gc004059",
+        "before": null,
+        "after": "Hourglass Ambient Lighting Edit Unlocked Dragon"
+      },
+      {
+        "productId": "parent-0003",
+        "before": null,
+        "after": "Jane Iredale Glow Time Pro BB Cream SPF 25"
+      },
+      {
+        "productId": "gc004272",
+        "before": null,
+        "after": "La'dor Scalp Scaling Spa Ampoule"
+      },
+      {
+        "productId": "parent-0091",
+        "before": null,
+        "after": "Luxvisage Ideal Sculpting Contour Powder"
+      },
+      {
+        "productId": "parent-0171",
+        "before": null,
+        "after": "Makeup by Mario Ultra Suede Sculpting Lip Pencil"
+      },
+      {
+        "productId": "gc003527",
+        "before": null,
+        "after": "Million Pauline Avocado Cleansing Foam with Brush"
+      },
+      {
+        "productId": "gc001588",
+        "before": null,
+        "after": "Miss Tais Lip Pencil 776"
+      },
+      {
+        "productId": "gc002887",
+        "before": null,
+        "after": "Miss Tais Eye Pencil 701"
+      },
+      {
+        "productId": "gc003554",
+        "before": null,
+        "after": "NEEDLY Mild Deep Cleansing Oil"
+      },
+      {
+        "productId": "gc002777",
+        "before": null,
+        "after": "No Sweat No Stress Sense Solution Pink for Sensitive Skin"
+      },
+      {
+        "productId": "gc004137",
+        "before": null,
+        "after": "Parisa Cosmetics P-34 Brow and Lash Brush"
+      },
+      {
+        "productId": "parent-0067",
+        "before": null,
+        "after": "Pixi On-the-Glow Blush"
+      },
+      {
+        "productId": "parent-0100",
+        "before": null,
+        "after": "Pixi On-the-Glow Bronze"
+      },
+      {
+        "productId": "parent-0104",
+        "before": null,
+        "after": "Pixi On-the-Glow SuperGlow"
+      },
+      {
+        "productId": "parent-0140",
+        "before": null,
+        "after": "Prada Monochrome Soft Matte Lipstick"
+      },
+      {
+        "productId": "gc001661",
+        "before": null,
+        "after": "Q+A Glycolic Acid Daily Toner"
+      },
+      {
+        "productId": "parent-0169",
+        "before": null,
+        "after": "Relouis Lip Contour Pencil with Vitamin E"
+      },
+      {
+        "productId": "parent-0190",
+        "before": null,
+        "after": "rom&nd Glasting Melting Balm"
+      },
+      {
+        "productId": "gc005146",
+        "before": null,
+        "after": "SKIN&LAB Tricicabarrier Calming Ampoule"
+      },
+      {
+        "productId": "gc002660",
+        "before": null,
+        "after": "Skindigm Aloe Soothing Gel"
+      },
+      {
+        "productId": "gc003115",
+        "before": null,
+        "after": "So'Natural Red Peel Tingle Serum"
+      },
+      {
+        "productId": "parent-0071",
+        "before": null,
+        "after": "Summer Fridays Dream Lip Oil"
+      },
+      {
+        "productId": "gc002774",
+        "before": null,
+        "after": "Tawas Alunite Deodorant with Mangosteen"
+      },
+      {
+        "productId": "gc002720",
+        "before": null,
+        "after": "The Ordinary Glycolic Acid 7% Exfoliating Toner"
+      },
+      {
+        "productId": "gc004254",
+        "before": null,
+        "after": "TONYMOLY Clean Dew Foam Cleanser Lemon"
+      },
+      {
+        "productId": "gc004255",
+        "before": null,
+        "after": "TONYMOLY Clean Dew Foam Cleanser Blueberry"
+      },
+      {
+        "productId": "parent-0080",
+        "before": null,
+        "after": "Westman Atelier Baby Cheeks Blush Stick"
+      },
+      {
+        "productId": "parent-0059",
+        "before": null,
+        "after": "Yves Saint Laurent Make Me Blush 24H Buildable Blurring Powder Blush"
+      },
+      {
+        "productId": "parent-0063",
+        "before": null,
+        "after": "Yves Saint Laurent Make Me Blush Blurring Liquid Blush"
+      },
+      {
+        "productId": "gc000640",
+        "before": null,
+        "after": "Batiste Blush Dry Shampoo"
+      },
+      {
+        "productId": "gc001339",
+        "before": null,
+        "after": "Levrana Citrus Freshness Mini Shower Gel"
+      },
+      {
+        "productId": "gc002418",
+        "before": null,
+        "after": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist"
+      },
+      {
+        "productId": "gc002902",
+        "before": null,
+        "after": "Art-Visage Lip Liner 45 Natural Brown"
+      },
+      {
+        "productId": "gc004304",
+        "before": null,
+        "after": "Mise En Scene Perfect Serum Rose Perfume"
+      },
+      {
+        "productId": "gc004327",
+        "before": null,
+        "after": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set"
+      },
+      {
+        "productId": "gc004576",
+        "before": null,
+        "after": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink"
+      },
+      {
+        "productId": "gc004651",
+        "before": null,
+        "after": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub"
+      },
+      {
+        "productId": "gc004654",
+        "before": null,
+        "after": "Hempz Triple Moisture Sugar Scrub"
+      },
+      {
+        "productId": "gc004996",
+        "before": null,
+        "after": "Triumph HM-01 Silicone Mask Brush"
+      },
+      {
+        "productId": "gc005093",
+        "before": null,
+        "after": "Blithe UV Protector Honest Sunscreen SPF50+"
+      },
+      {
+        "productId": "parent-0326",
+        "before": null,
+        "after": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter"
+      },
+      {
+        "productId": "parent-0327",
+        "before": null,
+        "after": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils"
+      }
+    ]
+  },
+  "sourceResolvedRu": [
+    {
+      "productId": "gc004030",
+      "ru": "Бальзам для демакияжа",
+      "en": "Heimish All Clean Balm Mandarin",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "parent-0171",
+      "ru": "Карандаш для губ",
+      "en": "Makeup by Mario Ultra Suede Sculpting Lip Pencil",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc002777",
+      "ru": "Дезодорант",
+      "en": "No Sweat No Stress Sense Solution Pink for Sensitive Skin",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "parent-0104",
+      "ru": "Хайлайтер",
+      "en": "Pixi On-the-Glow SuperGlow",
+      "scope": "SUPPLEMENTAL119"
+    },
+    {
+      "productId": "gc005146",
+      "ru": "Сыворотка для лица",
+      "en": "SKIN&LAB Tricicabarrier Calming Ampoule",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "parent-0088",
+      "ru": "Бальзам-румяна",
+      "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc000640",
+      "ru": "Сухой шампунь для волос",
+      "en": "Batiste Blush Dry Shampoo",
+      "scope": "SUPPLEMENTAL119"
+    },
+    {
+      "productId": "gc001339",
+      "ru": "Мини-гель для душа",
+      "en": "Levrana Citrus Freshness Mini Shower Gel",
+      "scope": "SUPPLEMENTAL119"
+    },
+    {
+      "productId": "gc002418",
+      "ru": "Мист для тела",
+      "en": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc002902",
+      "ru": "Карандаш для губ",
+      "en": "Art-Visage Lip Liner 45 Natural Brown",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004304",
+      "ru": "Сыворотка для волос",
+      "en": "Mise En Scene Perfect Serum Rose Perfume",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004327",
+      "ru": "Набор для тела и душа",
+      "en": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004576",
+      "ru": "Матовые румяна 04",
+      "en": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004651",
+      "ru": "Сахарный скраб для тела",
+      "en": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004654",
+      "ru": "Сахарный скраб для тела",
+      "en": "Hempz Triple Moisture Sugar Scrub",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc004996",
+      "ru": "Кисть для масок",
+      "en": "Triumph HM-01 Silicone Mask Brush",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "gc005093",
+      "ru": "Крем от солнца SPF50+",
+      "en": "Blithe UV Protector Honest Sunscreen SPF50+",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "parent-0326",
+      "ru": "Крем-масло для рук",
+      "en": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter",
+      "scope": "ORIGINAL1843"
+    },
+    {
+      "productId": "parent-0327",
+      "ru": "Крем-масло для рук",
+      "en": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils",
+      "scope": "ORIGINAL1843"
+    }
+  ],
+  "explicitRevisions": [
+    {
+      "productId": "gc004576",
+      "beforeProposedRu": "Матовые румяна",
+      "afterRu": "Матовые румяна 04",
+      "englishUnchanged": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+      "sourceProposal": ".unlazy/b05-a13-final21/proposals.json",
+      "sourceProposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "source": "exact shade04 in raw name and confirmed source",
+      "reason": "Preserve previously visible04 despite longerENclamp; root explicitly approved.",
+      "proof": ".unlazy/b05-content-packages/seventh-two-visible-shades.json",
+      "applied": false
+    },
+    {
+      "productId": "gc005093",
+      "beforeProposedRu": "Крем от солнца",
+      "afterRu": "Крем от солнца SPF50+",
+      "englishUnchanged": "Blithe UV Protector Honest Sunscreen SPF50+",
+      "sourceProposal": ".unlazy/b05-a13-final21/proposals.json",
+      "sourceProposalSha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee",
+      "sourceUrl": "https://osima.kz/catalog/uxod-za-licom/spf/blithe-sunscreen-for-ph-balance-mild-protection",
+      "source": "exact original and verified SPF50+ rating; no PA value invented",
+      "reason": "Finite all-new-EN Range preflight found previously visible50+ clipped after completeEN. Root authorized preserving such source numbers in shortRU without CSS changes.",
+      "proof": ".unlazy/b05-content-packages/seventh-visible-numbers-before-spf-fix.json",
+      "applied": false
+    },
+    {
+      "productId": "gc002777",
+      "verifiedCoreTitle": "No Sweat No Stress Sense Solution Pink",
+      "translatedDescriptor": "for Sensitive Skin",
+      "value": "No Sweat No Stress Sense Solution Pink for Sensitive Skin",
+      "provenance": "verified_english_core_with_translated_russian_descriptor",
+      "sourceUrl": "https://market.yandex.ru/card/no-sweat-no-stress-dezodorant-ot-pota-dlya-chuvstvitelnoy-kozhi-30-ml/4315264664",
+      "sourceProposal": "docs/content/b05-copy-tail214-no-sweat-proposals.json",
+      "sourceProposalSha256": "2e486723a592f48bf90269850542fb9678d9b7d66251ed5e9bf6cd187a9d02bf",
+      "ruOriginal": "Дезодорант от излишней потливости для чувствительной кожи No Sweat",
+      "reason": "Explicitly preserve source sensitive-skin purpose when completeRU requires3desktoplines. Descriptor is a literal verifiedRU translation, not claimed verbatim official full title."
+    },
+    {
+      "productId": "gc005219",
+      "ru": "Сияющий хайлайтер 01",
+      "en": "Influence Beauty Lunar Highlighter",
+      "sourceKind": "repository_tracked_existing_product_image",
+      "a13Delta": 0
+    },
+    {
+      "productId": "gc000589",
+      "ru": "Тональный кушон 3.0",
+      "en": "Chupa Chups Candy Glow Cushion Peach",
+      "sourceKind": "repository_tracked_existing_product_image",
+      "a13Delta": 0
+    }
+  ],
+  "preflight": {
+    "ru": {
+      "file": ".unlazy/b05-content-packages/seventh-ru-dom-preflight.json",
+      "input": ".unlazy/b05-content-packages/seventh-ru-preflight-input.json",
+      "products": 74,
+      "variants": 311,
+      "measurements": 622,
+      "passed": 622
+    },
+    "visibleNumbers": {
+      "file": ".unlazy/b05-content-packages/seventh-visible-numbers.json",
+      "products": 83,
+      "variants": 134,
+      "measurements": 268,
+      "lostVisible": 0,
+      "rule": "Token visibly preserved in union of RU and EN; not a claim that complete English fits.",
+      "previousFail": ".unlazy/b05-content-packages/seventh-visible-numbers-before-spf-fix.json"
+    },
+    "postMergeIndependentQa": "NOT_RUN"
+  },
+  "protectedSharedUnchanged": true,
+  "limits": [
+    "No shared data applied.",
+    "All baseline1747 counts remain separate from13 supplemental EN identities.",
+    "Known70 unresolved are research-status only;68 local-only and2 bounded online are not a full external search.",
+    "Full EN may remain visually clipped; only previously visible numeric tokens tested across both RU and EN.",
+    "Actual merged-site independent QA still required."
+  ]
+}

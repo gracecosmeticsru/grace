@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "brand": "Prada",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 1,
+    "pending": 1,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0140",
+      "originalName": "Помада для губ Prada",
+      "originalBrand": "Prada",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004349",
+          "label": "B101"
+        },
+        {
+          "id": "gc004350",
+          "label": "B107"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Prada Monochrome Soft Matte Lipstick"
+      },
+      "sourceUrl": "https://www.prada-beauty.com/makeup/lipstick/prada-monochrome-soft-matte-lipstick-brown-series/3614274178449.html",
+      "sourceTitle": "Prada Monochrome Soft Matte Lipstick Brown Series",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-092-095.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Prada",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official page calls B101Tiepolo/B107Sedona timeless existing shades reimagined in limited packaging. The shared Soft Matte lipstick family is established; Brown Series limited packaging is deliberately not asserted for Grace.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0152",
+      "originalName": "Блеск для губ Prada",
+      "originalBrand": "Prada",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002467",
+          "label": "U001"
+        },
+        {
+          "id": "gc002468",
+          "label": "U014"
+        },
+        {
+          "id": "gc002469",
+          "label": "U016"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.prada-beauty.com/makeup/prada-light-glowing-lip-oil-stick/3614274355123.html",
+      "sourceTitle": "Prada Light Glowing Lip Oil Stick",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-096-099.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Prada",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Official U014White/U016Rose are Light Glowing Lip Oil Stick, while the same page explicitly directs U001Astral Pink to Prada Balm. Grace groups all three as lip gloss, so a single specific product family would overwrite a mixed group.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Official U014White/U016Rose are Light Glowing Lip Oil Stick, while the same page explicitly directs U001Astral Pink to Prada Balm. Grace groups all three as lip gloss, so a single specific product family would overwrite a mixed group.",
+      "missingFacts": [
+        "which product type belongs to U001",
+        "confirmation or correction of grouped family"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

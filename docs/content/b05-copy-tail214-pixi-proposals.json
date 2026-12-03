@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "brand": "Pixi",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 3,
+    "pending": 0,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0067",
+      "originalName": "Кремовые румяна Pixi",
+      "originalBrand": "Pixi",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003207",
+          "label": "Fleur"
+        },
+        {
+          "id": "gc003208",
+          "label": "Juicy"
+        },
+        {
+          "id": "gc003209",
+          "label": "Ruby"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pixi On-the-Glow Blush"
+      },
+      "sourceUrl": "https://www.pixibeauty.com/products/on-the-glow-blush?publisherId=21181",
+      "sourceTitle": "On-the-Glow Blush",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-092-095.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pixi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All three named Grace shades Fleur/Juicy/Ruby appear under this cream-blush product.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0100",
+      "originalName": "Кремовый бронзер Pixi",
+      "originalBrand": "Pixi",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003223",
+          "label": "BeachGlow"
+        },
+        {
+          "id": "gc003224",
+          "label": "SoftGlow"
+        },
+        {
+          "id": "gc003225",
+          "label": "WarmGlow"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pixi On-the-Glow Bronze"
+      },
+      "sourceUrl": "https://www.pixibeauty.com/collections/summer-glow-routine",
+      "sourceTitle": "On-the-Glow Bronze",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-092-095.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pixi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All three named shades BeachGlow/SoftGlow/WarmGlow appear under this bronzer balm.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "parent-0104",
+      "originalName": "Кремовый хайлайтер Pixi",
+      "originalBrand": "Pixi",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003235",
+          "label": "GildedGold"
+        },
+        {
+          "id": "gc003236",
+          "label": "IcePearl"
+        },
+        {
+          "id": "gc003237",
+          "label": "NaturaleLustre"
+        },
+        {
+          "id": "gc003238",
+          "label": "PetalDewl"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Pixi On-the-Glow SuperGlow"
+      },
+      "sourceUrl": "https://www.pixibeauty.com/products/on-the-glow-superglow",
+      "sourceTitle": "On-the-Glow SuperGlow",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-092-095.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Pixi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Cream highlighter and two exact named shades GildedGold/IcePearl establish the family. Grace NaturaleLustre/PetalDewl are not literal official spellings (NaturaLustre/PetalDew); no shade correction or exact SKU verification is asserted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

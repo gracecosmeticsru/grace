@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "brand": "Triumph",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 0,
+    "pending": 3,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002874",
+      "originalName": "Карандаш для глаз 001 Triumph",
+      "originalBrand": "Triumph",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002874",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://megamarket.ru/catalog/details/karandash-dlya-brovey-tf-triumph-ton-001-700006565879/",
+      "sourceTitle": "TF Triumph brow pencil001 — rejected type",
+      "sourceKind": "marketplace_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-192-195.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Triumph",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Triumph eye pencil001 lacks line/model, mechanism and formula. Numeric001 is reused across products; even search found brow-pencil001, which cannot verify an eye pencil. Need exact eye-pencil model; raw001 retained.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Triumph eye pencil001 lacks line/model, mechanism and formula. Numeric001 is reused across products; even search found brow-pencil001, which cannot verify an eye pencil. Need exact eye-pencil model; raw001 retained.",
+      "missingFacts": [
+        "line",
+        "model"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "parent-0126",
+      "originalName": "Карандаш для бровей Triumph",
+      "originalBrand": "Triumph",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002868",
+          "label": "002"
+        },
+        {
+          "id": "gc002869",
+          "label": "003"
+        },
+        {
+          "id": "gc002870",
+          "label": "01"
+        },
+        {
+          "id": "gc002871",
+          "label": "03"
+        },
+        {
+          "id": "gc002872",
+          "label": "04"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Triumph",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Triumph brow pencils have only numeric shades002/003/01/03/04 and no model, brush/mechanism or series. Codes alone cannot distinguish traditional and automatic families or establish that all variants share one model.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Triumph brow pencils have only numeric shades002/003/01/03/04 and no model, brush/mechanism or series. Codes alone cannot distinguish traditional and automatic families or establish that all variants share one model.",
+      "missingFacts": [
+        "model",
+        "series",
+        "mechanism"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "parent-0178",
+      "originalName": "Карандаш для губ Triumph",
+      "originalBrand": "Triumph",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002949",
+          "label": "076"
+        },
+        {
+          "id": "gc002950",
+          "label": "077"
+        },
+        {
+          "id": "gc002951",
+          "label": "121"
+        },
+        {
+          "id": "gc002952",
+          "label": "200"
+        },
+        {
+          "id": "gc002953",
+          "label": "201"
+        },
+        {
+          "id": "gc002954",
+          "label": "203"
+        },
+        {
+          "id": "gc002955",
+          "label": "204"
+        },
+        {
+          "id": "gc002956",
+          "label": "205"
+        },
+        {
+          "id": "gc002957",
+          "label": "206"
+        },
+        {
+          "id": "gc002958",
+          "label": "208"
+        },
+        {
+          "id": "gc002959",
+          "label": "209"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Triumph",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Triumph lip pencils have only numeric shades076/077/121/200/201/203/204/205/206/208/209. No model/series/texture or package identifies the full family; shared numbers cannot establish it.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Triumph lip pencils have only numeric shades076/077/121/200/201/203/204/205/206/208/209. No model/series/texture or package identifies the full family; shared numbers cannot establish it.",
+      "missingFacts": [
+        "model",
+        "series",
+        "formula"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    }
+  ]
+}

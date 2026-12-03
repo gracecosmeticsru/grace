@@ -1,0 +1,109 @@
+{
+  "method": "Isolated actual-card EN computed font and line-height at min widths; two-line range visibility preflight, not merged-site acceptance.",
+  "rows": [
+    {
+      "id": "gc002902",
+      "number": "45",
+      "metric": {
+        "viewport": 320,
+        "width": 130
+      },
+      "font": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "13px",
+      "before": {
+        "text": "Art-Visage Lip liner 45",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 20.5,
+        "rangeBottom": 36.5,
+        "zoneHeight": 39
+      },
+      "after": {
+        "text": "Art-Visage Lip Liner 45 Natural Brown",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 20.5,
+        "rangeBottom": 36.5,
+        "zoneHeight": 39
+      }
+    },
+    {
+      "id": "gc004576",
+      "number": "04",
+      "metric": {
+        "viewport": 320,
+        "width": 130
+      },
+      "font": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "13px",
+      "before": {
+        "text": "Vivienne Sabo Macaron 04",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 20.5,
+        "rangeBottom": 36.5,
+        "zoneHeight": 39
+      },
+      "after": {
+        "text": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": false,
+        "rangeTop": 40,
+        "rangeBottom": 56,
+        "zoneHeight": 39
+      }
+    },
+    {
+      "id": "gc002902",
+      "number": "45",
+      "metric": {
+        "viewport": 761,
+        "width": 156.328125
+      },
+      "font": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "15px",
+      "before": {
+        "text": "Art-Visage Lip liner 45",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 19.609375,
+        "rangeBottom": 38.609375,
+        "zoneHeight": 39.203125
+      },
+      "after": {
+        "text": "Art-Visage Lip Liner 45 Natural Brown",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 19.609375,
+        "rangeBottom": 38.609375,
+        "zoneHeight": 39.203125
+      }
+    },
+    {
+      "id": "gc004576",
+      "number": "04",
+      "metric": {
+        "viewport": 761,
+        "width": 156.328125
+      },
+      "font": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "15px",
+      "before": {
+        "text": "Vivienne Sabo Macaron 04",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": true,
+        "rangeTop": 19.609375,
+        "rangeBottom": 38.609375,
+        "zoneHeight": 39.203125
+      },
+      "after": {
+        "text": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink",
+        "numberPresent": true,
+        "numberVisibleWithin2Lines": false,
+        "rangeTop": 39.21875,
+        "rangeBottom": 58.21875,
+        "zoneHeight": 39.203125
+      }
+    }
+  ]
+}

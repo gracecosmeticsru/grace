@@ -18,6 +18,10 @@
 
 ## Проверенное состояние
 
+Проверенный снимок седьмого пакета перед публикацией. На момент подготовки этой записи последний опубликованный пакет — шестой: [9c53a415](https://github.com/gracecosmeticsru/grace/commit/9c53a415543750e55da695f471cf13a6a7bf5f78), [Grace checks47004963856 SUCCESS](https://github.com/gracecosmeticsru/grace/actions/runs/47004963856), remote SHA проверен. Последний седьмой пакет применён локально и заморожен: [manifest](content/b05-seventh-changed-ids.json), [milestone](content/b05-content-milestone-1323-1922.json), [независимая QA](content/b05-seventh-qa-summary.json).138 товаров/420 вариантов,74 RU/83 EN;960/960 измерений и8/8 выравниваний PASS. A9:1323 подтверждены,418 открыты,6 скрыты;A13:1922 сокращены,35 открыты. Полный первый проход исходной очереди завершён; неизвестные товары не подменены догадками.14 EN вне исходной A9 очереди учитываются отдельно. Длинные EN сохраняют прежний двухстрочный clamp; полная одновременная видимость всех слов не заявлена. Это состояние подготовки к публикации; фактический commit и CI см. в [истории GitHub этой ветки](https://github.com/gracecosmeticsru/grace/commits/codex/b05-reels-product-cards). Приёмка владельцем остаётся отдельным шагом. Итоговые исключения — в [отчёте владельцу](B05-CARD-CONTENT-RESULT-2026-12-03.md).
+
+### Историческое состояние предыдущих снимков
+
 Последний опубликованный снимок контента — пятый пакет [dcee920](https://github.com/gracecosmeticsru/grace/commit/dcee920853340e3ecfb3af9330c8ce03f7d804ac), [Grace checks47001315780 SUCCESS](https://github.com/gracecosmeticsru/grace/actions/runs/47001315780). Remote SHA проверен; receipt .unlazy/b05-content-packages/publication-1056-1788.json. Публикация шестого ещё не разрешена до независимой QA.
 
 Пятый пакет опубликован: [manifest](content/b05-fifth-changed-ids.json), [пакет](content/b05-content-milestone-1056-1788.json). Его неизменённый исторический map SHA256 488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3. Следующие пункты описывают проверенный пятый снимок.

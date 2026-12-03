@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-03T00:42:59.561Z",
+  "status": "PASS",
+  "proposalFile": "docs/content/b05-copy-tail214-lunar-local-evidence-revision.json",
+  "proposalSha256": "9ade68b774b276e34f99adfd1ce38d1036a90c6c2a979fb686894cde6fbdd5f9",
+  "evidenceFile": ".unlazy/b05-remaining-tail214/lunar-local-evidence-revision.json",
+  "evidenceSha256": "bb3471930536361071d870314574d6367ef95338932bbb9ec0f8de588859fbd5",
+  "checks": {
+    "exactAssignedId": true,
+    "photoSha256AndGitBlobMatch": true,
+    "publishedMappingRecordMatch": true,
+    "allFrozen103ProposalsUnchanged": true,
+    "frozenHandoffUnchanged": true,
+    "existingA13EntryFound": true,
+    "a13CountDeltaZero": true,
+    "visibleShade01Preserved": true,
+    "domBothMinimaPass": true,
+    "sharedWrites": 0
+  },
+  "limits": "Repository copy of an existing package image, not an independent manufacturer source. Exact local git blob match verified; publication status of commit was supplied by coordinator."
+}

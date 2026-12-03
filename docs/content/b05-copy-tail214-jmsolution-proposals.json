@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "brand": "JMSolution",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 3,
+    "pending": 0,
+    "missingEnFilled": 3,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc004305",
+      "originalName": "Питательная ультратонкая маска с авокадо JMSolution",
+      "originalBrand": "JMSolution",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004305",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "JMSolution Water Luminous Avocado Oil Ampoule Mask"
+      },
+      "sourceUrl": "https://www.korspace.ru/market/catalog",
+      "sourceTitle": "JMSolution Water Luminous Avocado Oil Ampoule Mask",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-016-023.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "JMSolution",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer catalog pairs the exact Grace type/ingredient wording (Питательная ультратонкая маска с авокадо) with this English label; official JM catalog corroborates the named family. No mask properties are inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005124",
+      "originalName": "Ультратонкая тканевая маска с ласточкиным гнездом JMSolution",
+      "originalBrand": "JMSolution",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005124",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "JMSolution Active Birds Nest Moisture Mask Prime"
+      },
+      "sourceUrl": "https://www.korspace.ru/market/catalog",
+      "sourceTitle": "JMSolution Active Birds Nest Moisture Mask Prime",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-016-023.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "JMSolution",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer catalog pairs the exact Grace type/ingredient wording (Ультратонкая тканевая маска с ласточкиным гнездом) with this English label; official JM catalog corroborates the named family. No mask properties are inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005125",
+      "originalName": "Ультратонкая тканевая маска с экстрактом медузы JMSolution",
+      "originalBrand": "JMSolution",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005125",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "JMSolution Active Jellyfish Vital Mask Prime"
+      },
+      "sourceUrl": "https://www.korspace.ru/market/catalog",
+      "sourceTitle": "JMSolution Active Jellyfish Vital Mask Prime",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-016-023.json",
+      "provenance": "retailer_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "JMSolution",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer catalog pairs the exact Grace type/ingredient wording (Ультратонкая тканевая маска с экстрактом медузы) with this English label; official JM catalog corroborates the named family. No mask properties are inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

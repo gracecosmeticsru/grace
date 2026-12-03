@@ -1,0 +1,21 @@
+✔ editorial labels are accessible without losing the source identity or duplicating existing words (3.3225ms)
+✔ brand focus separates only existing Latin text and preserves every source character (0.817ms)
+✔ names without a Russian prefix and a Latin tail are left intact (0.1595ms)
+✔ global cards separate existing Russian copy and English name, omitting displayed measurements (4.7724ms)
+✔ brand boundary retains Latin abbreviations within the Russian description (4.9587ms)
+✔ fallbacks do not invent English or Russian names and preserve variant identifiers (4.2105ms)
+✔ only explicit measurement units disappear; series numbers, percentages and SPF stay (4.4731ms)
+✔ verified optional copy overrides only its own field without splitting authored language (1.5635ms)
+✔ current catalogue keeps non-measurement words and shade identities while full accessible names stay intact (797.3507ms)
+✔ measurement removal handles joined units, multipacks, counts and authored fields without touching shade/series codes (0.5718ms)
+✔ only the exact contradictory factory-miniature format is shortened for display (0.7872ms)
+✔ all five catalogue factory miniatures retain their format without changing the source variants (19.8106ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 956.3427
+

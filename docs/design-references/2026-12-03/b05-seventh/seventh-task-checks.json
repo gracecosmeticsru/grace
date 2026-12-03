@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "name": "package",
+      "command": [
+        "node",
+        "docs/design-references/2026-12-03/b05-seventh/verify-package.cjs"
+      ],
+      "exitCode": 0,
+      "status": "PASS",
+      "log": ".unlazy/b05-content-packages/seventh-check-package.log"
+    },
+    {
+      "name": "formatter",
+      "command": [
+        "node",
+        "--experimental-strip-types",
+        "--test",
+        "tests/brand-card-title.test.mjs"
+      ],
+      "exitCode": 0,
+      "status": "PASS",
+      "log": ".unlazy/b05-content-packages/seventh-check-formatter.log"
+    }
+  ],
+  "status": "PASS",
+  "browserRerun": false
+}

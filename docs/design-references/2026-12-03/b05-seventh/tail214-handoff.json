@@ -1,0 +1,1916 @@
+{
+  "at": "2026-12-03T00:33:52.382Z",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "summary": {
+    "brands": 103,
+    "reviewed": 214,
+    "verified": 122,
+    "pending": 92,
+    "missingEnFilled": 68,
+    "missingRuFilled": 54,
+    "domRuPass": 54,
+    "domVariants": 283,
+    "domMeasurements": 566,
+    "domOverflow": 0,
+    "domWordSplits": 0,
+    "numericEnRecords": 68,
+    "numericVariants": 117,
+    "numericLosses": 0,
+    "applied": 0
+  },
+  "evidence": {
+    "decisions": {
+      "file": ".unlazy/b05-remaining-tail214/decisions.json",
+      "sha256": "bea1d721716dce533bb2629028a452f9fce3802536982610afa99ec763151a16"
+    },
+    "dom": {
+      "file": ".unlazy/b05-remaining-tail214/dom-preflight.json",
+      "sha256": "19224e74851b6d68180424bacdff8043cd047dce17a1c9352d23da412996ff4b"
+    },
+    "numeric": {
+      "file": ".unlazy/b05-remaining-tail214/numeric-preflight.json",
+      "sha256": "132ddcca5dd39d266986400064915ea7700a96a068e082583ef33a00b8790cfa"
+    },
+    "concentration": {
+      "file": ".unlazy/b05-remaining-tail214/concentration-preflight.json",
+      "sha256": "34162669e034a998e157d0e6ed60394549baeb3cba164316a0b23c40d4fea4fe"
+    }
+  },
+  "brands": [
+    {
+      "brand": "Heimish",
+      "file": "docs/content/b05-copy-tail214-heimish-proposals.json",
+      "sha256": "ca2744ee0384a6826b88c58040f818525ecb9046f34791caf090de2f9c09ae7f",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 4,
+      "pending": 1,
+      "missingEnFilled": 4,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002570",
+        "gc002716",
+        "gc004030",
+        "gc004197",
+        "gc004313"
+      ]
+    },
+    {
+      "brand": "HFC",
+      "file": "docs/content/b05-copy-tail214-hfc-proposals.json",
+      "sha256": "af5b5e65f80e9be20ff021f81c99d681200ad589e58209a5e6563f21096f8bcc",
+      "total": 6,
+      "reviewed": 6,
+      "verified": 6,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 6,
+      "domPreflightPass": 6,
+      "productIds": [
+        "perf-0061",
+        "perf-0062",
+        "perf-0063",
+        "perf-0064",
+        "perf-0065",
+        "perf-0066"
+      ]
+    },
+    {
+      "brand": "Holy Land",
+      "file": "docs/content/b05-copy-tail214-holy-land-proposals.json",
+      "sha256": "4aa393e2acb1ff8900b63eb4978eab99289c87c569d64b840da7f7d66c84040a",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 0,
+      "pending": 3,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001062",
+        "gc004460",
+        "gc005237"
+      ]
+    },
+    {
+      "brand": "Hormone Paris",
+      "file": "docs/content/b05-copy-tail214-hormone-paris-proposals.json",
+      "sha256": "1d11575943b5cbe6bb4fddba1610a51ef824742a9e85984ef3e40b2412dd1ef6",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0177"
+      ]
+    },
+    {
+      "brand": "Hourglass",
+      "file": "docs/content/b05-copy-tail214-hourglass-proposals.json",
+      "sha256": "bd442fe08f3545905c72ae36e979aa585dcc701205a97d01a815d3f440be4572",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004059"
+      ]
+    },
+    {
+      "brand": "HUDA BEAUTY",
+      "file": "docs/content/b05-copy-tail214-huda-beauty-proposals.json",
+      "sha256": "7200c1bd145897d7662d8fc0cc29781f0a53c302f081a718bbe8ca1ebb869ceb",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0055"
+      ]
+    },
+    {
+      "brand": "Initio",
+      "file": "docs/content/b05-copy-tail214-initio-proposals.json",
+      "sha256": "0839be86ffb6b0e2b1f3cbad5ccf865b951380844274b318d393dcb701fb2d60",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 2,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0067",
+        "perf-0068",
+        "perf-0069"
+      ]
+    },
+    {
+      "brand": "iS Clinical",
+      "file": "docs/content/b05-copy-tail214-is-clinical-proposals.json",
+      "sha256": "1c55f551b728cae7547048c82f19bdff35aa0b44c37571c2c9d2b2826c6d57a9",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003281"
+      ]
+    },
+    {
+      "brand": "Jane Iredale",
+      "file": "docs/content/b05-copy-tail214-jane-iredale-proposals.json",
+      "sha256": "c9defed9bc75f02cbb8f6535199d270a565abc4b5682103221a4829d205521e4",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 2,
+      "pending": 2,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004705",
+        "parent-0003",
+        "parent-0056",
+        "parent-0330"
+      ]
+    },
+    {
+      "brand": "JayJun",
+      "file": "docs/content/b05-copy-tail214-jayjun-proposals.json",
+      "sha256": "95529135eaaf599e1535c62ce8cdbe42d5b237b28715b7581aa369bb32b64cee",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001111"
+      ]
+    },
+    {
+      "brand": "JEV",
+      "file": "docs/content/b05-copy-tail214-jev-proposals.json",
+      "sha256": "1660671ba42ec3fe049e98c4e8b4f48d676d2108aff2031f8397a1ca19797aad",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001152",
+        "gc003066"
+      ]
+    },
+    {
+      "brand": "Jigott",
+      "file": "docs/content/b05-copy-tail214-jigott-proposals.json",
+      "sha256": "8ff97189c1cdf1f921bf1feb7754a9536d1b0816df831c172507b9757f01b497",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001154"
+      ]
+    },
+    {
+      "brand": "JMSolution",
+      "file": "docs/content/b05-copy-tail214-jmsolution-proposals.json",
+      "sha256": "8decde965e912680fa07291715c74e36138981b2b1d563734effc303fdd392f7",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 3,
+      "pending": 0,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004305",
+        "gc005124",
+        "gc005125"
+      ]
+    },
+    {
+      "brand": "Jo Malone London",
+      "file": "docs/content/b05-copy-tail214-jo-malone-london-proposals.json",
+      "sha256": "79563840752368b231c8ab0674b61413ce812f8a1bb94c5d7e0c04fa3397515f",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0070",
+        "perf-0071"
+      ]
+    },
+    {
+      "brand": "JOMTAM",
+      "file": "docs/content/b05-copy-tail214-jomtam-proposals.json",
+      "sha256": "210b0b30f46b8a912c6e7b1b9ac9435342f9e42a60aec6f247e4a8b6c45cb55f",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003103"
+      ]
+    },
+    {
+      "brand": "Kamali",
+      "file": "docs/content/b05-copy-tail214-kamali-proposals.json",
+      "sha256": "7710d0fe669a33e563f2e4b1d417572120fe4c2e519b1c9de215b5c4f71357be",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 0,
+      "pending": 3,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001174",
+        "gc001175",
+        "gc001204"
+      ]
+    },
+    {
+      "brand": "KAQIYA",
+      "file": "docs/content/b05-copy-tail214-kaqiya-proposals.json",
+      "sha256": "72a76b3a5ab3cc0e1b5f4fce6dbd7e3f70587911d83dbaaae4f167b854be5ebb",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004331"
+      ]
+    },
+    {
+      "brand": "Kerasys",
+      "file": "docs/content/b05-copy-tail214-kerasys-proposals.json",
+      "sha256": "772761dee4e6fa064c8e070f727182d92a25c2db7436a5dd7c5c33769b3dfa4f",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 0,
+      "pending": 3,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004188",
+        "gc004189",
+        "gc004190"
+      ]
+    },
+    {
+      "brand": "Keyan",
+      "file": "docs/content/b05-copy-tail214-keyan-proposals.json",
+      "sha256": "1ff0baeab029c6369ec73d4e32878f5ef7697113899c1c00b08c01a87d5a144e",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004338"
+      ]
+    },
+    {
+      "brand": "Kilian",
+      "file": "docs/content/b05-copy-tail214-kilian-proposals.json",
+      "sha256": "232f81a56cc0cc052f5504d53b797c1c337b92bf155a3c74ec1ad898e417e4e5",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 5,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 5,
+      "domPreflightPass": 5,
+      "productIds": [
+        "gc003879",
+        "perf-0020",
+        "perf-0073",
+        "perf-0074",
+        "perf-0075"
+      ]
+    },
+    {
+      "brand": "Konsung",
+      "file": "docs/content/b05-copy-tail214-konsung-proposals.json",
+      "sha256": "618f886e5d6035641475bb8c173fb31a3e484a8006f8e23e4b9c5f55b8f79245",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002549"
+      ]
+    },
+    {
+      "brand": "La'dor",
+      "file": "docs/content/b05-copy-tail214-la-dor-proposals.json",
+      "sha256": "f67c8e59a4504a24698b856c8c37483a37e8271eff59c1003a78766a9d334101",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 2,
+      "pending": 1,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002415",
+        "gc003667",
+        "gc004272"
+      ]
+    },
+    {
+      "brand": "Laneige",
+      "file": "docs/content/b05-copy-tail214-laneige-proposals.json",
+      "sha256": "41601f191d8e669ab5b162de86ca9ce498ab90aa1b8e25232c79d4fcab7a0fd7",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003350"
+      ]
+    },
+    {
+      "brand": "Lanvin",
+      "file": "docs/content/b05-copy-tail214-lanvin-proposals.json",
+      "sha256": "8bb87c0e6a7362aec83320705f1068946bf892b49d454c9918cfaf142d893457",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 2,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "gc003799",
+        "gc003897",
+        "perf-0092"
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "file": "docs/content/b05-copy-tail214-lattafa-proposals.json",
+      "sha256": "2b7393d8cd439bec73c4fc56c73a4c8996ea2efb6599d7d3c7f6cdf34f484196",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0093",
+        "perf-0094",
+        "perf-0095"
+      ]
+    },
+    {
+      "brand": "Laura Mercier",
+      "file": "docs/content/b05-copy-tail214-laura-mercier-proposals.json",
+      "sha256": "8f125e75c6bb77c23a31d54d2d225199914496069dbbebca382e1eff4d6515b1",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004425"
+      ]
+    },
+    {
+      "brand": "Le Labo",
+      "file": "docs/content/b05-copy-tail214-le-labo-proposals.json",
+      "sha256": "b48130ccb9aaafdb2c95b36c32c29d1e58dc54c1c735715437eb3367419ec47b",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0096"
+      ]
+    },
+    {
+      "brand": "Louis Vuitton",
+      "file": "docs/content/b05-copy-tail214-louis-vuitton-proposals.json",
+      "sha256": "cef3b23343e2fed1470d122376cc0af1cc0d20e42b6cf1d4fbe9f1e7a66bf1db",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 5,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 5,
+      "domPreflightPass": 5,
+      "productIds": [
+        "perf-0097",
+        "perf-0098",
+        "perf-0099",
+        "perf-0100",
+        "perf-0101"
+      ]
+    },
+    {
+      "brand": "Lunar",
+      "file": "docs/content/b05-copy-tail214-lunar-proposals.json",
+      "sha256": "6f10cc8721c29a865091a82bf8d11dbce388b6e8af00a00d535007e24f6a4600",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc005219"
+      ]
+    },
+    {
+      "brand": "Luxvisage",
+      "file": "docs/content/b05-copy-tail214-luxvisage-proposals.json",
+      "sha256": "3eb3cf1948b669dcac6e6e92eef6147183bf87a1e50035b00de39c7f5f4f7562",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 1,
+      "pending": 1,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0091",
+        "parent-0144"
+      ]
+    },
+    {
+      "brand": "Maison Alhambra",
+      "file": "docs/content/b05-copy-tail214-maison-alhambra-proposals.json",
+      "sha256": "92b34c6e4160ba80926a00fd47c0c789d65b9ebe7ca5fdc6f31d8370f32ac0b3",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0102"
+      ]
+    },
+    {
+      "brand": "Maison Francis Kurkdjian",
+      "file": "docs/content/b05-copy-tail214-maison-francis-kurkdjian-proposals.json",
+      "sha256": "814e8dfb90cce5e9a92ff091312b180d923b9c8752ceb7fc1a3361072446a3b3",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "perf-0054"
+      ]
+    },
+    {
+      "brand": "Maison Margiela",
+      "file": "docs/content/b05-copy-tail214-maison-margiela-proposals.json",
+      "sha256": "5341c069ddf0025947986f4b131c8ec5d6cede960109ccec12739c5ae1f8a90f",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0183"
+      ]
+    },
+    {
+      "brand": "Makeup by Mario",
+      "file": "docs/content/b05-copy-tail214-makeup-by-mario-proposals.json",
+      "sha256": "489912fa2079cb2b1f22c178bca9e70fb7d1950f2887815494250b926a54d914",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 2,
+      "pending": 2,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003551",
+        "gc003585",
+        "parent-0011",
+        "parent-0171"
+      ]
+    },
+    {
+      "brand": "Marc Jacobs",
+      "file": "docs/content/b05-copy-tail214-marc-jacobs-proposals.json",
+      "sha256": "200867aa9bd73492f2a2f4b82f81f6ae484f744a813dfe0c4be0990296e081a9",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0182"
+      ]
+    },
+    {
+      "brand": "Marc-Antoine Barrois",
+      "file": "docs/content/b05-copy-tail214-marc-antoine-barrois-proposals.json",
+      "sha256": "6a25a28166d2fa0ce3659dd2c6ee003e6c911fa51fad09a2441db40feacc31ee",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 1,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0117",
+        "perf-0178"
+      ]
+    },
+    {
+      "brand": "Million Pauline",
+      "file": "docs/content/b05-copy-tail214-million-pauline-proposals.json",
+      "sha256": "befb3de172a5a5e26ecf777f2917ec376ed62948198cd3d4a26a7d4b15bc61b6",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003527",
+        "gc003528",
+        "gc003529"
+      ]
+    },
+    {
+      "brand": "Miss Tais",
+      "file": "docs/content/b05-copy-tail214-miss-tais-proposals.json",
+      "sha256": "e7a264c2332f5bc815882bb0f486a02546ffd84b55e628aef9cfd0fb3390522e",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 3,
+      "pending": 1,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001588",
+        "gc001589",
+        "gc002887",
+        "parent-0168"
+      ]
+    },
+    {
+      "brand": "Missha",
+      "file": "docs/content/b05-copy-tail214-missha-proposals.json",
+      "sha256": "5c349da6bbb00c2254d4eb17b7b87321d792549365c43f1d4200aed7a8fb5113",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001590"
+      ]
+    },
+    {
+      "brand": "Montale",
+      "file": "docs/content/b05-copy-tail214-montale-proposals.json",
+      "sha256": "e185aafcca284993fdfd7b7e021bd30fa35a510d7c8069ad1a52c431a59fc4c2",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0120"
+      ]
+    },
+    {
+      "brand": "MR Oral",
+      "file": "docs/content/b05-copy-tail214-mr-oral-proposals.json",
+      "sha256": "72645fb19725c40ca54b1a75f9a4c8cf1137f6871bd8756823138559351e7f9c",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002838",
+        "gc002839"
+      ]
+    },
+    {
+      "brand": "Nasomatto",
+      "file": "docs/content/b05-copy-tail214-nasomatto-proposals.json",
+      "sha256": "7e01dce47e5480ee5ad696fea0bc26f3745836f799239cfc20a183a2a4e62647",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0121"
+      ]
+    },
+    {
+      "brand": "NEEDLY",
+      "file": "docs/content/b05-copy-tail214-needly-proposals.json",
+      "sha256": "06221d9a27183d7cce3dc71f49f64fde245e4c9a83046fb383019bb0469f57ff",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003554"
+      ]
+    },
+    {
+      "brand": "No Sweat",
+      "file": "docs/content/b05-copy-tail214-no-sweat-proposals.json",
+      "sha256": "2e486723a592f48bf90269850542fb9678d9b7d66251ed5e9bf6cd187a9d02bf",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002777"
+      ]
+    },
+    {
+      "brand": "OMG",
+      "file": "docs/content/b05-copy-tail214-omg-proposals.json",
+      "sha256": "0d2ff897378a658d42cdca458996bcfc19dff89431e0f42496eb82410760e403",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002402"
+      ]
+    },
+    {
+      "brand": "OMGA",
+      "file": "docs/content/b05-copy-tail214-omga-proposals.json",
+      "sha256": "4f55a7fe91b39d9f8a59450c25858fb67e36eec3e7ed2ac876d40ad1b8c98929",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002396"
+      ]
+    },
+    {
+      "brand": "Ormonde Jayne",
+      "file": "docs/content/b05-copy-tail214-ormonde-jayne-proposals.json",
+      "sha256": "e5ccadedf0fad33405faafd318f2605a526f5686060e6beadfc9da7f7c99a705",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 2,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "gc003805",
+        "perf-0122",
+        "perf-0123"
+      ]
+    },
+    {
+      "brand": "P.Calm",
+      "file": "docs/content/b05-copy-tail214-p-calm-proposals.json",
+      "sha256": "2e2a5be42079aab74cdf07fbdff2e339538dd20e1c18ad45019e4f63ce3afd7d",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003679"
+      ]
+    },
+    {
+      "brand": "Paradiso",
+      "file": "docs/content/b05-copy-tail214-paradiso-proposals.json",
+      "sha256": "2e957a7a2213f6045652a10811d982bac004cf44972c017c5ce4d9274454fe30",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004330"
+      ]
+    },
+    {
+      "brand": "Parfums de Marly",
+      "file": "docs/content/b05-copy-tail214-parfums-de-marly-proposals.json",
+      "sha256": "f2253371d9964d0af8738f4e1236adbbbfa8050bf7b76ea87fb37c467b65ffb4",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 5,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 5,
+      "domPreflightPass": 5,
+      "productIds": [
+        "perf-0124",
+        "perf-0125",
+        "perf-0126",
+        "perf-0127",
+        "perf-0128"
+      ]
+    },
+    {
+      "brand": "Parisa Cosmetics",
+      "file": "docs/content/b05-copy-tail214-parisa-cosmetics-proposals.json",
+      "sha256": "ff939fdc68d51136b4a13f91c840985c01f39329fc9bf5026377ade41d6fc410",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004137"
+      ]
+    },
+    {
+      "brand": "Pixi",
+      "file": "docs/content/b05-copy-tail214-pixi-proposals.json",
+      "sha256": "c1ce20f91801cfe72965e3852bc1ed399fde4e27247bfa2934401cedb7a65f8a",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 3,
+      "pending": 0,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0067",
+        "parent-0100",
+        "parent-0104"
+      ]
+    },
+    {
+      "brand": "Prada",
+      "file": "docs/content/b05-copy-tail214-prada-proposals.json",
+      "sha256": "767864dad8473ff53fd614da949b8b29dca68af3d306c59ac6650d91d59c5a3d",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 1,
+      "pending": 1,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0140",
+        "parent-0152"
+      ]
+    },
+    {
+      "brand": "Pupa",
+      "file": "docs/content/b05-copy-tail214-pupa-proposals.json",
+      "sha256": "92b2ca0b57208d6771d48bebd9eb944f8d32d71520dc8ed859a82d8a9045901c",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002937"
+      ]
+    },
+    {
+      "brand": "Pyunkang Yul",
+      "file": "docs/content/b05-copy-tail214-pyunkang-yul-proposals.json",
+      "sha256": "fac55c5d7c9bae59b71f36ed483b98601b66fe14bba9242808d5842d6b65f95d",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 3,
+      "pending": 1,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003116",
+        "gc003553",
+        "gc003648",
+        "gc005145"
+      ]
+    },
+    {
+      "brand": "Q+A",
+      "file": "docs/content/b05-copy-tail214-q-plus-a-proposals.json",
+      "sha256": "0eb563828d0e9d672e7de2101c9f65c463c95538df230bd40c576f82bfa51045",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 5,
+      "pending": 0,
+      "missingEnFilled": 5,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001656",
+        "gc001657",
+        "gc001658",
+        "gc001660",
+        "gc001661"
+      ]
+    },
+    {
+      "brand": "Rasasi",
+      "file": "docs/content/b05-copy-tail214-rasasi-proposals.json",
+      "sha256": "ef0aaacb1c76ea77cb96df29be3abf17b81e64ceff8229f3eefd776c6684cfd6",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0129",
+        "perf-0130"
+      ]
+    },
+    {
+      "brand": "Real Barrier",
+      "file": "docs/content/b05-copy-tail214-real-barrier-proposals.json",
+      "sha256": "dc272ef6f680d92620dc0d1d0c557db2f18917efb7122004051063935660c499",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002233",
+        "gc005185"
+      ]
+    },
+    {
+      "brand": "REFY",
+      "file": "docs/content/b05-copy-tail214-refy-proposals.json",
+      "sha256": "61c3cc1f3f0c5af3cfb9e93593642d31c6aede30bf273024f5998ad984a0dc2a",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc005191"
+      ]
+    },
+    {
+      "brand": "REJURAN",
+      "file": "docs/content/b05-copy-tail214-rejuran-proposals.json",
+      "sha256": "dc6cfdc5078bed4c11d97fccf95cfdaac55e860fcda0d85c3592efac51a0f975",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004308"
+      ]
+    },
+    {
+      "brand": "Relouis",
+      "file": "docs/content/b05-copy-tail214-relouis-proposals.json",
+      "sha256": "9d7b8281dcd82dba663095cb84d9aeb39e3fd51c85f3a6e53059dffd2036d67f",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 3,
+      "pending": 1,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001723",
+        "gc002651",
+        "parent-0116",
+        "parent-0169"
+      ]
+    },
+    {
+      "brand": "Revlon",
+      "file": "docs/content/b05-copy-tail214-revlon-proposals.json",
+      "sha256": "e6ee37d4bdf51e774892527ee0e44776746cd3b7acca8f860ebdf70651f755bd",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0005"
+      ]
+    },
+    {
+      "brand": "Richard",
+      "file": "docs/content/b05-copy-tail214-richard-proposals.json",
+      "sha256": "d961fd136caa94c96852cccbddad0cd34a76030e01761c817f73c52b29975fc2",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0131"
+      ]
+    },
+    {
+      "brand": "Rivaj",
+      "file": "docs/content/b05-copy-tail214-rivaj-proposals.json",
+      "sha256": "296bc273789e86c60800bf4c1d6622da86f887003428f190535081ca5c9f2050",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003002"
+      ]
+    },
+    {
+      "brand": "Roja Parfums",
+      "file": "docs/content/b05-copy-tail214-roja-parfums-proposals.json",
+      "sha256": "c7d1b4c38b4f21b86c32e841ee397a91540f6b0f0e4bf5b42e00896cbc82d816",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "perf-0132"
+      ]
+    },
+    {
+      "brand": "rom&nd",
+      "file": "docs/content/b05-copy-tail214-rom-and-nd-proposals.json",
+      "sha256": "79a654092a450deb1a532ff15acf90705f2aa35f51357d6ff760eeb7d1c77adb",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0190"
+      ]
+    },
+    {
+      "brand": "Rorec",
+      "file": "docs/content/b05-copy-tail214-rorec-proposals.json",
+      "sha256": "a79d08e8fd638f2ce2849a5da54f3a6d940df7448177b61b472fd0b0a3d6f684",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001764",
+        "gc003373",
+        "gc003616"
+      ]
+    },
+    {
+      "brand": "ROSE INC",
+      "file": "docs/content/b05-copy-tail214-rose-inc-proposals.json",
+      "sha256": "e978bd6e3d7c87dd6eeaea7ff6267fbe422d3d6c3c6b218aee70f5d650e6645b",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001771",
+        "gc001772"
+      ]
+    },
+    {
+      "brand": "SABBI",
+      "file": "docs/content/b05-copy-tail214-sabbi-proposals.json",
+      "sha256": "054c3d9672d9449bfd36845e04b4587bfe52eff385af09de75636c34e366d5b1",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002996"
+      ]
+    },
+    {
+      "brand": "SafSu",
+      "file": "docs/content/b05-copy-tail214-safsu-proposals.json",
+      "sha256": "a4038c9bc8067e6946316c2c93edcccea9367be76a6e20821232a6cbd6fe39f0",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003313"
+      ]
+    },
+    {
+      "brand": "Sasimi",
+      "file": "docs/content/b05-copy-tail214-sasimi-proposals.json",
+      "sha256": "f5b995c7750f3841eea6810c9dd147398648e8ec14f84731edec04d44aa82591",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003247"
+      ]
+    },
+    {
+      "brand": "Sephora",
+      "file": "docs/content/b05-copy-tail214-sephora-proposals.json",
+      "sha256": "e30fb695af497ff152a73134055f1e49b6e18ec081b2c896bc183d520e1b07fa",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003637"
+      ]
+    },
+    {
+      "brand": "Seven Cool",
+      "file": "docs/content/b05-copy-tail214-seven-cool-proposals.json",
+      "sha256": "91aee648911fa6f4d58c5b42320725aa6e67e4463752c512d03a0f25ab34a0a0",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004068",
+        "gc004545"
+      ]
+    },
+    {
+      "brand": "Shinewell",
+      "file": "docs/content/b05-copy-tail214-shinewell-proposals.json",
+      "sha256": "ad606b3d2fb1a6798be607efa5eea7947d7d32f391c84b3e80e72ad6f5130644",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001862",
+        "gc001863"
+      ]
+    },
+    {
+      "brand": "Siwak-F",
+      "file": "docs/content/b05-copy-tail214-siwak-f-proposals.json",
+      "sha256": "ff2c40d651c610159bcec9718eb06ec686778a0726914dbe9b1d9161075ccd24",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002827",
+        "gc002836"
+      ]
+    },
+    {
+      "brand": "SKIN&LAB",
+      "file": "docs/content/b05-copy-tail214-skin-and-lab-proposals.json",
+      "sha256": "05525b62989e140cb2bd3374ea9e80b11dc7908b5766a11a19763614d9e0dedd",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 4,
+      "pending": 0,
+      "missingEnFilled": 4,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002315",
+        "gc002566",
+        "gc003740",
+        "gc005146"
+      ]
+    },
+    {
+      "brand": "SKIN1004",
+      "file": "docs/content/b05-copy-tail214-skin1004-proposals.json",
+      "sha256": "9618841a63fac18679461eadaf2bfcd7d126389859c027e3ef2344675de4efa5",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002231",
+        "gc003549",
+        "gc004314"
+      ]
+    },
+    {
+      "brand": "Skindigm",
+      "file": "docs/content/b05-copy-tail214-skindigm-proposals.json",
+      "sha256": "6733bc398a6915e9d5ba61a2d59a10cd88fdf3cfe30602ffcd3433c21d655677",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002660"
+      ]
+    },
+    {
+      "brand": "So'Natural",
+      "file": "docs/content/b05-copy-tail214-so-natural-proposals.json",
+      "sha256": "d03daec0db6fc00e6d516017686fd438e7b1f53b3b19e843d706c5797cf9aadb",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003115"
+      ]
+    },
+    {
+      "brand": "State of Mind",
+      "file": "docs/content/b05-copy-tail214-state-of-mind-proposals.json",
+      "sha256": "909ba99d1c86f1e0d7689657822bf42e2173061de3d635472b956231247cd3e5",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 3,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 3,
+      "domPreflightPass": 3,
+      "productIds": [
+        "perf-0133",
+        "perf-0134",
+        "perf-0135"
+      ]
+    },
+    {
+      "brand": "Sulwhasoo",
+      "file": "docs/content/b05-copy-tail214-sulwhasoo-proposals.json",
+      "sha256": "5a21972fa6844719b6848d42bb7d6d06bdfbe14ad3860c555cdb8b07ad04c797",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001885",
+        "gc001886"
+      ]
+    },
+    {
+      "brand": "Summer Fridays",
+      "file": "docs/content/b05-copy-tail214-summer-fridays-proposals.json",
+      "sha256": "01ae73cb0bdb88320d56b9198b24d1ee4966ba002cc2e19b92160f67ae9b54e7",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 1,
+      "pending": 1,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003571",
+        "parent-0071"
+      ]
+    },
+    {
+      "brand": "Tawas",
+      "file": "docs/content/b05-copy-tail214-tawas-proposals.json",
+      "sha256": "6bb1a955dcf8ab8c9b70040bd8ceadde3db5d8779ac4d8cbdc721bd231acf36d",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002774"
+      ]
+    },
+    {
+      "brand": "The Ordinary",
+      "file": "docs/content/b05-copy-tail214-the-ordinary-proposals.json",
+      "sha256": "4dee0e851dc0709907edc2e815473b48c7f2cd2392e20432155a84b6fccb7c3a",
+      "total": 4,
+      "reviewed": 4,
+      "verified": 1,
+      "pending": 3,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001944",
+        "gc001946",
+        "gc002720",
+        "gc003168"
+      ]
+    },
+    {
+      "brand": "Thomas Kosmala",
+      "file": "docs/content/b05-copy-tail214-thomas-kosmala-proposals.json",
+      "sha256": "8a385b3d7a8cf901da3e7b6947d0865ecac62c2c87cd0477e71c212de4c8650b",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0136"
+      ]
+    },
+    {
+      "brand": "Tinchew",
+      "file": "docs/content/b05-copy-tail214-tinchew-proposals.json",
+      "sha256": "bee79ac94ec99cdec83e69731b8bb59a730c9b709dd16206faa1c1d166d52d51",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001947"
+      ]
+    },
+    {
+      "brand": "Tiziana Terenzi",
+      "file": "docs/content/b05-copy-tail214-tiziana-terenzi-proposals.json",
+      "sha256": "7af3edc1a5322656abeee5857dde547b1bd1377cd2d551015260bd760f6ca6fb",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0137",
+        "perf-0138"
+      ]
+    },
+    {
+      "brand": "Tony Moly",
+      "file": "docs/content/b05-copy-tail214-tony-moly-proposals.json",
+      "sha256": "a66c78d6378d5f7b453bbe86bbba3671dfa6d660201137d36cae505af514b4c0",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004254",
+        "gc004255"
+      ]
+    },
+    {
+      "brand": "Too Cool For School",
+      "file": "docs/content/b05-copy-tail214-too-cool-for-school-proposals.json",
+      "sha256": "445045191c994dc912d41c8faf90307c9a448f26ee3ded368524629be1b01b8c",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc001952",
+        "gc004245"
+      ]
+    },
+    {
+      "brand": "Triumph",
+      "file": "docs/content/b05-copy-tail214-triumph-proposals.json",
+      "sha256": "fac9dc9abf43a7239582019e5930cd226706ed87d3847ae00bb5f959be98835d",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 0,
+      "pending": 3,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002874",
+        "parent-0126",
+        "parent-0178"
+      ]
+    },
+    {
+      "brand": "Trussardi",
+      "file": "docs/content/b05-copy-tail214-trussardi-proposals.json",
+      "sha256": "27186bcbbc2a373eecb987e0fa960c0d0796ffd7725985beddef2c57a330f5de",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0140",
+        "perf-0141",
+        "perf-0142"
+      ]
+    },
+    {
+      "brand": "Tsubaki",
+      "file": "docs/content/b05-copy-tail214-tsubaki-proposals.json",
+      "sha256": "5c6dc6694e1f1ffeeb27a0910581d7bfdae6c6b817208d5f8f3f660ce986636b",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 3,
+      "pending": 2,
+      "missingEnFilled": 3,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002569",
+        "gc003039",
+        "gc003606",
+        "gc005058",
+        "gc005275"
+      ]
+    },
+    {
+      "brand": "Velvet",
+      "file": "docs/content/b05-copy-tail214-velvet-proposals.json",
+      "sha256": "ce412a9be1685cc092d8f953f2f16dc032ff57876644e3c61e6b309907b2afcf",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 0,
+      "pending": 2,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002010",
+        "gc002781"
+      ]
+    },
+    {
+      "brand": "Versace",
+      "file": "docs/content/b05-copy-tail214-versace-proposals.json",
+      "sha256": "6dc33c8051c326b76df4a43d5884fbc671f60400cd0de37cc0417d6d7ae4f12f",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 2,
+      "pending": 3,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0143",
+        "perf-0144",
+        "perf-0145",
+        "perf-0146",
+        "perf-0147"
+      ]
+    },
+    {
+      "brand": "Vertus",
+      "file": "docs/content/b05-copy-tail214-vertus-proposals.json",
+      "sha256": "9326a8be769bea07c47eff71de05ccceb3e382e81aa8a212c772538da9517e65",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0148"
+      ]
+    },
+    {
+      "brand": "Vilhelm Parfumerie",
+      "file": "docs/content/b05-copy-tail214-vilhelm-parfumerie-proposals.json",
+      "sha256": "b97d5dfea3700d565c4a0ed23171ac93760550437d88b2fa42c4826b3e5eff00",
+      "total": 2,
+      "reviewed": 2,
+      "verified": 2,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 2,
+      "domPreflightPass": 2,
+      "productIds": [
+        "perf-0149",
+        "perf-0150"
+      ]
+    },
+    {
+      "brand": "Violet",
+      "file": "docs/content/b05-copy-tail214-violet-proposals.json",
+      "sha256": "6937766333d87fce1f2c1249d4427764ff3360e20c51af42ce1daf96e59cdbba",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc003608"
+      ]
+    },
+    {
+      "brand": "Vivienne Sabo",
+      "file": "docs/content/b05-copy-tail214-vivienne-sabo-proposals.json",
+      "sha256": "788037e2f394ce9a9a20a94014146f32473ea139e2485d3d1c617ba1d7daea75",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0179"
+      ]
+    },
+    {
+      "brand": "Westman Atelier",
+      "file": "docs/content/b05-copy-tail214-westman-atelier-proposals.json",
+      "sha256": "6201b11e0510b110afef06cf023d12823bf89106f715a12a2d96b73667310f1e",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "parent-0080"
+      ]
+    },
+    {
+      "brand": "What We Do Is Secret",
+      "file": "docs/content/b05-copy-tail214-what-we-do-is-secret-proposals.json",
+      "sha256": "8cc2a9dffd323c39debe14f58260cd1fcd4a7c6360c5f681030eddf0e7c3f674",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 1,
+      "pending": 0,
+      "missingEnFilled": 0,
+      "missingRuFilled": 1,
+      "domPreflightPass": 1,
+      "productIds": [
+        "perf-0151"
+      ]
+    },
+    {
+      "brand": "Wokali",
+      "file": "docs/content/b05-copy-tail214-wokali-proposals.json",
+      "sha256": "740a77433e1a4138d3b6b495ba63610fd9f98dac466410f0687cc7bcebeb7319",
+      "total": 1,
+      "reviewed": 1,
+      "verified": 0,
+      "pending": 1,
+      "missingEnFilled": 0,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc004649"
+      ]
+    },
+    {
+      "brand": "Xiaomoxuan",
+      "file": "docs/content/b05-copy-tail214-xiaomoxuan-proposals.json",
+      "sha256": "a71b7a6fcd65d072bd4ee2e8fa28598e15e45f5a0ad24c3ae37b22a41a4cc87f",
+      "total": 3,
+      "reviewed": 3,
+      "verified": 1,
+      "pending": 2,
+      "missingEnFilled": 1,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002559",
+        "gc004385",
+        "gc005282"
+      ]
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "file": "docs/content/b05-copy-tail214-yves-saint-laurent-proposals.json",
+      "sha256": "da91274cbd087f2e6a6d2ea60c676fc98655eddaa4d6c90a428e4a898f3b7a7e",
+      "total": 5,
+      "reviewed": 5,
+      "verified": 2,
+      "pending": 3,
+      "missingEnFilled": 2,
+      "missingRuFilled": 0,
+      "domPreflightPass": 0,
+      "productIds": [
+        "gc002387",
+        "gc002483",
+        "parent-0059",
+        "parent-0063",
+        "perf-0152"
+      ]
+    }
+  ],
+  "productIds": [
+    "gc002570",
+    "gc002716",
+    "gc004030",
+    "gc004197",
+    "gc004313",
+    "perf-0061",
+    "perf-0062",
+    "perf-0063",
+    "perf-0064",
+    "perf-0065",
+    "perf-0066",
+    "gc001062",
+    "gc004460",
+    "gc005237",
+    "perf-0177",
+    "gc004059",
+    "parent-0055",
+    "perf-0067",
+    "perf-0068",
+    "perf-0069",
+    "gc003281",
+    "gc004705",
+    "parent-0003",
+    "parent-0056",
+    "parent-0330",
+    "gc001111",
+    "gc001152",
+    "gc003066",
+    "gc001154",
+    "gc004305",
+    "gc005124",
+    "gc005125",
+    "perf-0070",
+    "perf-0071",
+    "gc003103",
+    "gc001174",
+    "gc001175",
+    "gc001204",
+    "gc004331",
+    "gc004188",
+    "gc004189",
+    "gc004190",
+    "gc004338",
+    "gc003879",
+    "perf-0020",
+    "perf-0073",
+    "perf-0074",
+    "perf-0075",
+    "gc002549",
+    "gc002415",
+    "gc003667",
+    "gc004272",
+    "gc003350",
+    "gc003799",
+    "gc003897",
+    "perf-0092",
+    "perf-0093",
+    "perf-0094",
+    "perf-0095",
+    "gc004425",
+    "perf-0096",
+    "perf-0097",
+    "perf-0098",
+    "perf-0099",
+    "perf-0100",
+    "perf-0101",
+    "gc005219",
+    "parent-0091",
+    "parent-0144",
+    "perf-0102",
+    "perf-0054",
+    "perf-0183",
+    "gc003551",
+    "gc003585",
+    "parent-0011",
+    "parent-0171",
+    "perf-0182",
+    "perf-0117",
+    "perf-0178",
+    "gc003527",
+    "gc003528",
+    "gc003529",
+    "gc001588",
+    "gc001589",
+    "gc002887",
+    "parent-0168",
+    "gc001590",
+    "perf-0120",
+    "gc002838",
+    "gc002839",
+    "perf-0121",
+    "gc003554",
+    "gc002777",
+    "gc002402",
+    "gc002396",
+    "gc003805",
+    "perf-0122",
+    "perf-0123",
+    "gc003679",
+    "gc004330",
+    "perf-0124",
+    "perf-0125",
+    "perf-0126",
+    "perf-0127",
+    "perf-0128",
+    "gc004137",
+    "parent-0067",
+    "parent-0100",
+    "parent-0104",
+    "parent-0140",
+    "parent-0152",
+    "gc002937",
+    "gc003116",
+    "gc003553",
+    "gc003648",
+    "gc005145",
+    "gc001656",
+    "gc001657",
+    "gc001658",
+    "gc001660",
+    "gc001661",
+    "perf-0129",
+    "perf-0130",
+    "gc002233",
+    "gc005185",
+    "gc005191",
+    "gc004308",
+    "gc001723",
+    "gc002651",
+    "parent-0116",
+    "parent-0169",
+    "parent-0005",
+    "perf-0131",
+    "gc003002",
+    "perf-0132",
+    "parent-0190",
+    "gc001764",
+    "gc003373",
+    "gc003616",
+    "gc001771",
+    "gc001772",
+    "gc002996",
+    "gc003313",
+    "gc003247",
+    "gc003637",
+    "gc004068",
+    "gc004545",
+    "gc001862",
+    "gc001863",
+    "gc002827",
+    "gc002836",
+    "gc002315",
+    "gc002566",
+    "gc003740",
+    "gc005146",
+    "gc002231",
+    "gc003549",
+    "gc004314",
+    "gc002660",
+    "gc003115",
+    "perf-0133",
+    "perf-0134",
+    "perf-0135",
+    "gc001885",
+    "gc001886",
+    "gc003571",
+    "parent-0071",
+    "gc002774",
+    "gc001944",
+    "gc001946",
+    "gc002720",
+    "gc003168",
+    "perf-0136",
+    "gc001947",
+    "perf-0137",
+    "perf-0138",
+    "gc004254",
+    "gc004255",
+    "gc001952",
+    "gc004245",
+    "gc002874",
+    "parent-0126",
+    "parent-0178",
+    "perf-0140",
+    "perf-0141",
+    "perf-0142",
+    "gc002569",
+    "gc003039",
+    "gc003606",
+    "gc005058",
+    "gc005275",
+    "gc002010",
+    "gc002781",
+    "perf-0143",
+    "perf-0144",
+    "perf-0145",
+    "perf-0146",
+    "perf-0147",
+    "perf-0148",
+    "perf-0149",
+    "perf-0150",
+    "gc003608",
+    "parent-0179",
+    "parent-0080",
+    "perf-0151",
+    "gc004649",
+    "gc002559",
+    "gc004385",
+    "gc005282",
+    "gc002387",
+    "gc002483",
+    "parent-0059",
+    "parent-0063",
+    "perf-0152"
+  ]
+}

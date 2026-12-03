@@ -1,0 +1,3172 @@
+{
+  "state": "APPLIED_FROZEN_PENDING_INDEPENDENT_POSTMERGE_QA",
+  "baseline": "9c53a415543750e55da695f471cf13a6a7bf5f78",
+  "preapply": {
+    "file": ".unlazy/b05-content-packages/seventh-preapply-report.json",
+    "sha256": "2209261d21e8052c2be4fbffdbc89a0d951651a32ee6b084f0d3d5085fac2430"
+  },
+  "at": "2026-12-03T01:01:00.315Z",
+  "coverage": {
+    "ruProducts": 74,
+    "enProducts": 83,
+    "products": 138,
+    "ruVariants": 311,
+    "enVariants": 134,
+    "variants": 420
+  },
+  "A9": {
+    "verified": 1323,
+    "pending": 418,
+    "hidden": 6,
+    "initial": 1747,
+    "sourceCoverage": 1741,
+    "added": 124
+  },
+  "A13": {
+    "reviewed": 1816,
+    "changed": 1811,
+    "unchanged": 5,
+    "initialEstimateProducts": 1843,
+    "overlapWithMissingInventory": 742,
+    "missingFieldVerified": 1323,
+    "initialEstimateRemaining": 27,
+    "deferredReviewed": 27,
+    "totalReviewedIncludingDeferred": 1843,
+    "supplementalOutsideInitialEstimate": 111,
+    "allShortenedIncludingSupplemental": 1922,
+    "supplementalDeferred": 8,
+    "supplementalReviewed": 119,
+    "newShortened": 19,
+    "open": 35,
+    "existingLunarCorrectionDelta": 0
+  },
+  "supplementalEnglish": {
+    "verified": 14,
+    "pending": 8
+  },
+  "knownPending70": {
+    "registered": true,
+    "copyChanges": 0,
+    "externalLimit": "68 of unidentified70 had local insufficient-identity review only;2 had bounded online review. No exhaustive external search claimed for all pending."
+  },
+  "beforeHashes": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-card-copy-sources.json": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+    "docs/content/b05-card-copy-inventory.json": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6",
+    "docs/content/b05-ru-shortcopy-ledger.json": "b28f31abe91f6df5aabde70238da567fcb9154160562d0d032440aaf6e144563",
+    "docs/content/b05-card-copy-supplemental.json": "bf82ffb8bce26649ca8d35878d70b767fd4562313fde78214493865fc234917d"
+  },
+  "afterHashes": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416"
+  },
+  "protectedHashes": {
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e"
+  },
+  "changes": {
+    "ru": [
+      {
+        "productId": "gc005219",
+        "before": "Сияющий хайлайтер",
+        "after": "Сияющий хайлайтер 01"
+      },
+      {
+        "productId": "parent-0088",
+        "before": null,
+        "after": "Бальзам-румяна"
+      },
+      {
+        "productId": "gc004030",
+        "before": null,
+        "after": "Бальзам для демакияжа"
+      },
+      {
+        "productId": "perf-0061",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0062",
+        "before": null,
+        "after": "Парфюмерная вода с ирисом"
+      },
+      {
+        "productId": "perf-0063",
+        "before": null,
+        "after": "Парфюмерная вода с вишней"
+      },
+      {
+        "productId": "perf-0064",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0065",
+        "before": null,
+        "after": "Парфюмерная вода с персиком"
+      },
+      {
+        "productId": "perf-0066",
+        "before": null,
+        "after": "Мускусная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0177",
+        "before": null,
+        "after": "Духи с нотой жасмина"
+      },
+      {
+        "productId": "perf-0067",
+        "before": null,
+        "after": "Духи с белым мускусом"
+      },
+      {
+        "productId": "perf-0069",
+        "before": null,
+        "after": "Духи с нотой лаванды"
+      },
+      {
+        "productId": "perf-0070",
+        "before": null,
+        "after": "Одеколон с ежевикой"
+      },
+      {
+        "productId": "perf-0071",
+        "before": null,
+        "after": "Одеколон с грушей"
+      },
+      {
+        "productId": "gc003879",
+        "before": null,
+        "after": "Парфюмерная вода с коньяком"
+      },
+      {
+        "productId": "perf-0020",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0073",
+        "before": null,
+        "after": "Парфюмерная вода с кофе"
+      },
+      {
+        "productId": "perf-0074",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0075",
+        "before": null,
+        "after": "Парфюмерная вода с ландышем"
+      },
+      {
+        "productId": "gc003799",
+        "before": null,
+        "after": "Парфюмерная вода с сиренью"
+      },
+      {
+        "productId": "perf-0092",
+        "before": null,
+        "after": "Парфюмерная вода с сиренью"
+      },
+      {
+        "productId": "perf-0095",
+        "before": null,
+        "after": "Амбровая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0096",
+        "before": null,
+        "after": "Парфюмерная вода с сандалом"
+      },
+      {
+        "productId": "perf-0097",
+        "before": null,
+        "after": "Цитрусовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0098",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0099",
+        "before": null,
+        "after": "Пряная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0100",
+        "before": null,
+        "after": "Парфюмерная вода с мятой"
+      },
+      {
+        "productId": "perf-0101",
+        "before": null,
+        "after": "Духи с нотой имбиря"
+      },
+      {
+        "productId": "perf-0102",
+        "before": null,
+        "after": "Фруктовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0183",
+        "before": null,
+        "after": "Туалетная вода"
+      },
+      {
+        "productId": "parent-0171",
+        "before": null,
+        "after": "Карандаш для губ"
+      },
+      {
+        "productId": "perf-0182",
+        "before": null,
+        "after": "Туалетная вода"
+      },
+      {
+        "productId": "perf-0178",
+        "before": null,
+        "after": "Парфюмерная вода с липой"
+      },
+      {
+        "productId": "perf-0120",
+        "before": null,
+        "after": "Древесная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0121",
+        "before": null,
+        "after": "Духи с нотой кедра"
+      },
+      {
+        "productId": "gc002777",
+        "before": null,
+        "after": "Дезодорант"
+      },
+      {
+        "productId": "gc003805",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0123",
+        "before": null,
+        "after": "Древесная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0124",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0125",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0126",
+        "before": null,
+        "after": "Гурманская парфюмерная вода"
+      },
+      {
+        "productId": "perf-0127",
+        "before": null,
+        "after": "Парфюмерная вода с фиалкой"
+      },
+      {
+        "productId": "perf-0128",
+        "before": null,
+        "after": "Мускусная парфюмерная вода"
+      },
+      {
+        "productId": "parent-0104",
+        "before": null,
+        "after": "Хайлайтер"
+      },
+      {
+        "productId": "perf-0129",
+        "before": null,
+        "after": "Парфюмерная вода с кедром"
+      },
+      {
+        "productId": "perf-0130",
+        "before": null,
+        "after": "Парфюмерная вода с кедром"
+      },
+      {
+        "productId": "perf-0131",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "gc005146",
+        "before": null,
+        "after": "Сыворотка для лица"
+      },
+      {
+        "productId": "perf-0133",
+        "before": null,
+        "after": "Парфюмерная вода с чаем"
+      },
+      {
+        "productId": "perf-0134",
+        "before": null,
+        "after": "Цитрусовая парфюмерная вода"
+      },
+      {
+        "productId": "perf-0135",
+        "before": null,
+        "after": "Парфюмерная вода с розой"
+      },
+      {
+        "productId": "perf-0136",
+        "before": null,
+        "after": "Парфюмерная вода с мускусом"
+      },
+      {
+        "productId": "perf-0137",
+        "before": null,
+        "after": "Духи с нотой груши"
+      },
+      {
+        "productId": "perf-0138",
+        "before": null,
+        "after": "Духи с нотой персика"
+      },
+      {
+        "productId": "perf-0140",
+        "before": null,
+        "after": "Туалетная вода с розой"
+      },
+      {
+        "productId": "perf-0144",
+        "before": null,
+        "after": "Парфюмерная вода с малиной"
+      },
+      {
+        "productId": "perf-0147",
+        "before": null,
+        "after": "Туалетная вода с лимоном"
+      },
+      {
+        "productId": "perf-0148",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "perf-0149",
+        "before": null,
+        "after": "Парфюмерная вода с манго"
+      },
+      {
+        "productId": "perf-0150",
+        "before": null,
+        "after": "Кожаная парфюмерная вода"
+      },
+      {
+        "productId": "perf-0151",
+        "before": null,
+        "after": "Цветочная парфюмерная вода"
+      },
+      {
+        "productId": "gc000640",
+        "before": null,
+        "after": "Сухой шампунь для волос"
+      },
+      {
+        "productId": "gc001339",
+        "before": null,
+        "after": "Мини-гель для душа"
+      },
+      {
+        "productId": "gc002418",
+        "before": null,
+        "after": "Мист для тела"
+      },
+      {
+        "productId": "gc002902",
+        "before": null,
+        "after": "Карандаш для губ"
+      },
+      {
+        "productId": "gc004304",
+        "before": null,
+        "after": "Сыворотка для волос"
+      },
+      {
+        "productId": "gc004327",
+        "before": null,
+        "after": "Набор для тела и душа"
+      },
+      {
+        "productId": "gc004576",
+        "before": null,
+        "after": "Матовые румяна 04"
+      },
+      {
+        "productId": "gc004651",
+        "before": null,
+        "after": "Сахарный скраб для тела"
+      },
+      {
+        "productId": "gc004654",
+        "before": null,
+        "after": "Сахарный скраб для тела"
+      },
+      {
+        "productId": "gc004996",
+        "before": null,
+        "after": "Кисть для масок"
+      },
+      {
+        "productId": "gc005093",
+        "before": null,
+        "after": "Крем от солнца SPF50+"
+      },
+      {
+        "productId": "parent-0326",
+        "before": null,
+        "after": "Крем-масло для рук"
+      },
+      {
+        "productId": "parent-0327",
+        "before": null,
+        "after": "Крем-масло для рук"
+      }
+    ],
+    "en": [
+      {
+        "productId": "gc001111",
+        "before": null,
+        "after": "JayJun Roselle Tea Eye Gel Patch"
+      },
+      {
+        "productId": "gc000589",
+        "before": null,
+        "after": "Chupa Chups Candy Glow Cushion Peach"
+      },
+      {
+        "productId": "gc001589",
+        "before": null,
+        "after": "Miss Tais Lip Pencil"
+      },
+      {
+        "productId": "gc001590",
+        "before": null,
+        "after": "Missha Super Aqua Ultra Hyalron Peeling Gel"
+      },
+      {
+        "productId": "gc001656",
+        "before": null,
+        "after": "Q+A Salicylic Acid Body Wash"
+      },
+      {
+        "productId": "gc001657",
+        "before": null,
+        "after": "Q+A Ginger Root Daily Moisturiser"
+      },
+      {
+        "productId": "gc001660",
+        "before": null,
+        "after": "Q+A Azelaic Acid Balancing Serum"
+      },
+      {
+        "productId": "gc001764",
+        "before": null,
+        "after": "Rorec Aloe Vera Cleansing Foam with Massage Brush"
+      },
+      {
+        "productId": "gc001771",
+        "before": null,
+        "after": "Rose Inc Skin Enhance Luminous Tinted Serum 010"
+      },
+      {
+        "productId": "gc001772",
+        "before": null,
+        "after": "Rose Inc Skin Enhance Luminous Tinted Serum 020"
+      },
+      {
+        "productId": "gc001862",
+        "before": null,
+        "after": "Shinewell Bamboo Charcoal Facial Blotting Papers"
+      },
+      {
+        "productId": "gc001863",
+        "before": null,
+        "after": "Shinewell Green Tea Facial Blotting Papers"
+      },
+      {
+        "productId": "gc002233",
+        "before": null,
+        "after": "Real Barrier Extreme Cream Ampoule"
+      },
+      {
+        "productId": "gc002315",
+        "before": null,
+        "after": "SKIN&LAB Retinol Repair Serum"
+      },
+      {
+        "productId": "gc002415",
+        "before": null,
+        "after": "La'dor Keratin LPP Shampoo"
+      },
+      {
+        "productId": "gc002566",
+        "before": null,
+        "after": "SKIN&LAB Niacinamide Recovery Serum"
+      },
+      {
+        "productId": "gc002570",
+        "before": null,
+        "after": "Heimish Matcha Biome Hydrogel Eye Patch"
+      },
+      {
+        "productId": "gc002651",
+        "before": null,
+        "after": "Relouis Long Lashes Eyelash Growth Gel"
+      },
+      {
+        "productId": "gc003039",
+        "before": null,
+        "after": "TSUBAKI Premium Cool & Repair Conditioner"
+      },
+      {
+        "productId": "gc003116",
+        "before": null,
+        "after": "Pyunkang Yul Intensive Repair Cream"
+      },
+      {
+        "productId": "gc003549",
+        "before": null,
+        "after": "SKIN1004 Centella Toning Toner"
+      },
+      {
+        "productId": "gc003551",
+        "before": null,
+        "after": "Makeup by Mario SurrealSkin Soft Setting Spray"
+      },
+      {
+        "productId": "gc003553",
+        "before": null,
+        "after": "Pyunkang Yul Deep Cleansing Oil"
+      },
+      {
+        "productId": "gc003606",
+        "before": null,
+        "after": "TSUBAKI Cool & Repair Shampoo and Conditioner Set"
+      },
+      {
+        "productId": "gc003648",
+        "before": null,
+        "after": "Pyunkang Yul Low pH Cleansing Water"
+      },
+      {
+        "productId": "gc003740",
+        "before": null,
+        "after": "SKIN&LAB Bakuchiol Eye Serum"
+      },
+      {
+        "productId": "gc004197",
+        "before": null,
+        "after": "Heimish Bulgarian Rose Water Hydrogel Eye Patch"
+      },
+      {
+        "productId": "gc004305",
+        "before": null,
+        "after": "JMSolution Water Luminous Avocado Oil Ampoule Mask"
+      },
+      {
+        "productId": "gc004308",
+        "before": null,
+        "after": "REJURAN Turnover Cream Enhanced"
+      },
+      {
+        "productId": "gc004330",
+        "before": null,
+        "after": "Relouis Paradiso Black Vinyl Eyeliner"
+      },
+      {
+        "productId": "gc005124",
+        "before": null,
+        "after": "JMSolution Active Birds Nest Moisture Mask Prime"
+      },
+      {
+        "productId": "gc005125",
+        "before": null,
+        "after": "JMSolution Active Jellyfish Vital Mask Prime"
+      },
+      {
+        "productId": "gc005185",
+        "before": null,
+        "after": "Real Barrier Aqua Soothing Toner"
+      },
+      {
+        "productId": "gc005219",
+        "before": null,
+        "after": "Influence Beauty Lunar Highlighter"
+      },
+      {
+        "productId": "gc005275",
+        "before": null,
+        "after": "TSUBAKI Premium Cool & Repair Shampoo"
+      },
+      {
+        "productId": "gc005282",
+        "before": null,
+        "after": "Xiaomoxuan Tea Tree Shampoo"
+      },
+      {
+        "productId": "parent-0056",
+        "before": null,
+        "after": "Jane Iredale PurePressed Base Mineral Foundation Refill"
+      },
+      {
+        "productId": "parent-0116",
+        "before": null,
+        "after": "Relouis Eye Pencil with Vitamin E"
+      },
+      {
+        "productId": "gc001658",
+        "before": null,
+        "after": "Q+A Hyaluronic Acid Hydrating Moisturiser"
+      },
+      {
+        "productId": "gc004030",
+        "before": null,
+        "after": "Heimish All Clean Balm Mandarin"
+      },
+      {
+        "productId": "gc004313",
+        "before": null,
+        "after": "Heimish Bulgarian Rose Satin Cream"
+      },
+      {
+        "productId": "gc004059",
+        "before": null,
+        "after": "Hourglass Ambient Lighting Edit Unlocked Dragon"
+      },
+      {
+        "productId": "parent-0003",
+        "before": null,
+        "after": "Jane Iredale Glow Time Pro BB Cream SPF 25"
+      },
+      {
+        "productId": "gc004272",
+        "before": null,
+        "after": "La'dor Scalp Scaling Spa Ampoule"
+      },
+      {
+        "productId": "parent-0091",
+        "before": null,
+        "after": "Luxvisage Ideal Sculpting Contour Powder"
+      },
+      {
+        "productId": "parent-0171",
+        "before": null,
+        "after": "Makeup by Mario Ultra Suede Sculpting Lip Pencil"
+      },
+      {
+        "productId": "gc003527",
+        "before": null,
+        "after": "Million Pauline Avocado Cleansing Foam with Brush"
+      },
+      {
+        "productId": "gc001588",
+        "before": null,
+        "after": "Miss Tais Lip Pencil 776"
+      },
+      {
+        "productId": "gc002887",
+        "before": null,
+        "after": "Miss Tais Eye Pencil 701"
+      },
+      {
+        "productId": "gc003554",
+        "before": null,
+        "after": "NEEDLY Mild Deep Cleansing Oil"
+      },
+      {
+        "productId": "gc002777",
+        "before": null,
+        "after": "No Sweat No Stress Sense Solution Pink for Sensitive Skin"
+      },
+      {
+        "productId": "gc004137",
+        "before": null,
+        "after": "Parisa Cosmetics P-34 Brow and Lash Brush"
+      },
+      {
+        "productId": "parent-0067",
+        "before": null,
+        "after": "Pixi On-the-Glow Blush"
+      },
+      {
+        "productId": "parent-0100",
+        "before": null,
+        "after": "Pixi On-the-Glow Bronze"
+      },
+      {
+        "productId": "parent-0104",
+        "before": null,
+        "after": "Pixi On-the-Glow SuperGlow"
+      },
+      {
+        "productId": "parent-0140",
+        "before": null,
+        "after": "Prada Monochrome Soft Matte Lipstick"
+      },
+      {
+        "productId": "gc001661",
+        "before": null,
+        "after": "Q+A Glycolic Acid Daily Toner"
+      },
+      {
+        "productId": "parent-0169",
+        "before": null,
+        "after": "Relouis Lip Contour Pencil with Vitamin E"
+      },
+      {
+        "productId": "parent-0190",
+        "before": null,
+        "after": "rom&nd Glasting Melting Balm"
+      },
+      {
+        "productId": "gc005146",
+        "before": null,
+        "after": "SKIN&LAB Tricicabarrier Calming Ampoule"
+      },
+      {
+        "productId": "gc002660",
+        "before": null,
+        "after": "Skindigm Aloe Soothing Gel"
+      },
+      {
+        "productId": "gc003115",
+        "before": null,
+        "after": "So'Natural Red Peel Tingle Serum"
+      },
+      {
+        "productId": "parent-0071",
+        "before": null,
+        "after": "Summer Fridays Dream Lip Oil"
+      },
+      {
+        "productId": "gc002774",
+        "before": null,
+        "after": "Tawas Alunite Deodorant with Mangosteen"
+      },
+      {
+        "productId": "gc002720",
+        "before": null,
+        "after": "The Ordinary Glycolic Acid 7% Exfoliating Toner"
+      },
+      {
+        "productId": "gc004254",
+        "before": null,
+        "after": "TONYMOLY Clean Dew Foam Cleanser Lemon"
+      },
+      {
+        "productId": "gc004255",
+        "before": null,
+        "after": "TONYMOLY Clean Dew Foam Cleanser Blueberry"
+      },
+      {
+        "productId": "parent-0080",
+        "before": null,
+        "after": "Westman Atelier Baby Cheeks Blush Stick"
+      },
+      {
+        "productId": "parent-0059",
+        "before": null,
+        "after": "Yves Saint Laurent Make Me Blush 24H Buildable Blurring Powder Blush"
+      },
+      {
+        "productId": "parent-0063",
+        "before": null,
+        "after": "Yves Saint Laurent Make Me Blush Blurring Liquid Blush"
+      },
+      {
+        "productId": "gc000640",
+        "before": null,
+        "after": "Batiste Blush Dry Shampoo"
+      },
+      {
+        "productId": "gc001339",
+        "before": null,
+        "after": "Levrana Citrus Freshness Mini Shower Gel"
+      },
+      {
+        "productId": "gc002418",
+        "before": null,
+        "after": "Belita Lovely Moments Scandinavian Morning Perfumed Body Mist"
+      },
+      {
+        "productId": "gc002902",
+        "before": null,
+        "after": "Art-Visage Lip Liner 45 Natural Brown"
+      },
+      {
+        "productId": "gc004304",
+        "before": null,
+        "after": "Mise En Scene Perfect Serum Rose Perfume"
+      },
+      {
+        "productId": "gc004327",
+        "before": null,
+        "after": "Ecolatier Organic Coconut Body Cream & Shower Oil Gift Set"
+      },
+      {
+        "productId": "gc004576",
+        "before": null,
+        "after": "Vivienne Sabo Macaron Matte Blush 04 Natural Pink"
+      },
+      {
+        "productId": "gc004651",
+        "before": null,
+        "after": "Hempz Sweet Pineapple & Honey Melon Herbal Sugar Scrub"
+      },
+      {
+        "productId": "gc004654",
+        "before": null,
+        "after": "Hempz Triple Moisture Sugar Scrub"
+      },
+      {
+        "productId": "gc004996",
+        "before": null,
+        "after": "Triumph HM-01 Silicone Mask Brush"
+      },
+      {
+        "productId": "gc005093",
+        "before": null,
+        "after": "Blithe UV Protector Honest Sunscreen SPF50+"
+      },
+      {
+        "productId": "parent-0326",
+        "before": null,
+        "after": "Aravia Cream Oil Hand Cream with Macadamia & Shea Butter"
+      },
+      {
+        "productId": "parent-0327",
+        "before": null,
+        "after": "Aravia Cream Oil Hand Cream with Grape Seed & Jojoba Oils"
+      }
+    ]
+  },
+  "unaccepted": {
+    "a9": [
+      {
+        "productId": "gc002341",
+        "reason": "Raw hydrating base with effect omits the effect itself; Magic Base BB and Glass Skin are different products. Need line/full label or barcode.",
+        "source": "docs/content/b05-copy-bielenda-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000643",
+        "reason": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation.",
+        "source": "docs/content/b05-copy-ddk-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0005",
+        "reason": "Revlon foundation shades110/150 alone do not distinguish formula/line or normal-dry versus oily skin versions.",
+        "source": "docs/content/b05-copy-tail214-revlon-proposals.json"
+      },
+      {
+        "productId": "gc001947",
+        "reason": "Hydrating Tinchew foundation13 supplies shade but no Chok-Chok line, collagen/retinol or SPF. Marketplace candidate has collagen/SPF15 and ambiguous surrounding listings; shade13 alone does not establish model. Preserve raw13 until full label is known.",
+        "source": "docs/content/b05-copy-tail214-tinchew-proposals.json"
+      },
+      {
+        "productId": "parent-0011",
+        "reason": "The official feed contains both SurrealSkin Foundation and SurrealSkin Natural Finish Foundation with .5N/1C/2N. Grace says foundation and these codes only, so the formula/edition is unresolved.",
+        "source": "docs/content/b05-copy-tail214-makeup-by-mario-proposals.json"
+      },
+      {
+        "productId": "gc004933",
+        "reason": "Raw collagen foundation13 lacks specific line/SPF; original Collagen Moisture and3X product families coexist. Need full bottle label, not infer from shade13.",
+        "source": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0018",
+        "reason": "«Увлажняющая тональная основа» и номера 1/2 не определяют линию. Есть Beautiful Skin Foundation, Unreal Skin Hydrating Foundation Stick и Hollywood Flawless Filter с числовыми оттенками; не указаны формат и подтон.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc005042",
+        "reason": "Номер 3 и увлажняющее назначение не определяют линию тонального средства. Не доказано, что это Beautiful Skin, Unreal Skin либо Hollywood Flawless Filter; нет фото и полного оттенка.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "parent-0020",
+        "reason": "Refill form and shades 2.0 Shell/3.0 Fair are explicit, but the same shade labels occur in different Candy Glow editions. The source does not identify the flavor/edition of Grace's refill group.",
+        "source": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "gc003247",
+        "reason": "Sasimi cushion has no model/line, shade or edition.",
+        "source": "docs/content/b05-copy-tail214-sasimi-proposals.json"
+      },
+      {
+        "productId": "gc003248",
+        "reason": "Кушон с упоминанием авокадо. Для подтверждения полного имени отсутствуют: бренд производителя; полное название линии кушона; модель или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc001152",
+        "reason": "Only JEV concealer is stated; no model, line, shade or distinguishing format is recorded.",
+        "source": "docs/content/b05-copy-tail214-jev-proposals.json"
+      },
+      {
+        "productId": "gc003066",
+        "reason": "Only JEV concealer is stated; no model, line, shade or distinguishing format is recorded.",
+        "source": "docs/content/b05-copy-tail214-jev-proposals.json"
+      },
+      {
+        "productId": "gc003103",
+        "reason": "3-in-1 tone-correcting base is found under several marketplace presentations (pump, cushion/tube). Grace supplies neither original English title nor packaging form; Isolation Three Color cannot be adopted solely from the effect.",
+        "source": "docs/content/b05-copy-tail214-jomtam-proposals.json"
+      },
+      {
+        "productId": "parent-0041",
+        "reason": "Grace identifies mineral compact powder and shades 10/11, but no series. A retailer has Variete Compact Mineral Face Powder 10/11, while current official Variete Mineral foundation in a powder uses 01/02/03 and other Eveline powder families reuse numbers. The old model is not uniquely linked by numeric shades.",
+        "source": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc004425",
+        "reason": "Laura Mercier loose powder has no formula line or shade; translucent/original/ultra-blur/glow cannot be chosen from this generic type.",
+        "source": "docs/content/b05-copy-tail214-laura-mercier-proposals.json"
+      },
+      {
+        "productId": "parent-0053",
+        "reason": "Пудра-вуаль не указывает компактный или рассыпчатый тип. 1 Fair/2 Medium встречаются у Airbrush Flawless Finish и Genius Magic Powder. 0 Light найден только в карточке продавца Airbrush Flawless Finish; это не подтверждает, что все варианты родителя относятся к одной линии.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "parent-0055",
+        "reason": "Cherry Blossom Cake/Pound Cake/Sugar Cookie match Easy Bake loose powder, but Cherry Peach is registered as Easy Bake Duo with Cherry Blossom Cake and Peach Pie components. Grace mixes a possible duo with single-shade variants and does not specify edition or presentation. Do not silently call every variant a single powder or infer Duo for all.",
+        "source": "docs/content/b05-copy-tail214-huda-beauty-proposals.json"
+      },
+      {
+        "productId": "gc005028",
+        "reason": "Raw moisturizing collagen powder with refill lacks Hydro/Whitening line andSPF; several Two Way Cake editions observed. Need compact label/model.",
+        "source": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000999",
+        "reason": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution.",
+        "source": "docs/content/b05-copy-givenchy-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0064",
+        "reason": "Варианты относятся к разным продуктам: Peachgasm/Pinkgasm — Beauty Light Wand, Pink Pop — Matte Beauty Blush Wand. Название одной линии неверно для другой; существующую группировку не меняем.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc003591",
+        "reason": "Набор описан только типами хайлайтер + матовые румяна + сияющие румяна. Blush & Glow Trio позволяет выбрать два Beauty Light Wand и Matte Beauty Blush Wand, а другие trio включают контур. Без оттенков/формата/названия издания конкретный набор не установлен.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "parent-0077",
+        "reason": "Grace называет румяна 5 г без указания одинарной пудры или дуэта. Хотя все пять названий оттенков сегодня представлены в Major Headlines Double-Take, вариант She Seductive также существует как отдельные Monochrome Moment Velvet Blush. Состав текущей группировки Grace может смешивать формы; совпадение оттенков не доказывает Duo для каждого варианта. Пока нельзя добавлять Crème & Powder Duo к общей карточке.",
+        "source": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc004545",
+        "reason": "Seven Cool blush/palette has no model code, shade names, palette number or edition.",
+        "source": "docs/content/b05-copy-tail214-seven-cool-proposals.json"
+      },
+      {
+        "productId": "gc001829",
+        "reason": "Cream contour 01 does not distinguish legacy Perfect Cream Contour pan from Perfect Liquid Contour tube or current Tender Touch Cream Contour. Grace has no format or line.",
+        "source": "docs/content/b05-copy-shik-proposals.json"
+      },
+      {
+        "productId": "gc000136",
+        "reason": "4-pan Glow in Love is candidate only; raw item lacks series/model/shades or image. Do not equate any four highlighters with exact HL-0601.",
+        "source": "docs/content/b05-copy-alvin-d-or-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0106",
+        "reason": "Хайлайтер Exhilarate/Mesmerize не содержит формата. Оба оттенка доступны одновременно в Positive Light Liquid Luminizer и Positive Light Silky Touch Highlighter. Нельзя выбрать пудровый тип только потому, что другая карточка Grace названа жидкой.",
+        "source": "docs/content/b05-copy-rare-beauty-proposals.json"
+      },
+      {
+        "productId": "gc005233",
+        "reason": "Exact Chanlanya crystal highlighter search produced no source. Need packaging spelling, product code or barcode; do not silently substitute similar brand.",
+        "source": "docs/content/b05-copy-chanlanya-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005234",
+        "reason": "Limited highlighter 001 lacks the shade name or edition. Official 001 Or Lumière and indexed 001 Abracadior limited highlighters are different editions; cannot choose full name.",
+        "source": "docs/content/b05-copy-dior-proposals.json"
+      },
+      {
+        "productId": "parent-0108",
+        "reason": "Не указана формула фиксирующего спрея. Производитель предлагает Original и Matte под общим Airbrush Flawless Setting Spray; оба имеют 100 и 34 мл. Вариант 200 мл указывает на Original, но не подтверждает остальные варианты родителя. Не переносим формулу по объёмам.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc001723",
+        "reason": "Grace only names an eyeshadow base. The current Pro Color Designer Eyeshadow Base is a candidate with an official packaging-renewal note, but no Pro/Color Designer line or package identifier exists in Grace to connect this specific card.",
+        "source": "docs/content/b05-copy-tail214-relouis-proposals.json"
+      },
+      {
+        "productId": "gc004803",
+        "reason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+        "source": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002858",
+        "reason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+        "source": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002859",
+        "reason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+        "source": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002874",
+        "reason": "Triumph eye pencil001 lacks line/model, mechanism and formula. Numeric001 is reused across products; even search found brow-pencil001, which cannot verify an eye pencil. Need exact eye-pencil model; raw001 retained.",
+        "source": "docs/content/b05-copy-tail214-triumph-proposals.json"
+      },
+      {
+        "productId": "gc002972",
+        "reason": "Указан только толстый карандаш. Для подтверждения полного имени отсутствуют: бренд; назначение и линия карандаша; номер модели или полная маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc000975",
+        "reason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+        "source": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004331",
+        "reason": "The eyeliner name contains unclear fragment «золо» and supplies no complete model or reliable colour/form.",
+        "source": "docs/content/b05-copy-tail214-kaqiya-proposals.json"
+      },
+      {
+        "productId": "parent-0125",
+        "reason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+        "source": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0126",
+        "reason": "Triumph brow pencils have only numeric shades002/003/01/03/04 and no model, brush/mechanism or series. Codes alone cannot distinguish traditional and automatic families or establish that all variants share one model.",
+        "source": "docs/content/b05-copy-tail214-triumph-proposals.json"
+      },
+      {
+        "productId": "gc001651",
+        "reason": "«Фиксатор новинка» не определяет форму и модель. Производитель предлагает обычный прозрачный гель, Super Fix, Lamination и восстанавливающий гель; новизна не является идентификатором.",
+        "source": "docs/content/b05-copy-pusy-proposals.json"
+      },
+      {
+        "productId": "gc002644",
+        "reason": "Общий гель для бровей 5 мл неоднозначен: как минимум прозрачный фиксатор, Super Fix и Lamination имеют этот объём. Сила фиксации/модель Grace не указаны.",
+        "source": "docs/content/b05-copy-pusy-proposals.json"
+      },
+      {
+        "productId": "gc003531",
+        "reason": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant.",
+        "source": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005191",
+        "reason": "Grace says brow fixer gel or soap without model, shade or applicator. This does not establish a named REFY brow product or even a definite form.",
+        "source": "docs/content/b05-copy-tail214-refy-proposals.json"
+      },
+      {
+        "productId": "gc003646",
+        "reason": "Набор щёток для ресниц и бровей. Для подтверждения полного имени отсутствуют: бренд; модель набора; состав и число инструментов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "parent-0133",
+        "reason": "Grace gives creamy lipstick, vitamin E and numeric shades, but no Instyle/ProHD series or PT code. Numeric shades are reused across Topface lines; the candidate Instyle label alone is insufficient.",
+        "source": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "parent-0134",
+        "reason": "Matte finish and vitamin E occur in both Instyle Matte and ProHD Rich Matte; Grace only has numeric shades and does not distinguish these lipstick models.",
+        "source": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc002976",
+        "reason": "Карандаш-помада формата 2 в 1. Для подтверждения полного имени отсутствуют: бренд; название линии; модель или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003630",
+        "reason": "Нет количества, оттенков, формул и названия набора помад. Среди кандидатов Mini Celebrity Lipstick Charms и Iconic Mini Lip Trio; общая категория не определяет комплект.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc003636",
+        "reason": "Описание «в виде губы» указывает только на форму упаковки. У бренда есть Hot Lips makeup bag и разные наборы мини-помад; без количества и оттенков форма не определяет комплект или год.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "parent-0144",
+        "reason": "302/306 and gloss-plumper type suggest Lip Volumizer Hot Vanilla, but numeric302 is also used in Oil Shot volume-and-relax. Grace omits range, vanilla or named shades; numeric shade overlap does not prove a full product name.",
+        "source": "docs/content/b05-copy-tail214-luxvisage-proposals.json"
+      },
+      {
+        "productId": "parent-0149",
+        "reason": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat.",
+        "source": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0152",
+        "reason": "Official U014White/U016Rose are Light Glowing Lip Oil Stick, while the same page explicitly directs U001Astral Pink to Prada Balm. Grace groups all three as lip gloss, so a single specific product family would overwrite a mixed group.",
+        "source": "docs/content/b05-copy-tail214-prada-proposals.json"
+      },
+      {
+        "productId": "gc002479",
+        "reason": "Блеск с эффектом увеличения губ. Для подтверждения полного имени отсутствуют: бренд; название линии блеска; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002483",
+        "reason": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+        "source": "docs/content/b05-copy-tail214-yves-saint-laurent-proposals.json"
+      },
+      {
+        "productId": "gc003555",
+        "reason": "Описаны только масло для волос 20 мл и средство для губ без оттенка. Официальные Glossy Glazed и Swipe & Glow Duo имеют эти два типа, но разные имена и масла для губ Glazed Plum/Sticky Toffee. Название комплекта не установлено.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc003557",
+        "reason": "Четыре типа средств подходят нескольким выпускам Glow All The Way, но не известны аромат дымки, оттенок масла для губ и поколение маски. Официальный gift guide описывает Wildflower Honey, а Sephora — вариант Wild Rose. Не присваивается конкретное имя комплекта без подтверждения издания и состава.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc003617",
+        "reason": "Лимитированный набор из масла для губ, дымки и масла для волос не содержит названия, ароматов или года. Исходное имя указывает 50 мл, вариант Grace — 20 мл; это не исправляется. Найденный официальный Style, Shine & Spritz Trio включает styling cream вместо lip oil, поэтому не совпадает. Точный трёхпредметный комплект не подтверждён.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc002396",
+        "reason": "OMGA balm tint has no line, model or shade. The general product type cannot identify its complete name.",
+        "source": "docs/content/b05-copy-tail214-omga-proposals.json"
+      },
+      {
+        "productId": "gc004839",
+        "reason": "Тинт, обозначенный словом «вино». Для подтверждения полного имени отсутствуют: бренд; линия тинта; уточнение: вино — оттенок, аромат или форма упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004843",
+        "reason": "Тинт в обозначении «лампочка». Для подтверждения полного имени отсутствуют: бренд; название линии; модель: форма флакона не определяет производителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004848",
+        "reason": "Красный тинт с упоминанием алоэ. Для подтверждения полного имени отсутствуют: бренд; название линии; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004851",
+        "reason": "Тинт-стик с обозначением «цветочек». Для подтверждения полного имени отсутствуют: бренд; линия и модель стика; маркировка: цветок не является уникальным названием. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "parent-0167",
+        "reason": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model.",
+        "source": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0168",
+        "reason": "The7xx lip-pencil shades are supported by the specialist store, but Grace also groups shade35. No exact35 product-family bridge was located; the whole grouped card cannot be closed from only the other shades.",
+        "source": "docs/content/b05-copy-tail214-miss-tais-proposals.json"
+      },
+      {
+        "productId": "gc002937",
+        "reason": "Pupa lip pencil shade002 is not a product model; no pencil line or formula is supplied.",
+        "source": "docs/content/b05-copy-tail214-pupa-proposals.json"
+      },
+      {
+        "productId": "parent-0178",
+        "reason": "Triumph lip pencils have only numeric shades076/077/121/200/201/203/204/205/206/208/209. No model/series/texture or package identifies the full family; shared numbers cannot establish it.",
+        "source": "docs/content/b05-copy-tail214-triumph-proposals.json"
+      },
+      {
+        "productId": "parent-0179",
+        "reason": "Vivienne Sabo lip pencil uses numeric shades101–104 without a line/model. Reused shade numbering does not establish a complete pencil name.",
+        "source": "docs/content/b05-copy-tail214-vivienne-sabo-proposals.json"
+      },
+      {
+        "productId": "gc003608",
+        "reason": "Violet12-pencil set omits a set model, shade list and edition. Count alone is not identity.",
+        "source": "docs/content/b05-copy-tail214-violet-proposals.json"
+      },
+      {
+        "productId": "parent-0185",
+        "reason": "Родитель объединяет разные линии бальзамов: Honor/Support принадлежат With Gratitude Dewy Lip Balm, Loved/Friendly/Uplifting — Find Comfort Lip Butter. Общее полное имя одной линии не подходит всем вариантам; группировка не изменяется.",
+        "source": "docs/content/b05-copy-rare-beauty-proposals.json"
+      },
+      {
+        "productId": "gc002387",
+        "reason": "Yves Saint Laurent miniature lip product lacks its line, shade and edition; mini format alone is not an identifier.",
+        "source": "docs/content/b05-copy-tail214-yves-saint-laurent-proposals.json"
+      },
+      {
+        "productId": "gc002388",
+        "reason": "Мини-бальзам в квадратной упаковке. Для подтверждения полного имени отсутствуют: бренд; линия бальзама; аромат или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003350",
+        "reason": "Laneige lip mask lacks flavor and edition;3g miniature size does not identify a complete product name.",
+        "source": "docs/content/b05-copy-tail214-laneige-proposals.json"
+      },
+      {
+        "productId": "gc004068",
+        "reason": "Seven Cool blush/palette has no model code, shade names, palette number or edition.",
+        "source": "docs/content/b05-copy-tail214-seven-cool-proposals.json"
+      },
+      {
+        "productId": "gc004124",
+        "reason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+        "source": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004132",
+        "reason": "Palette 006 could be Backstage Glow Face Palette Celestial Glow (2024) or new Glow Maximizer Palette Icy Rosy Glow. Grace gives no shade label or edition.",
+        "source": "docs/content/b05-copy-dior-proposals.json"
+      },
+      {
+        "productId": "gc003585",
+        "reason": "The mini lip set has no component names, shades, item count or edition.",
+        "source": "docs/content/b05-copy-tail214-makeup-by-mario-proposals.json"
+      },
+      {
+        "productId": "parent-0193",
+        "reason": "Варианты Pillow Talk и Supernude — разные наборы-конфетки для губ и щёк. Подтверждён Super Nudes Spotlight Lip and Cheek Kit; единое полное имя обоих наборов и конкретный состав Grace не доказаны. Не сводим к общему Lip & Cheek Kit.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc003637",
+        "reason": "Sephora mascara set omits the included mascaras, count and edition/year.",
+        "source": "docs/content/b05-copy-tail214-sephora-proposals.json"
+      },
+      {
+        "productId": "gc003015",
+        "reason": "«Обрезная ручка» не устанавливает модель; возможно сокращение/ошибка исходного описания. В официальной серии есть отдельные 441, 442 и 443 с обрезиненной ручкой. Без номера нельзя выбрать конкретный инструмент.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc003016",
+        "reason": "Цветная ручка встречается у нескольких моделей: 434 и 435, а также цветных книпсеров. Grace не содержит номер и размер/геометрию для выбора.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc003241",
+        "reason": "Маленькие кусачки. Для подтверждения полного имени отсутствуют: бренд; модель инструмента; назначение: ногти или кутикула. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003459",
+        "reason": "Мини-маникюрный набор, указана страна Китай. Для подтверждения полного имени отсутствуют: бренд или производитель; модель набора; перечень и количество инструментов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003664",
+        "reason": "Найден кандидат Mertz 644 «Аист», однако Grace содержит только название формы без номера, длины или маркировки. Полное имя конкретной модели не подтверждено одним внешним силуэтом.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004285",
+        "reason": "Пилка для придания блеска. Для подтверждения полного имени отсутствуют: бренд; модель пилки/полировщика; материал и конструкция инструмента. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004287",
+        "reason": "Точная модель пилки 8107-1 не найдена в прочитанных источниках. Поиск возвращает пилки Meizer без этого номера и нерелевантные товары 8107; совпадение типа не подтверждает суффикс -1.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004288",
+        "reason": "Указана только металлическая пилка без номера, размера и типа абразива; нельзя выбрать одну модель Mertz.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004289",
+        "reason": "Сапфированная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; форма и маркировка инструмента. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004290",
+        "reason": "Указан только маникюрный инструмент Mertz, без вида инструмента и модели.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004294",
+        "reason": "Большая стеклянная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; точный размер или маркировка: «большая» не уникально. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004295",
+        "reason": "Маленькая стеклянная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; точный размер или маркировка: «маленькая» не уникально. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002716",
+        "reason": "Grace gives cleansing balm without Mandarin/signature qualifier. Official collection contains both All Clean Balm and Mandarin; generic cleansing purpose does not establish which family variant was decanted or stocked.",
+        "source": "docs/content/b05-copy-tail214-heimish-proposals.json"
+      },
+      {
+        "productId": "gc000667",
+        "reason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+        "source": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003281",
+        "reason": "Light cleansing gel is generic and the Grace card has no Cleansing Complex line name or distinctive ingredient. Located retailer catalog contains Cleansing Complex and Cleansing Complex Polish; lightweight cleansing wording alone does not establish a full product name.",
+        "source": "docs/content/b05-copy-tail214-is-clinical-proposals.json"
+      },
+      {
+        "productId": "gc003528",
+        "reason": "Coconut brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+        "source": "docs/content/b05-copy-tail214-million-pauline-proposals.json"
+      },
+      {
+        "productId": "gc003529",
+        "reason": "Milk brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+        "source": "docs/content/b05-copy-tail214-million-pauline-proposals.json"
+      },
+      {
+        "productId": "gc003545",
+        "reason": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label.",
+        "source": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004013",
+        "reason": "Grace gives only cleansing foam for problem skin. The official Miracle Acne Clear Foam is a plausible 100 ml candidate, but Grace supplies neither Miracle/AHA-BHA-PHA nor a distinguishing ingredient; shared skin concern and volume do not prove the line.",
+        "source": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc004245",
+        "reason": "Too Cool For School cleansing foam gives only150ml and no line or named ingredient.",
+        "source": "docs/content/b05-copy-tail214-too-cool-for-school-proposals.json"
+      },
+      {
+        "productId": "gc004248",
+        "reason": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone.",
+        "source": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004664",
+        "reason": "Grace содержит только слабокислотную очищающую пенку, без Madecica/Derma Nature, Cica BHA или другого названия линии. Найден подходящий Madecica pH Balancing кандидат, но свойство кислотности и объём не подтверждают полное имя линии.",
+        "source": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc005044",
+        "reason": "Grace gives only moisturizing-soothing cleansing gel and 150 ml. Facemed+ aloe gel is a candidate, but Grace omits Facemed+, aloe or other distinguishing formulation; the generic effects do not establish this line.",
+        "source": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc005210",
+        "reason": "Raw Foreo brush lacks Luna generation/mini/model. Do not assign availableLunaMini manual to unknowndevice. Need underside model/photo.",
+        "source": "docs/content/b05-copy-foreo-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005301",
+        "reason": "Щётка для умывания с ручкой. Для подтверждения полного имени отсутствуют: бренд; модель; материал рабочей части или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002075",
+        "reason": "Исходное название содержит только «Мицеллярное средство» и объём 150 мл. Нет серии, точного типа (вода/молочко/демакияж), фото или изготовительского кода. У Vitex есть несколько средств этого объёма; объём не определяет имя.",
+        "source": "docs/content/b05-copy-vitex-proposals.json"
+      },
+      {
+        "productId": "gc002431",
+        "reason": "В Grace указано лишь «Мицеллярное средство Belita 150 г» без серии, точного типа и фото. Есть кандидат Belita-M с муцином улитки 150 г, но совпадение массы и общего назначения не подтверждает ни серию, ни отдельного производителя. Имеются также другие мицеллярные продукты Белита; выбирать по догадке нельзя.",
+        "source": "docs/content/b05-copy-belita-proposals.json"
+      },
+      {
+        "productId": "gc003471",
+        "reason": "The original name omits the micellar-water line/ingredient. Aloe and Snail 500ml products both exist; choosing one would invent identity.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc000629",
+        "reason": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode.",
+        "source": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002683",
+        "reason": "Гиалуроновый тонер без объёма/линии недостаточно определён: в региональном каталоге присутствуют Hyal Reyouth Toner и Hyal Reyouth BHA 2% Tonic с гиалуроновой кислотой. Наличие или отсутствие BHA из Grace не установлено.",
+        "source": "docs/content/b05-copy-dr-ceuracle-proposals.json"
+      },
+      {
+        "productId": "gc005178",
+        "reason": "Aloe mist is insufficient to distinguish La Ferme Aloe Vera Moisture Soothing Mist from It's Real Gel Mist Aloe. No line/size/image identity is available in this record.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc000797",
+        "reason": "В Grace указана только сыворотка с бифидобактериями. Официальный каталог содержит Bifida Pure Ample и Bifida Premium Ample, обе по 50 мл; нет слов Pure/Premium, состава или упаковки для выбора.",
+        "source": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc001482",
+        "reason": "Указаны только сыворотка для лица и 30 мл; фото отсутствует. Производитель предлагает разные семейства и поколения сывороток такого размера, включая Galac Niacin 2.0 и 3.0. Линия и действующий компонент не указаны; цена не используется для выбора.",
+        "source": "docs/content/b05-copy-manyo-proposals.json"
+      },
+      {
+        "productId": "gc002231",
+        "reason": "SKIN1004 serum has only55ml volume, no line, ingredient or formula identifier.",
+        "source": "docs/content/b05-copy-tail214-skin1004-proposals.json"
+      },
+      {
+        "productId": "gc002331",
+        "reason": "Grace указывает антиоксидантную успокаивающую сыворотку без зелёного чая, пантенола или имени линии. Есть прежняя Calming Serum и новая Calming Barrier Serum; общий эффект не выбирает название/издание.",
+        "source": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc002555",
+        "reason": "Указана только сыворотка 50 мл. В официальном ассортименте есть Peptide 9 Aqua Essence Lifting Ampoule и Retinol Collagen Lifting Ampoule того же объёма; ингредиент/линия/упаковка Grace отсутствуют.",
+        "source": "docs/content/b05-copy-medi-peel-proposals.json"
+      },
+      {
+        "productId": "gc002986",
+        "reason": "Grace gives acid serum for problem skin without the Miracle line or Light qualifier. Official standard AHA-BHA-PHA 30 Days Miracle Serum and Serum Light both exist at 50 ml, so type/effect/volume cannot choose between them.",
+        "source": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003625",
+        "reason": "Набор миниатюр с сыворотками-бестселлерами не содержит в Grace числа, состава или названия. Официальный каталог имеет Hanbang Serum Discovery Kit и Pretty Hanbang Palette Serum Set; нельзя выбрать комплект только по общей категории.",
+        "source": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc004754",
+        "reason": "Raw serum30ml lacks active/line. Niacinamide5% is candidate only; Black Rice also appears in another brand line. Need packaging or ingredient/model.",
+        "source": "docs/content/b05-copy-black-rice-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005035",
+        "reason": "Увлажнение и осветление — общие эффекты нескольких сывороток: Glow Deep Rice + Alpha-Arbutin, Glow Propolis + Niacinamide и Light On Centella + Vita C. В Grace отсутствуют ингредиенты или имя линии.",
+        "source": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc005145",
+        "reason": "Grace describes a calming serum for couperose without a line, ingredient or volume. Retailers place both Moisture Serum and Calming Moisture Serum in that use category. Purpose alone cannot choose the model.",
+        "source": "docs/content/b05-copy-tail214-pyunkang-yul-proposals.json"
+      },
+      {
+        "productId": "gc000075",
+        "reason": "Night face balm has no line/fragrance; bothRose andCedar/Patchouli are real products.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc000081",
+        "reason": "Generic face cream has no line; several official creams exist.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc000644",
+        "reason": "13 shade and50g suggest Violet CC, but raw only cream, category skincare; brand also Color Combo13. Need CC/BB or full label before assigning specific line.",
+        "source": "docs/content/b05-copy-deoproce-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000889",
+        "reason": "Grace says whitening cream for all skin types and 200 ml, with no Extra Soft or other series. Extra Soft Whitening is a candidate, but volume and generic whitening purpose are insufficient to establish the exact line.",
+        "source": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000966",
+        "reason": "Generic hyaluronic-acid face cream100ml does not distinguish Super Aqua Cream from Premium Balancing Cream. The latter already has its separate explicit balancing Grace record.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc001291",
+        "reason": "Night anti-age balm lacks line/fragrance; cannot distinguishRose fromGold/Cedar/Patchouli.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc001946",
+        "reason": "Hyaluronic-acid moisturizing cream30ml does not distinguish Natural Moisturizing Factors + HA from + PhytoCeramides, whose official ingredients also include sodium hyaluronate. Need line or distinguishing ingredient/formula.",
+        "source": "docs/content/b05-copy-tail214-the-ordinary-proposals.json"
+      },
+      {
+        "productId": "gc003165",
+        "reason": "Raw ambiguously contains2%and4 in oneStandardvariant; distinct strengths not interchangeable. Need actualtube strength/barcode; cannot assign either or silently erase concentration.",
+        "source": "docs/content/b05-copy-expigment-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003168",
+        "reason": "Vitamin C face cream30ml gives no concentration or suspension/formula. Official23% + HA Spheres2% is only a candidate, not enough to distinguish historical30% silicone suspension or other vitamin C formulations.",
+        "source": "docs/content/b05-copy-tail214-the-ordinary-proposals.json"
+      },
+      {
+        "productId": "gc003199",
+        "reason": "Several screen/spray sunscreens for face/body/decollete with different SPF. Raw name lacks SPF/line/package; no exact model chosen.",
+        "source": "docs/content/b05-copy-bio-world-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003558",
+        "reason": "Milk plus two lip balms does not give balm scents or complete kit composition. Historical Glazing Kit also included Peptide Glazing Fluid; cannot assume omitted item or kit name.",
+        "source": "docs/content/b05-copy-rhode-proposals.json"
+      },
+      {
+        "productId": "gc003571",
+        "reason": "Only brand, lip-balm type and count4 are present. Flavours/shades, component sizes, kit name and year are missing; many four-piece assortments cannot be distinguished. No speculative kit selection or repetitive web search.",
+        "source": "docs/content/b05-copy-tail214-summer-fridays-proposals.json"
+      },
+      {
+        "productId": "gc003762",
+        "reason": "Brightening niacinamide cream 50 mL does not distinguish official Vita Niacinamide Dark Spot Cream from Vita Niacinamide Glow Capsule Cream, also 50 mL. Grace lacks capsule/texture/line details.",
+        "source": "docs/content/b05-copy-round-lab-proposals.json"
+      },
+      {
+        "productId": "gc004314",
+        "reason": "Official Centella Cream and Centella Soothing Cream both exist in75ml. Grace says nourishing centella cream without line qualifier; the purpose does not uniquely separate them.",
+        "source": "docs/content/b05-copy-tail214-skin1004-proposals.json"
+      },
+      {
+        "productId": "gc005066",
+        "reason": "Collagen moisturizing cream50ml matches Essential,3X andUltraX10; raw lacks identity beyond benefit/volume. Need full label.",
+        "source": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003452",
+        "reason": "Не указан тип или аромат средства для рук. В подтверждённом каталоге есть разные Hand Lotion и Hand Cream; 100 мл не выбирает между ароматами.",
+        "source": "docs/content/b05-copy-mea-proposals.json"
+      },
+      {
+        "productId": "gc002081",
+        "reason": "В Grace указано лишь «Средство для кожи вокруг глаз Vitex», без типа, серии, возраста, объёма и фото. Кремы, сыворотки и крем-гели разных серий не могут быть выбраны по этой записи.",
+        "source": "docs/content/b05-copy-vitex-proposals.json"
+      },
+      {
+        "productId": "gc002318",
+        "reason": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it.",
+        "source": "docs/content/b05-copy-a-h-c-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003722",
+        "reason": "Пептидный омолаживающий лифтинг-крем для век не содержит линии или специфического комплекса. Найдено точное описание 5 GF Eye Tox Cream, но официально есть Peptide 9 Aqua Essence Lifting Eye Cream с тем же общим типом и действием. 5 GF не подтверждён данными Grace.",
+        "source": "docs/content/b05-copy-medi-peel-proposals.json"
+      },
+      {
+        "productId": "gc000937",
+        "reason": "Generic honey sheet mask does not establish whether the item is specifically Real Manuka Honey Essence Mask; the Manuka qualifier must not be added by assumption.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc001062",
+        "reason": "Holy Land decants identify only mineral/cleansing-pore/brightening effects, without a named line or original mask title. Effects and50ml decant size do not determine the product.",
+        "source": "docs/content/b05-copy-tail214-holy-land-proposals.json"
+      },
+      {
+        "productId": "gc001885",
+        "reason": "Grace only identifies Sulwhasoo peel-off mask30ml. Official sources show Clarifying Mask and a newer Pore Purifying Peel-Off Mask. No line/edition or ingredient identifies which30ml mini; need packaging/source name.",
+        "source": "docs/content/b05-copy-tail214-sulwhasoo-proposals.json"
+      },
+      {
+        "productId": "gc001886",
+        "reason": "Grace only says night mask30ml. Official range includes Overnight Vitalizing Mask and Overnight Recharging Mask; neither line nor edition is in Grace. Mini size is not an identity bridge.",
+        "source": "docs/content/b05-copy-tail214-sulwhasoo-proposals.json"
+      },
+      {
+        "productId": "gc001938",
+        "reason": "Указана только маска для лица 65 мл. Официальный каталог содержит очищающую, тонизирующую, матирующую, ночную и другие маски; в Grace нет эффекта/состава/линии, выбирающих одну.",
+        "source": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001952",
+        "reason": "Pore-tightening cream mask100ml suggests Morocco Ghassoul Cream Pack, but Grace lacks its distinguishing ghassoul/clay/microgranules or line. Supplier candidate is100g, not proof by similar benefit; need label or full source title.",
+        "source": "docs/content/b05-copy-tail214-too-cool-for-school-proposals.json"
+      },
+      {
+        "productId": "gc003353",
+        "reason": "Указано только «Маска для лица». Для подтверждения полного имени отсутствуют: бренд; полное название линии; тип маски и отличительные свойства. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003373",
+        "reason": "Rorec fabric masks have no named ingredient, mask line or variant.",
+        "source": "docs/content/b05-copy-tail214-rorec-proposals.json"
+      },
+      {
+        "productId": "gc003678",
+        "reason": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient.",
+        "source": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003679",
+        "reason": "Grace specifies a night mask with a mini gadget50ml but omits the mask line and gadget type. A Cicalacto Exosome45 Sleeping Mask with LED and a Retinol Collagen Overnight Mask exist; generic night-mask wording does not prove which formula/device bundle is supplied.",
+        "source": "docs/content/b05-copy-tail214-p-calm-proposals.json"
+      },
+      {
+        "productId": "gc004460",
+        "reason": "Holy Land decants identify only mineral/cleansing-pore/brightening effects, without a named line or original mask title. Effects and50ml decant size do not determine the product.",
+        "source": "docs/content/b05-copy-tail214-holy-land-proposals.json"
+      },
+      {
+        "productId": "gc004468",
+        "reason": "Relaxing sheet mask is insufficient to distinguish standard Relaxing Jelly Mask (Smoke) from pH5.5 Jelly Mask Relaxing (Shoes). Both are externally described as relaxing; Grace lacks pH, ingredient or package design.",
+        "source": "docs/content/b05-copy-im-sorry-for-my-skin-proposals.json"
+      },
+      {
+        "productId": "gc004495",
+        "reason": "Revitalizing sheet mask could mean Revitalizing Jelly Mask or Real Calendula Revitalizing. Both use that descriptor; Grace has no calendula, jelly, packaging motif or other identifying feature.",
+        "source": "docs/content/b05-copy-im-sorry-for-my-skin-proposals.json"
+      },
+      {
+        "productId": "gc004883",
+        "reason": "Grace называет только тканевую маску для восстановления кожи. Это общий эффект, который не отличает Revitalizing Jelly Mask от Real Calendula Revitalizing. В Grace отсутствуют Jelly, Calendula, рисунок упаковки, ингредиент-маркер и исходная ссылка на продавца; совпадение русской фразы с заголовком Парфюм-Лидер не доказывает линию товара.",
+        "source": "docs/content/b05-copy-im-sorry-for-my-skin-proposals.json"
+      },
+      {
+        "productId": "gc004887",
+        "reason": "Grace называет только тканевую маску для сияния кожи. Это общий эффект, который не отличает pH5.5 Jelly Mask - Brightening от обычной Brightening Jelly Mask. В Grace отсутствуют pH5.5, Jelly, Disco, экстракт лотоса, рисунок упаковки и исходная ссылка. Штрихкод 8809511987549 совпадает только между внешними карточками производителя и продавца, но не известен для товара Grace; он не доказывает связь с Grace.",
+        "source": "docs/content/b05-copy-im-sorry-for-my-skin-proposals.json"
+      },
+      {
+        "productId": "gc005032",
+        "reason": "Generic collagen night mask without pack/line is compatible with Every Night Sleeping Pack and Water Full Moist Sleeping Mask sachets. Exact edition not established.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc005237",
+        "reason": "Holy Land decants identify only mineral/cleansing-pore/brightening effects, without a named line or original mask title. Effects and50ml decant size do not determine the product.",
+        "source": "docs/content/b05-copy-tail214-holy-land-proposals.json"
+      },
+      {
+        "productId": "gc003756",
+        "reason": "Grace указывает тканевые осветляющие патчи с витаминным комплексом без линии и количества. В официальном каталоге есть Pink Vita Brightening Eye Mask и 10 Day Vitamin Eye Mask - Brightening; оба подходят общему описанию. Нельзя выбрать серию по одному эффекту и витаминам.",
+        "source": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc004196",
+        "reason": "Found algae/niacinamide patches and separate hyaluronic patches. Raw says hyaluronic plus algae; no exact label or product code to establish combined model.",
+        "source": "docs/content/b05-copy-bioaqua-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004198",
+        "reason": "Одноразовые патчи. Для подтверждения полного имени отсутствуют: бренд; название линии; область применения и тип патчей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc000196",
+        "reason": "В исходном названии отсутствует линия: официально существуют KERATO-Skin Control, Anti-Age Renew Biopeel и ANY-Time Control для всех типов кожи, все по 100 мл. Фото и иной отличительный признак в Grace отсутствуют.",
+        "source": "docs/content/b05-copy-aravia-proposals.json"
+      },
+      {
+        "productId": "gc000197",
+        "reason": "Название «для жирной кожи» и 100 мл не различает OILY-Skin Control и Anti-Acne Renew Biopeel. Линия и форма пилинга в Grace не указаны; фото отсутствует.",
+        "source": "docs/content/b05-copy-aravia-proposals.json"
+      },
+      {
+        "productId": "gc000198",
+        "reason": "Название «для зрелой кожи» и 100 мл не различает REPAIR-Skin Control и Lifting Renew Biopeel. Линия и форма пилинга в Grace не указаны; фото отсутствует.",
+        "source": "docs/content/b05-copy-aravia-proposals.json"
+      },
+      {
+        "productId": "gc000621",
+        "reason": "Указано только «Пилинг для лица», 80 мл. У Compliment есть разные скатки/гоммажи и ингредиентные варианты этого объёма; в Grace отсутствуют тип пилинга, ингредиент и линия.",
+        "source": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000626",
+        "reason": "Grace указывает скатку с муцином улитки, но без линии. У производителя есть базовая омолаживающая скатка и SNAIL VITAL восстанавливающая скатка с муцином, обе 80 мл. Нет признака для выбора полного имени линии.",
+        "source": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000668",
+        "reason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+        "source": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000963",
+        "reason": "The original mentions both hyaluronic acid and collagen. The official catalogue has distinct Baking Powder Hyaluronic Acid Pore Scrub and Baking Powder Collagen Pore Scrub products; do not merge identities.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc001944",
+        "reason": "The Ordinary exfoliant only: acid, concentration, format and product line absent. Could refer to several peeling solutions, toners or powders. Need full supplier name or label.",
+        "source": "docs/content/b05-copy-tail214-the-ordinary-proposals.json"
+      },
+      {
+        "productId": "gc000591",
+        "reason": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode.",
+        "source": "docs/content/b05-copy-ciracle-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0246",
+        "reason": "Only poorly specified marketplace/social Gangster lotion listings; no manufacturer/model/name trustworthy enough to identify100/250pair. Need original label/manufacturer.",
+        "source": "docs/content/b05-copy-gangster-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc001154",
+        "reason": "Only sunscreen/brightening/anti-age effects are stated. Located BB and sun-block creams share these effects; Grace omits SPF, tinted/untinted form, line and key ingredient.",
+        "source": "docs/content/b05-copy-tail214-jigott-proposals.json"
+      },
+      {
+        "productId": "gc004383",
+        "reason": "Raw generic SPF sample lacks collagen/line/SPF number. Do not assign Collagen Bouncing from brand plus broad sunscreen type alone.",
+        "source": "docs/content/b05-copy-bliv-u-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004674",
+        "reason": "Найден солнцезащитный Pro Balance Biotics Clear Up Sun с пробиотиками, но точное сочетание веганского крема и продукта из неизвестного набора не подтверждено; у бренда также есть отдельный Pro Balance Comfort Sun Stick. Формат/издание исходного набора неизвестны, свойство vegan не перенесено по догадке.",
+        "source": "docs/content/b05-copy-dr-ceuracle-proposals.json"
+      },
+      {
+        "productId": "gc004683",
+        "reason": "Generic hyaluronic-acid sunscreen lacks exact line: Aqua Sun Cream, UV Shield Sun Block Cream and Water Tone Up Sun Cream are distinct manufacturer products.",
+        "source": "docs/content/b05-copy-farmstay-proposals.json"
+      },
+      {
+        "productId": "gc000109",
+        "reason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+        "source": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000130",
+        "reason": "Multiple firming kits exist with different contents; raw set lacks contents/model, so 7 Days or Resilient & Firm cannot be chosen.",
+        "source": "docs/content/b05-copy-allies-of-skin-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003572",
+        "reason": "«Набор бестселлеров с чаем комбуча» встречается как название Vegan Kombucha Tea Beginning Set, но Grace не задаёт ни число, ни типы средств, ни мини-формат. Не подтверждается конкретная комплектация Beginning Set только по рекламному обозначению.",
+        "source": "docs/content/b05-copy-dr-ceuracle-proposals.json"
+      },
+      {
+        "productId": "gc003595",
+        "reason": "Набор указан лишь как уход с глутатионом: неизвестны число средств, типы, мини/полноразмерный формат и версия. Найден Bio Intense Glutathione set, но его комплектация не подтверждена исходной карточкой.",
+        "source": "docs/content/b05-copy-medi-peel-proposals.json"
+      },
+      {
+        "productId": "gc003596",
+        "reason": "Snail face set raw lacks composition; several Black Snail Prestige/Royal kits differ in contents. Need kit list or boxbarcode.",
+        "source": "docs/content/b05-copy-dr-g-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003600",
+        "reason": "Full skincare routine kit has no contents, item count or edition. Rhode Kit and Barrier Set are different named routines; generic purpose does not choose one.",
+        "source": "docs/content/b05-copy-rhode-proposals.json"
+      },
+      {
+        "productId": "gc003621",
+        "reason": "Grace specifies a matcha pore-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "source": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003624",
+        "reason": "Grace specifies a snail mucin miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "source": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003626",
+        "reason": "Grace specifies a yuja tone-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "source": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003639",
+        "reason": "Four mini skincare products lacks component names or edition. Current Travel Set has six, Winter Skin Set five and The Rhode Kit four full routine products. Cannot transfer a named kit or infer historical contents.",
+        "source": "docs/content/b05-copy-rhode-proposals.json"
+      },
+      {
+        "productId": "gc003640",
+        "reason": "Мини-набор ухода не содержит линии, количества и типов средств. У бренда есть разные очищающие и Kombucha наборы; полный продукт/комплектация из Grace не устанавливаются.",
+        "source": "docs/content/b05-copy-dr-ceuracle-proposals.json"
+      },
+      {
+        "productId": "perf-0014",
+        "reason": "Grace Musk Kashmir has no concentration qualifier. Official EDP and documented Extrait de Parfum coexist; 100 ml and shared fragrance name do not establish which version this group contains. The separate explicitly EDP 1 ml Grace card is not evidence for this group.",
+        "source": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc000452",
+        "reason": "В Grace отсутствует название аромата для товара «Интерьерный парфюм аромат By Kaori 50 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc001299",
+        "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "perf-0122",
+        "reason": "Grace only states Montabaco and groups88/120ml. Official catalog distinguishes Montabaco Intensivo, Rio, Cuba and Aruba; original Montabaco edition/concentration is not established by this abbreviated name.",
+        "source": "docs/content/b05-copy-tail214-ormonde-jayne-proposals.json"
+      },
+      {
+        "productId": "perf-0141",
+        "reason": "Grace only names Trussardi Donna. Official catalogue has both Donna Eau de Parfum and Donna Eau de Toilette. Shared bottle sizes do not determine concentration; need label or exact supplier item.",
+        "source": "docs/content/b05-copy-tail214-trussardi-proposals.json"
+      },
+      {
+        "productId": "perf-0143",
+        "reason": "Grace Bright Crystal lacks concentration. Official licensor lists EDT and documents a new Bright Crystal Parfum in2024. The name and overlapping sizes do not distinguish these; need concentration on bottle/source.",
+        "source": "docs/content/b05-copy-tail214-versace-proposals.json"
+      },
+      {
+        "productId": "perf-0173",
+        "reason": "Указан только парфюм бренда и флакон 50 мл. Официально есть Rare Eau de Parfum и Rare Beginnings Eau de Parfum по 50 мл; исходная карточка не задаёт аромат или имя.",
+        "source": "docs/content/b05-copy-rare-beauty-proposals.json"
+      },
+      {
+        "productId": "gc004148",
+        "reason": "The original title identifies only the brand and generic perfume; fragrance identity absent.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "perf-0005",
+        "reason": "Grace says only Ajmal Shadow. Official sources show multiple Shadow names including Shadow II/02 and male/female listings; no sex, version number or pack identifier in Grace distinguishes the fragrance.",
+        "source": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "gc004153",
+        "reason": "«Цветочный» не определяет конкретный аромат. Есть исходный Honey Infused Hair Perfume Floral Edition (ныне Lavender Berry) и Floral Edition Wild Rose; обе цветочные версии доступны миниатюрами. Без полного названия/упаковки нельзя выбрать Lavender Berry только по общему описанию.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc000115",
+        "reason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+        "source": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0004",
+        "reason": "Cashmere Musc appears as Eau de Parfum on official Qatar source and Hair Mist on official KSA source. Grace's title/decant/bottle labels give no product type or concentration; the 100 ml size cannot distinguish them.",
+        "source": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "gc003819",
+        "reason": "Grace gives only Violet Musc decant 1 ml. Official product pages show Violet Musc Eau de Parfum and Violet Musc Hair Mist; a decant label does not establish which type was decanted.",
+        "source": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0009",
+        "reason": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity.",
+        "source": "docs/content/b05-copy-amouage-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0030",
+        "reason": "1872 Feminine and Masculine are distinct official fragrances; raw does not distinguish. Need bottle label or gender/model.",
+        "source": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0039",
+        "reason": "Sauvage has EDT, EDP, Parfum and Elixir with different concentration and note profiles. Grace supplies no concentration or edition; cannot assign precise RU type or note from one version.",
+        "source": "docs/content/b05-copy-dior-proposals.json"
+      },
+      {
+        "productId": "perf-0054",
+        "reason": "Official Baccarat Rouge540 is sold as both Eau de Parfum and Extrait de Parfum in the same35/70/200ml sizes present in Grace. Grace has no concentration, so the RU product type cannot be selected uniquely.",
+        "source": "docs/content/b05-copy-tail214-maison-francis-kurkdjian-proposals.json"
+      },
+      {
+        "productId": "gc003790",
+        "reason": "«Отливант Gisou 1ml» не содержит даже исходного продукта или аромата; категория парфюмерии не определяет его. У бренда несколько парфюмов для волос. Нельзя дополнить EN либо точное RU описание без установления исходного продукта.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "perf-0068",
+        "reason": "Official Oud for Greatness exists as EDP and hair perfume, including overlapping50ml sizes. Grace does not state product type and groups50/90ml bottles; a shared name alone cannot establish every grouped form.",
+        "source": "docs/content/b05-copy-tail214-initio-proposals.json"
+      },
+      {
+        "productId": "gc003897",
+        "reason": "Grace explicitly calls the men Eclat d’Arpege decant EDP, while the located exact Pour Homme listings identify EDT. The concentration conflict cannot be corrected by guessing or silently adopting EDT.",
+        "source": "docs/content/b05-copy-tail214-lanvin-proposals.json"
+      },
+      {
+        "productId": "perf-0093",
+        "reason": "Grace explicitly marks this Lattafa fragrance unidentified and records only bottle colour/oldSKU. Colour cannot establish fragrance identity.",
+        "source": "docs/content/b05-copy-tail214-lattafa-proposals.json"
+      },
+      {
+        "productId": "perf-0094",
+        "reason": "Grace explicitly marks this Lattafa fragrance unidentified and records only bottle colour/oldSKU. Colour cannot establish fragrance identity.",
+        "source": "docs/content/b05-copy-tail214-lattafa-proposals.json"
+      },
+      {
+        "productId": "perf-0117",
+        "reason": "Official Ganymede exists in EDP and Ganymede Extrait. Grace only records Ganymede with bottles30/100ml, with no concentration. The absence of Extrait in an abbreviated source name is not proof of EDP.",
+        "source": "docs/content/b05-copy-tail214-marc-antoine-barrois-proposals.json"
+      },
+      {
+        "productId": "perf-0132",
+        "reason": "Grace names Reckless Pour Femme without concentration or edition. Official current75ml EDP/Essence de Parfum is a candidate; volume alone does not establish that the source bottle is that edition rather than Reckless Parfum. Need bottle concentration or exact supplier item.",
+        "source": "docs/content/b05-copy-tail214-roja-parfums-proposals.json"
+      },
+      {
+        "productId": "perf-0142",
+        "reason": "Grace says Feminine without concentration or edition. Official catalogue calls the current item New Feminine Eau de Parfum, while a secondary listing uses Feminine for30/60/90. No exact Grace-to-edition bridge; sizes alone are insufficient. Need label or source product title.",
+        "source": "docs/content/b05-copy-tail214-trussardi-proposals.json"
+      },
+      {
+        "productId": "perf-0145",
+        "reason": "Grace Crystal Noir lacks concentration; EDT, EDP and Parfum versions exist under this name. Need bottle/source concentration, not an inference from50/90ml.",
+        "source": "docs/content/b05-copy-tail214-versace-proposals.json"
+      },
+      {
+        "productId": "perf-0146",
+        "reason": "Grace Eros lacks concentration; the retailer lists Eros EDT, EDP and Parfum separately with overlapping sizes. Need bottle/source concentration.",
+        "source": "docs/content/b05-copy-tail214-versace-proposals.json"
+      },
+      {
+        "productId": "perf-0152",
+        "reason": "Grace Black Opium has no concentration or edition. Current EDP candidate is confirmed, but the incomplete source name does not distinguish it from historical EDT and other Black Opium versions. Need bottle label/concentration before a specific RU type or note can be assigned.",
+        "source": "docs/content/b05-copy-tail214-yves-saint-laurent-proposals.json"
+      },
+      {
+        "productId": "perf-0157",
+        "reason": "Official current page names Bergamot, Green Tea, Sandalwood, Musk; Grace omits Musk. No explicit old-name alias found, so no formula/name equivalence inferred.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc004384",
+        "reason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+        "source": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004385",
+        "reason": "Grace explicitly states the Xiaomoxuan fragrance is unidentified; no scent/model or other identity feature is present.",
+        "source": "docs/content/b05-copy-tail214-xiaomoxuan-proposals.json"
+      },
+      {
+        "productId": "gc003628",
+        "reason": "Only four30ml hair/body mists are specified, with no fragrance numbers. At least two documented compositions fit: the Discovery Mist Set with59/62/68/91, and the Cheirosa Perfume Mist Set with40/59/62/68. Cannot transfer the composition of gc003568 to this separate product.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc003633",
+        "reason": "Five30ml mists do not identify a unique set. The current official Spritz & Sol contains62/91/59/40/48; an earlier Perfume Mist Discovery Set contains62/68/40/59/87. Grace provides no fragrance list or packaging to distinguish editions.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc003635",
+        "reason": "Не указаны имя парфюма и второй предмет набора. В имени Grace 5 мл, в варианте 10 мл; существуют Mini Rare Eau de Parfum Set, Rare Beginnings Mini Eau de Parfum Set и другие gift sets. Состав и выпуск не установлены.",
+        "source": "docs/content/b05-copy-rare-beauty-proposals.json"
+      },
+      {
+        "productId": "gc003467",
+        "reason": "Russian Lychee Lagoon label could not be tied conclusively to the English Lychee Beach campaign. A similarly scented current mist is insufficient evidence for the alias.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc004161",
+        "reason": "The source says only hair/body perfume mists at30ml, with no scent number and no number of bottles. Official30ml products exist for62,68,59,87 and others. It is not possible to determine whether this is one mini, an assortment or a gift set.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "parent-0256",
+        "reason": "Grace называет колбу-диффузор с 125/250 мл. Официальная страница описывает полные S/M наборы: пустая ёмкость, рефиллы и палочки. Не установлено, что Grace продаёт только пустую колбу или комплект; номер/исполнение отдельной ёмкости отсутствует.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000496",
+        "reason": "Grace содержит только палочки для диффузора. У производителя в S/M наборах разные длины и количества (25 см/10 и 30 см/12); отдельное исполнение палочек Grace неизвестно.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000497",
+        "reason": "В Grace отсутствует название аромата для товара «By Kaori рефил для диффузора». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000498",
+        "reason": "В Grace отсутствует название аромата для товара «Свеча By Kaori 160 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc002174",
+        "reason": "Verified fragrance name, but no matching product type in reviewed official English feed.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002175",
+        "reason": "Verified fragrance name, but no matching product type in reviewed official English feed.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc000412",
+        "reason": "В Grace отсутствует название аромата для товара «Ароматическое саше By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000531",
+        "reason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+        "source": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000834",
+        "reason": "Grace says only balancing shampoo, with no Hair 2 Love line, sea salt or intended normal/oily scalp. The retailer candidate fits the generic effect and volume but lacks a distinguishing Grace feature.",
+        "source": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc002208",
+        "reason": "MO is truncated and is not the verified official legacy name MOSS. No expansion inferred.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc004188",
+        "reason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "source": "docs/content/b05-copy-tail214-kerasys-proposals.json"
+      },
+      {
+        "productId": "gc004189",
+        "reason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "source": "docs/content/b05-copy-tail214-kerasys-proposals.json"
+      },
+      {
+        "productId": "gc004190",
+        "reason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "source": "docs/content/b05-copy-tail214-kerasys-proposals.json"
+      },
+      {
+        "productId": "parent-0275",
+        "reason": "Родитель объединяет 250 и 330 мл без названия линии. Официальный Honey Gloss Ceramide Therapy Hydrating Shampoo имеет 250 мл, а сохранённые карточки продавцов Honey Infused Hair Wash — 330 мл. Единая полная идентичность обоих вариантов не доказана; новая формула на всю карточку не переносится.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc004744",
+        "reason": "All-hair200ml applies to Original,Blush,Cherry,Fresh,Tropical etc; raw fragrance/line absent. Need package or SKU.",
+        "source": "docs/content/b05-copy-batiste-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000529",
+        "reason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+        "source": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002134",
+        "reason": "8022 Художественный cannot be equated to Fiction from translation similarity alone. Official Fiction conditioner exists, but this exact code/label link is not verified.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc003032",
+        "reason": "В исходном имени нет линии кондиционера. Текущий Honey Gloss Ceramide Therapy Hydrating Conditioner имеет 200 мл, но существовали Honey Infused Conditioner и карточки продавцов с переходным/смешанным описанием старой и новой линии. Объём сам по себе не доказывает поколение формулы; требуется название с упаковки.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc003466",
+        "reason": "Спрей-кондиционер 150 мл может относиться к Honey Infused Leave-In Conditioner либо к новому Honey Milk Active Repair Leave-In Conditioner Mist. Оба типа подтверждены официальными источниками; Grace не указывает поколение/линию.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc005058",
+        "reason": "Moisturizing conditioner with camellia450ml is not a distinct edition: listings include Premium Moist & Repair, EX Moist and other repairing moisturizers with camellia. Grace has no Premium/EX or exact line marker; need bottle/source product label.",
+        "source": "docs/content/b05-copy-tail214-tsubaki-proposals.json"
+      },
+      {
+        "productId": "gc002165",
+        "reason": "Verified fragrance name, but no matching product type in reviewed official English feed.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002559",
+        "reason": "Restoring tea-tree mask lacks Collagen versus Silky Smooth marker. Regional brand store lists both Tea Tree Hair Mask with collagen and Tea Tree Mask Silky Smooth. Ingredient/repair purpose do not choose one.",
+        "source": "docs/content/b05-copy-tail214-xiaomoxuan-proposals.json"
+      },
+      {
+        "productId": "gc002569",
+        "reason": "Repair mask with camellia180 identifies a candidate, but retailers show both Premium Repair Mask and Premium EX Repair Mask180 with the same general camellia/repair description. Grace has no EX or edition marker, and current wording does not prove a rename. Need label before choosing full product name.",
+        "source": "docs/content/b05-copy-tail214-tsubaki-proposals.json"
+      },
+      {
+        "productId": "gc003338",
+        "reason": "«Маска Питание» и 500 г не указывают актив/линию. Найдены разные маски с питательным назначением — Egg & Honey Intensive Nourishment и Egg Protein. Фото отсутствует; слово «питание» не позволяет выбрать ингредиенты или точное английское имя.",
+        "source": "docs/content/b05-copy-dabur-vatika-proposals.json"
+      },
+      {
+        "productId": "gc004386",
+        "reason": "Пробник 10 мл не определяет маску: у продавцов есть Honey Infused Hair Mask 10 мл и Honey Gloss Ceramide Therapy Hair Mask 10 мл. Официальный текущий sample не доказывает поколение пробника Grace; формулу не подставляем.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc001133",
+        "reason": "В Grace апельсин, жасмин, лимон. Найденный крем-спрей Jelai прямо обозначен апельсин, жасмин, ваниль. Связь между ароматами не подтверждена; лимон не заменён ванилью.",
+        "source": "docs/content/b05-copy-jelai-proposals.json"
+      },
+      {
+        "productId": "gc001145",
+        "reason": "В Grace разглаживающий крем апельсин, жасмин, лимон. Каталог содержит апельсин, жасмин, ваниль; точного источника с лимоном для крема не найдено. Аромат и тип не перенесены от спрея.",
+        "source": "docs/content/b05-copy-jelai-proposals.json"
+      },
+      {
+        "productId": "gc001939",
+        "reason": "Восстанавливающее масло для всех типов волос — общие свойства. Найдены EXTRA и EVERYDAY продукты; Grace не содержит линии и исходной маркировки. Название EXTRA не добавляется по сходному эффекту.",
+        "source": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc002517",
+        "reason": "Неизвестны даже точный тип (масло либо сыворотка), актив и линия. 400 мл совместимы с Enriched Coconut Hair Oil, но объём не доказывает эту идентичность; фото отсутствует.",
+        "source": "docs/content/b05-copy-dabur-vatika-proposals.json"
+      },
+      {
+        "productId": "gc003377",
+        "reason": "Масло 20 мл неоднозначно: официально одновременно существуют Honey Infused Hair Oil 20 мл и Honey Gloss Collagen Drops Hair Oil 20 мл, в том числе в одном Honey Hair Oil Duo. Grace не содержит названия линии; одинаковый тип и объём не определяют продукт.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc003667",
+        "reason": "Grace states only overnight repairing hair serum. Snail Sleeping Hair/Clinic Ampoule is a candidate but Grace does not state snail, product line or original title. Do not select the named snail formula merely from overnight repair purpose.",
+        "source": "docs/content/b05-copy-tail214-la-dor-proposals.json"
+      },
+      {
+        "productId": "gc003579",
+        "reason": "Grace identifies only a hair-restoration set. It gives no component list, item count or numbered MASIL line; multiple shampoo/mask sets can fit, so no complete set name is established.",
+        "source": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc003599",
+        "reason": "Набор для окраски волос. Для подтверждения полного имени отсутствуют: бренд; модель набора; состав: инструменты либо красящие средства. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003632",
+        "reason": "Три дымки по 15 мл не определяют ароматы и выпуск набора. Текущий Glazed Scents Trio Bundle содержит Vanilla Glaze, Sticky Toffee и Milky Mocha; ни один из этих ароматов не указан в Grace. Нельзя присвоить имя этого набора только по количеству и объёму.",
+        "source": "docs/content/b05-copy-gisou-proposals.json"
+      },
+      {
+        "productId": "gc000078",
+        "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc000751",
+        "reason": "The source says only foaming shower oil, 250 ml. The legacy catalogue has five different oils of that type and size: Nutrition, Rejuvenation, Relaxation, Moisturizing and Restoration. There is no image or identifying code in Grace. Cannot choose Nutrition or Restoration by elimination from neighbouring rows.",
+        "source": "docs/content/b05-copy-ecolab-proposals.json"
+      },
+      {
+        "productId": "gc001225",
+        "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "parent-0304",
+        "reason": "MO is truncated and is not the verified official legacy name MOSS. No expansion inferred.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002105",
+        "reason": "No verified exact scent/type identity; short or numeric-only names are not expanded by similarity.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002107",
+        "reason": "No verified exact scent/type identity; short or numeric-only names are not expanded by similarity.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002733",
+        "reason": "Grace says only yellow shower sponge. Sources include a massage sponge and a mesh sponge; exact model is not identifiable from this label.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc002734",
+        "reason": "Grace says raspberry shower sponge. A set heading uses raspberry while its own contents text says pink; this contradiction is not sufficient identity evidence.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc000499",
+        "reason": "В Grace отсутствует название аромата для товара «Твердое мыло By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc002129",
+        "reason": "Grace says Дубовый мох only. Official product is Дубовый мох, Амбра; missing scent term is not silently added.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002131",
+        "reason": "Green Tea / 4444 liquid soap not found as a concrete exact product in reviewed sources; Green Tea/Aloysia and other longer scent names are distinct.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002132",
+        "reason": "No verified exact scent/type identity; short or numeric-only names are not expanded by similarity.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002192",
+        "reason": "Grace says Кедр, Сандал, Амбра; no exact soap identity verified. The official legacy Cedarwood, Sandalwood, Amber, Patchouli has an additional term.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc003534",
+        "reason": "Мыло с маслом змеи, 3 в 1. Для подтверждения полного имени отсутствуют: бренд или производитель; линия мыла; маркировка упаковки: ингредиент и эффект не уникальны. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc001533",
+        "reason": "«Роза» обозначает форму бомбочки и встречается как минимум у Sweet Champagne и Perfect Rose. В Grace аромат отсутствует; нельзя выбрать точное имя линейки по форме.",
+        "source": "docs/content/b05-copy-mea-proposals.json"
+      },
+      {
+        "productId": "gc002495",
+        "reason": "Mixed all-varieties bath bombs; no fragrance, line, barcode or exact model. A single confirmed product name cannot represent all kinds.",
+        "source": "docs/content/b05-copy-cafe-krasoty-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc001150",
+        "reason": "Точный скраб для тела с чёрным перцем, амброй и нероли не найден. У бренда подтверждены крем-баттер и жидкое мыло с этим ароматом, а скрабы — с табаком и шафраном. Название нельзя перенести с другого типа или аромата.",
+        "source": "docs/content/b05-copy-jelai-proposals.json"
+      },
+      {
+        "productId": "gc002177",
+        "reason": "No verified exact scent/type identity; short or numeric-only names are not expanded by similarity.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002181",
+        "reason": "Verified fragrance name, but no matching product type in reviewed official English feed.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc004649",
+        "reason": "Wokali avocado body scrub is sold in several formats including Sherbet Body Scrub and a generic collagen/vitaminE scrub. Grace provides no model, texture/line, size or package. Ingredient and body-scrub type alone do not identify the full product.",
+        "source": "docs/content/b05-copy-tail214-wokali-proposals.json"
+      },
+      {
+        "productId": "gc004650",
+        "reason": "Скраб для тела с авокадо. Для подтверждения полного имени отсутствуют: бренд; название линии; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc000083",
+        "reason": "Generic body lotion has no scent; official catalogue hasmultiple scents.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "parent-0307",
+        "reason": "В Grace отсутствует название аромата для товара «Крем для тела By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc001120",
+        "reason": "Исходник называет крем для тела И ВОЛОС. У того же аромата существуют отдельные крем для волос и крем для рук/тела; общего средства для тела и волос не подтверждено. Требуется уточнение типа по упаковке.",
+        "source": "docs/content/b05-copy-jelai-proposals.json"
+      },
+      {
+        "productId": "gc001554",
+        "reason": "Не указан аромат и даже точный тип крема/лосьона. Каталог содержит несколько Body Milk, Body Souffle и Bronzing Body Milk; объём 300 мл не определяет линию.",
+        "source": "docs/content/b05-copy-mea-proposals.json"
+      },
+      {
+        "productId": "parent-0322",
+        "reason": "Grace says Дубовый мох only. Official product is Дубовый мох, Амбра; missing scent term is not silently added.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "parent-0323",
+        "reason": "No verified exact scent/type identity; short or numeric-only names are not expanded by similarity.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc003494",
+        "reason": "The Grace description lotion/milk62,400ml fits two current official products: Body Badalada Vitamin-Infused Lotion and Limited Edition Body Badalada Daily Glow Lotion. Both carry Cheirosa62 and400ml. There is no subline name, shimmer clue or photo to choose a formula/edition.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc003497",
+        "reason": "Existing label says cream or body lotion without a fragrance/line. Multiple current named products fit; no exact identity.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc003508",
+        "reason": "Grace identifies only Apricot body moisturizer, while located products specify the two-part scent Apricot & Clementine. Grace omits Clementine and has no packaging/model evidence establishing the shortened alias; the missing scent half is not invented.",
+        "source": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc002169",
+        "reason": "Grace says Дубовый мох only; no exact body-oil label verified. Do not copy the full Oakmoss & Amber name from a cream.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc002170",
+        "reason": "Verified fragrance name, but no matching product type in reviewed official English feed.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "parent-0328",
+        "reason": "В Grace отсутствует название аромата для товара «Крем для рук By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc001936",
+        "reason": "В Grace ламеллярный крем для рук 65 мл без аромата/линии. Официальные обычный крем и VIRGIN имеют ламеллярную структуру, такой объём и увлажняющее питание; есть также XX. Нельзя выбрать одно полное имя.",
+        "source": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc002147",
+        "reason": "Grace says Дубовый мох only. Official product is Дубовый мох, Амбра; missing scent term is not silently added.",
+        "source": "docs/content/b05-copy-zielinski-proposals.json"
+      },
+      {
+        "productId": "gc003147",
+        "reason": "Крем для рук 30 мл не содержит аромата/линии. Официально есть Ginger Verveine и базовый крем Tobacco Pepper Vanilla того же объёма; в региональном каталоге также BLANC MUSK. Конкретный продукт не определяется общим типом.",
+        "source": "docs/content/b05-copy-pusy-proposals.json"
+      },
+      {
+        "productId": "gc003149",
+        "reason": "Абрикосовый крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003150",
+        "reason": "Банановый крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003152",
+        "reason": "Клубничный крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003313",
+        "reason": "Both plain alcohol SafSu hand lotion and a lavender-oil alcohol lotion are listed in45ml. Grace has no scent/edition, so the exact full name cannot be chosen from alcohol/type/volume alone.",
+        "source": "docs/content/b05-copy-tail214-safsu-proposals.json"
+      },
+      {
+        "productId": "gc003616",
+        "reason": "Rorec hand cream set gives five items but no individual scents/ingredients, model or edition.",
+        "source": "docs/content/b05-copy-tail214-rorec-proposals.json"
+      },
+      {
+        "productId": "gc002436",
+        "reason": "Биогель для пяток. Для подтверждения полного имени отсутствуют: бренд; полное название линии; тип/маркировка продукта: общее название используется разными производителями. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004833",
+        "reason": "Foot file candidates differ in abrasive/handle/model; raw only generic heel grater, no identifying model or image.",
+        "source": "docs/content/b05-copy-camillen-60-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000080",
+        "reason": "Grace gives an abbreviated fragrance only (Musk/Amber orMusk/Vanilla). The official product includes another note; an explicit alias or matching packaging is still required. Do not silently addSandalwood/Incense.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc000758",
+        "reason": "The source says only children care product, 250 ml and does not specify even its product type. The legacy children range includes shampoo, 2-in-1 shampoo-gel and bath foam at 250 ml. No image or identifying code supports choosing bath foam merely because other child products already exist in Grace.",
+        "source": "docs/content/b05-copy-ecolab-proposals.json"
+      },
+      {
+        "productId": "gc000220",
+        "reason": "Numerous numbered gift sets with different contents; raw has no number or components.",
+        "source": "docs/content/b05-copy-beauterica-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc001051",
+        "reason": "Three miniature body lotions are stated, but Grace gives no scents, set name or edition. Multiple Hempz trios exist and item count does not identify their contents.",
+        "source": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001278",
+        "reason": "Miniatures8ml does not identify product type, fragrance orset composition.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc001290",
+        "reason": "Hammam-Ayurveda combination does not uniquelyidentify set; plainHammam andAyurvedic sets are separate.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc001871",
+        "reason": "Body set 40 / red identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc001873",
+        "reason": "Body set 62 / orange identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc001874",
+        "reason": "Body set 68 / pink identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc001875",
+        "reason": "Body set 59 / purple identifies the scent family but not a unique set. The manufacturer sells distinct sets/bundles in this same scent; Grace has no product count, component types/sizes, Jet Set name or image. Colour and scent alone do not prove Jet Set composition.",
+        "source": "docs/content/b05-copy-soldejaneiro-proposals.json"
+      },
+      {
+        "productId": "gc002213",
+        "reason": "Advent calendar edition/year not identified; same general journey wording spansdifferent editions.",
+        "source": "docs/content/b05-copy-saba-proposals.json"
+      },
+      {
+        "productId": "gc004325",
+        "reason": "Gift set Orange Reddy Go has no set number or contents in the existing label; multiple editions cannot be distinguished.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc004326",
+        "reason": "Gift set Hanna Banana has no set number or contents in the existing label; multiple editions cannot be distinguished.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc001175",
+        "reason": "Only the packaging/accessory type is recorded. Design, dimensions, material and product model are absent; no unique Kamali item can be selected.",
+        "source": "docs/content/b05-copy-tail214-kamali-proposals.json"
+      },
+      {
+        "productId": "gc003105",
+        "reason": "Косметичка с обозначением 2022-14. Для подтверждения полного имени отсутствуют: производитель или поставщик, которому принадлежит код 2022-14; подтверждённая карточка этой модели; материал/размер или маркировка для сверки. Поиск точного обозначения 2022-14 вместе с типом косметички не нашёл карточку модели. Результаты содержали даты и посторонние торговые документы; соответствие не установлено.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003106",
+        "reason": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference.",
+        "source": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003107",
+        "reason": "Cosmetic bag has no material, color, size or model. Mini Bubble Bag, full Bubble Bag bundled with kit and Carry Case are distinct products.",
+        "source": "docs/content/b05-copy-rhode-proposals.json"
+      },
+      {
+        "productId": "gc003108",
+        "reason": "White cosmetic bag has no model, material, dimensions or edition. Multiple Dior gift and canvas pouches share this color/type; generic translation would not verify the full product identity.",
+        "source": "docs/content/b05-copy-dior-proposals.json"
+      },
+      {
+        "productId": "gc003114",
+        "reason": "Косметички, указана страна Китай. Для подтверждения полного имени отсутствуют: бренд или производитель; модель косметички; материал, форма и размер. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "parent-0330",
+        "reason": "The compact case is identified only by Gold/White colours. Colour does not establish case model or edition.",
+        "source": "docs/content/b05-copy-tail214-jane-iredale-proposals.json"
+      },
+      {
+        "productId": "gc001815",
+        "reason": "Brush 06 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+        "source": "docs/content/b05-copy-shik-proposals.json"
+      },
+      {
+        "productId": "gc001816",
+        "reason": "Brush 07 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+        "source": "docs/content/b05-copy-shik-proposals.json"
+      },
+      {
+        "productId": "gc001817",
+        "reason": "Brush 09 has only a number and brand in Grace. SHIKstudio and Natalya SHIK brush series coexist; no material, shape or line to select the full model name.",
+        "source": "docs/content/b05-copy-shik-proposals.json"
+      },
+      {
+        "productId": "gc001960",
+        "reason": "Grace says lip brush №14, while the branded catalog labels F14 Precise Smudge Brush and the retailer catalog assigns lip brush to F17. No exact source supports the combination lip brush +14, so neither number nor purpose is corrected.",
+        "source": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc002761",
+        "reason": "Двустороннюю кисть для контурирования нельзя однозначно назвать: официально доступны Hollywood Complexion Brush и Super Nudes Shapewear Brush. Grace не описывает форму концов и не содержит фото/модели.",
+        "source": "docs/content/b05-copy-charlotte-tilbury-proposals.json"
+      },
+      {
+        "productId": "gc002992",
+        "reason": "Brand sells many different brushes CR01/02/03/05 etc; raw only says brush. Need brush number/photo or intended use.",
+        "source": "docs/content/b05-copy-chichodo-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002996",
+        "reason": "SABBI brow brush lacks a model number and shape/material details.",
+        "source": "docs/content/b05-copy-tail214-sabbi-proposals.json"
+      },
+      {
+        "productId": "gc003002",
+        "reason": "Rivaj brush lacks model number, purpose, shape and series.",
+        "source": "docs/content/b05-copy-tail214-rivaj-proposals.json"
+      },
+      {
+        "productId": "gc003003",
+        "reason": "В Grace указана кисть 06 без назначения, формы и точного имени. Официальный каталог содержит несколько разных кистей; код 06 не удалось связать с конкретной моделью. Результат поиска с №6 относился к другой марке и не принят.",
+        "source": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc003005",
+        "reason": "Кисть для масок 2 в 1, «мишка». Для подтверждения полного имени отсутствуют: бренд; модель; конструкция и материал обеих сторон. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003007",
+        "reason": "Кисть для масок, явно указано отсутствие штрихкода. Для подтверждения полного имени отсутствуют: бренд или производитель; модель кисти; иная маркировка или исходная карточка поставщика. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003009",
+        "reason": "Кисть для окраски волос. Для подтверждения полного имени отсутствуют: бренд; модель; форма/материал или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003609",
+        "reason": "Набор кистей в тубе. Для подтверждения полного имени отсутствуют: бренд; модель набора; число и назначение кистей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003642",
+        "reason": "Набор спонжей 1+1. Для подтверждения полного имени отсутствуют: бренд; модель набора; вид и назначение каждого спонжа. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004702",
+        "reason": "Каплевидный спонж без названия модели может быть новым Soft Touch Makeup Blending Sponge; также подтверждён прежний Liquid Touch Multi-Tasking Sponge. Упаковки или модели Grace нет, явной официальной связи переименования не найдено. Не присваивается новое имя только по общей форме.",
+        "source": "docs/content/b05-copy-rare-beauty-proposals.json"
+      },
+      {
+        "productId": "gc004705",
+        "reason": "Jane Iredale powder sponge lacks its model, material or shape. A generic sponge label does not establish Flocked versus other applicators.",
+        "source": "docs/content/b05-copy-tail214-jane-iredale-proposals.json"
+      },
+      {
+        "productId": "gc004707",
+        "reason": "Спонж для кистей. Для подтверждения полного имени отсутствуют: бренд; модель; уточнение назначения/конструкции очистителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004708",
+        "reason": "Grace называет спонж 06. Официально найден Major Skin 5-In-1 Blending Sponge, но код 06 в его имени/данных не подтверждён, а формы или фото Grace нет. Код не удаляется по догадке, соответствие остаётся открытым.",
+        "source": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc004710",
+        "reason": "Спонж для макияжа в баночке. Для подтверждения полного имени отсутствуют: бренд; модель спонжа; форма, материал и состав упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004711",
+        "reason": "Мини-спонж для макияжа. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004712",
+        "reason": "Один спонж для умывания. Для подтверждения полного имени отсутствуют: бренд; модель; материал и форма. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004713",
+        "reason": "Два спонжа для умывания. Для подтверждения полного имени отсутствуют: бренд; модель набора; материал и форма спонжей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004714",
+        "reason": "Спонж с обозначением «медуза». Для подтверждения полного имени отсутствуют: бренд; модель; назначение и материал: внешний образ не уникален. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004715",
+        "reason": "Два спонжа-пуфа без формы/модели не определяются: найден прямоугольный 8001 и отдельный набор 7203 по два изделия. Форму и номер нельзя добавить из одного похожего товара.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc002824",
+        "reason": "Сумочное зеркало. Для подтверждения полного имени отсутствуют: бренд; модель; форма/конструкция или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004400",
+        "reason": "Буква «а» не содержит номера модели пинцета. В каталоге много разных A-моделей; марка и тип не выбирают полное имя.",
+        "source": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004992",
+        "reason": "Розовая двойная точилка. Для подтверждения полного имени отсутствуют: бренд; модель; маркировка: цвет и число отверстий недостаточны. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002516",
+        "reason": "Варежка кесса. Для подтверждения полного имени отсутствуют: бренд или производитель; модель/линия; материал и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003094",
+        "reason": "Корейская массажная мочалка в рулоне. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал и размер: страна не является брендом. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003515",
+        "reason": "Generic bath accessory does not identify a product type/model.",
+        "source": "docs/content/b05-copy-dolcemilk-proposals.json"
+      },
+      {
+        "productId": "gc003517",
+        "reason": "Мочалка-полотенце, указана Корея. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал и размер. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004135",
+        "reason": "Инструмент уно. Для подтверждения полного имени отсутствуют: бренд; модель; форма рабочих концов и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc005297",
+        "reason": "Щётка для сухого массажа 2 в 1. Для подтверждения полного имени отсутствуют: бренд; модель; конструкция двух функций и материал щетины. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc005298",
+        "reason": "Щётка для сухого массажа из натурального кактуса без ручки. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; форма/размер или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc005299",
+        "reason": "Щётка для сухого массажа из натурального кактуса с ручкой. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; форма/размер ручки или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc005300",
+        "reason": "Средняя щётка для сухого массажа из натурального кактуса. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; точные размеры/форма или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc003641",
+        "reason": "Набор гуаша и роллера, заявлен натуральный кварц. Для подтверждения полного имени отсутствуют: бренд; модель набора; форма инструментов и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004511",
+        "reason": "Роллер из натурального камня. Для подтверждения полного имени отсутствуют: бренд; модель; вид камня и конструкция. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004655",
+        "reason": "Гуаша из натурального камня. Для подтверждения полного имени отсутствуют: бренд; модель; вид камня и форма скребка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004656",
+        "reason": "Стеклянный гуаша. Для подтверждения полного имени отсутствуют: бренд; модель; форма и маркировка скребка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc001092",
+        "reason": "Не указаны цвет, размер, ручка или характер зубьев. В каталоге есть Supercomb, Mini Supercomb и другие гребни; общее слово «гребень» не определяет модель.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001093",
+        "reason": "Точный бирюзовый гребень найден как Small Supercomb Fluo Turquoise, но Grace не указывает размер или модель. Официальный Supercomb имеет также разные бирюзовые оттенки; модель не доказана.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001094",
+        "reason": "У продавца одновременно есть Fashioncomb Синий и Mini Supercomb Синий. Тип+цвет не выбирает между разными конструкциями; фотографии и модели Grace нет.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001095",
+        "reason": "В источниках фиолетовым гребнем называют и J Brush, а у Supercomb/Mini Supercomb есть lilac. Нельзя приравнять фиолетовый к lilac или выбрать конструкцию по цвету.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001096",
+        "reason": "«Круглая» может означать плоскую Mini Superbrush или цилиндрический брашинг. Найдена розовая Mini, но не доказаны форма и светлый оттенок конкретной Grace; диаметра и фото нет.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001098",
+        "reason": "Найдена чёрная круглая термическая Spiral SP512C-ALM и чёрная Mini Superbrush. Слова «круглая щётка» не выбирают плоскую компактную или цилиндрическую модель.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001097",
+        "reason": "Исходная формулировка «Черный-Корпус Фиолетовый» неоднозначна по расположению цвета. Найдена Superbrush Small black/purple, но это не доказывает круглую форму и модель Grace.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001075",
+        "reason": "Найдены бежевые обычная щётка, Superbrush beige/white и щётка-брашинг. Grace не сообщает модель и второй цвет; совпадение бежевого не доказывает полное имя.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001099",
+        "reason": "Продавец даёт такое же общее имя «Щётка для волос белый+фиолетовый», но не модель. Это подтверждает лишь перевод типа+цвета, не полное коммерческое имя.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001100",
+        "reason": "Официальные Superbrush и Superbrush small имеют Bianco/nero. Размер и форма Grace отсутствуют, поэтому модель выбрать невозможно.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001101",
+        "reason": "Официальные Superbrush и Superbrush small имеют Azzurro/rosa fluo. Grace не определяет модель и не подтверждает флуоресцентную версию; цвет сам по себе недостаточен.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001076",
+        "reason": "Официальные Superbrush и Superbrush small имеют Giallo/arancio fluo. Размер и модель Grace не указаны; название конкретной щётки не установлено.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001102",
+        "reason": "Продавец подтверждает малиново-голубую Superbrush the Original, а официальный каталог показывает Fucsia/azzurro fluo у обычной и Small. Нельзя выбрать модель по одинаковой паре цветов.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001104",
+        "reason": "Оранжевый присутствует у Superbrush, Small и Mini; у Grace нет размеров или формы. Полное имя модели не подтверждено.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001103",
+        "reason": "Точное сочетание «оранжевый-фиолетовый» не найдено. Arancio/fucsia fluo у производителя и оранжево-розовые у продавцов не приравнены к фиолетовому. Модель неизвестна.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001105",
+        "reason": "Официальный каталог содержит Rosa/riccio bianco у Superbrush и Small; Grace не указывает модель и размер. Цветовое совпадение не выбирает продукт.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001106",
+        "reason": "Точное обозначение Sapphire/Yellow или «сапфир-жёлтый» не найдено. Голубой/жёлтый в общей палитре не принят как доказанный синоним сапфирового; модель не установлена.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001107",
+        "reason": "Есть точная карточка светло-розовой/белой Superbrush 93SP226RSA, но официальный Rosa chiaro/bianco также присутствует у Small. В Grace отсутствует различающий размер или код.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001108",
+        "reason": "Официальная палитра обеих Superbrush содержит Blu/azzurro fluo и Blu scuro/azzurro fluo. В Grace нет модели и точной тёмной/неоновой версии; не выбирается по похожему цвету.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001109",
+        "reason": "Lilla tinta unita встречается у Superbrush и Small; модель и размер Grace неизвестны. Присваивать Superbrush без уточнения нельзя.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001077",
+        "reason": "Найдена точная пара цветов в Superbrush Small 86SP234 LIL. Grace не указывает Small или код; цвет не доказывает конкретную модель, общий перевод остаётся provisional.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc001110",
+        "reason": "Найдена Small black/purple, а у производителя также Corpo nero/fucsia. Без модели и фото Grace нельзя выбрать вариант или объявить purple/fuchsia тождественными.",
+        "source": "docs/content/b05-copy-janeke-proposals.json"
+      },
+      {
+        "productId": "gc004478",
+        "reason": "Точная маркировка 204 В/B не подтверждена источником. Число 204 встречается как цена у других расчёсок, что не является номером модели; нельзя переносить название другого гребня.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004480",
+        "reason": "Найден Meizer Гребень 2182, но точная модель 2182-2 из Grace не подтверждена. Суффикс может различать исполнение; 2182 без суффикса не объявляется тем же продуктом.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004484",
+        "reason": "Общее название расчёски не содержит формы, модели или размера. В источниках есть массажные 6015/6139, продувные 6000/6163, гребни; полное имя не определяется.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004485",
+        "reason": "Массажный тип не определяет модель: как минимум 6015, 2288 H-H, 6139 и 6111 имеют этот тип. Номер/размер/наличие зеркала Grace неизвестны.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004486",
+        "reason": "У брашинга отсутствуют диаметр, материал щетины и номер модели. Наличие круглой продувной расчёски 42 мм в каталоге не позволяет назначить её неизвестному брашингу.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004487",
+        "reason": "Детская расчёска квадратной формы. Для подтверждения полного имени отсутствуют: бренд; модель; тип зубьев/щетины или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004488",
+        "reason": "Детская расчёска «мишка». Для подтверждения полного имени отсутствуют: бренд; модель; тип зубьев/щетины или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004490",
+        "reason": "Массажная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004491",
+        "reason": "Расчёска «палочка». Для подтверждения полного имени отсутствуют: бренд; модель; конструкция и назначение. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004492",
+        "reason": "Зелёный цвет и продувной тип встречаются у разных моделей. Найден LY-006 и отдельная зелёно-сиреневая вентиляционная серия Эко; модель Grace неизвестна. Цвет не используется как достаточное доказательство полного имени.",
+        "source": "docs/content/b05-copy-meizer-proposals.json"
+      },
+      {
+        "productId": "gc004493",
+        "reason": "Чёрная складная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004494",
+        "reason": "Стандартная чёрная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004738",
+        "reason": "Сумочная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; конструкция: складная или цельная, тип зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc000672",
+        "reason": "У резинок не указаны серия, цвет, модель или количество. Официальный каталог содержит разные Ice Cream/Lollipop Bobbles и мини-упаковки. Общее название аксессуара не выбирает конкретный продукт.",
+        "source": "docs/content/b05-copy-eatmy-proposals.json"
+      },
+      {
+        "productId": "gc002402",
+        "reason": "The bow headband lacks a model, material, colour or identifiable product line.",
+        "source": "docs/content/b05-copy-tail214-omg-proposals.json"
+      },
+      {
+        "productId": "gc004320",
+        "reason": "Повязка с бантиком. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал/маркировка: декор не уникален. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002785",
+        "reason": "Розовый дорожный набор флаконов. Для подтверждения полного имени отсутствуют: бренд; модель набора; число, материал и типы флаконов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002010",
+        "reason": "Slowing hair growth is shared by Velvet Express Depilator and Delicate cream titles. Grace has neither line marker nor distinguishing additional benefit; same100ml is not enough. Need full label to choose a complete product name.",
+        "source": "docs/content/b05-copy-tail214-velvet-proposals.json"
+      },
+      {
+        "productId": "gc002549",
+        "reason": "Depilatory wax is named without its physical form, line, scent or model.",
+        "source": "docs/content/b05-copy-tail214-konsung-proposals.json"
+      },
+      {
+        "productId": "gc002550",
+        "reason": "Гранулированный воск, банка 400 г. Для подтверждения полного имени отсутствуют: бренд; линия воска; тип/аромат или маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002551",
+        "reason": "Гранулированный воск, пакет 300 г. Для подтверждения полного имени отсутствуют: бренд; линия воска; тип/аромат или маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002552",
+        "reason": "Баночный воскоплав. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; маркировка корпуса/производителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002553",
+        "reason": "Набор с баночным воскоплавом. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; состав набора и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002554",
+        "reason": "Картриджный воскоплав. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; тип конструкции и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002781",
+        "reason": "Sensitive-skin depilator100ml appears in Velvet Express, Delicate and sensitive/bikini variants. Grace only gives purpose, no exact line or formula. Need package/source name; no inferred Delicate or ingredient.",
+        "source": "docs/content/b05-copy-tail214-velvet-proposals.json"
+      },
+      {
+        "productId": "gc004338",
+        "reason": "Depilation strips are named without waxed/unwaxed form, dimensions, body area or product model.",
+        "source": "docs/content/b05-copy-tail214-keyan-proposals.json"
+      },
+      {
+        "productId": "gc004339",
+        "reason": "Полоски для депиляции с обозначением 0618. Для подтверждения полного имени отсутствуют: производитель или поставщик, которому принадлежит код 0618; подтверждённая карточка полосок с этим кодом; тип полосок, материал/пропитка и упаковка. Полоски для депиляции с точным обозначением 0618 не найдены. Совпадение номера с RuNail RU-0618 относится к ножницам, а с Nice View 0618 — к жидким теням; оба типа не соответствуют исходной карточке.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004600",
+        "reason": "Указаны только средство для депиляции и 150 г. У производителя есть по меньшей мере пасты «Натуральная» и «Медовая» в картридже такого размера. Тип, линия и название Grace неизвестны; фото отсутствует.",
+        "source": "docs/content/b05-copy-aravia-proposals.json"
+      },
+      {
+        "productId": "gc000411",
+        "reason": "В Grace отсутствует название аромата для товара «Автопарфюм ароматизатор для автомобиля By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "source": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc001174",
+        "reason": "Only the packaging/accessory type is recorded. Design, dimensions, material and product model are absent; no unique Kamali item can be selected.",
+        "source": "docs/content/b05-copy-tail214-kamali-proposals.json"
+      },
+      {
+        "productId": "gc001204",
+        "reason": "Only the packaging/accessory type is recorded. Design, dimensions, material and product model are absent; no unique Kamali item can be selected.",
+        "source": "docs/content/b05-copy-tail214-kamali-proposals.json"
+      },
+      {
+        "productId": "gc001555",
+        "reason": "Подтверждена только категория подарочного пакета. В каталоге есть разные пронумерованные Paper Bag 1/2/3/4/5 с разными рисунками и цветами; Grace не указывает эти признаки. Общее Gift Bag не является полным названием конкретного товара.",
+        "source": "docs/content/b05-copy-mea-proposals.json"
+      },
+      {
+        "productId": "gc004043",
+        "reason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+        "source": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004136",
+        "reason": "Палочки для воска. Для подтверждения полного имени отсутствуют: бренд или производитель; модель/наименование поставщика; материал и размер палочек. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002827",
+        "reason": "Generic Siwak-F toothpaste80g does not specify range/flavour or origin. Sources include Indonesian SiwakF and a separate Saudi catalog with adult/junior/flavoured versions; brand and weight alone do not establish which exact version is stocked.",
+        "source": "docs/content/b05-copy-tail214-siwak-f-proposals.json"
+      },
+      {
+        "productId": "gc002836",
+        "reason": "Grace specifies Siwak-F toothpaste with a gift brush but gives neither paste version/flavour nor brush model or a named bundle. No exact bundle source was located; do not attach a current standard toothpaste or invent brush contents.",
+        "source": "docs/content/b05-copy-tail214-siwak-f-proposals.json"
+      },
+      {
+        "productId": "gc002837",
+        "reason": "Зубная щётка, указана страна Корея. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; тип и жёсткость щетины. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+        "source": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc002838",
+        "reason": "Grace provides MR Oral toothbrush model687, but the bounded exact-code searches returned unrelated Oral-B and other MR.Oral models. No source was found that verifies brand+687+toothbrush identity.",
+        "source": "docs/content/b05-copy-tail214-mr-oral-proposals.json"
+      },
+      {
+        "productId": "gc002839",
+        "reason": "Only children toothbrushes are stated; brush model, age range and package count are absent.",
+        "source": "docs/content/b05-copy-tail214-mr-oral-proposals.json"
+      }
+    ],
+    "a13": [
+      {
+        "productId": "gc002105",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «нероли грейпфрут кедр» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002165",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Бергамот нероли апельсин» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002170",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кедр Сандал Амбра Пачули» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002213",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Путешествие за пределы чувств» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002403",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw data/products.json repeats contradictory Russian serum-booster and English Celimax Dual Barrier Skin Wearable Cream. No description/image/source-ledger match resolves it. Existing draft text is retained only as historical/unapplied proposal; choose neither product type."
+      },
+      {
+        "productId": "gc002495",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кафе Красоты; все виды без конкретного аромата» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002550",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «бренд и назначение не указаны; только воск и гранулы» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc002781",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Не применять короткую подпись, пока полное подтверждённое EN не сохраняет назначение для чувствительной кожи. Исходный полный RU остаётся на сайте."
+      },
+      {
+        "productId": "gc003165",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «гидрохинон; неоднозначная концентрация «2% 4» в исходном имени» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN."
+      },
+      {
+        "productId": "gc003557",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc003579",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc003591",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc003617",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc003685",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Russian source names retinol and vitamin C, while existing English says Kojic Acid Turmeric Night Wrapping Mask. Resolve the product/ingredient mismatch before shortening."
+      },
+      {
+        "productId": "gc004161",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Plural Sol de Janeiro mists have no specified aroma or assortment identity. Do not turn the ambiguous source into an apparently identified product."
+      },
+      {
+        "productId": "gc004189",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc004325",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc004674",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc004684",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc005180",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc005298",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc005299",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc005300",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "parent-0323",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "perf-0093",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the green Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance."
+      },
+      {
+        "productId": "perf-0094",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the brown Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance."
+      },
+      {
+        "productId": "perf-0157",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason."
+      },
+      {
+        "productId": "gc001087",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc001090",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc001107",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc001110",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc002181",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc002517",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw source explicitly leaves alternative product types «Масло или сыворотка для волос». Exact product identity/type is not established by brand-only Dabur Vatika."
+      },
+      {
+        "productId": "gc003461",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      },
+      {
+        "productId": "gc003886",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved."
+      }
+    ],
+    "supplementalIdentity": [
+      {
+        "productId": "gc001087",
+        "reason": "Не подтверждена именно чёрно-фиолетовая мини-щётка. В официальном каталоге Mini Superbrush имеет другие перечисленные цвета; похожие Superbrush Small и обычный Superbrush не доказывают эту модель."
+      },
+      {
+        "productId": "gc001090",
+        "reason": "Обозначение trevel и цвет не устанавливают модель. Найден чёрно-фиолетовый Superbrush без подтверждения travel; нельзя объединять с mini либо добавлять Small по сходству."
+      },
+      {
+        "productId": "gc002403",
+        "reason": "Официальная линейка содержит два разных продукта: Dual Barrier Skin Wearable Cream и Dual Barrier Boosting Serum. RU описывает сыворотку-бустер, EN называет крем. Объём30мл не разрешает противоречие."
+      },
+      {
+        "productId": "gc003461",
+        "reason": "Подтверждён набор Libre с помадой44 Loveshine; сохранён поиск также показывает прежний набор с Rouge Volupté Shine44. В Grace не названа линия помады/выпуск, поэтому нельзя выбрать одну комплектацию по аромату и номеру."
+      },
+      {
+        "productId": "gc003685",
+        "reason": "RU заявляет ретинол и витаминC, EN — Kojic Acid Turmeric Night Wrapping Mask. Официальный каталог подтверждает название Kojic Acid Turmeric Overnight Wrapping Mask, но не связывает ошибочную RU-строку с конкретной упаковкой Grace. Общий ночной формат не разрешает конфликт."
+      },
+      {
+        "productId": "gc003886",
+        "reason": "Bali/Voyage Balinais является общей линейкой: есть Eau de Parfum и парфюмированный мист Lotus & Frangipani. Grace указывает только отливант и путешествие наБали; категория fragrance и объём отливанта не доказывают исходную концентрацию/форму."
+      },
+      {
+        "productId": "gc004684",
+        "reason": "Точное RU-описание встречается у Red Lacto Collagen Sun Cream, но найденные источники имеют PA++++, а Grace PA+++. Также встречается обновлённое Pore Lifting Sunscreen. Без маркировки нельзя молча изменить рейтинг или назначить поколение."
+      },
+      {
+        "productId": "gc005180",
+        "reason": "Одинаковое успокаивающее назначение для чувствительной кожи встречается у прежнего Purifying и нового Cica Relief Calming. Один и тот же retailerURL содержит старый заголовок и обновлённое название; это не подтверждает выпуск конкретного товара Grace."
+      }
+    ]
+  },
+  "freezeRule": "Do not update any of these5 shared JSON for later QA labels. QA/publication only in separate docs/receipt.",
+  "commitPush": "NOT_RUN"
+}

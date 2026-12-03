@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "brand": "SafSu",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 1,
+    "reviewed": 1,
+    "verified": 0,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc003313",
+      "originalName": "Лосьон для рук с антибактериальным эффектом спиртовой SafSu 45 мл",
+      "originalBrand": "SafSu",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003313",
+          "label": "45 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://altaicosmetic.com/dlya-ruk/-sredstva-dlya-dezinfektsii/",
+      "sourceTitle": "SafSu alcohol hand lotions and sprays",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-128-131.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://visagehall.ru/catalog/ukhod/ukhod-za-telom/ukhod-za-rukami/loson-dlya-ruk-spirtovoy-s-antibakterialnym-effektom-s-maslom-lavandy.00073289/",
+          "title": "SafSu alcohol hand lotion with lavender45ml",
+          "evidence": ".unlazy/b05-remaining-tail214/web-128-131.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SafSu",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Both plain alcohol SafSu hand lotion and a lavender-oil alcohol lotion are listed in45ml. Grace has no scent/edition, so the exact full name cannot be chosen from alcohol/type/volume alone.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Both plain alcohol SafSu hand lotion and a lavender-oil alcohol lotion are listed in45ml. Grace has no scent/edition, so the exact full name cannot be chosen from alcohol/type/volume alone.",
+      "missingFacts": [
+        "plain versus lavender version",
+        "full bottle title"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

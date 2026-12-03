@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "brand": "Marc-Antoine Barrois",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 2,
+    "reviewed": 2,
+    "verified": 1,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 1,
+    "domPreflightPass": 1
+  },
+  "records": [
+    {
+      "productId": "perf-0117",
+      "originalName": "Marc-Antoine Barrois Ganymede",
+      "originalBrand": "Marc-Antoine Barrois",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0117-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0117-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0117-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0117-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0117-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0117-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://us.marcantoinebarrois.com/pages/gift-selection",
+      "sourceTitle": "Eaux de Parfum and Ganymede EXTRAIT",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-076-079.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marc-Antoine Barrois",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Official Ganymede exists in EDP and Ganymede Extrait. Grace only records Ganymede with bottles30/100ml, with no concentration. The absence of Extrait in an abbreviated source name is not proof of EDP.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Official Ganymede exists in EDP and Ganymede Extrait. Grace only records Ganymede with bottles30/100ml, with no concentration. The absence of Extrait in an abbreviated source name is not proof of EDP.",
+      "missingFacts": [
+        "bottle concentration/full label"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "perf-0178",
+      "originalName": "Marc-Antoine Barrois Tilia",
+      "originalBrand": "Marc-Antoine Barrois",
+      "missingFields": [
+        "ru"
+      ],
+      "graceVariants": [
+        {
+          "id": "perf-0178-48d46f94",
+          "label": "5 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0178-23087991",
+          "label": "10 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0178-aaa8b000",
+          "label": "20 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0178-56458cb8",
+          "label": "30 мл",
+          "format": "Отливант"
+        },
+        {
+          "id": "perf-0178-db5f8e39",
+          "label": "Флакон 30 мл",
+          "format": "Флакон"
+        },
+        {
+          "id": "perf-0178-960372f7",
+          "label": "Флакон 100 мл",
+          "format": "Флакон"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "ru": "Парфюмерная вода с липой"
+      },
+      "sourceUrl": "https://marcantoinebarrois.com/en-gb/products/tilia",
+      "sourceTitle": "TILIA - Le parfum des jours heureux",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-080-083.json",
+      "provenance": "localized_ru_description",
+      "corroboratingSources": [
+        {
+          "url": "https://us.marcantoinebarrois.com/products/the-imaginarium-by-marc-antoine-barrois",
+          "title": "L’IMAGINARIUM — TILIA Eau de Parfum component",
+          "evidence": ".unlazy/b05-remaining-tail214/web-080-083.json",
+          "kind": "official_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Marc-Antoine Barrois",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Tilia name and linden blossom on the official product page. The already saved official L’IMAGINARIUM product page explicitly lists TILIA among its five Eau de Parfum creations; concentration is established by that named component, not only the collection heading. No kit, formula or size is substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified",
+      "concentrationPreflight": {
+        "productId": "perf-0178",
+        "proposedRu": "Парфюмерная вода с липой",
+        "type": "Eau de Parfum",
+        "sourceUrl": "https://us.marcantoinebarrois.com/products/the-imaginarium-by-marc-antoine-barrois",
+        "sourceTitle": "L’IMAGINARIUM — TILIA Eau de Parfum component",
+        "evidenceFile": ".unlazy/b05-remaining-tail214/web-080-083.json",
+        "basis": "explicit_named_component_in_official_product_set",
+        "status": "SUPPORTED_BY_EXPLICIT_PRODUCT_LABEL",
+        "limitations": "Product classification and note/family only. INCI word PARFUM or category heading alone is not used as concentration proof; official named set components do not establish SKU or kit equivalence."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с липой",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ]
+}

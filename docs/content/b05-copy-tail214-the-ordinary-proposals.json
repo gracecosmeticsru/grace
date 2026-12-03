@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "brand": "The Ordinary",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 1,
+    "pending": 3,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc001944",
+      "originalName": "Эксфолиант для лица The Ordinary",
+      "originalBrand": "The Ordinary",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001944",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceTitle": null,
+      "sourceKind": "local_catalog_only",
+      "sourceMethod": "local_catalog_only",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/assignment-snapshot.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Ordinary",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "The Ordinary exfoliant only: acid, concentration, format and product line absent. Could refer to several peeling solutions, toners or powders. Need full supplier name or label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "The Ordinary exfoliant only: acid, concentration, format and product line absent. Could refer to several peeling solutions, toners or powders. Need full supplier name or label.",
+      "missingFacts": [
+        "ingredient",
+        "concentration",
+        "format",
+        "line"
+      ],
+      "researchStatus": "raw_record_read_insufficient_identifiers"
+    },
+    {
+      "productId": "gc001946",
+      "originalName": "Увлажняющий крем с гиалуроновой кислотой The Ordinary 30 мл",
+      "originalBrand": "The Ordinary",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc001946",
+          "label": "30мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-rdn-natural-moisturizing-factors-ha-30ml.html",
+      "sourceTitle": "Natural Moisturizing Factors + HA",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-188-191.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://theordinary.com/en-us/natural-moisturizing-factors-phytoceramides-moisturizer-100610.html",
+          "title": "Natural Moisturizing Factors + PhytoCeramides",
+          "evidence": ".unlazy/b05-remaining-tail214/web-188-191.json",
+          "kind": "official_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "The Ordinary",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Hyaluronic-acid moisturizing cream30ml does not distinguish Natural Moisturizing Factors + HA from + PhytoCeramides, whose official ingredients also include sodium hyaluronate. Need line or distinguishing ingredient/formula.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Hyaluronic-acid moisturizing cream30ml does not distinguish Natural Moisturizing Factors + HA from + PhytoCeramides, whose official ingredients also include sodium hyaluronate. Need line or distinguishing ingredient/formula.",
+      "missingFacts": [
+        "line"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc002720",
+      "originalName": "Гликолевый тоник для лица 7 The Ordinary 240 мл",
+      "originalBrand": "The Ordinary",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002720",
+          "label": "240 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "The Ordinary Glycolic Acid 7% Exfoliating Toner"
+      },
+      "sourceUrl": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-769915234060.html",
+      "sourceTitle": "Glycolic Acid7% Exfoliating Toner",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-188-191.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Ordinary",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly has glycolic toner7 and240ml; exact official acid, percentage, toner format and240ml. The identifying7 is preserved in EN; volume omitted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003168",
+      "originalName": "Крем с витамином С для лица The Ordinary 30 мл",
+      "originalBrand": "The Ordinary",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003168",
+          "label": "30мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://theordinary.com/en-ca/category/skincare/shop-by-ingredients/vitamin-c",
+      "sourceTitle": "Vitamin C Suspension23% + HA Spheres2%",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-188-191.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Ordinary",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Vitamin C face cream30ml gives no concentration or suspension/formula. Official23% + HA Spheres2% is only a candidate, not enough to distinguish historical30% silicone suspension or other vitamin C formulations.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Vitamin C face cream30ml gives no concentration or suspension/formula. Official23% + HA Spheres2% is only a candidate, not enough to distinguish historical30% silicone suspension or other vitamin C formulations.",
+      "missingFacts": [
+        "concentration",
+        "formula"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

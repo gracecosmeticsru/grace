@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "brand": "Million Pauline",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 1,
+    "pending": 2,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc003527",
+      "originalName": "Мусс для лица с щеточкой авокадо Million Pauline 150 г",
+      "originalBrand": "Million Pauline",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003527",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "Million Pauline Avocado Cleansing Foam with Brush"
+      },
+      "sourceUrl": "https://megamarket.ru/catalog/details/penka-dlya-umyvaniya-s-massazhnoy-shetochkoy-avokado-million-pauline-150-ml-600013296664/",
+      "sourceTitle": "Пенка для умывания с массажной щеточкой авокадо Million Pauline150мл",
+      "sourceKind": "marketplace_product_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-068-071.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Пенка для умывания с массажной щеточкой авокадо Million Pauline",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Million Pauline",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact brand, avocado, foam and brush match Grace. Verified Russian product title is translated without importing a guessed English marketing name.150g versus150ml units are not normalized.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003528",
+      "originalName": "Мусс для лица с щеточкой кокос Million Pauline 150 г",
+      "originalBrand": "Million Pauline",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003528",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.tumgik.com/appricotstore",
+      "sourceTitle": "appricotstore mirrored social posts",
+      "sourceKind": "unverified_social_mirror",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-072-075.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://barcode-list.ru/barcode/RU/barcode-6972038405994/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA.htm",
+          "title": "Crowdsourced barcode names6972038405994",
+          "evidence": ".unlazy/b05-remaining-tail214/web-068-071.json",
+          "kind": "crowdsourced_candidate",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Million Pauline",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Coconut brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Coconut brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+      "missingFacts": [
+        "direct product source or legible original label",
+        "confirmed model title for Coconut"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc003529",
+      "originalName": "Мусс для лица с щеточкой молочко Million Pauline 150 г",
+      "originalBrand": "Million Pauline",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003529",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://www.tumgik.com/appricotstore",
+      "sourceTitle": "appricotstore mirrored social posts",
+      "sourceKind": "unverified_social_mirror",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-072-075.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Million Pauline",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Milk brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Milk brush cleansing foam has a plausible social-post/barcode-community reference, but no reliable exact product listing or manufacturer label was located. A crowdsourced barcode title or mirrored social post is insufficient to verify the complete branded product.",
+      "missingFacts": [
+        "direct product source or legible original label",
+        "confirmed model title for Milk"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

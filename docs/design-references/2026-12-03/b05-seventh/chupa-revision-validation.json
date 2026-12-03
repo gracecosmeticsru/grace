@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-03T00:48:53.514Z",
+  "status": "PASS",
+  "proposalFile": "docs/content/b05-copy-chupa-chups-local-label-revision.json",
+  "proposalSha256": "0cf95ee84440b99de9eb62afd99243c9132556b08005d1f4496b60016d77ef40",
+  "evidenceFile": ".unlazy/b05-final-first-pass/chupa-local-label-evidence.json",
+  "evidenceSha256": "670fad4717e2e43a026c3e7ea13652fad01e6805de760bf15bf91969d927aaa2",
+  "inputHashes": {
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "data/variant-product-images.json": "369f77de914e8587afa9b017086fef80a893530fc30151ae3eabe9c999d7fd29",
+    "docs/content/b05-card-copy-sources.json": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+    "docs/content/b05-ru-shortcopy-ledger.json": "b28f31abe91f6df5aabde70238da567fcb9154160562d0d032440aaf6e144563",
+    "docs/content/b05-copy-chupa-chups-proposals.json": "873761402fd94b7e5e39d261baaaee584570ba1413df69be2c236f2ba5158cb9",
+    ".unlazy/b05-remaining-tail214/handoff214.json": "c3e27957b63b194c7f95d50a8b1d338d83cfb22284adf5a3f0da3f8cef88f031",
+    "docs/content/b05-copy-tail214-lunar-local-evidence-revision.json": "9ade68b774b276e34f99adfd1ce38d1036a90c6c2a979fb686894cde6fbdd5f9"
+  },
+  "checks": {
+    "exactId": true,
+    "photoSha256AndGitBlobMatch": true,
+    "publishedMappingRecordMatch": true,
+    "originalPendingProposalUnchanged": true,
+    "sourceHistoryUnchanged": true,
+    "tail214HandoffAndLunarRevisionUnchanged": true,
+    "ruByteEquivalent": true,
+    "existingA13EntryFound": true,
+    "a13CountDeltaZero": true,
+    "visibleShade3Point0Preserved": true,
+    "domBothMinimaPass": true,
+    "sharedWrites": 0
+  }
+}

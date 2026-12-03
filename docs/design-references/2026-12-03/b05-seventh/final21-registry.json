@@ -1,0 +1,244 @@
+{
+  "status": "FINITE_FIRST_PASS_COMPLETE_REVIEW_REQUIRED_NOT_APPLIED",
+  "at": "2026-12-03T00:24:45.229Z",
+  "assignment": {
+    "file": ".unlazy/b05-a13-final21/assignment-snapshot.json",
+    "sha256": "d604576217d83ac342079b710b47d74ddf752c6ebf4cc39735c5fc5f92c04371"
+  },
+  "proposals": {
+    "file": ".unlazy/b05-a13-final21/proposals.json",
+    "sha256": "22f2bb6323e1356d5c2bcef2b2821c3247ac5908941d1475942685f25f5197ee"
+  },
+  "dom": {
+    "file": ".unlazy/b05-a13-final21/actual-font-dom.json",
+    "sha256": "1c99638d469567bbd0ecd8ebb8ff75310463fd17cc14761bb4cbb9bef4b913d5"
+  },
+  "summary": {
+    "total": 21,
+    "verified": 13,
+    "pending": 8,
+    "applied": 0,
+    "a9Increment": 0,
+    "verifiedVariants": 15,
+    "verifiedMeasurements": 30,
+    "allVariants": 26,
+    "allMeasurements": 52,
+    "pendingUnchangedVariants": 11,
+    "pendingUnchangedMeasurements": 22
+  },
+  "checks": {
+    "assignmentCount21": true,
+    "unique21": true,
+    "exactCoverage": true,
+    "outsideA9": true,
+    "verified13": true,
+    "pending8": true,
+    "noPendingCopy": true,
+    "allPendingConcrete": true,
+    "noNewRUColonEllipsisVolume": true,
+    "allVerifiedTwoWholeLines": true,
+    "allVariantsMeasured": true,
+    "protectedHashUnchanged": false,
+    "sourceStable": true,
+    "scoped21CopyAndDeferredRowsUnchanged": true,
+    "rawCatalogHiddenFormatterCssUnchanged": true
+  },
+  "evidenceFiles": [
+    {
+      "file": ".unlazy/b05-a13-final21/web-023.json",
+      "sha256": "70312b881901af9857cdf8f03365e7e37c2989203fa9b6289c6ac4e8200a17d2"
+    },
+    {
+      "file": ".unlazy/b05-janeke/official-catalog.json",
+      "sha256": "97862daa37bdfa74def1066709efede4cbbae74ee07e5b1dd6c4777af286100a"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-009.json",
+      "sha256": "48c4262475faac7afd460f0761684117f8e7b54492fcd0710dd518237c3b0b7d"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-005.json",
+      "sha256": "831a52a49f6d8f98d0bbf981ed69d71bc7fb95e775c7e3e22afb42577d37fd36"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-001.json",
+      "sha256": "8593ee417542598ea3258d190f72dca65ae725dffeaea3ce04ae1eff14c359f2"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-019.json",
+      "sha256": "4fc2c19682dffaf8f798bc82cba4b4037ed4261ad5522ab9d6496cd1cfb94512"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-010.json",
+      "sha256": "074fcd79ee71085e56a47601a7488ab9ca7e8af22e660a144ed6f7b2de057c83"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-022.json",
+      "sha256": "328af11b697841393bdbd338850f4096724b78cbedaeb9eb004abc9a4385350e"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-002.json",
+      "sha256": "4491311bfd7d42bbc8b149f12d204af635dd689be15a7dfbd4ccf75f9a4c49a7"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-020.json",
+      "sha256": "b83cfb56a5f5f096a0e8628290220b2e6d1aad7ad39c471b6e114e81c7c3ecd3"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-011.json",
+      "sha256": "6cd3014a6c097a91bb12a661e22129b71a81e72369c0559579376825ee7eccfa"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-012.json",
+      "sha256": "db279f1d1d832ae618cecb1d3af0a1939c625adff2c45e20fecbee12bed06119"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-004.json",
+      "sha256": "c92aa3002e43112fb12f0eacd992070383d06fef960e88fbdf206572e0ada928"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-013.json",
+      "sha256": "630acc35154fe83efc87b3886179166b8dd12d0d64d4ce19a2231f2b1628d6e2"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-014.json",
+      "sha256": "e3c00296d3d3a5efe42ec5a838d26336b8923e869eac832afc0d35abbae16f01"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-015.json",
+      "sha256": "e0697768cb493902a79d7146b76ee75ed30419e061757ea10a911f7ad3d6ad9a"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-006.json",
+      "sha256": "e391366123672288aa25ee0e0cf91a6f692340c5a2b38134e48328054718c1bc"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-016.json",
+      "sha256": "c92167b86e3d713f43e7e5c8618eef35fd00833a3ba45dd7b376805b79c7db54"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-017.json",
+      "sha256": "ee915df3d7d54b60485941273f207e0c5cebaab1c6e8406b615222c3fcc2ccce"
+    },
+    {
+      "file": ".unlazy/b05-a13-final21/web-018.json",
+      "sha256": "49f07957b65a9cf1a238cb7cf6859e5a589f2064ffa6a9dcc752501f922841aa"
+    },
+    {
+      "file": ".unlazy/b05-aravia/web-evidence.json",
+      "sha256": "8308ab265664bd426bfddd6755757e86024d92eaf526f804a19ee1f8ca51ef10"
+    }
+  ],
+  "protectedBefore": {
+    "docs/content/b05-ru-shortcopy-ledger.json": "604bf5cb00c2864e1d1efd72b43e729c4fc28e4605c91b287b3af6dabda4c3d7",
+    "docs/content/b05-card-copy-inventory.json": "18242191b616344a2d24f5a17afa5453e538b36a6a33d3774ce2ca5d85f379aa",
+    "docs/content/b05-card-copy-sources.json": "60658c4f089988d9b48e6eeb7b2799552de50253d1baf36ac7daa3ac78dc1821",
+    "data/product-card-copy.json": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "protectedAfter": {
+    "docs/content/b05-ru-shortcopy-ledger.json": "6bf7efb40ec6bab4405e46cdfaf12932ac7d96cee3ed9391a889ed2ff26cb747",
+    "docs/content/b05-card-copy-inventory.json": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6",
+    "docs/content/b05-card-copy-sources.json": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+    "data/product-card-copy.json": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "changedProtectedPaths": [
+    "docs/content/b05-ru-shortcopy-ledger.json",
+    "docs/content/b05-card-copy-inventory.json",
+    "docs/content/b05-card-copy-sources.json",
+    "data/product-card-copy.json"
+  ],
+  "verifiedIds": [
+    "gc000640",
+    "gc001339",
+    "gc002418",
+    "gc002902",
+    "gc004304",
+    "gc004327",
+    "gc004576",
+    "gc004651",
+    "gc004654",
+    "gc004996",
+    "gc005093",
+    "parent-0326",
+    "parent-0327"
+  ],
+  "pending": [
+    {
+      "productId": "gc001087",
+      "reason": "Не подтверждена именно чёрно-фиолетовая мини-щётка. В официальном каталоге Mini Superbrush имеет другие перечисленные цвета; похожие Superbrush Small и обычный Superbrush не доказывают эту модель.",
+      "missing": [
+        "фото упаковки с точным названием Mini/Small и кодом модели",
+        "подтверждённое обозначение чёрно-фиолетового цвета"
+      ]
+    },
+    {
+      "productId": "gc001090",
+      "reason": "Обозначение trevel и цвет не устанавливают модель. Найден чёрно-фиолетовый Superbrush без подтверждения travel; нельзя объединять с mini либо добавлять Small по сходству.",
+      "missing": [
+        "точное название и код дорожной модели",
+        "фото упаковки/размер или ссылка поставщика именно этой щётки"
+      ]
+    },
+    {
+      "productId": "gc002403",
+      "reason": "Официальная линейка содержит два разных продукта: Dual Barrier Skin Wearable Cream и Dual Barrier Boosting Serum. RU описывает сыворотку-бустер, EN называет крем. Объём30мл не разрешает противоречие.",
+      "missing": [
+        "фото исходной упаковки или артикул/штрихкод",
+        "подтверждение крема либо сыворотки-бустера"
+      ]
+    },
+    {
+      "productId": "gc003461",
+      "reason": "Подтверждён набор Libre с помадой44 Loveshine; сохранён поиск также показывает прежний набор с Rouge Volupté Shine44. В Grace не названа линия помады/выпуск, поэтому нельзя выбрать одну комплектацию по аромату и номеру.",
+      "missing": [
+        "линия помады Loveshine либо Rouge Volupté Shine",
+        "код/фото коробки и полная комплектация"
+      ]
+    },
+    {
+      "productId": "gc003685",
+      "reason": "RU заявляет ретинол и витаминC, EN — Kojic Acid Turmeric Night Wrapping Mask. Официальный каталог подтверждает название Kojic Acid Turmeric Overnight Wrapping Mask, но не связывает ошибочную RU-строку с конкретной упаковкой Grace. Общий ночной формат не разрешает конфликт.",
+      "missing": [
+        "фото тюбика или точный артикул",
+        "подтверждение исходного названия и активной линии"
+      ]
+    },
+    {
+      "productId": "gc003886",
+      "reason": "Bali/Voyage Balinais является общей линейкой: есть Eau de Parfum и парфюмированный мист Lotus & Frangipani. Grace указывает только отливант и путешествие наБали; категория fragrance и объём отливанта не доказывают исходную концентрацию/форму.",
+      "missing": [
+        "название и фото исходного флакона, из которого сделан отливант",
+        "подтверждение Eau de Parfum либо другого продукта линии"
+      ]
+    },
+    {
+      "productId": "gc004684",
+      "reason": "Точное RU-описание встречается у Red Lacto Collagen Sun Cream, но найденные источники имеют PA++++, а Grace PA+++. Также встречается обновлённое Pore Lifting Sunscreen. Без маркировки нельзя молча изменить рейтинг или назначить поколение.",
+      "missing": [
+        "фото маркировки SPF/PA и полного названия",
+        "артикул/штрихкод для определения версии Red Lacto либо другой линии"
+      ]
+    },
+    {
+      "productId": "gc005180",
+      "reason": "Одинаковое успокаивающее назначение для чувствительной кожи встречается у прежнего Purifying и нового Cica Relief Calming. Один и тот же retailerURL содержит старый заголовок и обновлённое название; это не подтверждает выпуск конкретного товара Grace.",
+      "missing": [
+        "полная надпись Purifying либо Cica Relief Calming на упаковке",
+        "фото/артикул исходного бальзама"
+      ]
+    }
+  ],
+  "applied": 0,
+  "a9Increment": 0,
+  "parallelStateNote": "Four shared content hashes changed between assignment capture and completion while other authorized work was running. This agent wrote only files under .unlazy/b05-a13-final21/. Scoped21 raw/copy/deferred rows checked separately; no inference that full shared snapshot is unchanged.",
+  "scopedTargetRowsChanged": [],
+  "preflightStableAtLaterSnapshot": true
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "brand": "SKIN&LAB",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 4,
+    "reviewed": 4,
+    "verified": 4,
+    "pending": 0,
+    "missingEnFilled": 4,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc002315",
+      "originalName": "Антивозрастная сыворотка с 3% липосомального ретинола и пептидами SKIN&LAB 30 мл",
+      "originalBrand": "SKIN&LAB",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002315",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "SKIN&LAB Retinol Repair Serum"
+      },
+      "sourceUrl": "https://skinnlabglobal.com/products/retinol-repair-serum",
+      "sourceTitle": "Retinol Repair Serum",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/skinlab-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [
+        {
+          "url": "https://www.lejan-team.com/storage/images/files/file_1760184294KIVqG.pdf",
+          "title": "Skin Aging — Retinol Repair Serum label",
+          "evidence": ".unlazy/b05-remaining-tail214/web-124-127.json",
+          "kind": "technical_document_product_label",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SKIN&LAB",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies a 3% liposomal retinol complex and peptides; the official Retinol Repair Serum and saved product-label PDF support the model. The current visible RU is «Сыворотка с ретинолом» and does not retain 3%. The source percentage refers to the liposomal complex, not 3% pure retinol; no concentration is added to the site.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc002566",
+      "originalName": "Восстанавливающая сыворотка с 20% ниацинамида и цинком SKIN&LAB 30 мл",
+      "originalBrand": "SKIN&LAB",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc002566",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "SKIN&LAB Niacinamide Recovery Serum"
+      },
+      "sourceUrl": "https://skinnlabglobal.com/products/niacinamide-recovery-serum",
+      "sourceTitle": "Niacinamide Recovery Serum",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/skinlab-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [
+        {
+          "url": "https://www.kanvasbeauty.com.au/products/skin-lab-niacinamide-recovery-serum-30ml",
+          "title": "SKIN&LAB Niacinamide Recovery Serum",
+          "evidence": ".unlazy/b05-remaining-tail214/web-124-127.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SKIN&LAB",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace20%niacinamide+zinc matches named serum;20%and ZincPCA explicitly appear in retailer ingredient list.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc003740",
+      "originalName": "Осветляющая сыворотка для век с бакучиолом SKIN&LAB 15 мл",
+      "originalBrand": "SKIN&LAB",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc003740",
+          "label": "15 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "SKIN&LAB Bakuchiol Eye Serum"
+      },
+      "sourceUrl": "https://skinnlabglobal.com/products/bakuchiol-eye-serum",
+      "sourceTitle": "Bakuchiol Eye Serum",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/skinlab-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SKIN&LAB",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact bakuchiol eye-serum type/ingredient matches official single-product entry, not its DuoSet.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    },
+    {
+      "productId": "gc005146",
+      "originalName": "Успокаивающая сыворотка для лица с экстрактами центеллы азиатской и чайного дерева SKIN&LAB 50 мл",
+      "originalBrand": "SKIN&LAB",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc005146",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "applicationStatus": "proposal_only_not_applied",
+      "copy": {
+        "en": "SKIN&LAB Tricicabarrier Calming Ampoule"
+      },
+      "sourceUrl": "https://skinnlabglobal.com/products/tricicabarrier-calming-ampoule",
+      "sourceTitle": "Tricicabarrier Calming Ampoule",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/skinlab-feed.json",
+      "provenance": "official_english",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SKIN&LAB",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace calming fluid/serum with centella and tea tree matches official ampoule containing these exact named extracts. The separately listed cream is excluded by form.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "researchStatus": "online_source_identity_verified"
+    }
+  ]
+}

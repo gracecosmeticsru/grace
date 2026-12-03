@@ -1,0 +1,20 @@
+{
+  "status": "PASS_DATA_SCOPE_ONLY",
+  "baseline": "9c53a415543750e55da695f471cf13a6a7bf5f78",
+  "mapSha256": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+  "a9Added": 124,
+  "changedProducts": 138,
+  "changedVariants": 420,
+  "verified": 1323,
+  "pending": 418,
+  "hidden": 6,
+  "shortened": 1922,
+  "shortcopyOpen": 35,
+  "protectedHashesMatch": true,
+  "noUnexpectedMapChanges": true,
+  "completeA9SourceCoverage": true,
+  "limits": [
+    "Data/scope/provenance join verification only; independent merged-site QA remains separate.",
+    "No complete re-audit of external sources or owner acceptance."
+  ]
+}

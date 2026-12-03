@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "brand": "Wokali",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 1,
+    "reviewed": 1,
+    "verified": 0,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc004649",
+      "originalName": "Скраб для тела авокадо Wokali",
+      "originalBrand": "Wokali",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004649",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://sw-shop.catalog.kyte.site/",
+      "sourceTitle": "Wokali Avocado Body Scrub",
+      "sourceKind": "retailer_catalog",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-204-207.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://www.aswanimportaciones.com/products/sherbet-body-scrub-avocado-500-ml-wokali",
+          "title": "Wokali Sherbet Body Scrub Avocado",
+          "evidence": ".unlazy/b05-remaining-tail214/web-204-207.json",
+          "kind": "retailer_source",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Wokali",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Wokali avocado body scrub is sold in several formats including Sherbet Body Scrub and a generic collagen/vitaminE scrub. Grace provides no model, texture/line, size or package. Ingredient and body-scrub type alone do not identify the full product.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Wokali avocado body scrub is sold in several formats including Sherbet Body Scrub and a generic collagen/vitaminE scrub. Grace provides no model, texture/line, size or package. Ingredient and body-scrub type alone do not identify the full product.",
+      "missingFacts": [
+        "model",
+        "line",
+        "format"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

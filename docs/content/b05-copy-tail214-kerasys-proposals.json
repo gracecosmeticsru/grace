@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "brand": "Kerasys",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Exactly own tail214 assignment; missing fields only. Already complete copy and all raw catalog/variant/shared registry files unchanged by this worker.",
+  "method": "One finite per-record pass. Product type, named line/model, scent/ingredient and specific variants must match Grace. Generic benefit or numeric shade alone does not choose a product. Pending records have concrete missing facts, no guessed copy.",
+  "assignmentFile": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+  "assignmentSha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+  "evidenceLimitations": [
+    "Web-index source extracts are labelled web_index; not claimed as live HTTP retrieval. Official feed snapshots are separately labelled.",
+    "Name identity does not assert current size, physical SKU, formula, kit edition or availability. Source type and language provenance are explicit.",
+    "Pending copy is empty. Existing complete RU/EN and six hidden products are untouched.",
+    "DOM preflight uses actual current Montserrat and formatter for every variant at130px/11px and156.328125px/14px; merged-site acceptance remains separate."
+  ],
+  "summary": {
+    "total": 3,
+    "reviewed": 3,
+    "verified": 0,
+    "pending": 3,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0,
+    "domPreflightPass": 0
+  },
+  "records": [
+    {
+      "productId": "gc004188",
+      "originalName": "Парфюмированный шампунь для всех типов волос Kerasys",
+      "originalBrand": "Kerasys",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004188",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/category/kerasys-repair",
+      "sourceTitle": "Kerasys REPAIR",
+      "sourceKind": "marketplace_candidate_index",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-060-063.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://market.yandex.ru/category/kerasys-balzam-dlya-volos-parfyumirovanniy",
+          "title": "Kerasys perfume range catalog",
+          "evidence": ".unlazy/b05-remaining-tail214/web-060-063.json",
+          "kind": "marketplace_candidate_index",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Kerasys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+      "missingFacts": [
+        "perfume range/scent",
+        "full shampoo name or package label"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004189",
+      "originalName": "Парфюмированный шампунь для поврежденных волос Kerasys 400 мл",
+      "originalBrand": "Kerasys",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004189",
+          "label": "400 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/category/kerasys-repair",
+      "sourceTitle": "Kerasys REPAIR",
+      "sourceKind": "marketplace_candidate_index",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-060-063.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://market.yandex.ru/category/kerasys-balzam-dlya-volos-parfyumirovanniy",
+          "title": "Kerasys perfume range catalog",
+          "evidence": ".unlazy/b05-remaining-tail214/web-060-063.json",
+          "kind": "marketplace_candidate_index",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Kerasys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+      "missingFacts": [
+        "perfume range/scent",
+        "full shampoo name or package label"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    },
+    {
+      "productId": "gc004190",
+      "originalName": "Парфюмированный шампунь для тонких волос Kerasys 400 мл",
+      "originalBrand": "Kerasys",
+      "missingFields": [
+        "en"
+      ],
+      "graceVariants": [
+        {
+          "id": "gc004190",
+          "label": "400 мл"
+        }
+      ],
+      "decision": "pending",
+      "applicationStatus": "not_applicable_pending_identity",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/category/kerasys-repair",
+      "sourceTitle": "Kerasys REPAIR",
+      "sourceKind": "marketplace_candidate_index",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-remaining-tail214/web-060-063.json",
+      "provenance": "pending_unverified",
+      "corroboratingSources": [
+        {
+          "url": "https://market.yandex.ru/category/kerasys-balzam-dlya-volos-parfyumirovanniy",
+          "title": "Kerasys perfume range catalog",
+          "evidence": ".unlazy/b05-remaining-tail214/web-060-063.json",
+          "kind": "marketplace_candidate_index",
+          "method": "web_index"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Kerasys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": false,
+        "basis": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula, size, shade, variant, stock, price or raw catalog change; stated size evidence is corroboration, not an identifier."
+      },
+      "pendingReason": "Perfumed shampoo is stated without its scent/line. Kerasys perfume ranges include Glamour, Romantic, Charm and Elegance; target hair type alone cannot prove the fragrance or edition.400ml is not a unique identifier.",
+      "missingFacts": [
+        "perfume range/scent",
+        "full shampoo name or package label"
+      ],
+      "researchStatus": "source_candidates_checked_not_matched"
+    }
+  ]
+}

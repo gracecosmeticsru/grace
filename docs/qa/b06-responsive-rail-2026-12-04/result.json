@@ -1,0 +1,1413 @@
+{
+  "startedAt": "2026-12-03T21:55:18.335Z",
+  "base": "7ba39165bbcce44ed6ab426ecc1fdae6efba8fe4",
+  "url": "http://127.0.0.1:5195",
+  "freeze": "42d3adbd0880c372ce1e71cec0474f8148171ebf2b7a1acf2ad23b0b96d60671",
+  "checks": [
+    {
+      "name": "All protected bytes equal accepted B06",
+      "pass": true,
+      "details": {
+        "files": 61
+      }
+    },
+    {
+      "name": "Only one runtime CSS file changed",
+      "pass": true,
+      "details": [
+        "components/brand-focus.module.css"
+      ]
+    },
+    {
+      "name": "Exactly the scoped five-line home rail addition",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 320",
+      "pass": true
+    },
+    {
+      "name": "Mobile native rail 320",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 428",
+      "pass": true
+    },
+    {
+      "name": "Mobile native rail 428",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 600",
+      "pass": true
+    },
+    {
+      "name": "Mobile native rail 600",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 601",
+      "pass": true
+    },
+    {
+      "name": "Existing wider grid 601",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 991",
+      "pass": true
+    },
+    {
+      "name": "Existing wider grid 991",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 992",
+      "pass": true
+    },
+    {
+      "name": "Existing wider grid 992",
+      "pass": true
+    },
+    {
+      "name": "No document overflow and six correct links 1440",
+      "pass": true
+    },
+    {
+      "name": "Existing wider grid 1440",
+      "pass": true
+    },
+    {
+      "name": "Native horizontal wheel reaches sixth cover",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus reaches tile 1",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus reaches tile 2",
+      "pass": false
+    },
+    {
+      "name": "Keyboard focus reaches tile 3",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus reaches tile 4",
+      "pass": false
+    },
+    {
+      "name": "Keyboard focus reaches tile 5",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus reaches tile 6",
+      "pass": false
+    },
+    {
+      "name": "Sixth cover opens by keyboard",
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "route": "/",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "grid": {
+        "x": 0,
+        "y": 1256.359375,
+        "width": 305,
+        "height": 398.890625,
+        "right": 305
+      },
+      "gridClient": 305,
+      "gridScroll": 1678,
+      "scrollLeft": 0,
+      "flow": "column",
+      "columns": "261px 261px 261px 261px 261px 261px",
+      "gap": 16,
+      "overflowX": "auto",
+      "overflowY": "hidden",
+      "scrollbar": "none",
+      "padding": "16px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 16,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 277
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 293,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 554
+          },
+          "cover": {
+            "x": 293,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 554
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 570,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 831
+          },
+          "cover": {
+            "x": 570,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 831
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 847,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1108
+          },
+          "cover": {
+            "x": 847,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1108
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 1124,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1385
+          },
+          "cover": {
+            "x": 1124,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1385
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 1401,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1662
+          },
+          "cover": {
+            "x": 1401,
+            "y": 1256.359375,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1662
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "grid": {
+        "x": 0,
+        "y": 1370.765625,
+        "width": 413,
+        "height": 398.890625,
+        "right": 413
+      },
+      "gridClient": 413,
+      "gridScroll": 1678,
+      "scrollLeft": 0,
+      "flow": "column",
+      "columns": "261px 261px 261px 261px 261px 261px",
+      "gap": 16,
+      "overflowX": "auto",
+      "overflowY": "hidden",
+      "scrollbar": "none",
+      "padding": "16px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 16,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 277
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 293,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 554
+          },
+          "cover": {
+            "x": 293,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 554
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 570,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 831
+          },
+          "cover": {
+            "x": 570,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 831
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 847,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1108
+          },
+          "cover": {
+            "x": 847,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1108
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 1124,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1385
+          },
+          "cover": {
+            "x": 1124,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1385
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 1401,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1662
+          },
+          "cover": {
+            "x": 1401,
+            "y": 1370.765625,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1662
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 600,
+      "clientWidth": 585,
+      "scrollWidth": 585,
+      "gutter": 15,
+      "grid": {
+        "x": 0,
+        "y": 1596.8125,
+        "width": 585,
+        "height": 398.890625,
+        "right": 585
+      },
+      "gridClient": 585,
+      "gridScroll": 1678,
+      "scrollLeft": 0,
+      "flow": "column",
+      "columns": "261px 261px 261px 261px 261px 261px",
+      "gap": 16,
+      "overflowX": "auto",
+      "overflowY": "hidden",
+      "scrollbar": "none",
+      "padding": "16px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 16,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 277
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 293,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 554
+          },
+          "cover": {
+            "x": 293,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 554
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 570,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 831
+          },
+          "cover": {
+            "x": 570,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 831
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 847,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1108
+          },
+          "cover": {
+            "x": 847,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1108
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 1124,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1385
+          },
+          "cover": {
+            "x": 1124,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1385
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 1401,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 398.890625,
+            "right": 1662
+          },
+          "cover": {
+            "x": 1401,
+            "y": 1596.8125,
+            "width": 261,
+            "height": 357.5625,
+            "right": 1662
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 601,
+      "clientWidth": 586,
+      "scrollWidth": 586,
+      "gutter": 15,
+      "grid": {
+        "x": 16,
+        "y": 1604.15625,
+        "width": 554,
+        "height": 1368.484375,
+        "right": 570
+      },
+      "gridClient": 554,
+      "gridScroll": 554,
+      "scrollLeft": 0,
+      "flow": "row",
+      "columns": "261px 261px",
+      "gap": 32,
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "scrollbar": "auto",
+      "padding": "0px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 16,
+            "y": 1604.15625,
+            "width": 261,
+            "height": 434.828125,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 1604.15625,
+            "width": 261,
+            "height": 391.5,
+            "right": 277
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 309,
+            "y": 1604.15625,
+            "width": 261,
+            "height": 434.828125,
+            "right": 570
+          },
+          "cover": {
+            "x": 309,
+            "y": 1604.15625,
+            "width": 261,
+            "height": 391.5,
+            "right": 570
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 16,
+            "y": 2070.984375,
+            "width": 261,
+            "height": 434.828125,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 2070.984375,
+            "width": 261,
+            "height": 391.5,
+            "right": 277
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 309,
+            "y": 2070.984375,
+            "width": 261,
+            "height": 434.828125,
+            "right": 570
+          },
+          "cover": {
+            "x": 309,
+            "y": 2070.984375,
+            "width": 261,
+            "height": 391.5,
+            "right": 570
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 16,
+            "y": 2537.8125,
+            "width": 261,
+            "height": 434.828125,
+            "right": 277
+          },
+          "cover": {
+            "x": 16,
+            "y": 2537.8125,
+            "width": 261,
+            "height": 391.5,
+            "right": 277
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 309,
+            "y": 2537.8125,
+            "width": 261,
+            "height": 434.828125,
+            "right": 570
+          },
+          "cover": {
+            "x": 309,
+            "y": 2537.8125,
+            "width": 261,
+            "height": 391.5,
+            "right": 570
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 991,
+      "clientWidth": 976,
+      "scrollWidth": 976,
+      "gutter": 15,
+      "grid": {
+        "x": 30,
+        "y": 1826.203125,
+        "width": 916,
+        "height": 2182.984375,
+        "right": 946
+      },
+      "gridClient": 916,
+      "gridScroll": 916,
+      "scrollLeft": 0,
+      "flow": "row",
+      "columns": "442px 442px",
+      "gap": 32,
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "scrollbar": "auto",
+      "padding": "0px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 30,
+            "y": 1826.203125,
+            "width": 442,
+            "height": 706.328125,
+            "right": 472
+          },
+          "cover": {
+            "x": 30,
+            "y": 1826.203125,
+            "width": 442,
+            "height": 663,
+            "right": 472
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 504,
+            "y": 1826.203125,
+            "width": 442,
+            "height": 706.328125,
+            "right": 946
+          },
+          "cover": {
+            "x": 504,
+            "y": 1826.203125,
+            "width": 442,
+            "height": 663,
+            "right": 946
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 30,
+            "y": 2564.53125,
+            "width": 442,
+            "height": 706.328125,
+            "right": 472
+          },
+          "cover": {
+            "x": 30,
+            "y": 2564.53125,
+            "width": 442,
+            "height": 663,
+            "right": 472
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 504,
+            "y": 2564.53125,
+            "width": 442,
+            "height": 706.328125,
+            "right": 946
+          },
+          "cover": {
+            "x": 504,
+            "y": 2564.53125,
+            "width": 442,
+            "height": 663,
+            "right": 946
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 30,
+            "y": 3302.859375,
+            "width": 442,
+            "height": 706.328125,
+            "right": 472
+          },
+          "cover": {
+            "x": 30,
+            "y": 3302.859375,
+            "width": 442,
+            "height": 663,
+            "right": 472
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 504,
+            "y": 3302.859375,
+            "width": 442,
+            "height": 706.328125,
+            "right": 946
+          },
+          "cover": {
+            "x": 504,
+            "y": 3302.859375,
+            "width": 442,
+            "height": 663,
+            "right": 946
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 992,
+      "clientWidth": 977,
+      "scrollWidth": 977,
+      "gutter": 15,
+      "grid": {
+        "x": 30,
+        "y": 1826.640625,
+        "width": 917,
+        "height": 730.5625,
+        "right": 947
+      },
+      "gridClient": 917,
+      "gridScroll": 917,
+      "scrollLeft": 0,
+      "flow": "row",
+      "columns": "205.25px 205.25px 205.25px 205.25px",
+      "gap": 32,
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "scrollbar": "auto",
+      "padding": "0px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 30,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 235.25
+          },
+          "cover": {
+            "x": 30,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 235.25
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 267.25,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 472.5
+          },
+          "cover": {
+            "x": 267.25,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 472.5
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 504.5,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 709.75
+          },
+          "cover": {
+            "x": 504.5,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 709.75
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 741.75,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 947
+          },
+          "cover": {
+            "x": 741.75,
+            "y": 1826.640625,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 947
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 30,
+            "y": 2207.921875,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 235.25
+          },
+          "cover": {
+            "x": 30,
+            "y": 2207.921875,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 235.25
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 267.25,
+            "y": 2207.921875,
+            "width": 205.25,
+            "height": 349.28125,
+            "right": 472.5
+          },
+          "cover": {
+            "x": 267.25,
+            "y": 2207.921875,
+            "width": 205.25,
+            "height": 282.625,
+            "right": 472.5
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "grid": {
+        "x": 30,
+        "y": 1919.859375,
+        "width": 1365,
+        "height": 992.34375,
+        "right": 1395
+      },
+      "gridClient": 1365,
+      "gridScroll": 1365,
+      "scrollLeft": 0,
+      "flow": "row",
+      "columns": "317.25px 317.25px 317.25px 317.25px",
+      "gap": 32,
+      "overflowX": "visible",
+      "overflowY": "visible",
+      "scrollbar": "auto",
+      "padding": "0px",
+      "cards": [
+        {
+          "href": "/collections/clean-start",
+          "card": {
+            "x": 30,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 347.25
+          },
+          "cover": {
+            "x": 30,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 347.25
+          },
+          "title": "Чистый старт"
+        },
+        {
+          "href": "/collections/lip-focus",
+          "card": {
+            "x": 379.25,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 696.5
+          },
+          "cover": {
+            "x": 379.25,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 696.5
+          },
+          "title": "Акцент на губы"
+        },
+        {
+          "href": "/collections/body-ritual",
+          "card": {
+            "x": 728.5,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 1045.75
+          },
+          "cover": {
+            "x": 728.5,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 1045.75
+          },
+          "title": "Уход за телом без спешки"
+        },
+        {
+          "href": "/collections/hair-routine",
+          "card": {
+            "x": 1077.75,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 1395
+          },
+          "cover": {
+            "x": 1077.75,
+            "y": 1919.859375,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 1395
+          },
+          "title": "Волосы: от мытья до укладки"
+        },
+        {
+          "href": "/collections/winter-comfort",
+          "card": {
+            "x": 30,
+            "y": 2432.03125,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 347.25
+          },
+          "cover": {
+            "x": 30,
+            "y": 2432.03125,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 347.25
+          },
+          "title": "Зимний комфорт"
+        },
+        {
+          "href": "/collections/little-joys",
+          "card": {
+            "x": 379.25,
+            "y": 2432.03125,
+            "width": 317.25,
+            "height": 480.171875,
+            "right": 696.5
+          },
+          "cover": {
+            "x": 379.25,
+            "y": 2432.03125,
+            "width": 317.25,
+            "height": 436.84375,
+            "right": 696.5
+          },
+          "title": "Подарки с настроением"
+        }
+      ]
+    }
+  ],
+  "clicks": [
+    {
+      "method": "keyboard Enter",
+      "slug": "little-joys",
+      "title": "Подарки с настроением"
+    }
+  ],
+  "pageErrors": [
+    "Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'."
+  ],
+  "writes": [
+    {
+      "url": "http://127.0.0.1:5195/__vinext_original-stack-trace",
+      "method": "POST"
+    }
+  ],
+  "errors": [
+    {
+      "message": "page.waitForFunction: TypeError: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.\n    at eval (eval at predicate (eval at evaluate (:311:30)), <anonymous>:1:5)\n    at predicate (eval at evaluate (:311:30), <anonymous>:7:27)\n    at next (eval at evaluate (:311:30), <anonymous>:29:33)\n    at eval (eval at evaluate (:311:30), <anonymous>:42:13)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "stack": "page.waitForFunction: TypeError: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.\n    at eval (eval at predicate (eval at evaluate (:311:30)), <anonymous>:1:5)\n    at predicate (eval at evaluate (:311:30), <anonymous>:7:27)\n    at next (eval at evaluate (:311:30), <anonymous>:29:33)\n    at eval (eval at evaluate (:311:30), <anonymous>:42:13)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at ready (C:\\Users\\pc\\.codex\\worktrees\\grace-collections\\grace\\.unlazy\\b06-responsive-rail-2026-12-04\\verify.cjs:7:86)\n    at async C:\\Users\\pc\\.codex\\worktrees\\grace-collections\\grace\\.unlazy\\b06-responsive-rail-2026-12-04\\verify.cjs:17:55"
+    }
+  ],
+  "screenshots": [
+    "home-rail-428.png",
+    "home-rail-sixth-428.png"
+  ],
+  "limitations": [
+    "Responsive Chromium, not a physical iPhone or Safari.",
+    "No repeated sort, cart, product/content or other-block tests.",
+    "5194 and user comparison tabs were not used or changed."
+  ],
+  "protectedBefore": {
+    "app/page.tsx": "8b3ee19992d057f1717946b0e4cb6ba38a12e77551402afbf8988de23620af18",
+    "app/collections/page.tsx": "f75e452fccb34af83a8feedfd3d1c0c34c0128fa23818d21e61cf7cabc69631a",
+    "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+    "components/brand-focus.tsx": "59541ddde8b5791412fe85f98b16bf878498f89e43277d59be852b59d1a81522",
+    "components/storefront.tsx": "ba665943055f19cc2a318b405ad1bd19da5955dd0511f760ec8cd780d080dd30",
+    "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+    "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+    "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f",
+    "public/images/collections/clean-start.png": "aa2eee5695dee0fb52e96d4b73493fbbd6deb172cb8f45367d7de67ab9a1c617",
+    "public/images/collections/lip-focus.png": "87a3e8bd1233ca876dbc31024234661cde820674fec8852174238364155aab57",
+    "public/images/collections/body-ritual.png": "4187310f4fddfb2dc73d6ec7c759f0731473300a65b6328dbac44294b926a34f",
+    "public/images/collections/hair-routine.png": "c969acd320ff9298144ee76829f3b698119cb416d4102ec14ec2065da268ebf8",
+    "public/images/collections/winter-comfort.png": "4e6002ff315329e184991f7cef59f22ddb45787cffe40dd026941abec7e5f995",
+    "public/images/collections/little-joys.png": "a9ecc74fd5144cb1471a08e72e25b1aab6c77e7d8bfb7febfa1d7d26c2229eb2",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "27918ef03533340d6c625fe70fbcad029a9340bb479e67a863eba7e24dd5c598",
+    "data/product-card-copy.json": "57286f255efd9b729be74f5b6b81a22df28492842ed231249a241c5ef04dbf3b",
+    "docs/content/b05-card-copy-sources.json": "491f6c9f91d4312a8caef1f52919b086ca6057cff5b4539d6c0b16f571d2b946",
+    "docs/content/b05-card-copy-inventory.json": "6ca96afe15dfe7fd9184f7af6c460ff5b4c3780f0e825e9dbca2d6ffd6f66283",
+    "docs/content/b05-ru-shortcopy-ledger.json": "593ed3b33fde140e3e2ed6e3feab5b96fca9fce4065cc37fcaf3ac9ecf62792f",
+    "docs/content/b05-card-copy-supplemental.json": "becd85d28ff547f9dc72f5fedd8bca94ae41818b3ed812463662eecee594655b",
+    "lib/collections.ts": "a89095cb520796b4e6855fa99e7e06c6ed251679da154f94729b1c95b815c172",
+    "lib/collection-meta.ts": "50a40ece6bedcd28f132ab0c56f476e6038f31fef166520d1f063bd67a8c4222",
+    "lib/collection-selection.ts": "cfc09472f9796c0dec21f7745dc0671b6463c4f5d1caaa030fbb6cb0cf7e7f6d",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "docs/step05a-photo-sources.json": "994afc0fcfafc2ad3e6fc20065c95b93d069564bd21464c488838592facb9292",
+    "components/store-shell.tsx": "0f0dab8e04e89dacdb937b8edd9c4c16ca057e3dd7b4f7f9c6daeb8310cf2761",
+    "components/homepage-mobile-header.module.css": "31be952e615e982ac57d9b897d05cfeedcbe869381b446d6fee69632affd9a2c",
+    "public/brand/grace-logo-header.svg": "e3a4d6b6c3c606d0f51f6dd0f0cb3adb851fd9dd932661e08d1e7450afe7c2dc",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459",
+    "components/variant-product-card.tsx": "84ea7793838c9f73832b7353ae006058c25fd516d7f68f1387daa0588c2eb45b",
+    "components/variant-product-card.module.css": "0c388b9bef0fbd2031e8bcfa51b55256bd2754284c07aa477ec9341fb9850284",
+    "components/product-detail.tsx": "6d685303d52fcc705a81b323e556c82be673b912a6cfa5980763a88563433b02",
+    "components/product-detail.module.css": "5f83f1b78b58cef31d839239bc8c6e1c537e00dc97fb0fc6bdf0532f0c8ab617",
+    "components/hero.tsx": "9b32ee4c79cabc0bce74b29865c03cd4985e2cb54e30395962471512c5bf2fd9",
+    "components/hero.module.css": "2ca5617f0c39e01083026ce682613360dfc355ab9dd64651e24ffd52627f711b",
+    "components/homepage-category-icon.tsx": "cbe0e353372398754f3d07c7ba823976e193080af9ab3114cb03e6d8a05b3de5",
+    "components/autumn-editorial-promo.tsx": "879a11219d5b36bf888969da399ce7fa51d913117245c0718368fe445f62d34e",
+    "components/autumn-promo.module.css": "ba0741b5608960693e6e455256e691e9efbc2a0e4f6ebbeb31bd45ecddfc81a9",
+    "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+    "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+    "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+    "app/globals.css": "b7f17aefb9d2ad2eb24a59911dfcb687641ffcf39e7504e55313d6e18cd825d1",
+    "app/blog/[slug]/page.tsx": "d9fff6a6ce97f66cf38fda760d2135b3835927284e345eb14df9169315a7bde4",
+    "app/blog/autumn-skincare/page.tsx": "1a9ba409be74a5df7733ccd88124deb2d8507433461212038f1e6bdf26143dd8",
+    "app/blog/page.tsx": "372fb24018f371564d8fd8317caf8fafa9a2cb14c1ca78d6854087be2a5525c4",
+    "components/journal-strip.tsx": "cb5ab78abde26b338b0ff28df3bc1d51acca46ce8fe4e3fa3fb6e262170b2e32",
+    "components/journal.module.css": "632c92445ce3daea8508c9077c4ac3e26261c60a69384a6b35f5b3257505ee95",
+    "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+    "docs/design-references/2026-12-01/blog-comparison-measurements.json": "92eb753ff8c683dfea9714c24ad855ae5045d47e254d61bcd4b49a83350201e8",
+    "docs/design-references/2026-12-01/blog-narrow-desktop-reference.json": "f6a867257ed849496dc4fbc2174f512632f75e97f4e989ae161ef1e3338cedee",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg": "5344c8770e7721265b020ff1a7b819e3202ea2eb43cec16e875c4ff15f820caa",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg": "e9bd1927ca9a77874f922ec06bb22716eed3e6bfcbceb2b1bd7f537746cedfe9",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg": "7a4d499953d706fb64069ebb1d2a3bccc7f0a2861b532770fa5da92aedd7681a",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg": "9eaffee470bf88387b0efb8c2e19a95b96428583503bd76abd68a447f1256313",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg": "1d019ea2b599b01dee12337879c2ca020e7ecdc867c3ecb4b1a619a77c67cead",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg": "a010a135d3327e1053e60c42c57861efc4915aba37d9061061688957e0202e45",
+    "docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg": "6120b67b0608f13e529cd7c73e132f2470821f12ba2c84b7e8bd28b4d0635509",
+    "docs/homepage-evidence-2026-12-01/blog-1440.jpg": "c5e7f36ae48bc72c69729f24c86c0f75f3165fa474a1dcc17cac03a6fff6fc6d",
+    "docs/homepage-evidence-2026-12-01/blog-390.jpg": "4b6f7c98bbd064ba99182936dd8852af72ba9e3aa6b379379711d88772a9ea0b",
+    "drizzle/meta/_journal.json": "a890f1c270ee4d32dd5ca9f91398ed7a8eb4fe609f93ff61db6bf7134ec63e97"
+  },
+  "wheel": {
+    "route": "/",
+    "innerWidth": 428,
+    "clientWidth": 413,
+    "scrollWidth": 413,
+    "gutter": 15,
+    "grid": {
+      "x": 0,
+      "y": 1370.765625,
+      "width": 413,
+      "height": 398.890625,
+      "right": 413
+    },
+    "gridClient": 413,
+    "gridScroll": 1678,
+    "scrollLeft": 1265,
+    "flow": "column",
+    "columns": "261px 261px 261px 261px 261px 261px",
+    "gap": 16,
+    "overflowX": "auto",
+    "overflowY": "hidden",
+    "scrollbar": "none",
+    "padding": "16px",
+    "cards": [
+      {
+        "href": "/collections/clean-start",
+        "card": {
+          "x": -1249,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": -988
+        },
+        "cover": {
+          "x": -1249,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": -988
+        },
+        "title": "Чистый старт"
+      },
+      {
+        "href": "/collections/lip-focus",
+        "card": {
+          "x": -972,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": -711
+        },
+        "cover": {
+          "x": -972,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": -711
+        },
+        "title": "Акцент на губы"
+      },
+      {
+        "href": "/collections/body-ritual",
+        "card": {
+          "x": -695,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": -434
+        },
+        "cover": {
+          "x": -695,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": -434
+        },
+        "title": "Уход за телом без спешки"
+      },
+      {
+        "href": "/collections/hair-routine",
+        "card": {
+          "x": -418,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": -157
+        },
+        "cover": {
+          "x": -418,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": -157
+        },
+        "title": "Волосы: от мытья до укладки"
+      },
+      {
+        "href": "/collections/winter-comfort",
+        "card": {
+          "x": -141,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": 120
+        },
+        "cover": {
+          "x": -141,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": 120
+        },
+        "title": "Зимний комфорт"
+      },
+      {
+        "href": "/collections/little-joys",
+        "card": {
+          "x": 136,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 398.890625,
+          "right": 397
+        },
+        "cover": {
+          "x": 136,
+          "y": 1370.765625,
+          "width": 261,
+          "height": 357.5625,
+          "right": 397
+        },
+        "title": "Подарки с настроением"
+      }
+    ]
+  },
+  "focus": [
+    {
+      "href": "/collections/clean-start",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 0
+    },
+    {
+      "href": "/collections/lip-focus",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 0
+    },
+    {
+      "href": "/collections/body-ritual",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 494
+    },
+    {
+      "href": "/collections/hair-routine",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 494
+    },
+    {
+      "href": "/collections/winter-comfort",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 1048
+    },
+    {
+      "href": "/collections/little-joys",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 1048
+    }
+  ],
+  "finalCssHash": "42d3adbd0880c372ce1e71cec0474f8148171ebf2b7a1acf2ad23b0b96d60671",
+  "protectedAfter": {
+    "app/page.tsx": "8b3ee19992d057f1717946b0e4cb6ba38a12e77551402afbf8988de23620af18",
+    "app/collections/page.tsx": "f75e452fccb34af83a8feedfd3d1c0c34c0128fa23818d21e61cf7cabc69631a",
+    "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+    "components/brand-focus.tsx": "59541ddde8b5791412fe85f98b16bf878498f89e43277d59be852b59d1a81522",
+    "components/storefront.tsx": "ba665943055f19cc2a318b405ad1bd19da5955dd0511f760ec8cd780d080dd30",
+    "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+    "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+    "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f",
+    "public/images/collections/clean-start.png": "aa2eee5695dee0fb52e96d4b73493fbbd6deb172cb8f45367d7de67ab9a1c617",
+    "public/images/collections/lip-focus.png": "87a3e8bd1233ca876dbc31024234661cde820674fec8852174238364155aab57",
+    "public/images/collections/body-ritual.png": "4187310f4fddfb2dc73d6ec7c759f0731473300a65b6328dbac44294b926a34f",
+    "public/images/collections/hair-routine.png": "c969acd320ff9298144ee76829f3b698119cb416d4102ec14ec2065da268ebf8",
+    "public/images/collections/winter-comfort.png": "4e6002ff315329e184991f7cef59f22ddb45787cffe40dd026941abec7e5f995",
+    "public/images/collections/little-joys.png": "a9ecc74fd5144cb1471a08e72e25b1aab6c77e7d8bfb7febfa1d7d26c2229eb2",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "27918ef03533340d6c625fe70fbcad029a9340bb479e67a863eba7e24dd5c598",
+    "data/product-card-copy.json": "57286f255efd9b729be74f5b6b81a22df28492842ed231249a241c5ef04dbf3b",
+    "docs/content/b05-card-copy-sources.json": "491f6c9f91d4312a8caef1f52919b086ca6057cff5b4539d6c0b16f571d2b946",
+    "docs/content/b05-card-copy-inventory.json": "6ca96afe15dfe7fd9184f7af6c460ff5b4c3780f0e825e9dbca2d6ffd6f66283",
+    "docs/content/b05-ru-shortcopy-ledger.json": "593ed3b33fde140e3e2ed6e3feab5b96fca9fce4065cc37fcaf3ac9ecf62792f",
+    "docs/content/b05-card-copy-supplemental.json": "becd85d28ff547f9dc72f5fedd8bca94ae41818b3ed812463662eecee594655b",
+    "lib/collections.ts": "a89095cb520796b4e6855fa99e7e06c6ed251679da154f94729b1c95b815c172",
+    "lib/collection-meta.ts": "50a40ece6bedcd28f132ab0c56f476e6038f31fef166520d1f063bd67a8c4222",
+    "lib/collection-selection.ts": "cfc09472f9796c0dec21f7745dc0671b6463c4f5d1caaa030fbb6cb0cf7e7f6d",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+    "docs/step05a-photo-sources.json": "994afc0fcfafc2ad3e6fc20065c95b93d069564bd21464c488838592facb9292",
+    "components/store-shell.tsx": "0f0dab8e04e89dacdb937b8edd9c4c16ca057e3dd7b4f7f9c6daeb8310cf2761",
+    "components/homepage-mobile-header.module.css": "31be952e615e982ac57d9b897d05cfeedcbe869381b446d6fee69632affd9a2c",
+    "public/brand/grace-logo-header.svg": "e3a4d6b6c3c606d0f51f6dd0f0cb3adb851fd9dd932661e08d1e7450afe7c2dc",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459",
+    "components/variant-product-card.tsx": "84ea7793838c9f73832b7353ae006058c25fd516d7f68f1387daa0588c2eb45b",
+    "components/variant-product-card.module.css": "0c388b9bef0fbd2031e8bcfa51b55256bd2754284c07aa477ec9341fb9850284",
+    "components/product-detail.tsx": "6d685303d52fcc705a81b323e556c82be673b912a6cfa5980763a88563433b02",
+    "components/product-detail.module.css": "5f83f1b78b58cef31d839239bc8c6e1c537e00dc97fb0fc6bdf0532f0c8ab617",
+    "components/hero.tsx": "9b32ee4c79cabc0bce74b29865c03cd4985e2cb54e30395962471512c5bf2fd9",
+    "components/hero.module.css": "2ca5617f0c39e01083026ce682613360dfc355ab9dd64651e24ffd52627f711b",
+    "components/homepage-category-icon.tsx": "cbe0e353372398754f3d07c7ba823976e193080af9ab3114cb03e6d8a05b3de5",
+    "components/autumn-editorial-promo.tsx": "879a11219d5b36bf888969da399ce7fa51d913117245c0718368fe445f62d34e",
+    "components/autumn-promo.module.css": "ba0741b5608960693e6e455256e691e9efbc2a0e4f6ebbeb31bd45ecddfc81a9",
+    "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+    "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+    "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+    "app/globals.css": "b7f17aefb9d2ad2eb24a59911dfcb687641ffcf39e7504e55313d6e18cd825d1",
+    "app/blog/[slug]/page.tsx": "d9fff6a6ce97f66cf38fda760d2135b3835927284e345eb14df9169315a7bde4",
+    "app/blog/autumn-skincare/page.tsx": "1a9ba409be74a5df7733ccd88124deb2d8507433461212038f1e6bdf26143dd8",
+    "app/blog/page.tsx": "372fb24018f371564d8fd8317caf8fafa9a2cb14c1ca78d6854087be2a5525c4",
+    "components/journal-strip.tsx": "cb5ab78abde26b338b0ff28df3bc1d51acca46ce8fe4e3fa3fb6e262170b2e32",
+    "components/journal.module.css": "632c92445ce3daea8508c9077c4ac3e26261c60a69384a6b35f5b3257505ee95",
+    "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+    "docs/design-references/2026-12-01/blog-comparison-measurements.json": "92eb753ff8c683dfea9714c24ad855ae5045d47e254d61bcd4b49a83350201e8",
+    "docs/design-references/2026-12-01/blog-narrow-desktop-reference.json": "f6a867257ed849496dc4fbc2174f512632f75e97f4e989ae161ef1e3338cedee",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg": "5344c8770e7721265b020ff1a7b819e3202ea2eb43cec16e875c4ff15f820caa",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg": "e9bd1927ca9a77874f922ec06bb22716eed3e6bfcbceb2b1bd7f537746cedfe9",
+    "docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg": "7a4d499953d706fb64069ebb1d2a3bccc7f0a2861b532770fa5da92aedd7681a",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg": "9eaffee470bf88387b0efb8c2e19a95b96428583503bd76abd68a447f1256313",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg": "1d019ea2b599b01dee12337879c2ca020e7ecdc867c3ecb4b1a619a77c67cead",
+    "docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg": "a010a135d3327e1053e60c42c57861efc4915aba37d9061061688957e0202e45",
+    "docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg": "6120b67b0608f13e529cd7c73e132f2470821f12ba2c84b7e8bd28b4d0635509",
+    "docs/homepage-evidence-2026-12-01/blog-1440.jpg": "c5e7f36ae48bc72c69729f24c86c0f75f3165fa474a1dcc17cac03a6fff6fc6d",
+    "docs/homepage-evidence-2026-12-01/blog-390.jpg": "4b6f7c98bbd064ba99182936dd8852af72ba9e3aa6b379379711d88772a9ea0b",
+    "drizzle/meta/_journal.json": "a890f1c270ee4d32dd5ca9f91398ed7a8eb4fe609f93ff61db6bf7134ec63e97"
+  },
+  "stable": true,
+  "failed": [
+    {
+      "name": "Keyboard focus reaches tile 2",
+      "pass": false
+    },
+    {
+      "name": "Keyboard focus reaches tile 4",
+      "pass": false
+    },
+    {
+      "name": "Keyboard focus reaches tile 6",
+      "pass": false
+    }
+  ],
+  "status": "FAIL",
+  "completedAt": "2026-12-03T21:55:24.016Z"
+}

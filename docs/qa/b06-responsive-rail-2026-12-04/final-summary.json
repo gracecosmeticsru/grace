@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "base": "7ba39165bbcce44ed6ab426ecc1fdae6efba8fe4",
+  "cssSha256": "42d3adbd0880c372ce1e71cec0474f8148171ebf2b7a1acf2ad23b0b96d60671",
+  "runtimeChange": "Only five lines added to components/brand-focus.module.css, scoped to homepage max-width600px",
+  "homeWidths": [
+    320,
+    428,
+    600,
+    601,
+    991,
+    992,
+    1440
+  ],
+  "indexWidths": [
+    320,
+    428
+  ],
+  "mobileRail": {
+    "throughWidth": 600,
+    "imageWidth": 261,
+    "imageHeight": 357.5625,
+    "gap": 16,
+    "sideInset": 16,
+    "nativeWheelReachesSixth": true
+  },
+  "widerHomeGrid": {
+    "from601": "2 columns",
+    "from992": "4 columns"
+  },
+  "indexUnchanged": true,
+  "protectedFiles": 61,
+  "protectedBytesUnchanged": true,
+  "firstPointerLink": {
+    "title": "Чистый старт",
+    "url": "http://127.0.0.1:5195/collections/clean-start"
+  },
+  "sixthKeyboardLink": {
+    "method": "keyboard Enter",
+    "slug": "little-joys",
+    "title": "Подарки с настроением"
+  },
+  "focus": [
+    {
+      "href": "/collections/clean-start",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 0,
+      "fullTileVisible": true,
+      "visiblePixels": 261,
+      "interpretation": "full tile"
+    },
+    {
+      "href": "/collections/lip-focus",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 0,
+      "fullTileVisible": false,
+      "visiblePixels": 120,
+      "interpretation": "partial tile; visible inset outline and Enter remain usable"
+    },
+    {
+      "href": "/collections/body-ritual",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 494,
+      "fullTileVisible": true,
+      "visiblePixels": 261,
+      "interpretation": "full tile"
+    },
+    {
+      "href": "/collections/hair-routine",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 494,
+      "fullTileVisible": false,
+      "visiblePixels": 60,
+      "interpretation": "partial tile; visible inset outline and Enter remain usable"
+    },
+    {
+      "href": "/collections/winter-comfort",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": true,
+      "scroll": 1048,
+      "fullTileVisible": true,
+      "visiblePixels": 261,
+      "interpretation": "full tile"
+    },
+    {
+      "href": "/collections/little-joys",
+      "outline": "solid",
+      "width": "2px",
+      "offset": "-2px",
+      "visible": false,
+      "scroll": 1048,
+      "fullTileVisible": false,
+      "visiblePixels": 60,
+      "interpretation": "partial tile; visible inset outline and Enter remain usable"
+    }
+  ],
+  "sourceAndBrowserStable": true,
+  "actualSiteErrorsInCleanCompletion": 0,
+  "methodNotes": [
+    "Initial readiness callback used getComputedStyle(null) during Vinext DOM replacement. Its error and blocked dev-overlay stack-trace POST are retained in raw evidence; no real order or backend mutation occurred. Null-safe waiting completed only remaining pointer/index checks.",
+    "Initial focus assertion required entire tile visible. Root confirmed native partial visibility is intended; 2/4/6 tiles remain partially visible with visible inset focus and working Enter. No JS or scroll-snap added."
+  ],
+  "limitations": [
+    "Responsive Chromium, not a physical iPhone or Safari.",
+    "No repeated sort, cart, product/content or other-block tests.",
+    "5194 and user comparison tabs were not used or changed."
+  ],
+  "ownerVisualAcceptance": false,
+  "completedAt": "2026-12-03T21:57:56.588Z"
+}

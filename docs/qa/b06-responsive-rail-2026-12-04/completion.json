@@ -1,0 +1,52 @@
+{
+  "scope": "Only remaining pointer link and index 320/428 after null-safe hydration readiness",
+  "checks": [
+    {
+      "name": "First cover pointer link",
+      "pass": true
+    },
+    {
+      "name": "Index remains grid 320",
+      "pass": true
+    },
+    {
+      "name": "Index remains grid 428",
+      "pass": true
+    }
+  ],
+  "rows": [
+    {
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "flow": "row",
+      "columns": 2,
+      "gridScroll": 273,
+      "gridClient": 273,
+      "gap": "16px",
+      "rows": 3,
+      "tiles": 6
+    },
+    {
+      "width": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "flow": "row",
+      "columns": 2,
+      "gridScroll": 381,
+      "gridClient": 381,
+      "gap": "16px",
+      "rows": 3,
+      "tiles": 6
+    }
+  ],
+  "pageErrors": [],
+  "writes": [],
+  "errors": [],
+  "pointer": {
+    "title": "Чистый старт",
+    "url": "http://127.0.0.1:5195/collections/clean-start"
+  },
+  "stable": true,
+  "status": "PASS"
+}

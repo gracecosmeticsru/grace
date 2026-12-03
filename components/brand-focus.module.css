@@ -19,6 +19,11 @@
 @media(width < 992px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cover{aspect-ratio:2/3}}
 @media(width < 768px){.section,.index{padding-inline:16px}}
 @media(max-width:600px){.heading{margin-bottom:27px}.grid{gap:16px}.cover{aspect-ratio:100/137}.title{padding-top:18px}}
+@media(max-width:600px){
+ .section .grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:261px;overflow-x:auto;overflow-y:hidden;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none}
+ .section .grid::-webkit-scrollbar{display:none}
+ .section .card:focus-visible{outline-offset:-2px}
+}
 .anua{aspect-ratio:4/3;position:relative;isolation:isolate;overflow:hidden;border-radius:5px;background:radial-gradient(ellipse at 68% 60%,#f8faf3 0 24%,transparent 68%),#e0e6d7;color:#293c30;margin-bottom:64px}
 .anua:after{content:'';position:absolute;inset:55% -20% -25% 22%;background:#b6c4a966;border-radius:50%;transform:rotate(-20deg);z-index:-1}
 .anuaCopy{position:absolute;left:7%;top:12%;z-index:1;max-width:50%}

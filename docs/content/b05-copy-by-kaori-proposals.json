@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "brand": "By Kaori",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "All eight scented products lack fragrance identity. No random scent or complete kit inferred.",
+    "The products page native request timed out; the homepage link is documented only as navigation, not fetched product evidence. Actual diffuser/body-cream/sachet/car-perfume indexed sources are labelled separately."
+  ],
+  "summary": {
+    "total": 10,
+    "reviewed": 10,
+    "verified": 0,
+    "pending": 10,
+    "missingEnFilled": 0,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000452",
+      "originalName": "Интерьерный парфюм аромат By Kaori 50 мл",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000452",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Интерьерный парфюм аромат By Kaori 50 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products",
+          "sourceTitle": "Продукты BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_homepage_link_only",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/by-kaori-home.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0256",
+      "originalName": "Колба диффузор By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000453",
+          "label": "125 мл"
+        },
+        {
+          "id": "gc000454",
+          "label": "250 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace называет колбу-диффузор с 125/250 мл. Официальная страница описывает полные S/M наборы: пустая ёмкость, рефиллы и палочки. Не установлено, что Grace продаёт только пустую колбу или комплект; номер/исполнение отдельной ёмкости отсутствует.",
+      "missingIdentityEvidence": [
+        "пустая колба или полный набор",
+        "исполнение/маркировка ёмкости"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products/tproduct/583125426-477714346482-aromadiffuzori",
+          "sourceTitle": "Аромадиффузоры - BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000496",
+      "originalName": "Палочки диффузор By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000496",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace содержит только палочки для диффузора. У производителя в S/M наборах разные длины и количества (25 см/10 и 30 см/12); отдельное исполнение палочек Grace неизвестно.",
+      "missingIdentityEvidence": [
+        "длина и количество",
+        "карточка отдельного набора палочек"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products/tproduct/583125426-477714346482-aromadiffuzori",
+          "sourceTitle": "Аромадиффузоры - BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000497",
+      "originalName": "By Kaori рефил для диффузора",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000497",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «By Kaori рефил для диффузора». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products/tproduct/583125426-477714346482-aromadiffuzori",
+          "sourceTitle": "Аромадиффузоры - BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000498",
+      "originalName": "Свеча By Kaori 160 мл",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000498",
+          "label": "160 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Свеча By Kaori 160 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products",
+          "sourceTitle": "Продукты BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_homepage_link_only",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/by-kaori-home.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000412",
+      "originalName": "Ароматическое саше By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000412",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Ароматическое саше By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products/tproduct/583125426-577438556091-aromaticheskoe-sashe",
+          "sourceTitle": "Ароматическое саше - BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-005.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000499",
+      "originalName": "Твердое мыло By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000499",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Твердое мыло By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products",
+          "sourceTitle": "Продукты BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_homepage_link_only",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/by-kaori-home.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0307",
+      "originalName": "Крем для тела By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000458",
+          "label": "100 мл"
+        },
+        {
+          "id": "gc000465",
+          "label": "200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Крем для тела By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products/tproduct/583125426-639413198772-krem-dlya-tela",
+          "sourceTitle": "Крем для тела - BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0328",
+      "originalName": "Крем для рук By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000455",
+          "label": "100 мл"
+        },
+        {
+          "id": "gc000457",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Крем для рук By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/products",
+          "sourceTitle": "Продукты BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_homepage_link_only",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/by-kaori-home.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000411",
+      "originalName": "Автопарфюм ароматизатор для автомобиля By Kaori",
+      "originalBrand": "By Kaori",
+      "graceVariants": [
+        {
+          "id": "gc000411",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace отсутствует название аромата для товара «Автопарфюм ароматизатор для автомобиля By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "missingIdentityEvidence": [
+        "точное название аромата",
+        "линия/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://bykaori.ru/instruction/car-perfume",
+          "sourceTitle": "Автопарфюм инструкция | BY KAORI",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-005.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "By Kaori",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:23:49.312Z"
+}

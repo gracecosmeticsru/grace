@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "brand": "Eveline Cosmetics",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Primary current EN pages were preferred. Older Russian exact ingredient names were checked against retailers. Generic effects without a series/ingredient/model do not select a line, even when volume or numeric shades fit."
+  ],
+  "summary": {
+    "total": 8,
+    "reviewed": 8,
+    "verified": 4,
+    "pending": 4,
+    "missingEnFilled": 4,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0041",
+      "originalName": "Минеральная компактная пудра для лица Eveline Cosmetics",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000886",
+          "label": "10"
+        },
+        {
+          "id": "gc000887",
+          "label": "11"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace identifies mineral compact powder and shades 10/11, but no series. A retailer has Variete Compact Mineral Face Powder 10/11, while current official Variete Mineral foundation in a powder uses 01/02/03 and other Eveline powder families reuse numbers. The old model is not uniquely linked by numeric shades.",
+      "missingIdentityEvidence": [
+        "series/model name",
+        "packaging or full shade names linking this old powder"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.ozon.ru/product/eveline-variete-compact-mineral-face-powder-mineralnaya-kompaktnaya-pudra-dlya-litsa-11-light-beige-2634844935/",
+          "sourceTitle": "EVELINE VARIETE Compact Mineral Face Powder 11 light beige",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://evelinecosmetics.com/products/variete-mineral-powder-foundation/",
+          "sourceTitle": "Variété Mineral foundation in a powder",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc005044",
+      "originalName": "Увлажняюще-успокаивающий гель для умывания Eveline Cosmetics 150 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc005044",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace gives only moisturizing-soothing cleansing gel and 150 ml. Facemed+ aloe gel is a candidate, but Grace omits Facemed+, aloe or other distinguishing formulation; the generic effects do not establish this line.",
+      "missingIdentityEvidence": [
+        "cleansing gel series",
+        "named ingredient or exact pack title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/gel-dlya-umyvaniya-eveline-facemed-uvlazhnyayushche-uspokaivayushchiy-150-ml/102217618319",
+          "sourceTitle": "Гель для умывания Eveline Facemed+, увлажняюще-успокаивающий, 150 мл",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000821",
+      "originalName": "Компонентов Крем омолаживающий против морщин Французская роза дневной и ночной Eveline Cosmetics 50 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000821",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eveline Cosmetics Hyaluronic Acid French Rose Active Anti-Aging Cream"
+      },
+      "sourceUrl": "https://www.megaalina.md/ru/catalog/crema-pentru-fata/eveline-crema-hidratanta-50-ml-acid-hialuronictrandafir-franceza",
+      "sourceTitle": "Eveline Активно омолаживающий крем против морщин Гиалуроновая кислота + Французская Роза 50 мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Eveline Cosmetics Hyaluronic Acid French Rose Active Anti-Aging Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace names anti-wrinkle day/night cream and French Rose. Retailer explicitly connects this exact French Rose cream to the displayed English Hyaluronic Acid French Rose Active Anti-Aging Cream; no age tier or other line is inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000822",
+      "originalName": "Компонентов Крем против морщин Гиалуроновая кислота и зеленая олива дневной и ночной Eveline Cosmetics 50 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000822",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eveline Cosmetics Hyaluronic Acid Green Olive Day and Night Cream"
+      },
+      "sourceUrl": "https://www.superdrug.com/skin/face-skin-care/face-cream/eveline-hyaluronic-acid-green-olive-day-and-night-cream/p/mp-00123334",
+      "sourceTitle": "Eveline Hyaluronic Acid Green Olive Day And Night Cream",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Eveline Cosmetics Hyaluronic Acid Green Olive Day and Night Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "The full Grace combination hyaluronic acid + green olive + anti-wrinkle day and night cream matches the retailer English product and description.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000883",
+      "originalName": "Био Оливки крем эксклюзивный интенсивно восстанавливающий Eveline Cosmetics 200 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000883",
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eveline Cosmetics Extra Soft Bio Olives Intensively Regenerating Cream"
+      },
+      "sourceUrl": "https://www.gosupps.com/eveline-cream-of-face-and-body-of-olive-int-vosst-extra-soft-bio-200ml.html",
+      "sourceTitle": "EVELINE Extra Soft Bio Cream Olives exclusive int. regenerating 200ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Eveline Cosmetics Extra Soft Bio Olives Intensively Regenerating Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Bio Olives + exclusive intensive regeneration cream is preserved. Retailer full-product-name field supplies Extra Soft Bio and expansion of the abbreviated regeneration label; no new formula claim.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000889",
+      "originalName": "Отбеливающий крем для любого типа кожи Eveline Cosmetics 200 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000889",
+          "label": "200 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace says whitening cream for all skin types and 200 ml, with no Extra Soft or other series. Extra Soft Whitening is a candidate, but volume and generic whitening purpose are insufficient to establish the exact line.",
+      "missingIdentityEvidence": [
+        "cream series/full pack title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.wildberries.co.il/catalog/18979006/detail.aspx",
+          "sourceTitle": "Extra soft Whitening Face and Body Cream",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000834",
+      "originalName": "Балансирующий шампунь Eveline Cosmetics 400 мл",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000834",
+          "label": "400мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace says only balancing shampoo, with no Hair 2 Love line, sea salt or intended normal/oily scalp. The retailer candidate fits the generic effect and volume but lacks a distinguishing Grace feature.",
+      "missingIdentityEvidence": [
+        "shampoo line or named ingredient",
+        "exact packaging title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.shop-apotheke.com/beauty/upm27MC44/eveline-hair-2-love-balancing-shampoo-fuer-normales-und-fettiges-haar.htm",
+          "sourceTitle": "Eveline Hair 2 Love Balancing Shampoo für normales und fettiges Haar",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000823",
+      "originalName": "Алоэ многофункциональный гель для тела и лица Eveline Cosmetics",
+      "originalBrand": "Eveline Cosmetics",
+      "graceVariants": [
+        {
+          "id": "gc000823",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Eveline Cosmetics 99% Natural Aloe Vera Multifunctional Body & Face Gel"
+      },
+      "sourceUrl": "https://evelinecosmetics.com/products/multifunctional-body-face-gel-99/",
+      "sourceTitle": "99% Natural Aloe Vera — Multifunctional body&face gel",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "official_english",
+      "verifiedName": "Eveline Cosmetics 99% Natural Aloe Vera Multifunctional Body & Face Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Eveline Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names aloe multifunctional gel for body and face. Official EN page gives this exact ingredient/type/use combination and its named 99% Natural Aloe Vera line. Current size is not applied.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:49:03.097Z"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "ALL_180_PAIRS_READ_READY_FOR_BOUNDED_MERGE_UNAPPLIED",
+  "reviewedAt": "2026-12-03",
+  "rootStructuralCheck": {"count":180,"unique":180,"verified":129,"pending":51,"proposalHashesMatch":true,"rawNamesMatch":true,"noAlreadySetCopyField":true,"pendingCopiesEmpty":true,"failures":[]},
+  "proposalPairsRead": { "Elizavecca": 13, "Compliment": 12, "Mertz": 11, "Celimax": 11, "PATRICK TA": 9, "Beauty of Joseon": 9, "Petitfee": 11, "Marvis": 9, "The Act": 9, "By Kaori": 10, "Ekel": 7, "Trichup": 6, "Masil": 8, "Topface": 7, "Eveline Cosmetics": 8, "Hempz": 8, "SOME BY MI": 7, "Chupa Chups": 6, "Attar Collection": 10, "Ajmal": 9 },
+  "checks": [
+    {"id":"gc001029","result":"PASS_OFFICIAL_NAME","source":"https://hempz.com/products/sweet-pineapple-honey-melon-body-wash","evidence":"Root opened official page; title, body-wash type and exact Pineapple/Honey Melon scent agree with Grace. No physical SKU or size certification."},
+    {
+      "ids": ["gc000796", "gc000801"],
+      "result": "PASS_OFFICIAL_ENGLISH_NAMES",
+      "source": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=919",
+      "evidence": "Manufacturer page names Witch Piggy Hell Pore Control Hyaluronic Acid 97 and Witch Piggy Hell-Pore EGF Special Ample. Grace identifies the 97 hyaluronic serum and EGF serum respectively. No ingredient percentage or physical SKU is certified."
+    },
+    {
+      "id": "gc000797",
+      "result": "KEEP_PENDING",
+      "evidence": "Generic Bifida serum cannot distinguish Pure and Premium; no name substituted."
+    },
+    {
+      "id": "gc000620",
+      "result": "ROOT_LIVE_OPEN_UNAVAILABLE",
+      "source": "https://shop.timex.ru/product/compliment-gidrofilnoe-gel-maslo-dlya-chuvstvitelnoy-kozhi-150-ml",
+      "evidence": "Root web open returned inaccessible. Researcher labels evidence as web_index; not promoted to live page verification."
+    }
+  ],
+  "resolvedReview": [{"id":"parent-0077","result":"KEEP_PENDING_NO_COPY","issue":"The 5g blush grouping does not establish a Duo presentation for every variant. Researcher confirmed She's Seductive also as legacy Monochrome Moment Velvet Blush in Cult Beauty.","action":"Whole grouped card moved to pending, copy empty; no Duo packaging inferred. Revised Patrick Ta proposal SHA cad57fd00625c0ae8dc4595d34dfb5bddbaf5d0d56aa98287fb18c281ab2b772."}],
+  "limits": ["Only the named sample was independently opened. Other source matches rely on the researcher evidence and proposal review.", "The 180-item batch is not applied or counted as completed."]
+}

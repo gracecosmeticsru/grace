@@ -1,0 +1,10 @@
+{
+  "status":"SOURCE_AND_PREFLIGHT_REVIEWED_UNAPPLIED",
+  "date":"2026-12-03",
+  "records":[
+    {"productId":"perf-0180","copy":{"ru":"Духи с жасмином"},"source":"https://www.dior.com/fr_fr/beauty/products/lor-de-jadore-Y0997096.html","evidence":"Root opened official redirected page and found essence de parfum with jasmine grandiflorum notes. Describes fragrance note, not a physical SKU/formula/volume certification."},
+    {"productId":"perf-0181","copy":{"ru":"Духи с ежевикой"},"source":"https://www.dior.com/en_int/beauty/products/miss-dior-essence-E000000264.html","evidence":"Root opened official Miss Dior Essence page; essence de parfum and blackberry accord confirmed. The short copy describes a note, not an actual blackberry ingredient."}
+  ],
+  "preflight":"Independent QA16/16, applied=false; real merged-card QA remains necessary.",
+  "requiresPublishedFormatter":"d2b038284e1452ccc0bf1e960a56412ba8664795"
+}

@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "brand": "Attar Collection",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "RU descriptions only; all existing EN untouched. EDP/Extrait ambiguity is not resolved by a similarly named independent Grace card. Notes are olfactory labels, not ingredient/formula claims."
+  ],
+  "summary": {
+    "total": 10,
+    "reviewed": 10,
+    "verified": 9,
+    "pending": 1,
+    "missingEnFilled": 0,
+    "missingRuFilled": 9,
+    "domPreflightPass": 9,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0014",
+      "originalName": "Attar Collection MUSK KASHMIR",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0014-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0014-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0014-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0014-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0014-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace Musk Kashmir has no concentration qualifier. Official EDP and documented Extrait de Parfum coexist; 100 ml and shared fragrance name do not establish which version this group contains. The separate explicitly EDP 1 ml Grace card is not evidence for this group.",
+      "missingIdentityEvidence": [
+        "EDP versus Extrait concentration",
+        "packaging/version evidence for this group"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://attarcollection.com/product/musk-kashmir-2/",
+          "sourceTitle": "Musk Kashmir 100ml Eau de Parfum",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://www.parfumo.com/Perfumes/Attar_Collection/musk-kashmir-extrait-de-parfum",
+          "sourceTitle": "Musk Kashmir Attar Collection 2025 Extrait de Parfum",
+          "sourceKind": "fragrance_reference",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003824",
+      "originalName": "Отливант Attar Collection Annabella",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "gc003824-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "gc003824-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "gc003824-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "gc003824-56458cb8",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с чаем"
+      },
+      "sourceUrl": "https://attarcollection.com/product/annabella/",
+      "sourceTitle": "Annabella 100ml Eau de Parfum | Attar Collection",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Annabella Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Annabella name matches Grace. Official page says eau de parfum and lists oolong tea; RU describes type and that note only. The page title/body disagree about volume (100/80), which is not asserted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0010",
+      "originalName": "Attar Collection Areej",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0010-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0010-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0010-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0010-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0010-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочная парфюмерная вода"
+      },
+      "sourceUrl": "https://attarparfum.com/product-pol-5614-Attar-Collection-Areej-Eau-De-Parfum.html",
+      "sourceTitle": "Attar Collection Areej Eau De Parfum",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Areej Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Areej name and EDP type appear in retailer title, with floral description (kwiatowy, peony/magnolia). Complete Grace EN is retained; RU describes only supported type/family.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003776",
+      "originalName": "Отливант Attar Collection Azora edp 1ml",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "gc003776",
+          "label": "1мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с личи"
+      },
+      "sourceUrl": "https://attarcollection.com/product/azora/",
+      "sourceTitle": "Azora 100ml Eau de Parfum | Attar Collection Dubai",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Azora Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly says Azora EDP. Official page identifies EDP and top-note lychee; 1 ml decant is not claimed to be an official manufacturer variant.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с личи",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с личи",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003826",
+      "originalName": "Отливант Attar Collection Capella",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "gc003826-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "gc003826-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "gc003826-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "gc003826-56458cb8",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с чаем"
+      },
+      "sourceUrl": "https://attarcollection.com/product/capella/",
+      "sourceTitle": "Capella 100ml Eau de Parfum | Attar Collection",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Capella Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Capella name; official page labels EDP and lists tea among top notes. RU is type plus this confirmed note.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с чаем",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0012",
+      "originalName": "Attar Collection Crystal Love For Her",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0012-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0012-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0012-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0012-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0012-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ванилью"
+      },
+      "sourceUrl": "https://attarcollection.com/product/crystal-love-for-her/",
+      "sourceTitle": "Crystal Love for Her 100ml | Attar Collection",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Crystal Love for Her Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly distinguishes for Her. Official EDP page lists bourbon vanilla; for Him is not substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ванилью",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0013",
+      "originalName": "Attar Collection HAYATI",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0013-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0013-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0013-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0013-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0013-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с ягодами"
+      },
+      "sourceUrl": "https://attarcollection.com/shop/",
+      "sourceTitle": "Hayati — Attar collection eau de parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Hayati Eau de Parfum",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://limitedgallery.ae/brand/attar-collection/?lg_currency=AED",
+          "sourceTitle": "Attar Collection Hayati Edp 100ml",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Hayati name and EDP type are officially listed. Retailer named Hayati notes include raspberry/berry fruits, supporting the short berry description; formula is not inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с ягодами",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "gc003778",
+      "originalName": "Отливант Attar Collection Musk Kashmir edp 1ml",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "gc003778",
+          "label": "1мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Мускусная парфюмерная вода"
+      },
+      "sourceUrl": "https://attarcollection.com/shop/",
+      "sourceTitle": "Musk Kashmir — Attar collection eau de parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Musk Kashmir Eau de Parfum",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://limitedgallery.ae/brand/attar-collection/?lg_currency=AED",
+          "sourceTitle": "Attar Collection Musk Kashmir Edp 100ml",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "This Grace card explicitly says Musk Kashmir EDP. Official EDP name and retailer white-musk note support the description. Extrait is not used.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мускусная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мускусная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0015",
+      "originalName": "Attar Collection Rosa Galore",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0015-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0015-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0015-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0015-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0015-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с розой"
+      },
+      "sourceUrl": "https://limitedgallery.ae/brand/attar-collection/?lg_currency=AED",
+      "sourceTitle": "Attar Collection Rosa Galore Edp 100ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Rosa Galore Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Rosa Galore name with EDP and Damask rose top note is verified in the retailer catalog; RU adds only this supported type/note.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с розой",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0016",
+      "originalName": "Attar Collection Sierra",
+      "originalBrand": "Attar Collection",
+      "graceVariants": [
+        {
+          "id": "perf-0016-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0016-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0016-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0016-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0016-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с кедром"
+      },
+      "sourceUrl": "https://attarcollection.com/product-category/100ml-attars-eau-de-parfum/page/2/",
+      "sourceTitle": "Sierra — Attar collection eau de parfum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Attar Collection Sierra Eau de Parfum",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://makeupstore.com/product/907454/",
+          "sourceTitle": "Attar Collection Sierra — Eau de Parfum",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Attar Collection",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official catalog confirms Sierra EDP; exact retailer Sierra page lists cedar in final notes. No other Sierra or concentration is substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с кедром",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:51:41.992Z",
+  "domPreflightEvidence": ".unlazy/b05-next-twenty180/attar-collection-dom-preflight.json"
+}

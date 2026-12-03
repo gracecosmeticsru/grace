@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "brand": "Celimax",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Official feed titles and explicit ingredient/type clues used; generic low-pH foam remains pending.",
+    "Pack counts and sizes are removed from display names, with raw variants unchanged."
+  ],
+  "summary": {
+    "total": 11,
+    "reviewed": 11,
+    "verified": 10,
+    "pending": 1,
+    "missingEnFilled": 10,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc002710",
+      "originalName": "Гидрофильное масло от чёрных точек Celimax 150 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc002710",
+          "label": "150мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax Derma Nature Fresh Blackhead Jojoba Cleansing Oil"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-derma-nature-fresh-blackhead-jojoba-cleansing-oil-150ml",
+      "sourceTitle": "Derma Nature Fresh Blackhead Jojoba Cleansing Oil 150ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax Derma Nature Fresh Blackhead Jojoba Cleansing Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies blackhead cleansing oil; official type and named blackhead oil family match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003649",
+      "originalName": "Нежный гель-пенка для умывания с комплексом церамидов Celimax 200 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc003649",
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax Dual Barrier Mild Gel Cleanser"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-dual-barrier-mild-gel-cleanser-200ml",
+      "sourceTitle": "Dual Barrier Mild Gel Cleanser 200ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax Dual Barrier Mild Gel Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace has gentle gel/foam with ceramide complex; Dual Barrier gel-cleanser family and type match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004664",
+      "originalName": "Слабокислотная очищающая пенка Celimax 150 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc004664",
+          "label": "150мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace содержит только слабокислотную очищающую пенку, без Madecica/Derma Nature, Cica BHA или другого названия линии. Найден подходящий Madecica pH Balancing кандидат, но свойство кислотности и объём не подтверждают полное имя линии.",
+      "missingIdentityEvidence": [
+        "название линии либо активный компонент",
+        "исходная маркировка или карточка поставщика"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://celimax.com/products/celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml",
+          "sourceTitle": "Derma Nature Relief Madecica pH Balancing Foam Cleansing 150ml",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json"
+        },
+        {
+          "sourceUrl": "https://celimax.com/products/celimax-ji-woo-gae-cica-bha-acne-foam-cleansing-150ml",
+          "sourceTitle": "Ji Woo Gae Cica BHA Acne Foam Cleansing 150ml",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc002407",
+      "originalName": "Барьерный кремовый тонер Celimax 150 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc002407",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax Dual Barrier Creamy Toner"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-dual-barrier-creamy-toner-150ml",
+      "sourceTitle": "Dual Barrier Creamy Toner 150ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax Dual Barrier Creamy Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Distinctive barrier creamy toner in Grace matches Creamy Toner; not watery Noni toner.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005103",
+      "originalName": "Увлажняющий тоник для лица с экстрактом нони Celimax 150 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc005103",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Real Noni Moisture Balancing Toner"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-real-noni-moisture-balancing-toner-150ml",
+      "sourceTitle": "The Real Noni Moisture Balancing Toner 150ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Real Noni Moisture Balancing Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names Noni toner; matches type and ingredient-labelled family.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002565",
+      "originalName": "Восстанавливающая сыворотка на основе нони Celimax 30 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc002565",
+          "label": "30 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Real Noni Energy Ampoule"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-real-noni-energy-ampoule-2-size",
+      "sourceTitle": "The Real Noni Energy Ampoule - 2 Size",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Real Noni Energy Ampoule",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace Noni serum/ampoule, not mist; both ingredient and dosage form match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002578",
+      "originalName": "Восстанавливающий крем на основе нони Celimax 50 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc002578",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Real Noni Energy Repair Cream"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-real-noni-energy-repair-cream-50ml-1",
+      "sourceTitle": "The Real Noni Energy Repair Cream 50ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Real Noni Energy Repair Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Noni repairing cream is explicitly named in Grace and official label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004335",
+      "originalName": "Подтягивающий бустер-крем с ретиналем Celimax 15 мл",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc004335",
+          "label": "15 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Vita A Retinal Shot Tightening Booster"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-vita-a-retinal-shot-tightening-booster-15ml",
+      "sourceTitle": "The Vita A Retinal Shot Tightening Booster 15ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Vita A Retinal Shot Tightening Booster",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly retinal tightening booster, distinct from retinol serum and retinal dual cream.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005155",
+      "originalName": "Успокаивающая тканевая маска на основе нони Celimax",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc005155",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Real Noni Energy Ampoule Mask"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-real-noni-energy-ampoule-mask-2-size",
+      "sourceTitle": "The Real Noni Energy Ampoule Mask - 2 Size",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Real Noni Energy Ampoule Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace sheet mask based on Noni; same ingredient-labelled mask, not Noni clay mask.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005156",
+      "originalName": "Успокаивающая тканевая маска на основе центеллы Celimax",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc005156",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax The Real Cica Calming Serum Mask"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-the-real-cica-calming-serum-mask-2-size",
+      "sourceTitle": "The Real Cica Calming Serum Mask - 2 Size",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax The Real Cica Calming Serum Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace centella calming sheet mask; Cica serum mask is this sheet type, not Cica PHA two-step gel mask.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003753",
+      "originalName": "Осветляющие пэды для тела Celimax 60 шт",
+      "originalBrand": "Celimax",
+      "graceVariants": [
+        {
+          "id": "gc003753",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Celimax Ji Woo Gae One Step Body Brightening Pad"
+      },
+      "sourceUrl": "https://celimax.com/products/celimax-ji-woo-gae-one-step-body-brightening-pad-60pads",
+      "sourceTitle": "Ji Woo Gae One Step Body Brightening Pad 60pads",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/celimax.json",
+      "provenance": "official_english",
+      "verifiedName": "Celimax Ji Woo Gae One Step Body Brightening Pad",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Celimax",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifically body-brightening pads, not facial dark-spot pads.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:16:43.860Z"
+}

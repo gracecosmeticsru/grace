@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "brand": "Marvis",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Soft toothbrush uses explicit retailer English evidence. Aquatic Mint has a documented Russian flavour-label bridge.",
+    "No oral-health claims or ingredient formulas imported; only product labels."
+  ],
+  "summary": {
+    "total": 9,
+    "reviewed": 9,
+    "verified": 9,
+    "pending": 0,
+    "missingEnFilled": 9,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001485",
+      "originalName": "Зубная паста Классическая насыщенная мята Marvis 10 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc001485",
+          "label": "10 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Classic Strong Mint Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/classic-strong/",
+      "sourceTitle": "Classic Strong",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-classic-strong.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Classic Strong Mint Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Explicit Classic Strong Mint flavour in Grace.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001486",
+      "originalName": "Зубная паста Лакрица Амарелли Marvis 25 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc001486",
+          "label": "25 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Amarelli Licorice Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/amarelli-licorice/",
+      "sourceTitle": "Amarelli Licorice",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-amarelli-licorice.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Amarelli Licorice Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact distinctive Amarelli licorice flavour.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002828",
+      "originalName": "Зубная паста Мята и Имбирь Marvis 85 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc002828",
+          "label": "85 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Ginger Mint Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/ginger/",
+      "sourceTitle": "Ginger",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-ginger.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Ginger Mint Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names mint and ginger, matching official Ginger flavour description.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003331",
+      "originalName": "Марвис Зубная паста Мята и Жасмин Marvis 85 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc003331",
+          "label": "85 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Jasmin Mint Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/jasmin/",
+      "sourceTitle": "Jasmin",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-jasmin.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Jasmin Mint Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly mint and jasmine, matching official Jasmin flavour.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004191",
+      "originalName": "Паста зубная лакрица амарелли Marvis 85 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc004191",
+          "label": "85 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Amarelli Licorice Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/amarelli-licorice/",
+      "sourceTitle": "Amarelli Licorice",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-amarelli-licorice.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Amarelli Licorice Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Same named flavour as smaller Grace size; no variant or formula change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004192",
+      "originalName": "Паста зубная отбеливающая мята Marvis 25 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc004192",
+          "label": "25 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Whitening Mint Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/whitening/",
+      "sourceTitle": "Whitening",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-whitening.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Whitening Mint Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly whitening mint, official body text calls it Whitening Mint.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004193",
+      "originalName": "Паста зубная отбеливающая мята антитабак Marvis 85 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc004193",
+          "label": "85 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Smokers Whitening Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/smokers/",
+      "sourceTitle": "Smokers Whitening",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-smokers.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Smokers Whitening Toothpaste",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly anti-tobacco whitening mint; official distinct Smokers Whitening, not the ordinary whitening toothpaste.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004194",
+      "originalName": "Паста зубная свежая мята Marvis 25 мл",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc004194",
+          "label": "25 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Aquatic Mint Toothpaste"
+      },
+      "sourceUrl": "https://www.marvis.com/en/toothpastes/aquatic/",
+      "sourceTitle": "Aquatic",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/marvis-aquatic.json",
+      "provenance": "official_english",
+      "verifiedName": "Marvis Aquatic Mint Toothpaste",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/card/zubnaya-pasta-marvis-aquatic-mint-25-ml/102154309616",
+          "sourceTitle": "Зубная паста Marvis Aquatic Mint Свежая мята, 25 мл",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer explicitly equates Russian flavour label «Свежая мята» with Aquatic Mint; primary official title and toothpaste type match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005303",
+      "originalName": "Щетка зубная с нейлоновой щетиной мягкая Marvis",
+      "originalBrand": "Marvis",
+      "graceVariants": [
+        {
+          "id": "gc005303",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Marvis Soft Toothbrush"
+      },
+      "sourceUrl": "https://well.ca/products/marvis-soft-toothbrush_343268.html",
+      "sourceTitle": "Marvis Soft Toothbrush",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Marvis Soft Toothbrush",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Marvis",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies a soft toothbrush with nylon bristles; retailer explicitly names Soft Toothbrush and nylon bristles. No medium-bristle brush substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:23:49.172Z"
+}

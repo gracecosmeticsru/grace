@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "brand": "SOME BY MI",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Two Yuja ingredient+product-form identities are confirmed. Generic problem-skin purpose does not choose Miracle, and unspecified mini-set contents are not inferred."
+  ],
+  "summary": {
+    "total": 7,
+    "reviewed": 7,
+    "verified": 2,
+    "pending": 5,
+    "missingEnFilled": 2,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc004013",
+      "originalName": "Очищающая пенка для проблемной кожи SOME BY MI 100 мл",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc004013",
+          "label": "100мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace gives only cleansing foam for problem skin. The official Miracle Acne Clear Foam is a plausible 100 ml candidate, but Grace supplies neither Miracle/AHA-BHA-PHA nor a distinguishing ingredient; shared skin concern and volume do not prove the line.",
+      "missingIdentityEvidence": [
+        "foam line or active ingredient",
+        "exact packaging title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://en.somebymi.com/product/aha-bha-pha-30-days-miracle-acne-clear-foam-100ml/97/",
+          "sourceTitle": "AHA-BHA-PHA 30 DAYS MIRACLE ACNE CLEAR FOAM [100ml]",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001882",
+      "originalName": "Сыворотка с экстрактом юдзу SOME BY MI 50 мл",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc001882",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SOME BY MI Yuja Niacin Anti-Blemish Serum"
+      },
+      "sourceUrl": "https://en.somebymi.com/product/yuja-niacin-30-days-blemish-care-serum/108/category/380/display/1/",
+      "sourceTitle": "YUJA NIACIN ANTI-BLEMISH SERUM [50ml]",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "official_english",
+      "verifiedName": "SOME BY MI Yuja Niacin Anti-Blemish Serum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies a facial serum with yuja extract. Official product is the Yuja Niacin facial serum (not the body serum mist or serum sheet mask); its current displayed title is recorded. This confirms family name, not reformulation/edition.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002986",
+      "originalName": "Кислотная сыворотка для проблемной кожи SOME BY MI 50 мл",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc002986",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace gives acid serum for problem skin without the Miracle line or Light qualifier. Official standard AHA-BHA-PHA 30 Days Miracle Serum and Serum Light both exist at 50 ml, so type/effect/volume cannot choose between them.",
+      "missingIdentityEvidence": [
+        "standard versus Light",
+        "line/packaging title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://en.somebymi.com/product/aha-bha-pha-30-days-miracle-serum-50ml/78/",
+          "sourceTitle": "AHA-BHA-PHA 30 DAYS MIRACLE SERUM [50ml]",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        },
+        {
+          "sourceUrl": "https://en.somebymi.com/product/aha-bha-pha-30-days-miracle-serum-light-50ml/233/category/380/display/1/",
+          "sourceTitle": "AHA-BHA-PHA 30 DAYS MIRACLE SERUM LIGHT [50ml]",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001881",
+      "originalName": "Ночная маска с экстрактом юдзу SOME BY MI 50 мл",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc001881",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "SOME BY MI Yuja Niacin Brightening Sleeping Mask"
+      },
+      "sourceUrl": "https://threebs.co/collections/all-best-sellers/products/some-by-mi-yuja-niacin-brightening-sleeping-mask-60g",
+      "sourceTitle": "Yuja Niacin Brightening Sleeping Mask (60g)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json",
+      "provenance": "retailer_english",
+      "verifiedName": "SOME BY MI Yuja Niacin Brightening Sleeping Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives yuja and sleeping-mask form. Retailer description and product title pair those exact features with Yuja Niacin Brightening Sleeping Mask. Source weight differs; no size change or SKU match is claimed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003621",
+      "originalName": "Набор миниатюр для сужения пор с чаем матча SOME BY MI",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc003621",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace specifies a matcha pore-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "missingIdentityEvidence": [
+        "kit component list and count",
+        "set name/edition or packaging identifier"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.stylekorean.com/product/some-by-mi-renewal-super-matcha-pore-care-starter-kit/1615194655",
+          "sourceTitle": "Super Matcha Pore Care Starter Kit",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003624",
+      "originalName": "Набор миниатюр с муцином улитки SOME BY MI",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc003624",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace specifies a snail mucin miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "missingIdentityEvidence": [
+        "kit component list and count",
+        "set name/edition or packaging identifier"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://somebymicosmetics.com/en/somebymi-snail-truecica-miracle-repair-starter-kit/SBM0014",
+          "sourceTitle": "SOMEBYMI Snail TrueCICA Miracle Repair Starter Kit",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003626",
+      "originalName": "Набор миниатюр с юдзу для выравнивания тона SOME BY MI",
+      "originalBrand": "SOME BY MI",
+      "graceVariants": [
+        {
+          "id": "gc003626",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace specifies a yuja tone-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "missingIdentityEvidence": [
+        "kit component list and count",
+        "set name/edition or packaging identifier"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.vitacost.com/products/some-by-mi-yuja-niacin-anti-blemish-starter-kit-edition-4-piece-kit-138674",
+          "sourceTitle": "SOME BY MI, Yuja Niacin, Anti Blemish Starter Kit Edition, 4 Piece Kit",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "SOME BY MI",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:50:19.467Z"
+}

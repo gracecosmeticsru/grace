@@ -1,0 +1,22 @@
+{
+  "status": "PASS_DATA_SCOPE_ONLY",
+  "baseline": "d2b038284e1452ccc0bf1e960a56412ba8664795",
+  "mapSha256": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+  "a9Added": 132,
+  "ruDependencies": 6,
+  "changedProducts": 132,
+  "changedVariants": 193,
+  "verified": 1056,
+  "pending": 685,
+  "hidden": 6,
+  "shortened": 1895,
+  "shortcopyOpen": 62,
+  "protectedHashesMatch": true,
+  "noUnexpectedMapChanges": true,
+  "sourceUrlsPreserved": true,
+  "independentBrowserReview":{"summary":".unlazy/b05-qa/fifth-milestone/summary.json","mapMatches":true,"passed":434,"expected":434,"alignmentPassed":8,"alignmentExpected":8,"sourceHashesStable":true,"errors":0,"writes":0,"rootViewedScreenshots":["example-perf-0180-perf-0180-a31664df-320.png","example-perf-0181-perf-0181-01314e65-761.png"]},
+  "limits": [
+    "Read-only data/provenance/scope verification plus review of independent changed-variant browser evidence. Physical Safari not tested.",
+    "No complete external factual re-audit or owner acceptance."
+  ]
+}

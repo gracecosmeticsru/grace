@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "brand": "Compliment",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Official Russian names translated without adding a product line absent from Grace. Two records lack a unique line/type identity.",
+    "Detox scrub is preserved in an indexed retailer catalogue listing; it is not mislabelled as official."
+  ],
+  "summary": {
+    "total": 12,
+    "reviewed": 12,
+    "verified": 10,
+    "pending": 2,
+    "missingEnFilled": 10,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000617",
+      "originalName": "Гидрофильное Гель-масло для умывания зрелой кожи Compliment 150 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000617",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Hydrophilic Cleansing Gel-Oil for Mature Skin"
+      },
+      "sourceUrl": "https://shop.timex.ru/product/compliment-gidrofilnoe-gel-maslo-dlya-umyvaniya-dlya-zreloy-kozhi",
+      "sourceTitle": "Compliment ГИДРОФИЛЬНОЕ ГЕЛЬ-МАСЛО для умывания для зрелой кожи",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment ГИДРОФИЛЬНОЕ ГЕЛЬ-МАСЛО для умывания для зрелой кожи",
+      "verifiedName": "Compliment Hydrophilic Cleansing Gel-Oil for Mature Skin",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hydrophilic gel-oil type and named target-skin variant are present in Grace and the official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000618",
+      "originalName": "Гидрофильное Гель-масло для умывания проблемной кожи Compliment 150 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000618",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Hydrophilic Cleansing Gel-Oil for Problem Skin"
+      },
+      "sourceUrl": "https://shop.timex.ru/product/compliment-gidrofilnoe-gel-maslo-dlya-umyvaniya-dlya-problemnoy-kozhi-150-ml",
+      "sourceTitle": "Compliment Гидрофильное гель-масло для умывания для проблемной кожи, 150 мл",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment Гидрофильное гель-масло для умывания для проблемной кожи, 150 мл",
+      "verifiedName": "Compliment Hydrophilic Cleansing Gel-Oil for Problem Skin",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hydrophilic gel-oil type and named target-skin variant are present in Grace and the official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000619",
+      "originalName": "Гидрофильное Гель-масло для умывания Сухой чувствительной кожи Compliment 150 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000619",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Hydrophilic Cleansing Gel-Oil for Dry and Sensitive Skin"
+      },
+      "sourceUrl": "https://shop.timex.ru/product/compliment-gidrofilnoe-gel-maslo-dlya-umyvaniya-dlya-suhoy-i-chuvstvitelnoy-kozhi",
+      "sourceTitle": "Compliment ГИДРОФИЛЬНОЕ ГЕЛЬ-МАСЛО для умывания для сухой и чувствительной кожи",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment ГИДРОФИЛЬНОЕ ГЕЛЬ-МАСЛО для умывания для сухой и чувствительной кожи",
+      "verifiedName": "Compliment Hydrophilic Cleansing Gel-Oil for Dry and Sensitive Skin",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hydrophilic gel-oil type and named target-skin variant are present in Grace and the official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000620",
+      "originalName": "Гидрофильное Гель-масло для умывания чувствительной кожи Compliment 150 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000620",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Hydrophilic Cleansing Gel-Oil for Sensitive Skin"
+      },
+      "sourceUrl": "https://shop.timex.ru/product/compliment-gidrofilnoe-gel-maslo-dlya-umyvaniya-dlya-chuvstvitelnoy-kozhi-150-ml",
+      "sourceTitle": "Compliment Гидрофильное гель-масло для умывания для чувствительной кожи, 150 мл",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment Гидрофильное гель-масло для умывания для чувствительной кожи, 150 мл",
+      "verifiedName": "Compliment Hydrophilic Cleansing Gel-Oil for Sensitive Skin",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hydrophilic gel-oil type and named target-skin variant are present in Grace and the official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000621",
+      "originalName": "Пилинг для лица Compliment 80 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000621",
+          "label": "80мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Указано только «Пилинг для лица», 80 мл. У Compliment есть разные скатки/гоммажи и ингредиентные варианты этого объёма; в Grace отсутствуют тип пилинга, ингредиент и линия.",
+      "missingIdentityEvidence": [
+        "тип пилинга",
+        "ингредиент или название линии"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://timex.ru/tovary/litso/ochishhenie/compliment-piling-skatka-dlya-litsa-toniziruyushhaya-s-fruktovymi-kislotami/",
+          "sourceTitle": "Compliment ПИЛИНГ- СКАТКА для лица ТОНИЗИРУЮЩАЯ С фруктовыми кислотами",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-002.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000625",
+      "originalName": "Пилинг-скатка для лица с древесным углем Compliment 80 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000625",
+          "label": "80мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Mattifying Charcoal Facial Peeling Gel"
+      },
+      "sourceUrl": "https://timex.ru/tovary/litso/ochishhenie/compliment-piling-skatka-dlya-litsa-matiruyushhaya-s-drevesnym-uglem/",
+      "sourceTitle": "Compliment ПИЛИНГ — СКАТКА для лица МАТИРУЮЩАЯ С древесным углем",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment ПИЛИНГ — СКАТКА для лица МАТИРУЮЩАЯ С древесным углем",
+      "verifiedName": "Compliment Mattifying Charcoal Facial Peeling Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies charcoal roll-off facial peeling; exact official type and charcoal variant.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000626",
+      "originalName": "Пилинг-скатка для лица с муцином улитки 80м Compliment",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000626",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace указывает скатку с муцином улитки, но без линии. У производителя есть базовая омолаживающая скатка и SNAIL VITAL восстанавливающая скатка с муцином, обе 80 мл. Нет признака для выбора полного имени линии.",
+      "missingIdentityEvidence": [
+        "базовая линия либо SNAIL VITAL",
+        "маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://shop.timex.ru/product/compliment-piling-skatka-dlya-litsa-omolazhivayuschaya-s-mutsinom-ulitki",
+          "sourceTitle": "Compliment ПИЛИНГ- СКАТКА для лица Омолаживающая С муцином улитки",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-002.json"
+        },
+        {
+          "sourceUrl": "https://shop.timex.ru/product/compliment-snail-vital-piling-skatka-dlya-litsa-vosstanavlivayuschaya-mutsin-ulitki-80-ml-2",
+          "sourceTitle": "Compliment SNAIL VITAL Пилинг-Скатка для лица Восстанавливающая муцин улитки, 80 мл",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000627",
+      "originalName": "Пилинг-скатка для лица с фруктовыми кислотами Compliment 80 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000627",
+          "label": "80мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Toning Fruit Acid Facial Peeling Gel"
+      },
+      "sourceUrl": "https://timex.ru/tovary/litso/ochishhenie/compliment-piling-skatka-dlya-litsa-toniziruyushhaya-s-fruktovymi-kislotami/",
+      "sourceTitle": "Compliment ПИЛИНГ- СКАТКА для лица ТОНИЗИРУЮЩАЯ С фруктовыми кислотами",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-002.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment ПИЛИНГ- СКАТКА для лица ТОНИЗИРУЮЩАЯ С фруктовыми кислотами",
+      "verifiedName": "Compliment Toning Fruit Acid Facial Peeling Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly roll-off facial peeling with fruit acids; exact official label, not a generic peel.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000628",
+      "originalName": "Эксфолиант-энергетик для очищения лица Нони и Фруктовые АНА-кислоты Compliment 80 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000628",
+          "label": "80мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Energizing Facial Exfoliant with Noni and Fruit AHA Acids"
+      },
+      "sourceUrl": "https://www.akusherstvo.ru/catalog/1327281-eksfoliant-energetik-dlya-ochishheniya-lica-noni-i-fruktovye-ana-kisloty-80-ml/",
+      "sourceTitle": "Эксфолиант-энергетик для очищения лица Нони и фруктовые АНА-кислоты 80 мл Compliment",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Эксфолиант-энергетик для очищения лица Нони и фруктовые АНА-кислоты 80 мл Compliment",
+      "verifiedName": "Compliment Energizing Facial Exfoliant with Noni and Fruit AHA Acids",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact distinctive Noni plus fruit AHA exfoliant label, matching Grace type and both named ingredient groups.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004036",
+      "originalName": "Очищающий детокс-скраб для лица с глиной и маслом мяты Compliment 80 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc004036",
+          "label": "80 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Detox Facial Scrub with Clay and Mint Oil"
+      },
+      "sourceUrl": "https://megamarket.ru/catalog/skraby-dlya-lica/brand-compliment/",
+      "sourceTitle": "Детокс-скраб Compliment с глиной и маслом мяты 80 мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Детокс-скраб Compliment с глиной и маслом мяты 80 мл",
+      "verifiedName": "Compliment Detox Facial Scrub with Clay and Mint Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Indexed retailer catalogue lists exact detox scrub with clay and mint oil, the two distinguishing ingredients in Grace; name identity only.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000624",
+      "originalName": "Обертывание с красным перцем крем или лосьон для тела Compliment 475 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc000624",
+          "label": "475мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Red Pepper Body Wrap"
+      },
+      "sourceUrl": "https://timex.ru/tovary/telo/dlya-pohudeniya/compliment-obertyvanie-s-krasnym-pertsem/",
+      "sourceTitle": "Compliment® Обертывание с красным перцем",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment® Обертывание с красным перцем",
+      "verifiedName": "Compliment Red Pepper Body Wrap",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact red-pepper body-wrap product type and ingredient; generic imported category suffix cream/lotion is not used to change the type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004645",
+      "originalName": "Скраб для ног Комплимент Жидкая пемза Compliment 150 мл",
+      "originalBrand": "Compliment",
+      "graceVariants": [
+        {
+          "id": "gc004645",
+          "label": "150мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Compliment Liquid Pumice Foot Scrub"
+      },
+      "sourceUrl": "https://shop.timex.ru/product/compliment-skrab-dlya-nog-zhidkaya-pemza-udalenie-ogrubevshey-kozhi",
+      "sourceTitle": "Compliment Скраб для ног жидкая пемза удаление огрубевшей кожи",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Compliment Скраб для ног жидкая пемза удаление огрубевшей кожи",
+      "verifiedName": "Compliment Liquid Pumice Foot Scrub",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Compliment",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact distinctive Liquid Pumice foot-scrub name and body area match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:13:45.247Z"
+}

@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "brand": "Elizavecca",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Generic Bifida serum cannot select Pure versus Premium. Size is not used to invent a distinct formula or SKU."
+  ],
+  "summary": {
+    "total": 13,
+    "reviewed": 13,
+    "verified": 12,
+    "pending": 1,
+    "missingEnFilled": 12,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000802",
+      "originalName": "Тонер с фруктовыми кислотами Elizavecca 20 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000802",
+          "label": "20мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Milky Piggy Hell-Pore Clean Up AHA Fruit Toner"
+      },
+      "sourceUrl": "https://www.elizavecca.com/board/view.php?bdId=elizavecca&sno=1",
+      "sourceTitle": "Milky Piggy Hell-Pore Clean Up AHA Fruit Toner",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-board.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Milky Piggy Hell-Pore Clean Up AHA Fruit Toner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly has fruit-acid toner; manufacturer names the AHA Fruit Toner. 20 ml may be a sample/decant and is not changed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000796",
+      "originalName": "Сыворотка 97% гиалуроновая кислота Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000796",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Witch Piggy Hell Pore Control Hyaluronic Acid 97"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=919",
+      "sourceTitle": "Elizavecca Witch Piggy Hell Pore Control Hyaluronic Acid 97",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-serums.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Witch Piggy Hell Pore Control Hyaluronic Acid 97",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact 97 hyaluronic serum marker and brand/type in Grace match the manufacturer's named serum.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000797",
+      "originalName": "Сыворотка бифидобактериями Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000797",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace указана только сыворотка с бифидобактериями. Официальный каталог содержит Bifida Pure Ample и Bifida Premium Ample, обе по 50 мл; нет слов Pure/Premium, состава или упаковки для выбора.",
+      "missingIdentityEvidence": [
+        "линия Pure либо Premium",
+        "маркировка или исходная карточка"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=919",
+          "sourceTitle": "Elizavecca Witch Piggy Hell-Pore Bifida Pure Ample / Bifida Premium Ample",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-serums.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000798",
+      "originalName": "Сыворотка золото Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000798",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Milky Piggy Hell-Pore Gold Essence"
+      },
+      "sourceUrl": "https://www.elizavecca.com/board/view.php?bdId=elizavecca&sno=1",
+      "sourceTitle": "Milky Piggy Hell-Pore Gold Essence",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-board.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Milky Piggy Hell-Pore Gold Essence",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Gold serum/essence type in Grace matches the named Gold Essence; no eye-patch or cream identity transferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000799",
+      "originalName": "Сыворотка коллаген Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000799",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Witch Piggy Hell-Pore Marine Collagen Ample"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=919",
+      "sourceTitle": "Elizavecca Witch Piggy Hell-Pore Marine Collagen Ample",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-serums.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Witch Piggy Hell-Pore Marine Collagen Ample",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace collagen serum matches manufacturer collagen ampoule; distinguished from collagen mask and hair products by type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000800",
+      "originalName": "Сыворотка ласточкино гнездо Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000800",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca CF-Nest 97 B-jo Serum"
+      },
+      "sourceUrl": "https://elizavecca.com/goods/goods_view.php?goodsNo=741",
+      "sourceTitle": "Elizavecca CF-Nest 97 B-jo Serum",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-001.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca CF-Nest 97 B-jo Serum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies swallow's-nest serum. Manufacturer's CF-Nest serum explicitly uses swiftlet nest; no cream or mask substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000801",
+      "originalName": "Сыворотка с эпидермальным фактором роста Elizavecca 50 мл",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000801",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Witch Piggy Hell-Pore EGF Special Ample"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=919",
+      "sourceTitle": "Elizavecca Witch Piggy Hell-Pore EGF Special Ample",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-serums.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Witch Piggy Hell-Pore EGF Special Ample",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly specifies epidermal growth factor serum, matching EGF Special Ample.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000794",
+      "originalName": "Карбонизированная глиняно-пузырьковая маска Elizavecca 100 г",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc000794",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Milky Piggy Carbonated Bubble Clay Mask"
+      },
+      "sourceUrl": "https://www.elizavecca.com/board/view.php?bdId=elizavecca&sno=1",
+      "sourceTitle": "Milky Piggy carbonated bubble clay mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-board.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Milky Piggy Carbonated Bubble Clay Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact carbonated bubble clay mask type in Grace matches manufacturer's named product.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003748",
+      "originalName": "Осветляющая тканевая маска для лица с молочными протеинами Elizavecca",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc003748",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Milk Deep Power Ringer Mask Pack"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=750",
+      "sourceTitle": "Milk Deep Power Ringer Mask Pack",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-masks.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Milk Deep Power Ringer Mask Pack",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies sheet-mask type and молочные протеины; the official Deep Power Ringer range explicitly names this ingredient variant. No formula or size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004303",
+      "originalName": "Питательная тканевая маска для лица с экстрактом мёда Elizavecca",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc004303",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Honey Deep Power Ringer Mask Pack"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=750",
+      "sourceTitle": "Honey Deep Power Ringer Mask Pack",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-masks.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Honey Deep Power Ringer Mask Pack",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies sheet-mask type and экстракт мёда; the official Deep Power Ringer range explicitly names this ingredient variant. No formula or size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004497",
+      "originalName": "Регенерирующая тканевая маска для лица с экстрактом красного женьшеня Elizavecca",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc004497",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Red Ginseng Deep Power Ringer Mask Pack"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=750",
+      "sourceTitle": "Red Ginseng Deep Power Ringer Mask Pack",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-masks.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Red Ginseng Deep Power Ringer Mask Pack",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies sheet-mask type and красный женьшень; the official Deep Power Ringer range explicitly names this ingredient variant. No formula or size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004970",
+      "originalName": "Тонизирующая тканевая маска для лица с фруктовыми экстрактами Elizavecca",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc004970",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Fruits Deep Power Ringer Mask Pack"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=750",
+      "sourceTitle": "Fruits Deep Power Ringer Mask Pack",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-masks.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Fruits Deep Power Ringer Mask Pack",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies sheet-mask type and фруктовые экстракты; the official Deep Power Ringer range explicitly names this ingredient variant. No formula or size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005154",
+      "originalName": "Успокаивающая тканевая маска для лица с экстрактом чайного дерева Elizavecca",
+      "originalBrand": "Elizavecca",
+      "graceVariants": [
+        {
+          "id": "gc005154",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Elizavecca Tea Tree Deep Power Ringer Mask Pack"
+      },
+      "sourceUrl": "https://www.elizavecca.com/goods/goods_view.php?goodsNo=750",
+      "sourceTitle": "Tea Tree Deep Power Ringer Mask Pack",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/elizavecca-masks.json",
+      "provenance": "official_english",
+      "verifiedName": "Elizavecca Tea Tree Deep Power Ringer Mask Pack",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Elizavecca",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifies sheet-mask type and чайное дерево; the official Deep Power Ringer range explicitly names this ingredient variant. No formula or size change.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:13:45.183Z"
+}

@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "brand": "Beauty of Joseon",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Three generic serum/set records remain pending; effects and best-seller wording do not select a line or kit.",
+    "No reformulated serum or set edition substituted for an unidentified Grace record."
+  ],
+  "summary": {
+    "total": 9,
+    "reviewed": 9,
+    "verified": 6,
+    "pending": 3,
+    "missingEnFilled": 6,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc002711",
+      "originalName": "Гидрофильное масло с женьшенем Beauty of Joseon 210 мл",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc002711",
+          "label": "210 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Ginseng Cleansing Oil"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/ginseng-cleansing-oil",
+      "sourceTitle": "Ginseng Cleansing Oil",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Ginseng Cleansing Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly ginseng cleansing oil; same product type and named ingredient.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003727",
+      "originalName": "Освежающий гель для умывания с зелёной сливой Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc003727",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Green Plum Refreshing Cleanser"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/green-plum-refreshing-cleanser",
+      "sourceTitle": "Green Plum Refreshing Cleanser",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Green Plum Refreshing Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly green plum refreshing cleansing gel; exact named ingredient/type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004967",
+      "originalName": "Тонер-эссенция с женьшенем Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc004967",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Ginseng Essence Water"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/ginseng-essence-water",
+      "sourceTitle": "Ginseng Essence Water",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Ginseng Essence Water",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace ginseng toner-essence, not serum or cleansing oil.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002331",
+      "originalName": "Антиоксидантная успокаивающая сыворотка Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc002331",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace указывает антиоксидантную успокаивающую сыворотку без зелёного чая, пантенола или имени линии. Есть прежняя Calming Serum и новая Calming Barrier Serum; общий эффект не выбирает название/издание.",
+      "missingIdentityEvidence": [
+        "линия и ингредиенты",
+        "исходная маркировка"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/calming-barrier-serum",
+          "sourceTitle": "Calming Barrier Serum : Green Tea-HA™ + Panthenol",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        },
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/hanbang-serum-discovery-kit",
+          "sourceTitle": "Hanbang Serum Discovery Kit",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003298",
+      "originalName": "Липосомная омолаживающая сыворотка для век Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc003298",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Revive Eye Serum : Ginseng + Retinal"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/revive-eye-serum-ginseng-retinal-duo",
+      "sourceTitle": "Revive Eye Serum : Ginseng + Retinal",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Revive Eye Serum : Ginseng + Retinal",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://koreaonni.ru/catalog/category-serum-ampoule/brand-beauty-of-joseon/",
+          "sourceTitle": "Липосомная омолаживающая сыворотка для век Beauty of Joseon Revive Eye Serum: Ginseng+Retinal",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-003.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly liposomal anti-aging eye serum; this is the manufacturer eye-serum family, corroborated by the exact Russian liposomal eye-serum retailer label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003625",
+      "originalName": "Набор миниатюр с сыворотками-бестселлерами Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc003625",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Набор миниатюр с сыворотками-бестселлерами не содержит в Grace числа, состава или названия. Официальный каталог имеет Hanbang Serum Discovery Kit и Pretty Hanbang Palette Serum Set; нельзя выбрать комплект только по общей категории.",
+      "missingIdentityEvidence": [
+        "название набора",
+        "состав/количество миниатюр"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/hanbang-serum-discovery-kit",
+          "sourceTitle": "Hanbang Serum Discovery Kit",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        },
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/pretty-hanbang-palette-serum-set-au",
+          "sourceTitle": "Pretty Hanbang Palette Serum Set",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc005035",
+      "originalName": "Увлажняющая сыворотка для осветления кожи Beauty of Joseon",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc005035",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Увлажнение и осветление — общие эффекты нескольких сывороток: Glow Deep Rice + Alpha-Arbutin, Glow Propolis + Niacinamide и Light On Centella + Vita C. В Grace отсутствуют ингредиенты или имя линии.",
+      "missingIdentityEvidence": [
+        "активный ингредиент",
+        "точная линия сыворотки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/glow-deep-serum-rice-alpha-arbutin",
+          "sourceTitle": "Glow Deep Serum : Rice + Alpha-Arbutin",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        },
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/glow-serum-propolis-niacinamide",
+          "sourceTitle": "Glow Serum : Propolis + Niacinamide",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        },
+        {
+          "sourceUrl": "https://beautyofjoseon.com/products/light-on-serum-centella-vita-c",
+          "sourceTitle": "Light On Serum : Centella + Vita C",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004006",
+      "originalName": "Очищающая маска с красной фасолью Beauty of Joseon 140 мл",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc004006",
+          "label": "140мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Red Bean Refreshing Pore Mask"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/red-bean-refreshing-pore-mask",
+      "sourceTitle": "Red Bean Refreshing Pore Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Red Bean Refreshing Pore Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace cleansing mask with red bean; exact ingredient and wash-off mask type.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004276",
+      "originalName": "Пилинг-гоммаж с экстрактом японского абрикоса Beauty of Joseon 100 мл",
+      "originalBrand": "Beauty of Joseon",
+      "graceVariants": [
+        {
+          "id": "gc004276",
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Beauty of Joseon Apricot Blossom Peeling Gel"
+      },
+      "sourceUrl": "https://beautyofjoseon.com/products/apricot-blossom-peeling-gel",
+      "sourceTitle": "Apricot Blossom Peeling Gel",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/beauty-of-joseon.json",
+      "provenance": "official_english",
+      "verifiedName": "Beauty of Joseon Apricot Blossom Peeling Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Beauty of Joseon",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace Japanese-apricot gommage; official Apricot Blossom Peeling Gel is the named exfoliating gel, not plum facial cleanser.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:16:43.987Z"
+}

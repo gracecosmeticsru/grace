@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exactly six previously held EN dependencies, resolved by the same132 package; no other deferred cases",
+  "applied": true,
+  "summary": {
+    "reviewed": 6
+  },
+  "records": [
+    {
+      "productId": "gc002710",
+      "originalName": "Гидрофильное масло от чёрных точек Celimax 150 мл",
+      "originalRu": "Гидрофильное масло от чёрных точек",
+      "shortRu": "Гидрофильное масло",
+      "beforeRu": null,
+      "englishAtDraft": "Celimax",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "гидрофильный тип сохранён; назначение от чёрных точек нельзя потерять при EN только бренда",
+      "reason": "Сохранён тип/область применения; отличительный признак «гидрофильный тип сохранён; назначение от чёрных точек нельзя потерять при EN только бренда» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Гидрофильное масло",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Гидрофильное масло",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "outsideInitialEstimate": true,
+      "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T23:17:13.035Z",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-celimax-proposals.json",
+        "sourceUrl": "https://celimax.com/products/celimax-derma-nature-fresh-blackhead-jojoba-cleansing-oil-150ml",
+        "provenance": "official_english",
+        "english": "Celimax Derma Nature Fresh Blackhead Jojoba Cleansing Oil",
+        "identityBasis": {
+          "brand": "Celimax",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Grace specifies blackhead cleansing oil; official type and named blackhead oil family match.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "SUPPLEMENTAL119",
+        "resolvedAt": "2026-12-03T00:01:08.081Z"
+      }
+    },
+    {
+      "productId": "gc004990",
+      "originalName": "Тонирующий шампунь для осветленных волос Masil 150 мл",
+      "originalRu": "Тонирующий шампунь для осветленных волос",
+      "shortRu": "Тонирующий шампунь",
+      "beforeRu": null,
+      "englishAtDraft": "Masil",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "тонирование осветлённых волос, EN только бренд не сохраняет область осветлённых волос",
+      "reason": "Сохранён тип/область применения; отличительный признак «тонирование осветлённых волос, EN только бренд не сохраняет область осветлённых волос» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Тонирующий шампунь",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Тонирующий шампунь",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.525Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-masil-proposals.json",
+        "sourceUrl": "https://ibeauty.md/masil-5-salon-no-yellow-shampoo-150-ml/",
+        "provenance": "retailer_english",
+        "english": "Masil 5 Salon No Yellow Shampoo",
+        "identityBasis": {
+          "brand": "Masil",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Grace toning shampoo for bleached hair is precisely the retailer's toning anti-yellow shampoo for bleached hair. Named MASIL family and 150 ml support the name; ALLMASIL rebrand not substituted.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-03T00:01:08.082Z"
+      }
+    },
+    {
+      "productId": "gc001029",
+      "originalName": "Гель для душа ананас и медовая дыня Hempz 500 мл",
+      "originalRu": "Гель для душа ананас и медовая дыня",
+      "shortRu": "Гель для душа",
+      "beforeRu": null,
+      "englishAtDraft": "Hempz",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "ананас и медовая дыня являются отличающим ароматом, EN только бренд недостаточен для удаления",
+      "reason": "Сохранён тип/область применения; отличительный признак «ананас и медовая дыня являются отличающим ароматом, EN только бренд недостаточен для удаления» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Гель для душа",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Гель для душа",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "outsideInitialEstimate": true,
+      "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T23:17:13.035Z",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-hempz-proposals.json",
+        "sourceUrl": "https://hempz.com/products/sweet-pineapple-honey-melon-body-wash",
+        "provenance": "official_english",
+        "english": "Hempz Sweet Pineapple & Honey Melon Body Wash",
+        "identityBasis": {
+          "brand": "Hempz",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Grace explicitly names body wash and pineapple/honey melon. Exact English scent pair and product type occur together in the official feed.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "SUPPLEMENTAL119",
+        "resolvedAt": "2026-12-03T00:01:08.082Z"
+      }
+    },
+    {
+      "productId": "gc001032",
+      "originalName": "Гель для душа тройное увлажнение Hempz 500 мл",
+      "originalRu": "Гель для душа тройное увлажнение",
+      "shortRu": "Гель для душа",
+      "beforeRu": null,
+      "englishAtDraft": "Hempz",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "точная разновидность Тройное увлажнение не сохранена неполным EN",
+      "reason": "Сохранён тип/область применения; отличительный признак «точная разновидность Тройное увлажнение не сохранена неполным EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Гель для душа",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Гель для душа",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "outsideInitialEstimate": true,
+      "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T23:17:13.035Z",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-hempz-proposals.json",
+        "sourceUrl": "https://www.saloncentric.com/hempz-triple-moisture-herbal-body-wash.html",
+        "provenance": "retailer_english",
+        "english": "Hempz Triple Moisture Herbal Body Wash",
+        "identityBasis": {
+          "brand": "Hempz",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Grace explicitly names Triple Moisture and body wash; exact legacy English name is observed. No current Fresh Citrus extension is added.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "SUPPLEMENTAL119",
+        "resolvedAt": "2026-12-03T00:01:08.082Z"
+      }
+    },
+    {
+      "productId": "gc003509",
+      "originalName": "Увлажняющее молочко для тела Hempz Белая персиковая роза и пион 500 мл",
+      "originalRu": "Увлажняющее молочко для тела Белая персиковая роза и пион",
+      "shortRu": "Молочко для тела",
+      "beforeRu": null,
+      "englishAtDraft": "Hempz",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "Белая персиковая роза и пион; EN только бренд",
+      "reason": "Сохранён тип/область применения; отличительный признак «Белая персиковая роза и пион; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Молочко для тела",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Молочко для тела",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-hempz-proposals.json",
+        "sourceUrl": "https://hempz.com/products/white-peach-rose-peony-moisturizing-body-lotion",
+        "provenance": "official_english",
+        "english": "Hempz White Peach Rose & Peony Moisturizing Body Lotion",
+        "identityBasis": {
+          "brand": "Hempz",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Grace explicitly names White Peach Rose & Peony and moisturizing body milk. Exact scent phrase and lotion form match the official feed.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-03T00:01:08.082Z"
+      }
+    },
+    {
+      "productId": "gc003510",
+      "originalName": "Увлажняющее молочко для тела Hempz Розовый лимон и мимоза 500 мл",
+      "originalRu": "Увлажняющее молочко для тела Розовый лимон и мимоза",
+      "shortRu": "Молочко для тела",
+      "beforeRu": null,
+      "englishAtDraft": "Hempz",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "Розовый лимон и мимоза; EN только бренд",
+      "reason": "Сохранён тип/область применения; отличительный признак «Розовый лимон и мимоза; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "READY_FOR_MERGER_REVIEW_PENDING_SITE_QA",
+      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 1,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Молочко для тела",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Молочко для тела",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+      "status": "DEFER_UNTIL_VERIFIED_EN",
+      "applied": false,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-hempz-proposals.json",
+        "sourceUrl": "https://cosmeticbrand.ru/products/uxod-za-telom/uvlazhnenie-telo/hempz/",
+        "provenance": "retailer_english",
+        "english": "Hempz Pink Citron & Mimosa Flower Herbal Body Moisturizer",
+        "identityBasis": {
+          "brand": "Hempz",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Bilingual retailer title directly bridges the exact Grace Russian scent Розовый Лимон и Мимоза to Pink Citron & Mimosa Flower and body moisturizer. No mapping to Pink Pomelo is used.",
+          "sizeStatus": "size_not_verified",
+          "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "resolvedAt": "2026-12-03T00:01:08.082Z"
+      }
+    }
+  ],
+  "state": "APPLIED_PENDING_SITE_QA"
+}

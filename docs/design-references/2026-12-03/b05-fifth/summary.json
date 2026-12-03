@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "baseline": "d2b038284e1452ccc0bf1e960a56412ba8664795",
+  "mapSha256": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+  "manifestSha256": "822f883f9dd116d798b75d1ba9cc132b67bc148002532e49546729f428912b2a",
+  "startedAt": "2026-12-03T00:05:43.429Z",
+  "completedAt": "2026-12-03T00:06:57.350Z",
+  "summary": {
+    "status": "PASS",
+    "expected": 434,
+    "actual": 434,
+    "passed": 434,
+    "failed": 0,
+    "knownGapRows": 0,
+    "knownGapProducts": 0,
+    "knownGapVariants": 0,
+    "errors": 0,
+    "pageErrors": 0,
+    "blockedWrites": 0
+  },
+  "coverage": {
+    "products": 132,
+    "variants": 193,
+    "uniqueMeasurements": 434,
+    "missing": [],
+    "widthCounts": {
+      "320": 193,
+      "390": 8,
+      "428": 8,
+      "600": 8,
+      "760": 8,
+      "761": 193,
+      "1440": 8,
+      "1920": 8
+    },
+    "groups": {
+      "changedRU": {
+        "products": 23,
+        "variants": 71,
+        "rows": 178,
+        "failed": 0
+      },
+      "resolvedDependencies": {
+        "products": 6,
+        "variants": 6,
+        "rows": 30,
+        "failed": 0
+      },
+      "ENonly": {
+        "products": 109,
+        "variants": 122,
+        "rows": 256,
+        "failed": 0
+      },
+      "wideSample": {
+        "products": 8,
+        "variants": 8,
+        "rows": 64,
+        "failed": 0
+      }
+    }
+  },
+  "allChangedEN": {
+    "products": 115,
+    "variants": 128,
+    "rows": 286,
+    "exactCopyPass": true
+  },
+  "dior": {
+    "products": 2,
+    "variants": 8,
+    "rows": 28,
+    "passed": 28,
+    "miniatureAndBottleCovered": true
+  },
+  "alignment": [
+    {
+      "viewport": 320,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 390,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 428,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 600,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 760,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 761,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 1920,
+      "cards": 24,
+      "pass": true
+    }
+  ],
+  "native15pxScrollbar": {
+    "rows": 434,
+    "passed": 434
+  },
+  "fullOriginalAndAuthoredAria": {
+    "rows": 434,
+    "passed": 434
+  },
+  "ENonlyBeforeComparison": {
+    "products": 109,
+    "variants": 122,
+    "derivedRuChanges": [],
+    "knownLongRuGaps": []
+  },
+  "protectedBoundary": {
+    "changedProductFiles": [
+      "data/product-card-copy.json"
+    ],
+    "rawHiddenRuntimeCssAcceptedBlocksUnchanged": true
+  },
+  "hashesStable": true,
+  "sourceBefore": {
+    "data/product-card-copy.json": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-fifth-changed-ids.json": "822f883f9dd116d798b75d1ba9cc132b67bc148002532e49546729f428912b2a"
+  },
+  "sourceAfter": {
+    "data/product-card-copy.json": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-fifth-changed-ids.json": "822f883f9dd116d798b75d1ba9cc132b67bc148002532e49546729f428912b2a"
+  },
+  "visualReview": {
+    "status": "PASS",
+    "screenshots": [
+      "example-gc003509-gc003509-1440.png",
+      "example-perf-0180-perf-0180-a31664df-320.png",
+      "example-perf-0181-perf-0181-01314e65-761.png"
+    ],
+    "observations": [
+      "Both Dior miniature descriptions show two complete Russian lines with intact words at320/761.",
+      "Hempz type in Russian and the verified full English name retain their aligned title zones. English line clamp is unchanged and not subject to the RU whole-two-lines criterion."
+    ]
+  },
+  "remainingOpen": {
+    "A9TotalPending": 685,
+    "A9ThisPackage": 51,
+    "A13Original": 50,
+    "A13Supplemental": 12,
+    "otherUnidentified70": {
+      "included": false,
+      "reason": "Research already completed with70 pending; not part of this132 application. Preserve proposal as known pending for final1747 coverage; no repeated search without new evidence.",
+      "proposal": "docs/content/b05-copy-unidentified71-proposals.json"
+    }
+  },
+  "limits": [
+    "Independent actual-route QA covers only this frozen132-product/193-variant package. Previous860 content and miniature suites were not rerun.",
+    "RU two-complete-lines/whole-words criterion covers23 changedRU products/71 variants; all115 changedEN product identities are exact, long English remains full in DOM/ARIA with existing visual clamp.",
+    "No complete source-provenance re-audit, physical phone/Safari test, deployment or owner acceptance.",
+    "No user browser/tab changes, order writes, purchases, runtime/data/docs/ContextOS changes or commits."
+  ]
+}

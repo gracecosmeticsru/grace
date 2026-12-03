@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "brand": "The Act",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Bare names are retained only where the source itself gives that product label; no EXTRA/VIRGIN/XX inferred from a benefit.",
+    "Hand-and-nail oil and legacy hair mask use explicitly retailer Russian names translated without new line or formula claims."
+  ],
+  "summary": {
+    "total": 9,
+    "reviewed": 9,
+    "verified": 6,
+    "pending": 3,
+    "missingEnFilled": 6,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001940",
+      "originalName": "Масло для рук и ногтей The Act 20 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001940",
+          "label": "20мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Hand and Nail Oil"
+      },
+      "sourceUrl": "https://theact.kz/the-act-maslo-dlya-ruk-i-nogtej",
+      "sourceTitle": "THE ACT Масло для рук и ногтей",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "THE ACT Масло для рук и ногтей",
+      "verifiedName": "The Act Hand and Nail Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact legacy hand-and-nail oil title and 20 format; regional store treated as retailer, not assumed manufacturer authority.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001935",
+      "originalName": "Крем для лица с Витамином С The Act 65 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001935",
+          "label": "65мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Vitamin C Face Cream"
+      },
+      "sourceUrl": "https://theact.ru/catalog/litso/kremy/krem_dlya_litsa_s_vitaminom_c/",
+      "sourceTitle": "Крем для лица с витамином C",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для лица с витамином C",
+      "verifiedName": "The Act Vitamin C Face Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly Vitamin C facial cream; exact official product label.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001934",
+      "originalName": "Крем для кожи вокруг глаз The Act 20 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001934",
+          "label": "20 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Eye Cream"
+      },
+      "sourceUrl": "https://theact.ru/catalog/litso/dlya_glaz_i_brovey/krem_dlya_kozhi_vokrug_glaz_eye_cream_20_ml/",
+      "sourceTitle": "Крем для кожи вокруг глаз",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Крем для кожи вокруг глаз",
+      "verifiedName": "The Act Eye Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact bare official product name and Grace 20 ml context; do not substitute the separately named 16 ml peptide filler.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001938",
+      "originalName": "Маска для лица The Act 65 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001938",
+          "label": "65мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Указана только маска для лица 65 мл. Официальный каталог содержит очищающую, тонизирующую, матирующую, ночную и другие маски; в Grace нет эффекта/состава/линии, выбирающих одну.",
+      "missingIdentityEvidence": [
+        "полное имя или назначение маски",
+        "маркировка/состав"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://theact.ru/catalog/litso/maski/",
+          "sourceTitle": "Маски для лица The Act",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001941",
+      "originalName": "Скраб для лица The Act 65 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001941",
+          "label": "65 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Facial Scrub"
+      },
+      "sourceUrl": "https://theact.ru/catalog/litso/enzimnye_pudry_i_skraby/skrab_dlya_litsa_exfoliating_face_polish_65_ml/",
+      "sourceTitle": "Скраб для лица",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Скраб для лица",
+      "verifiedName": "The Act Facial Scrub",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer itself uses the full bare title «Скраб для лица» for this 65 ml product; translate that label without inventing a sub-line.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001937",
+      "originalName": "Маска для волос The Act 150 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001937",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Hair Mask"
+      },
+      "sourceUrl": "https://hoolly.ru/volosy/the-act",
+      "sourceTitle": "Маска для волос, 150 мл, The ACT",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-005.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Маска для волос, 150 мл, The ACT",
+      "verifiedName": "The Act Hair Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer explicitly preserves the legacy bare product title at Grace 150 ml; its same catalogue separately names Everyday 200 ml. Keep the old bare name; do not call it Everyday or EXTRA.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001939",
+      "originalName": "Масло для волос восстанавливающее для всех типов волос The Act 100 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001939",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Восстанавливающее масло для всех типов волос — общие свойства. Найдены EXTRA и EVERYDAY продукты; Grace не содержит линии и исходной маркировки. Название EXTRA не добавляется по сходному эффекту.",
+      "missingIdentityEvidence": [
+        "линия масла",
+        "исходная маркировка либо карточка поставщика"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://theact.kz/the-act-maslo-dlya-ekspress-vosstanovleniya-volos",
+          "sourceTitle": "THE ACT Масло для экспресс-восстановления волос 100 мл",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/masla-dlya-volos-the-act",
+          "sourceTitle": "Масла для волос The Act: EXTRA и EVERYDAY",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001933",
+      "originalName": "Кофейный скраб шоколад для тела от растяжек антицеллюлитный The Act 300 г",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001933",
+          "label": "300 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "The Act Cocoa Coffee Body Scrub"
+      },
+      "sourceUrl": "https://theact.ru/catalog/telo/skraby_1/skrab_dlya_tela_kofeynyy_shokolad_cocoa_coffee_body_scrub_300_g/",
+      "sourceTitle": "Кофейный скраб для тела / шоколад",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Кофейный скраб для тела / шоколад",
+      "verifiedName": "The Act Cocoa Coffee Body Scrub",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly coffee scrub with chocolate; exact official standalone product, not The Act x Drinkit collaboration.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001936",
+      "originalName": "Ламеллярный крем для рук увлажняющий и питательный The Act 65 мл",
+      "originalBrand": "The Act",
+      "graceVariants": [
+        {
+          "id": "gc001936",
+          "label": "65 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace ламеллярный крем для рук 65 мл без аромата/линии. Официальные обычный крем и VIRGIN имеют ламеллярную структуру, такой объём и увлажняющее питание; есть также XX. Нельзя выбрать одно полное имя.",
+      "missingIdentityEvidence": [
+        "линия или аромат крема",
+        "исходная маркировка"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://theact.ru/catalog/telo/kremy_dlya_ruk_i_nog/krem_dlya_ruk/",
+          "sourceTitle": "Крем для рук",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        },
+        {
+          "sourceUrl": "https://theact.ru/catalog/telo/kremy_dlya_ruk_i_nog/krem_dlya_ruk_virgin/",
+          "sourceTitle": "Крем для рук / VIRGIN",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        },
+        {
+          "sourceUrl": "https://theact.ru/catalog/telo/kremy_dlya_ruk_i_nog/krem_dlya_ruk_xx/",
+          "sourceTitle": "Крем для рук / XX",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "The Act",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:23:49.237Z"
+}

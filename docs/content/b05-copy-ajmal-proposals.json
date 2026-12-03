@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "brand": "Ajmal",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Only missing RU is proposed. Shared name between perfume and hair mist is insufficient; Shadow also lacks a sex/version qualifier. Existing complete EN remains untouched."
+  ],
+  "summary": {
+    "total": 9,
+    "reviewed": 9,
+    "verified": 6,
+    "pending": 3,
+    "missingEnFilled": 0,
+    "missingRuFilled": 6,
+    "domPreflightPass": 6,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0
+  },
+  "records": [
+    {
+      "productId": "gc000128",
+      "originalName": "AJMAL AURUM 100 ml",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "gc000128",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с малиной"
+      },
+      "sourceUrl": "https://en-ae.ajmal.com/aurum-french-edp-75ml",
+      "sourceTitle": "AURUM",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Aurum Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Aurum name matches the official female Eau de Parfum; raspberry is explicitly listed in the product description. Grace bottle size is not validated or changed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0003",
+      "originalName": "Ajmal Aurum Winter",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0003-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0003-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0003-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0003-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0003-69670907",
+          "label": "Флакон 75 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочная парфюмерная вода"
+      },
+      "sourceUrl": "https://en-ae.ajmal.com/aurum-winter-eau-de-parfum-75-ml",
+      "sourceTitle": "AURUM WINTER",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Aurum Winter Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Explicit Winter qualifier distinguishes this from Aurum. Official source identifies Eau de Parfum and floral character, supporting RU type/family.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Цветочная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0174",
+      "originalName": "Ajmal Ambre Pimente",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0174-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0174-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0174-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0174-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0174-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Пряная парфюмерная вода"
+      },
+      "sourceUrl": "https://us.ajmal.com/collections/perfumes/products/ambre-pimente-perfume-3-4-fl-oz-100-ml-for-men",
+      "sourceTitle": "Ambre Pimente Perfume 3.4 Fl Oz / 100 ML For Men",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Ambre Pimente Eau de Parfum",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://us.ajmal.com/collections/perfumes",
+          "sourceTitle": "Ambre Pimente — EAU DE PARFUM | MEN",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Ambre Pimente name occurs in official EDP collection and product page describes fresh spicy woody ambery character. RU keeps only EDP and spice family.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Пряная парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0175",
+      "originalName": "Ajmal Cerise",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0175-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0175-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0175-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0175-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0175-69670907",
+          "label": "Флакон 75 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Фруктовая парфюмерная вода"
+      },
+      "sourceUrl": "https://uk.ajmal.com/products/ajmal-cerise-eau-de-perfume-75-ml-for-her-long-lasting-citrus-fruity-perfume-made-in-dubai",
+      "sourceTitle": "Cerise Eau de Parfum 75ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Cerise Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Cerise name, EDP type and fruity character are explicit on official UK product page.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Фруктовая парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0005",
+      "originalName": "Ajmal shadow",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0005-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0005-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0005-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0005-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0005-69670907",
+          "label": "Флакон 75 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace says only Ajmal Shadow. Official sources show multiple Shadow names including Shadow II/02 and male/female listings; no sex, version number or pack identifier in Grace distinguishes the fragrance.",
+      "missingIdentityEvidence": [
+        "Shadow version and sex qualifier",
+        "exact packaging title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://us.ajmal.com/",
+          "sourceTitle": "Shadow II Perfume 2.53 Fl Oz / 75 ML For Men",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://en-ae.ajmal.com/men-best-sellers",
+          "sourceTitle": "Shadow 02 — Eau De Parfum / Female",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003775",
+      "originalName": "Отливант AJMAL ARISTOKRAT edp WOMAN 1ml",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "gc003775",
+          "label": "1мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Женская парфюмерная вода"
+      },
+      "sourceUrl": "https://in.ajmal.com/collections/eau-de-parfum/products/aristocrat-femme-eau-de-parfum-perfume-75ml-for-women",
+      "sourceTitle": "Aristocrat Femme - 75 ml",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Aristocrat Femme Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly states ARISTOKRAT EDP WOMAN, distinguishing from masculine/Coastal editions. Official Aristocrat Femme/Her EDP page confirms the female perfume type. No note or concentration is guessed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Женская парфюмерная вода",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Женская парфюмерная вода",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0002",
+      "originalName": "Ajmal AURUM",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0002-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0002-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0002-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0002-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0002-69670907",
+          "label": "Флакон 75 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода с малиной"
+      },
+      "sourceUrl": "https://en-ae.ajmal.com/aurum-french-edp-75ml",
+      "sourceTitle": "AURUM",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Ajmal Aurum Eau de Parfum",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Aurum name matches the official female Eau de Parfum; raspberry is explicitly listed in the product description. Grace bottle size is not validated or changed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Парфюмерная вода с малиной",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0004",
+      "originalName": "Ajmal Cashmere Musc",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "perf-0004-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0004-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0004-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0004-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0004-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Cashmere Musc appears as Eau de Parfum on official Qatar source and Hair Mist on official KSA source. Grace's title/decant/bottle labels give no product type or concentration; the 100 ml size cannot distinguish them.",
+      "missingIdentityEvidence": [
+        "Eau de Parfum versus Hair Mist",
+        "source packaging/title with product type"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://en-qa.ajmal.com/cashmere-musc-edp",
+          "sourceTitle": "CASHMERE MUSC — Eau De Parfum",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json"
+        },
+        {
+          "sourceUrl": "https://sa.ajmal.com/en/products/cashmere-musc-new",
+          "sourceTitle": "Cashmere Musc Hair Mist 100ML | Saffron and Musk Hair Perfume",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003819",
+      "originalName": "Отливант Ajmal Violet Musc 1ml",
+      "originalBrand": "Ajmal",
+      "graceVariants": [
+        {
+          "id": "gc003819",
+          "label": "1мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace gives only Violet Musc decant 1 ml. Official product pages show Violet Musc Eau de Parfum and Violet Musc Hair Mist; a decant label does not establish which type was decanted.",
+      "missingIdentityEvidence": [
+        "Eau de Parfum versus Hair Mist",
+        "original bottle type or full source title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://en-ae.ajmal.com/violet-musc",
+          "sourceTitle": "VIOLET MUSC — Eau De Parfum",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json"
+        },
+        {
+          "sourceUrl": "https://en-ae.ajmal.com/men-best-sellers",
+          "sourceTitle": "Violet Musc — Hair Mist / 100 ml",
+          "sourceKind": "official_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Ajmal",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:51:42.059Z",
+  "domPreflightEvidence": ".unlazy/b05-next-twenty180/ajmal-dom-preflight.json"
+}

@@ -1,0 +1,2160 @@
+{
+  "baselineCommit": "d2b038284e1452ccc0bf1e960a56412ba8664795",
+  "mapSHA": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+  "coverage": {
+    "changedRuProducts": 23,
+    "changedEnProducts": 115,
+    "changedProducts": 132,
+    "changedRuVariants": 71,
+    "changedEnVariants": 128,
+    "changedUniqueVariants": 193
+  },
+  "ruProductIds": [
+    "gc002710",
+    "gc003824",
+    "perf-0010",
+    "gc003776",
+    "gc003826",
+    "perf-0012",
+    "perf-0013",
+    "gc003778",
+    "perf-0015",
+    "perf-0016",
+    "gc000128",
+    "perf-0003",
+    "perf-0174",
+    "perf-0175",
+    "gc003775",
+    "perf-0002",
+    "gc004990",
+    "gc001029",
+    "gc001032",
+    "gc003509",
+    "gc003510",
+    "perf-0180",
+    "perf-0181"
+  ],
+  "enProductIds": [
+    "gc000792",
+    "gc000794",
+    "gc000796",
+    "gc000801",
+    "gc000821",
+    "gc000822",
+    "gc000823",
+    "gc000883",
+    "gc000617",
+    "gc000618",
+    "gc000619",
+    "gc000620",
+    "gc000624",
+    "gc000625",
+    "gc000627",
+    "gc000628",
+    "gc001485",
+    "gc001933",
+    "gc002565",
+    "gc002685",
+    "gc002695",
+    "gc002725",
+    "gc003037",
+    "gc003038",
+    "gc003298",
+    "gc003422",
+    "gc003649",
+    "gc003727",
+    "gc003748",
+    "gc003995",
+    "gc004036",
+    "gc004193",
+    "gc004201",
+    "gc004264",
+    "gc004276",
+    "gc004292",
+    "gc004303",
+    "gc004335",
+    "gc004393",
+    "gc004497",
+    "gc004645",
+    "gc004970",
+    "gc004971",
+    "gc005103",
+    "gc005116",
+    "gc005154",
+    "gc005155",
+    "gc005156",
+    "gc005292",
+    "gc005303",
+    "parent-0113",
+    "parent-0264",
+    "parent-0269",
+    "parent-0278",
+    "gc002578",
+    "gc003331",
+    "gc004397",
+    "gc000802",
+    "gc000798",
+    "gc000799",
+    "gc000800",
+    "gc004398",
+    "gc004399",
+    "gc004401",
+    "gc004402",
+    "gc002710",
+    "gc002407",
+    "gc003753",
+    "gc002650",
+    "gc002698",
+    "parent-0061",
+    "parent-0084",
+    "gc002680",
+    "parent-0184",
+    "gc003158",
+    "gc001940",
+    "gc001935",
+    "gc001934",
+    "gc001941",
+    "gc001937",
+    "gc002711",
+    "gc004967",
+    "gc004006",
+    "gc001486",
+    "gc002828",
+    "gc004191",
+    "gc004192",
+    "gc004194",
+    "gc004990",
+    "gc005287",
+    "gc001029",
+    "gc001030",
+    "gc001031",
+    "gc001032",
+    "gc003509",
+    "gc003510",
+    "gc001956",
+    "gc001957",
+    "gc001958",
+    "gc001959",
+    "gc001882",
+    "gc001881",
+    "gc000782",
+    "gc000783",
+    "gc000784",
+    "gc000785",
+    "gc000786",
+    "gc000787",
+    "gc000583",
+    "gc000584",
+    "gc000585",
+    "gc000586",
+    "gc001991",
+    "parent-0268",
+    "gc001992"
+  ],
+  "allProductIds": [
+    "gc000128",
+    "gc000583",
+    "gc000584",
+    "gc000585",
+    "gc000586",
+    "gc000617",
+    "gc000618",
+    "gc000619",
+    "gc000620",
+    "gc000624",
+    "gc000625",
+    "gc000627",
+    "gc000628",
+    "gc000782",
+    "gc000783",
+    "gc000784",
+    "gc000785",
+    "gc000786",
+    "gc000787",
+    "gc000792",
+    "gc000794",
+    "gc000796",
+    "gc000798",
+    "gc000799",
+    "gc000800",
+    "gc000801",
+    "gc000802",
+    "gc000821",
+    "gc000822",
+    "gc000823",
+    "gc000883",
+    "gc001029",
+    "gc001030",
+    "gc001031",
+    "gc001032",
+    "gc001485",
+    "gc001486",
+    "gc001881",
+    "gc001882",
+    "gc001933",
+    "gc001934",
+    "gc001935",
+    "gc001937",
+    "gc001940",
+    "gc001941",
+    "gc001956",
+    "gc001957",
+    "gc001958",
+    "gc001959",
+    "gc001991",
+    "gc001992",
+    "gc002407",
+    "gc002565",
+    "gc002578",
+    "gc002650",
+    "gc002680",
+    "gc002685",
+    "gc002695",
+    "gc002698",
+    "gc002710",
+    "gc002711",
+    "gc002725",
+    "gc002828",
+    "gc003037",
+    "gc003038",
+    "gc003158",
+    "gc003298",
+    "gc003331",
+    "gc003422",
+    "gc003509",
+    "gc003510",
+    "gc003649",
+    "gc003727",
+    "gc003748",
+    "gc003753",
+    "gc003775",
+    "gc003776",
+    "gc003778",
+    "gc003824",
+    "gc003826",
+    "gc003995",
+    "gc004006",
+    "gc004036",
+    "gc004191",
+    "gc004192",
+    "gc004193",
+    "gc004194",
+    "gc004201",
+    "gc004264",
+    "gc004276",
+    "gc004292",
+    "gc004303",
+    "gc004335",
+    "gc004393",
+    "gc004397",
+    "gc004398",
+    "gc004399",
+    "gc004401",
+    "gc004402",
+    "gc004497",
+    "gc004645",
+    "gc004967",
+    "gc004970",
+    "gc004971",
+    "gc004990",
+    "gc005103",
+    "gc005116",
+    "gc005154",
+    "gc005155",
+    "gc005156",
+    "gc005287",
+    "gc005292",
+    "gc005303",
+    "parent-0061",
+    "parent-0084",
+    "parent-0113",
+    "parent-0184",
+    "parent-0264",
+    "parent-0268",
+    "parent-0269",
+    "parent-0278",
+    "perf-0002",
+    "perf-0003",
+    "perf-0010",
+    "perf-0012",
+    "perf-0013",
+    "perf-0015",
+    "perf-0016",
+    "perf-0174",
+    "perf-0175",
+    "perf-0180",
+    "perf-0181"
+  ],
+  "ruVariantIds": [
+    "gc002710",
+    "gc003824-48d46f94",
+    "gc003824-23087991",
+    "gc003824-aaa8b000",
+    "gc003824-56458cb8",
+    "perf-0010-48d46f94",
+    "perf-0010-23087991",
+    "perf-0010-aaa8b000",
+    "perf-0010-56458cb8",
+    "perf-0010-960372f7",
+    "gc003776",
+    "gc003826-48d46f94",
+    "gc003826-23087991",
+    "gc003826-aaa8b000",
+    "gc003826-56458cb8",
+    "perf-0012-48d46f94",
+    "perf-0012-23087991",
+    "perf-0012-aaa8b000",
+    "perf-0012-56458cb8",
+    "perf-0012-960372f7",
+    "perf-0013-48d46f94",
+    "perf-0013-23087991",
+    "perf-0013-aaa8b000",
+    "perf-0013-56458cb8",
+    "perf-0013-960372f7",
+    "gc003778",
+    "perf-0015-48d46f94",
+    "perf-0015-23087991",
+    "perf-0015-aaa8b000",
+    "perf-0015-56458cb8",
+    "perf-0015-960372f7",
+    "perf-0016-48d46f94",
+    "perf-0016-23087991",
+    "perf-0016-aaa8b000",
+    "perf-0016-56458cb8",
+    "perf-0016-960372f7",
+    "gc000128",
+    "perf-0003-48d46f94",
+    "perf-0003-23087991",
+    "perf-0003-aaa8b000",
+    "perf-0003-56458cb8",
+    "perf-0003-69670907",
+    "perf-0174-48d46f94",
+    "perf-0174-23087991",
+    "perf-0174-aaa8b000",
+    "perf-0174-56458cb8",
+    "perf-0174-960372f7",
+    "perf-0175-48d46f94",
+    "perf-0175-23087991",
+    "perf-0175-aaa8b000",
+    "perf-0175-56458cb8",
+    "perf-0175-69670907",
+    "gc003775",
+    "perf-0002-48d46f94",
+    "perf-0002-23087991",
+    "perf-0002-aaa8b000",
+    "perf-0002-56458cb8",
+    "perf-0002-69670907",
+    "gc004990",
+    "gc001029",
+    "gc001032",
+    "gc003509",
+    "gc003510",
+    "perf-0180-a31664df",
+    "perf-0180-3c867eda",
+    "perf-0180-f96f25b0",
+    "perf-0180-36e5a8f2",
+    "perf-0181-01314e65",
+    "perf-0181-3c867eda",
+    "perf-0181-f96f25b0",
+    "perf-0181-36e5a8f2"
+  ],
+  "enVariantIds": [
+    "gc000792",
+    "gc000794",
+    "gc000796",
+    "gc000801",
+    "gc000821",
+    "gc000822",
+    "gc000823",
+    "gc000883",
+    "gc000617",
+    "gc000618",
+    "gc000619",
+    "gc000620",
+    "gc000624",
+    "gc000625",
+    "gc000627",
+    "gc000628",
+    "gc001485",
+    "gc001933",
+    "gc002565",
+    "gc002685",
+    "gc002695",
+    "gc002725",
+    "gc003037",
+    "gc003038",
+    "gc003298",
+    "gc003422",
+    "gc003649",
+    "gc003727",
+    "gc003748",
+    "gc003995",
+    "gc004036",
+    "gc004193",
+    "gc004201",
+    "gc004264",
+    "gc004276",
+    "gc004292",
+    "gc004303",
+    "gc004335",
+    "gc004393",
+    "gc004497",
+    "gc004645",
+    "gc004970",
+    "gc004971",
+    "gc005103",
+    "gc005116",
+    "gc005154",
+    "gc005155",
+    "gc005156",
+    "gc005292",
+    "gc005303",
+    "gc004694",
+    "gc004695",
+    "gc004696",
+    "gc004697",
+    "gc001488",
+    "gc001489",
+    "gc002588",
+    "gc002590",
+    "gc005278",
+    "gc005279",
+    "gc002578",
+    "gc003331",
+    "gc004397",
+    "gc000802",
+    "gc000798",
+    "gc000799",
+    "gc000800",
+    "gc004398",
+    "gc004399",
+    "gc004401",
+    "gc004402",
+    "gc002710",
+    "gc002407",
+    "gc003753",
+    "gc002650",
+    "gc002698",
+    "gc002788",
+    "gc002789",
+    "gc004577",
+    "gc004578",
+    "gc004579",
+    "gc002680",
+    "gc002362",
+    "gc002363",
+    "gc002364",
+    "gc002365",
+    "gc003158",
+    "gc001940",
+    "gc001935",
+    "gc001934",
+    "gc001941",
+    "gc001937",
+    "gc002711",
+    "gc004967",
+    "gc004006",
+    "gc001486",
+    "gc002828",
+    "gc004191",
+    "gc004192",
+    "gc004194",
+    "gc004990",
+    "gc005287",
+    "gc001029",
+    "gc001030",
+    "gc001031",
+    "gc001032",
+    "gc003509",
+    "gc003510",
+    "gc001956",
+    "gc001957",
+    "gc001958",
+    "gc001959",
+    "gc001882",
+    "gc001881",
+    "gc000782",
+    "gc000783",
+    "gc000784",
+    "gc000785",
+    "gc000786",
+    "gc000787",
+    "gc000583",
+    "gc000584",
+    "gc000585",
+    "gc000586",
+    "gc001991",
+    "gc001996",
+    "gc001997",
+    "gc001992"
+  ],
+  "allVariantIds": [
+    "gc000128",
+    "gc000583",
+    "gc000584",
+    "gc000585",
+    "gc000586",
+    "gc000617",
+    "gc000618",
+    "gc000619",
+    "gc000620",
+    "gc000624",
+    "gc000625",
+    "gc000627",
+    "gc000628",
+    "gc000782",
+    "gc000783",
+    "gc000784",
+    "gc000785",
+    "gc000786",
+    "gc000787",
+    "gc000792",
+    "gc000794",
+    "gc000796",
+    "gc000798",
+    "gc000799",
+    "gc000800",
+    "gc000801",
+    "gc000802",
+    "gc000821",
+    "gc000822",
+    "gc000823",
+    "gc000883",
+    "gc001029",
+    "gc001030",
+    "gc001031",
+    "gc001032",
+    "gc001485",
+    "gc001486",
+    "gc001881",
+    "gc001882",
+    "gc001933",
+    "gc001934",
+    "gc001935",
+    "gc001937",
+    "gc001940",
+    "gc001941",
+    "gc001956",
+    "gc001957",
+    "gc001958",
+    "gc001959",
+    "gc001991",
+    "gc001992",
+    "gc002407",
+    "gc002565",
+    "gc002578",
+    "gc002650",
+    "gc002680",
+    "gc002685",
+    "gc002695",
+    "gc002698",
+    "gc002710",
+    "gc002711",
+    "gc002725",
+    "gc002828",
+    "gc003037",
+    "gc003038",
+    "gc003158",
+    "gc003298",
+    "gc003331",
+    "gc003422",
+    "gc003509",
+    "gc003510",
+    "gc003649",
+    "gc003727",
+    "gc003748",
+    "gc003753",
+    "gc003775",
+    "gc003776",
+    "gc003778",
+    "gc003824-48d46f94",
+    "gc003824-23087991",
+    "gc003824-aaa8b000",
+    "gc003824-56458cb8",
+    "gc003826-48d46f94",
+    "gc003826-23087991",
+    "gc003826-aaa8b000",
+    "gc003826-56458cb8",
+    "gc003995",
+    "gc004006",
+    "gc004036",
+    "gc004191",
+    "gc004192",
+    "gc004193",
+    "gc004194",
+    "gc004201",
+    "gc004264",
+    "gc004276",
+    "gc004292",
+    "gc004303",
+    "gc004335",
+    "gc004393",
+    "gc004397",
+    "gc004398",
+    "gc004399",
+    "gc004401",
+    "gc004402",
+    "gc004497",
+    "gc004645",
+    "gc004967",
+    "gc004970",
+    "gc004971",
+    "gc004990",
+    "gc005103",
+    "gc005116",
+    "gc005154",
+    "gc005155",
+    "gc005156",
+    "gc005287",
+    "gc005292",
+    "gc005303",
+    "gc002788",
+    "gc002789",
+    "gc004577",
+    "gc004578",
+    "gc004579",
+    "gc004694",
+    "gc004695",
+    "gc004696",
+    "gc004697",
+    "gc002362",
+    "gc002363",
+    "gc002364",
+    "gc002365",
+    "gc001488",
+    "gc001489",
+    "gc001996",
+    "gc001997",
+    "gc002588",
+    "gc002590",
+    "gc005278",
+    "gc005279",
+    "perf-0002-48d46f94",
+    "perf-0002-23087991",
+    "perf-0002-aaa8b000",
+    "perf-0002-56458cb8",
+    "perf-0002-69670907",
+    "perf-0003-48d46f94",
+    "perf-0003-23087991",
+    "perf-0003-aaa8b000",
+    "perf-0003-56458cb8",
+    "perf-0003-69670907",
+    "perf-0010-48d46f94",
+    "perf-0010-23087991",
+    "perf-0010-aaa8b000",
+    "perf-0010-56458cb8",
+    "perf-0010-960372f7",
+    "perf-0012-48d46f94",
+    "perf-0012-23087991",
+    "perf-0012-aaa8b000",
+    "perf-0012-56458cb8",
+    "perf-0012-960372f7",
+    "perf-0013-48d46f94",
+    "perf-0013-23087991",
+    "perf-0013-aaa8b000",
+    "perf-0013-56458cb8",
+    "perf-0013-960372f7",
+    "perf-0015-48d46f94",
+    "perf-0015-23087991",
+    "perf-0015-aaa8b000",
+    "perf-0015-56458cb8",
+    "perf-0015-960372f7",
+    "perf-0016-48d46f94",
+    "perf-0016-23087991",
+    "perf-0016-aaa8b000",
+    "perf-0016-56458cb8",
+    "perf-0016-960372f7",
+    "perf-0174-48d46f94",
+    "perf-0174-23087991",
+    "perf-0174-aaa8b000",
+    "perf-0174-56458cb8",
+    "perf-0174-960372f7",
+    "perf-0175-48d46f94",
+    "perf-0175-23087991",
+    "perf-0175-aaa8b000",
+    "perf-0175-56458cb8",
+    "perf-0175-69670907",
+    "perf-0180-a31664df",
+    "perf-0180-3c867eda",
+    "perf-0180-f96f25b0",
+    "perf-0180-36e5a8f2",
+    "perf-0181-01314e65",
+    "perf-0181-3c867eda",
+    "perf-0181-f96f25b0",
+    "perf-0181-36e5a8f2"
+  ],
+  "changes": {
+    "ru": [
+      {
+        "productId": "gc002710",
+        "before": null,
+        "after": "Гидрофильное масло",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc003824",
+        "before": null,
+        "after": "Парфюмерная вода с чаем",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "perf-0010",
+        "before": null,
+        "after": "Цветочная парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc003776",
+        "before": null,
+        "after": "Парфюмерная вода с личи",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc003826",
+        "before": null,
+        "after": "Парфюмерная вода с чаем",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "perf-0012",
+        "before": null,
+        "after": "Парфюмерная вода с ванилью",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "perf-0013",
+        "before": null,
+        "after": "Парфюмерная вода с ягодами",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc003778",
+        "before": null,
+        "after": "Мускусная парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "perf-0015",
+        "before": null,
+        "after": "Парфюмерная вода с розой",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "perf-0016",
+        "before": null,
+        "after": "Парфюмерная вода с кедром",
+        "provenanceFile": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc000128",
+        "before": null,
+        "after": "Парфюмерная вода с малиной",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0003",
+        "before": null,
+        "after": "Цветочная парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0174",
+        "before": null,
+        "after": "Пряная парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0175",
+        "before": null,
+        "after": "Фруктовая парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "gc003775",
+        "before": null,
+        "after": "Женская парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0002",
+        "before": null,
+        "after": "Парфюмерная вода с малиной",
+        "provenanceFile": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "gc004990",
+        "before": null,
+        "after": "Тонирующий шампунь",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc001029",
+        "before": null,
+        "after": "Гель для душа",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc001032",
+        "before": null,
+        "after": "Гель для душа",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc003509",
+        "before": null,
+        "after": "Молочко для тела",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc003510",
+        "before": null,
+        "after": "Молочко для тела",
+        "provenanceFile": "docs/content/b05-ru-fifth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0180",
+        "before": null,
+        "after": "Духи с жасмином",
+        "provenanceFile": "docs/content/b05-copy-dior-miniature-layout-proposals.json"
+      },
+      {
+        "productId": "perf-0181",
+        "before": null,
+        "after": "Духи с ежевикой",
+        "provenanceFile": "docs/content/b05-copy-dior-miniature-layout-proposals.json"
+      }
+    ],
+    "en": [
+      {
+        "productId": "gc000792",
+        "before": null,
+        "after": "Ekel Snail Soothing Gel",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000794",
+        "before": null,
+        "after": "Elizavecca Milky Piggy Carbonated Bubble Clay Mask",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000796",
+        "before": null,
+        "after": "Elizavecca Witch Piggy Hell Pore Control Hyaluronic Acid 97",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000801",
+        "before": null,
+        "after": "Elizavecca Witch Piggy Hell-Pore EGF Special Ample",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000821",
+        "before": null,
+        "after": "Eveline Cosmetics Hyaluronic Acid French Rose Active Anti-Aging Cream",
+        "provenanceFile": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000822",
+        "before": null,
+        "after": "Eveline Cosmetics Hyaluronic Acid Green Olive Day and Night Cream",
+        "provenanceFile": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000823",
+        "before": null,
+        "after": "Eveline Cosmetics 99% Natural Aloe Vera Multifunctional Body & Face Gel",
+        "provenanceFile": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000883",
+        "before": null,
+        "after": "Eveline Cosmetics Extra Soft Bio Olives Intensively Regenerating Cream",
+        "provenanceFile": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000617",
+        "before": null,
+        "after": "Compliment Hydrophilic Cleansing Gel-Oil for Mature Skin",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000618",
+        "before": null,
+        "after": "Compliment Hydrophilic Cleansing Gel-Oil for Problem Skin",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000619",
+        "before": null,
+        "after": "Compliment Hydrophilic Cleansing Gel-Oil for Dry and Sensitive Skin",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000620",
+        "before": null,
+        "after": "Compliment Hydrophilic Cleansing Gel-Oil for Sensitive Skin",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000624",
+        "before": null,
+        "after": "Compliment Red Pepper Body Wrap",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000625",
+        "before": null,
+        "after": "Compliment Mattifying Charcoal Facial Peeling Gel",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000627",
+        "before": null,
+        "after": "Compliment Toning Fruit Acid Facial Peeling Gel",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000628",
+        "before": null,
+        "after": "Compliment Energizing Facial Exfoliant with Noni and Fruit AHA Acids",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc001485",
+        "before": null,
+        "after": "Marvis Classic Strong Mint Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc001933",
+        "before": null,
+        "after": "The Act Cocoa Coffee Body Scrub",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc002565",
+        "before": null,
+        "after": "Celimax The Real Noni Energy Ampoule",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc002685",
+        "before": null,
+        "after": "Petitfee Gold & Snail Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc002695",
+        "before": null,
+        "after": "Petitfee Black Pearl & Gold Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc002725",
+        "before": null,
+        "after": "Masil 5 Probiotics Scalp Scaling Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc003037",
+        "before": null,
+        "after": "Trichup Black Seed Hair Conditioner",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      },
+      {
+        "productId": "gc003038",
+        "before": null,
+        "after": "Trichup Hair Fall Control Conditioner",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      },
+      {
+        "productId": "gc003298",
+        "before": null,
+        "after": "Beauty of Joseon Revive Eye Serum : Ginseng + Retinal",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc003422",
+        "before": null,
+        "after": "Trichup Hair Fall Control Hair Oil",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      },
+      {
+        "productId": "gc003649",
+        "before": null,
+        "after": "Celimax Dual Barrier Mild Gel Cleanser",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc003727",
+        "before": null,
+        "after": "Beauty of Joseon Green Plum Refreshing Cleanser",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc003748",
+        "before": null,
+        "after": "Elizavecca Milk Deep Power Ringer Mask Pack",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc003995",
+        "before": null,
+        "after": "Petitfee Agave Cooling Hydrogel Eye Mask",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc004036",
+        "before": null,
+        "after": "Compliment Detox Facial Scrub with Clay and Mint Oil",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc004193",
+        "before": null,
+        "after": "Marvis Smokers Whitening Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004201",
+        "before": null,
+        "after": "Petitfee Chamomile Lightening Hydrogel Eye Mask",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc004264",
+        "before": null,
+        "after": "Petitfee Pep-Tightening Eye Cream",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc004276",
+        "before": null,
+        "after": "Beauty of Joseon Apricot Blossom Peeling Gel",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc004292",
+        "before": null,
+        "after": "Mertz Sapphire Nail File with Cuticle Trimmer 75",
+        "provenanceFile": "docs/content/b05-copy-unidentified71-proposals.json"
+      },
+      {
+        "productId": "gc004303",
+        "before": null,
+        "after": "Elizavecca Honey Deep Power Ringer Mask Pack",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc004335",
+        "before": null,
+        "after": "Celimax The Vita A Retinal Shot Tightening Booster",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc004393",
+        "before": null,
+        "after": "Petitfee Artichoke Soothing Hydrogel Eye Mask",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc004497",
+        "before": null,
+        "after": "Elizavecca Red Ginseng Deep Power Ringer Mask Pack",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc004645",
+        "before": null,
+        "after": "Compliment Liquid Pumice Foot Scrub",
+        "provenanceFile": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc004970",
+        "before": null,
+        "after": "Elizavecca Fruits Deep Power Ringer Mask Pack",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc004971",
+        "before": null,
+        "after": "Petitfee Cacao Energizing Hydrogel Eye Mask",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc005103",
+        "before": null,
+        "after": "Celimax The Real Noni Moisture Balancing Toner",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc005116",
+        "before": null,
+        "after": "Petitfee β-Glucan Deep Firming Eye Mask",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc005154",
+        "before": null,
+        "after": "Elizavecca Tea Tree Deep Power Ringer Mask Pack",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc005155",
+        "before": null,
+        "after": "Celimax The Real Noni Energy Ampoule Mask",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc005156",
+        "before": null,
+        "after": "Celimax The Real Cica Calming Serum Mask",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc005292",
+        "before": null,
+        "after": "Masil 5 Probiotics Color Radiance Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc005303",
+        "before": null,
+        "after": "Marvis Soft Toothbrush",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "parent-0113",
+        "before": null,
+        "after": "PATRICK TA Major Dimension Eye Illusion Eyeshadow Duo",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "parent-0264",
+        "before": null,
+        "after": "Masil 5 Probiotics Scalp Scaling Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "parent-0269",
+        "before": null,
+        "after": "Masil 3 Salon Hair CMC Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "parent-0278",
+        "before": null,
+        "after": "Masil 5 Probiotics Perfect Volume Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc002578",
+        "before": null,
+        "after": "Celimax The Real Noni Energy Repair Cream",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc003331",
+        "before": null,
+        "after": "Marvis Jasmin Mint Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004397",
+        "before": null,
+        "after": "Mertz Decorated Slant Tweezers A140",
+        "provenanceFile": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc000802",
+        "before": null,
+        "after": "Elizavecca Milky Piggy Hell-Pore Clean Up AHA Fruit Toner",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000798",
+        "before": null,
+        "after": "Elizavecca Milky Piggy Hell-Pore Gold Essence",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000799",
+        "before": null,
+        "after": "Elizavecca Witch Piggy Hell-Pore Marine Collagen Ample",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000800",
+        "before": null,
+        "after": "Elizavecca CF-Nest 97 B-jo Serum",
+        "provenanceFile": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc004398",
+        "before": null,
+        "after": "Mertz Coloured Slant Tweezers A201",
+        "provenanceFile": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004399",
+        "before": null,
+        "after": "Mertz Diamond-Grit Slant Tweezers A208",
+        "provenanceFile": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004401",
+        "before": null,
+        "after": "Mertz Professional Tweezers A242",
+        "provenanceFile": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004402",
+        "before": null,
+        "after": "Mertz Decorated Slant Tweezers A257",
+        "provenanceFile": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc002710",
+        "before": null,
+        "after": "Celimax Derma Nature Fresh Blackhead Jojoba Cleansing Oil",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc002407",
+        "before": null,
+        "after": "Celimax Dual Barrier Creamy Toner",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc003753",
+        "before": null,
+        "after": "Celimax Ji Woo Gae One Step Body Brightening Pad",
+        "provenanceFile": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc002650",
+        "before": null,
+        "after": "Petitfee Clarifying AHA Gel Cleanser",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "gc002698",
+        "before": null,
+        "after": "Petitfee Collagen & CoQ10 Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "parent-0061",
+        "before": null,
+        "after": "PATRICK TA Silky Lip Crème",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "parent-0084",
+        "before": null,
+        "after": "PATRICK TA Mini Major Headlines Double-Take Crème & Powder Blush Duo",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc002680",
+        "before": null,
+        "after": "PATRICK TA Mini Major Brow Lamination Gel",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "parent-0184",
+        "before": null,
+        "after": "PATRICK TA Major Moisture Smoothing Lip Balm",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc003158",
+        "before": null,
+        "after": "PATRICK TA Major Glow High Shine Skin Perfecting Body Crème",
+        "provenanceFile": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc001940",
+        "before": null,
+        "after": "The Act Hand and Nail Oil",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001935",
+        "before": null,
+        "after": "The Act Vitamin C Face Cream",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001934",
+        "before": null,
+        "after": "The Act Eye Cream",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001941",
+        "before": null,
+        "after": "The Act Facial Scrub",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001937",
+        "before": null,
+        "after": "The Act Hair Mask",
+        "provenanceFile": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc002711",
+        "before": null,
+        "after": "Beauty of Joseon Ginseng Cleansing Oil",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc004967",
+        "before": null,
+        "after": "Beauty of Joseon Ginseng Essence Water",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc004006",
+        "before": null,
+        "after": "Beauty of Joseon Red Bean Refreshing Pore Mask",
+        "provenanceFile": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc001486",
+        "before": null,
+        "after": "Marvis Amarelli Licorice Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc002828",
+        "before": null,
+        "after": "Marvis Ginger Mint Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004191",
+        "before": null,
+        "after": "Marvis Amarelli Licorice Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004192",
+        "before": null,
+        "after": "Marvis Whitening Mint Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004194",
+        "before": null,
+        "after": "Marvis Aquatic Mint Toothpaste",
+        "provenanceFile": "docs/content/b05-copy-marvis-proposals.json"
+      },
+      {
+        "productId": "gc004990",
+        "before": null,
+        "after": "Masil 5 Salon No Yellow Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc005287",
+        "before": null,
+        "after": "Masil 5 Probiotics Apple Vinegar Shampoo",
+        "provenanceFile": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc001029",
+        "before": null,
+        "after": "Hempz Sweet Pineapple & Honey Melon Body Wash",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001030",
+        "before": null,
+        "after": "Hempz Pomegranate Herbal Body Wash",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001031",
+        "before": null,
+        "after": "Hempz Original Body Wash",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001032",
+        "before": null,
+        "after": "Hempz Triple Moisture Herbal Body Wash",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc003509",
+        "before": null,
+        "after": "Hempz White Peach Rose & Peony Moisturizing Body Lotion",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc003510",
+        "before": null,
+        "after": "Hempz Pink Citron & Mimosa Flower Herbal Body Moisturizer",
+        "provenanceFile": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001956",
+        "before": null,
+        "after": "Topface Tapered Powder Brush F04",
+        "provenanceFile": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc001957",
+        "before": null,
+        "after": "Topface Angled Foundation Brush F06",
+        "provenanceFile": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc001958",
+        "before": null,
+        "after": "Topface Concealer Brush F10",
+        "provenanceFile": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc001959",
+        "before": null,
+        "after": "Topface Eye Shadow Brush F11",
+        "provenanceFile": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc001882",
+        "before": null,
+        "after": "SOME BY MI Yuja Niacin Anti-Blemish Serum",
+        "provenanceFile": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc001881",
+        "before": null,
+        "after": "SOME BY MI Yuja Niacin Brightening Sleeping Mask",
+        "provenanceFile": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc000782",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Apricot",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000783",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Grape",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000784",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Rice Bran",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000785",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Charcoal",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000786",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Black Snail",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000787",
+        "before": null,
+        "after": "Ekel Natural Clean Peeling Gel Acai Berry",
+        "provenanceFile": "docs/content/b05-copy-ekel-proposals.json"
+      },
+      {
+        "productId": "gc000583",
+        "before": null,
+        "after": "Chupa Chups Lip Locker Cola",
+        "provenanceFile": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "gc000584",
+        "before": null,
+        "after": "Chupa Chups Lip Locker Raspberry & Cream",
+        "provenanceFile": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "gc000585",
+        "before": null,
+        "after": "Chupa Chups Lip Locker Mango",
+        "provenanceFile": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "gc000586",
+        "before": null,
+        "after": "Chupa Chups Lip Locker Cherry",
+        "provenanceFile": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "gc001991",
+        "before": null,
+        "after": "Trichup Hair Fall Control Hot Oil Treatment Hair Mask",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      },
+      {
+        "productId": "parent-0268",
+        "before": null,
+        "after": "Trichup Anti-Dandruff Shampoo",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      },
+      {
+        "productId": "gc001992",
+        "before": null,
+        "after": "Trichup Healthy, Long & Strong Hot Oil Treatment Hair Mask",
+        "provenanceFile": "docs/content/b05-copy-trichup-proposals.json"
+      }
+    ]
+  },
+  "unaccepted": {
+    "A9ThisPackage": [
+      {
+        "productId": "gc000797",
+        "reason": "В Grace указана только сыворотка с бифидобактериями. Официальный каталог содержит Bifida Pure Ample и Bifida Premium Ample, обе по 50 мл; нет слов Pure/Premium, состава или упаковки для выбора.",
+        "proposal": "docs/content/b05-copy-elizavecca-proposals.json"
+      },
+      {
+        "productId": "gc000621",
+        "reason": "Указано только «Пилинг для лица», 80 мл. У Compliment есть разные скатки/гоммажи и ингредиентные варианты этого объёма; в Grace отсутствуют тип пилинга, ингредиент и линия.",
+        "proposal": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc000626",
+        "reason": "Grace указывает скатку с муцином улитки, но без линии. У производителя есть базовая омолаживающая скатка и SNAIL VITAL восстанавливающая скатка с муцином, обе 80 мл. Нет признака для выбора полного имени линии.",
+        "proposal": "docs/content/b05-copy-compliment-proposals.json"
+      },
+      {
+        "productId": "gc003015",
+        "reason": "«Обрезная ручка» не устанавливает модель; возможно сокращение/ошибка исходного описания. В официальной серии есть отдельные 441, 442 и 443 с обрезиненной ручкой. Без номера нельзя выбрать конкретный инструмент.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc003016",
+        "reason": "Цветная ручка встречается у нескольких моделей: 434 и 435, а также цветных книпсеров. Grace не содержит номер и размер/геометрию для выбора.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc003664",
+        "reason": "Найден кандидат Mertz 644 «Аист», однако Grace содержит только название формы без номера, длины или маркировки. Полное имя конкретной модели не подтверждено одним внешним силуэтом.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004288",
+        "reason": "Указана только металлическая пилка без номера, размера и типа абразива; нельзя выбрать одну модель Mertz.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004290",
+        "reason": "Указан только маникюрный инструмент Mertz, без вида инструмента и модели.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004400",
+        "reason": "Буква «а» не содержит номера модели пинцета. В каталоге много разных A-моделей; марка и тип не выбирают полное имя.",
+        "proposal": "docs/content/b05-copy-mertz-proposals.json"
+      },
+      {
+        "productId": "gc004664",
+        "reason": "Grace содержит только слабокислотную очищающую пенку, без Madecica/Derma Nature, Cica BHA или другого названия линии. Найден подходящий Madecica pH Balancing кандидат, но свойство кислотности и объём не подтверждают полное имя линии.",
+        "proposal": "docs/content/b05-copy-celimax-proposals.json"
+      },
+      {
+        "productId": "gc003756",
+        "reason": "Grace указывает тканевые осветляющие патчи с витаминным комплексом без линии и количества. В официальном каталоге есть Pink Vita Brightening Eye Mask и 10 Day Vitamin Eye Mask - Brightening; оба подходят общему описанию. Нельзя выбрать серию по одному эффекту и витаминам.",
+        "proposal": "docs/content/b05-copy-petitfee-proposals.json"
+      },
+      {
+        "productId": "perf-0014",
+        "reason": "Grace Musk Kashmir has no concentration qualifier. Official EDP and documented Extrait de Parfum coexist; 100 ml and shared fragrance name do not establish which version this group contains. The separate explicitly EDP 1 ml Grace card is not evidence for this group.",
+        "proposal": "docs/content/b05-copy-attar-collection-proposals.json"
+      },
+      {
+        "productId": "gc000452",
+        "reason": "В Grace отсутствует название аромата для товара «Интерьерный парфюм аромат By Kaori 50 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "parent-0256",
+        "reason": "Grace называет колбу-диффузор с 125/250 мл. Официальная страница описывает полные S/M наборы: пустая ёмкость, рефиллы и палочки. Не установлено, что Grace продаёт только пустую колбу или комплект; номер/исполнение отдельной ёмкости отсутствует.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000496",
+        "reason": "Grace содержит только палочки для диффузора. У производителя в S/M наборах разные длины и количества (25 см/10 и 30 см/12); отдельное исполнение палочек Grace неизвестно.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000497",
+        "reason": "В Grace отсутствует название аромата для товара «By Kaori рефил для диффузора». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000498",
+        "reason": "В Grace отсутствует название аромата для товара «Свеча By Kaori 160 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000412",
+        "reason": "В Grace отсутствует название аромата для товара «Ароматическое саше By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000499",
+        "reason": "В Grace отсутствует название аромата для товара «Твердое мыло By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "parent-0307",
+        "reason": "В Grace отсутствует название аромата для товара «Крем для тела By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "parent-0328",
+        "reason": "В Grace отсутствует название аромата для товара «Крем для рук By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "gc000411",
+        "reason": "В Grace отсутствует название аромата для товара «Автопарфюм ароматизатор для автомобиля By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+        "proposal": "docs/content/b05-copy-by-kaori-proposals.json"
+      },
+      {
+        "productId": "parent-0077",
+        "reason": "Grace называет румяна 5 г без указания одинарной пудры или дуэта. Хотя все пять названий оттенков сегодня представлены в Major Headlines Double-Take, вариант She Seductive также существует как отдельные Monochrome Moment Velvet Blush. Состав текущей группировки Grace может смешивать формы; совпадение оттенков не доказывает Duo для каждого варианта. Пока нельзя добавлять Crème & Powder Duo к общей карточке.",
+        "proposal": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc003003",
+        "reason": "В Grace указана кисть 06 без назначения, формы и точного имени. Официальный каталог содержит несколько разных кистей; код 06 не удалось связать с конкретной моделью. Результат поиска с №6 относился к другой марке и не принят.",
+        "proposal": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc004708",
+        "reason": "Grace называет спонж 06. Официально найден Major Skin 5-In-1 Blending Sponge, но код 06 в его имени/данных не подтверждён, а формы или фото Grace нет. Код не удаляется по догадке, соответствие остаётся открытым.",
+        "proposal": "docs/content/b05-copy-patrick-ta-proposals.json"
+      },
+      {
+        "productId": "gc001938",
+        "reason": "Указана только маска для лица 65 мл. Официальный каталог содержит очищающую, тонизирующую, матирующую, ночную и другие маски; в Grace нет эффекта/состава/линии, выбирающих одну.",
+        "proposal": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001939",
+        "reason": "Восстанавливающее масло для всех типов волос — общие свойства. Найдены EXTRA и EVERYDAY продукты; Grace не содержит линии и исходной маркировки. Название EXTRA не добавляется по сходному эффекту.",
+        "proposal": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc001936",
+        "reason": "В Grace ламеллярный крем для рук 65 мл без аромата/линии. Официальные обычный крем и VIRGIN имеют ламеллярную структуру, такой объём и увлажняющее питание; есть также XX. Нельзя выбрать одно полное имя.",
+        "proposal": "docs/content/b05-copy-the-act-proposals.json"
+      },
+      {
+        "productId": "gc002331",
+        "reason": "Grace указывает антиоксидантную успокаивающую сыворотку без зелёного чая, пантенола или имени линии. Есть прежняя Calming Serum и новая Calming Barrier Serum; общий эффект не выбирает название/издание.",
+        "proposal": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc003625",
+        "reason": "Набор миниатюр с сыворотками-бестселлерами не содержит в Grace числа, состава или названия. Официальный каталог имеет Hanbang Serum Discovery Kit и Pretty Hanbang Palette Serum Set; нельзя выбрать комплект только по общей категории.",
+        "proposal": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "gc005035",
+        "reason": "Увлажнение и осветление — общие эффекты нескольких сывороток: Glow Deep Rice + Alpha-Arbutin, Glow Propolis + Niacinamide и Light On Centella + Vita C. В Grace отсутствуют ингредиенты или имя линии.",
+        "proposal": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
+      },
+      {
+        "productId": "perf-0005",
+        "reason": "Grace says only Ajmal Shadow. Official sources show multiple Shadow names including Shadow II/02 and male/female listings; no sex, version number or pack identifier in Grace distinguishes the fragrance.",
+        "proposal": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "perf-0004",
+        "reason": "Cashmere Musc appears as Eau de Parfum on official Qatar source and Hair Mist on official KSA source. Grace's title/decant/bottle labels give no product type or concentration; the 100 ml size cannot distinguish them.",
+        "proposal": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "gc003819",
+        "reason": "Grace gives only Violet Musc decant 1 ml. Official product pages show Violet Musc Eau de Parfum and Violet Musc Hair Mist; a decant label does not establish which type was decanted.",
+        "proposal": "docs/content/b05-copy-ajmal-proposals.json"
+      },
+      {
+        "productId": "parent-0041",
+        "reason": "Grace identifies mineral compact powder and shades 10/11, but no series. A retailer has Variete Compact Mineral Face Powder 10/11, while current official Variete Mineral foundation in a powder uses 01/02/03 and other Eveline powder families reuse numbers. The old model is not uniquely linked by numeric shades.",
+        "proposal": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc005044",
+        "reason": "Grace gives only moisturizing-soothing cleansing gel and 150 ml. Facemed+ aloe gel is a candidate, but Grace omits Facemed+, aloe or other distinguishing formulation; the generic effects do not establish this line.",
+        "proposal": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000889",
+        "reason": "Grace says whitening cream for all skin types and 200 ml, with no Extra Soft or other series. Extra Soft Whitening is a candidate, but volume and generic whitening purpose are insufficient to establish the exact line.",
+        "proposal": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc000834",
+        "reason": "Grace says only balancing shampoo, with no Hair 2 Love line, sea salt or intended normal/oily scalp. The retailer candidate fits the generic effect and volume but lacks a distinguishing Grace feature.",
+        "proposal": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
+      },
+      {
+        "productId": "gc003579",
+        "reason": "Grace identifies only a hair-restoration set. It gives no component list, item count or numbered MASIL line; multiple shampoo/mask sets can fit, so no complete set name is established.",
+        "proposal": "docs/content/b05-copy-masil-proposals.json"
+      },
+      {
+        "productId": "gc003508",
+        "reason": "Grace identifies only Apricot body moisturizer, while located products specify the two-part scent Apricot & Clementine. Grace omits Clementine and has no packaging/model evidence establishing the shortened alias; the missing scent half is not invented.",
+        "proposal": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "gc001051",
+        "reason": "Three miniature body lotions are stated, but Grace gives no scents, set name or edition. Multiple Hempz trios exist and item count does not identify their contents.",
+        "proposal": "docs/content/b05-copy-hempz-proposals.json"
+      },
+      {
+        "productId": "parent-0133",
+        "reason": "Grace gives creamy lipstick, vitamin E and numeric shades, but no Instyle/ProHD series or PT code. Numeric shades are reused across Topface lines; the candidate Instyle label alone is insufficient.",
+        "proposal": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "parent-0134",
+        "reason": "Matte finish and vitamin E occur in both Instyle Matte and ProHD Rich Matte; Grace only has numeric shades and does not distinguish these lipstick models.",
+        "proposal": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc001960",
+        "reason": "Grace says lip brush №14, while the branded catalog labels F14 Precise Smudge Brush and the retailer catalog assigns lip brush to F17. No exact source supports the combination lip brush +14, so neither number nor purpose is corrected.",
+        "proposal": "docs/content/b05-copy-topface-proposals.json"
+      },
+      {
+        "productId": "gc004013",
+        "reason": "Grace gives only cleansing foam for problem skin. The official Miracle Acne Clear Foam is a plausible 100 ml candidate, but Grace supplies neither Miracle/AHA-BHA-PHA nor a distinguishing ingredient; shared skin concern and volume do not prove the line.",
+        "proposal": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc002986",
+        "reason": "Grace gives acid serum for problem skin without the Miracle line or Light qualifier. Official standard AHA-BHA-PHA 30 Days Miracle Serum and Serum Light both exist at 50 ml, so type/effect/volume cannot choose between them.",
+        "proposal": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003621",
+        "reason": "Grace specifies a matcha pore-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "proposal": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003624",
+        "reason": "Grace specifies a snail mucin miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "proposal": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc003626",
+        "reason": "Grace specifies a yuja tone-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+        "proposal": "docs/content/b05-copy-some-by-mi-proposals.json"
+      },
+      {
+        "productId": "gc000589",
+        "reason": "Grace only names cushion foundation, shade 3.0 and weight. Located Candy Glow products include legacy names and Strawberry/Banana variants with overlapping numbered shades. Grace lacks scent/edition or packaging evidence; no flavor qualifier is chosen.",
+        "proposal": "docs/content/b05-copy-chupa-chups-proposals.json"
+      },
+      {
+        "productId": "parent-0020",
+        "reason": "Refill form and shades 2.0 Shell/3.0 Fair are explicit, but the same shade labels occur in different Candy Glow editions. The source does not identify the flavor/edition of Grace's refill group.",
+        "proposal": "docs/content/b05-copy-chupa-chups-proposals.json"
+      }
+    ],
+    "A13Original": [
+      {
+        "productId": "gc002105",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «нероли грейпфрут кедр» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002165",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Бергамот нероли апельсин» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002170",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кедр Сандал Амбра Пачули» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002213",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Путешествие за пределы чувств» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002403",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw data/products.json repeats contradictory Russian serum-booster and English Celimax Dual Barrier Skin Wearable Cream. No description/image/source-ledger match resolves it. Existing draft text is retained only as historical/unapplied proposal; choose neither product type.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002418",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Natural type-first «Мист «Скандинавское утро»» needs three desktop lines. Full fragrance cannot be shortened or inverted. Existing Belita Lovely Moments does not preserve the exact fragrance in English; defer until verified complete English permits a shorter natural Russian type/area.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002495",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кафе Красоты; все виды без конкретного аромата» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002550",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «бренд и назначение не указаны; только воск и гранулы» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002777",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Не применять короткую подпись, пока полное подтверждённое EN не сохраняет назначение для чувствительной кожи. Исходный полный RU остаётся на сайте.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002781",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Не применять короткую подпись, пока полное подтверждённое EN не сохраняет назначение для чувствительной кожи. Исходный полный RU остаётся на сайте.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002902",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Сохранены тип/область применения и подтверждённое исходным названием отличие «натуральный коричневый; 45 в EN»; убраны второстепенные уточнения без добавления свойств.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc003165",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «гидрохинон; неоднозначная концентрация «2% 4» в исходном имени» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc003433",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003477",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003478",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003557",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003577",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003579",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003591",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003617",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003652",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003685",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Russian source names retinol and vitamin C, while existing English says Kojic Acid Turmeric Night Wrapping Mask. Resolve the product/ingredient mismatch before shortening.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004030",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004161",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Plural Sol de Janeiro mists have no specified aroma or assortment identity. Do not turn the ambiguous source into an apparently identified product.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004189",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004304",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004325",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004327",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004576",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Natural type-first full shade needs three lines at both widths. Existing EN retains Macaron 04 but there is no verified full English shade source in the registry and variant label only contains size. Do not silently drop/rename Натуральный розовый; defer.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004651",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004654",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004674",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004684",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004996",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Application in original source is truncated as «масо». Do not guess masks versus oils or another application from the short title; product identity/application needs verification.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005093",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005146",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005180",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005289",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005298",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005299",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005300",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005307",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0088",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Exact shade 5 Lively Rosewood plus both application areas lips/cheeks requires three lines. Do not abbreviate the shade or drop an application area to manufacture a PASS.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0171",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0323",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0326",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0327",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0093",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the green Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0094",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the brown Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0157",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      }
+    ],
+    "A13Supplemental": [
+      {
+        "productId": "gc000640",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw source starts with malformed «Ухой шампуньс». The proposed generic shampoo label does not establish whether the product is specifically dry shampoo; do not silently repair the product type without a verified source.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001087",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001090",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001107",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001110",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001339",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc002181",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc002517",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw source explicitly leaves alternative product types «Масло или сыворотка для волос». Exact product identity/type is not established by brand-only Dabur Vatika.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc003461",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc003886",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "parent-0085",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "parent-0104",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Full GildedGold, NaturaleLustre and PetalDewl labels plus cream-highlighter type require three lines. Do not chop a shade name or silently drop cream format with brand-only Pixi English.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      }
+    ],
+    "unidentified71Other70": {
+      "included": false,
+      "reason": "Research already completed with70 pending; not part of this132 application. Preserve proposal as known pending for final1747 coverage; no repeated search without new evidence.",
+      "proposal": "docs/content/b05-copy-unidentified71-proposals.json"
+    }
+  }
+}

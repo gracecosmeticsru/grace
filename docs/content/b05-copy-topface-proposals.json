@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "brand": "Topface",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Brand brochure is hosted by a regional distributor; two brushes additionally use retailer English labels. Generic lipstick finish/vitamin E and overlapping numeric shades do not establish the model. №14 lip purpose conflicts with brochure F14."
+  ],
+  "summary": {
+    "total": 7,
+    "reviewed": 7,
+    "verified": 4,
+    "pending": 3,
+    "missingEnFilled": 4,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0133",
+      "originalName": "Помада кремовая для губ с витамином Е Topface",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001963",
+          "label": "001"
+        },
+        {
+          "id": "gc001964",
+          "label": "003"
+        },
+        {
+          "id": "gc001965",
+          "label": "006"
+        },
+        {
+          "id": "gc001966",
+          "label": "008"
+        },
+        {
+          "id": "gc001967",
+          "label": "010"
+        },
+        {
+          "id": "gc001968",
+          "label": "011"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace gives creamy lipstick, vitamin E and numeric shades, but no Instyle/ProHD series or PT code. Numeric shades are reused across Topface lines; the candidate Instyle label alone is insufficient.",
+      "missingIdentityEvidence": [
+        "lipstick series or PT model",
+        "packaging/model link for the Grace shades"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://topfaceegypt.com/collections/all",
+          "sourceTitle": "all – TopFace",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0134",
+      "originalName": "Помада матовая для губ с витамином Е Topface",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001969",
+          "label": "002"
+        },
+        {
+          "id": "gc001970",
+          "label": "003"
+        },
+        {
+          "id": "gc001971",
+          "label": "004"
+        },
+        {
+          "id": "gc001972",
+          "label": "005"
+        },
+        {
+          "id": "gc001973",
+          "label": "006"
+        },
+        {
+          "id": "gc001974",
+          "label": "008"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Matte finish and vitamin E occur in both Instyle Matte and ProHD Rich Matte; Grace only has numeric shades and does not distinguish these lipstick models.",
+      "missingIdentityEvidence": [
+        "Instyle versus ProHD series",
+        "PT product model"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://topfaceegypt.com/products/topface-pro-hd-rich-matte-lipstick",
+          "sourceTitle": "Topface Pro HD Rich Matte Lipstick",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-006.json"
+        },
+        {
+          "sourceUrl": "https://topfaceegypt.com/collections",
+          "sourceTitle": "Collections – TopFace",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc001956",
+      "originalName": "Коническая кисть для пудры Topface №04",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001956",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Topface Tapered Powder Brush F04"
+      },
+      "sourceUrl": "https://topface.pl/userdata/public/assets/katolog.pdf#page=78",
+      "sourceTitle": "Tapered Powder Brush F04",
+      "sourceKind": "brand_catalog_hosted_by_distributor",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "brand_catalog_english",
+      "verifiedName": "Topface Tapered Powder Brush F04",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives powder brush, tapered shape and №04; all three agree with the branded brochure.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001957",
+      "originalName": "Средняя кисть для тональных средств Topface №06",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001957",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Topface Angled Foundation Brush F06"
+      },
+      "sourceUrl": "https://topface.pl/userdata/public/assets/katolog.pdf#page=78",
+      "sourceTitle": "Angled Foundation Brush F06",
+      "sourceKind": "brand_catalog_hosted_by_distributor",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "brand_catalog_english",
+      "verifiedName": "Topface Angled Foundation Brush F06",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace gives foundation brush №06; the branded brochure maps F06 to Angled Foundation Brush. The non-model adjective medium is not used to invent a new model.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001958",
+      "originalName": "Кисть для консилера Topface №10",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001958",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Topface Concealer Brush F10"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/kist-dlya-konsilera-pod-glaza-ploskaya-topface-concealer-brush-f10/5805515935",
+      "sourceTitle": "Кисть для консилера под глаза плоская TopFace Concealer Brush F10",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Topface Concealer Brush F10",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names concealer brush №10; English retailer model F10 and purpose both match.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001959",
+      "originalName": "Большая кисть для теней Topface №11",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001959",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Topface Eye Shadow Brush F11"
+      },
+      "sourceUrl": "https://market.yandex.ru/category/kisti-topface",
+      "sourceTitle": "Topface Кисть для макияжа F11 Eye Shadow Brush для теней PT901",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Topface Eye Shadow Brush F11",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace names eye shadow brush №11. Retailer explicitly links F11 to Eye Shadow Brush; size adjective is not a separate invented model.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001960",
+      "originalName": "Кисть для губ Topface №14",
+      "originalBrand": "Topface",
+      "graceVariants": [
+        {
+          "id": "gc001960",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace says lip brush №14, while the branded catalog labels F14 Precise Smudge Brush and the retailer catalog assigns lip brush to F17. No exact source supports the combination lip brush +14, so neither number nor purpose is corrected.",
+      "missingIdentityEvidence": [
+        "verified model label or packaging for lip brush №14"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://topface.pl/userdata/public/assets/katolog.pdf#page=80",
+          "sourceTitle": "PRECISE SMUDGE BRUSH F14",
+          "sourceKind": "brand_catalog_hosted_by_distributor",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/category/kisti-topface",
+          "sourceTitle": "TopFace Lip Brush F17",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Topface",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:47:17.783Z"
+}

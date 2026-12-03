@@ -1,0 +1,14 @@
+{
+  "independentQa": "summary.json",
+  "originalSummarySha256": "7b6563c71e931499b1da794f368773ebfcf1c780e2392e9f36251e7980e87409",
+  "originalResultSha256": "ba57231ba945555f7b97ca0d2e76e94ac4981cff946c26fee7ed14bbdc72c145",
+  "originalGateSha256": "57f88b4691c030b6b2b29aa94a37c16d0cdac08a46d04cbafc1de46b3af9500a",
+  "publishedGateSha256": "d7b050a1965b6a13d1f00cc84b675018e28881e44e505023b6ab3ebd01377a79",
+  "gateAdaptation": "Same checks; only configurable Playwright/Chrome paths, nontracked replay output, git-based immutable baseline. Adapted script syntax checked;434 gate not rerun.",
+  "rootDataReview": "root-data-verification.json",
+  "sourceReview": [
+    "root-source-review-180.json",
+    "root-source-review-dior.json",
+    "mertz-75-source.json"
+  ]
+}

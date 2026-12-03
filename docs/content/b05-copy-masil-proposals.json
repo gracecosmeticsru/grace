@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "brand": "Masil",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Identity is the named shampoo family, not a SKU or current reformulation. Old MASIL names are retained; no upgrade to ALLMASIL."
+  ],
+  "summary": {
+    "total": 8,
+    "reviewed": 8,
+    "verified": 7,
+    "pending": 1,
+    "missingEnFilled": 7,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0264",
+      "originalName": "Шампунь глубокоочищающий с пробиотиками Masil",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc001488",
+          "label": "150 мл"
+        },
+        {
+          "id": "gc001489",
+          "label": "8 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Probiotics Scalp Scaling Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/projects-1",
+      "sourceTitle": "5 Probiotics Scalp Scaling Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-probiotics.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 5 Probiotics Scalp Scaling Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace combination of probiotic shampoo and specific function (scalp deep cleansing / volume / apple vinegar / colour protection) is linked to this English family by the bilingual retailer catalog and independently named in the official shampoo collection.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0269",
+      "originalName": "Восстанавливающий профессиональный шампунь с керамидами Masil",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc002588",
+          "label": "150 мл"
+        },
+        {
+          "id": "gc002590",
+          "label": "8 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 3 Salon Hair CMC Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/",
+      "sourceTitle": "3 salon Hair CMC Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-home.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 3 Salon Hair CMC Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace restoring professional ceramide shampoo is explicitly paired with 3 Salon Hair CMC Shampoo in retailer catalog; manufacturer's homepage names the same shampoo.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002725",
+      "originalName": "Глубокоочищающий шампунь с пробиотиками 5 Masil 300 мл",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc002725",
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Probiotics Scalp Scaling Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/projects-1",
+      "sourceTitle": "5 Probiotics Scalp Scaling Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-probiotics.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 5 Probiotics Scalp Scaling Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace combination of probiotic shampoo and specific function (scalp deep cleansing / volume / apple vinegar / colour protection) is linked to this English family by the bilingual retailer catalog and independently named in the official shampoo collection.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004990",
+      "originalName": "Тонирующий шампунь для осветленных волос Masil 150 мл",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc004990",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Salon No Yellow Shampoo"
+      },
+      "sourceUrl": "https://ibeauty.md/masil-5-salon-no-yellow-shampoo-150-ml/",
+      "sourceTitle": "Masil, 5 Salon No Yellow Shampoo, 150 ml",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Masil 5 Salon No Yellow Shampoo",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace toning shampoo for bleached hair is precisely the retailer's toning anti-yellow shampoo for bleached hair. Named MASIL family and 150 ml support the name; ALLMASIL rebrand not substituted.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0278",
+      "originalName": "Шампунь для объема волос с пробиотиками Masil",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc005278",
+          "label": "150 мл"
+        },
+        {
+          "id": "gc005279",
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Probiotics Perfect Volume Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/projects-1",
+      "sourceTitle": "5 Probiotics Perfect Volume Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-probiotics.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 5 Probiotics Perfect Volume Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace combination of probiotic shampoo and specific function (scalp deep cleansing / volume / apple vinegar / colour protection) is linked to this English family by the bilingual retailer catalog and independently named in the official shampoo collection.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005287",
+      "originalName": "Шампунь от перхоти с яблочным уксусом Masil 300 мл",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc005287",
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Probiotics Apple Vinegar Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/projects-1",
+      "sourceTitle": "5 Probiotics Apple Vinegar Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-probiotics.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 5 Probiotics Apple Vinegar Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace combination of probiotic shampoo and specific function (scalp deep cleansing / volume / apple vinegar / colour protection) is linked to this English family by the bilingual retailer catalog and independently named in the official shampoo collection.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005292",
+      "originalName": "Шампунь с пробиотиками для защиты цвета Masil 300 мл",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc005292",
+          "label": "300 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Masil 5 Probiotics Color Radiance Shampoo"
+      },
+      "sourceUrl": "https://www.masil-korea.com/projects-1",
+      "sourceTitle": "5 Probiotics Color Radiance Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/masil-probiotics.json",
+      "provenance": "official_english",
+      "verifiedName": "Masil 5 Probiotics Color Radiance Shampoo",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://formulaskin.ru/brend/masil/",
+          "sourceTitle": "Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace combination of probiotic shampoo and specific function (scalp deep cleansing / volume / apple vinegar / colour protection) is linked to this English family by the bilingual retailer catalog and independently named in the official shampoo collection.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003579",
+      "originalName": "Набор для восстановления волос Masil",
+      "originalBrand": "Masil",
+      "graceVariants": [
+        {
+          "id": "gc003579",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace identifies only a hair-restoration set. It gives no component list, item count or numbered MASIL line; multiple shampoo/mask sets can fit, so no complete set name is established.",
+      "missingIdentityEvidence": [
+        "set name or number",
+        "component names and count"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://market.yandex.ru/category/shampuni-dlya-volos-masil",
+          "sourceTitle": "Шампуни для волос Masil",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Masil",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:47:17.716Z"
+}

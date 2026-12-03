@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "brand": "Ekel",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Primary manufacturer catalog was not located. Exact retailer English labels verify type and named ingredient; no formulation or SKU claim."
+  ],
+  "summary": {
+    "total": 7,
+    "reviewed": 7,
+    "verified": 7,
+    "pending": 0,
+    "missingEnFilled": 7,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000792",
+      "originalName": "Увлажняющий успокаивающий гель с муцином улитки Ekel 300 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000792",
+          "label": "300МЛ"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Snail Soothing Gel"
+      },
+      "sourceUrl": "https://klipshop.co.uk/ekel-snail-soothing-gel",
+      "sourceTitle": "Ekel Snail Soothing Gel",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-006.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Snail Soothing Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names snail soothing gel, matching the retailer's brand/type/ingredient. Source uses 300 g; Grace volume is not corrected.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000782",
+      "originalName": "Пилинг-скатка абрикос Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000782",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Apricot"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Apricot",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Apricot ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000783",
+      "originalName": "Пилинг-скатка виноград Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000783",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Grape"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Grape",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Grape ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000784",
+      "originalName": "Пилинг-скатка рисовые отруби Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000784",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Rice Bran"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Rice Bran",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Rice Bran ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000785",
+      "originalName": "Пилинг-скатка уголь Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000785",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Charcoal"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Charcoal",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Charcoal ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000786",
+      "originalName": "Пилинг-скатка черная улитка Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000786",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Black Snail"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Black Snail",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Black Snail ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000787",
+      "originalName": "Пилинг-скатка ягола акаи Ekel 180 мл",
+      "originalBrand": "Ekel",
+      "graceVariants": [
+        {
+          "id": "gc000787",
+          "label": "180 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ekel Natural Clean Peeling Gel Acai Berry"
+      },
+      "sourceUrl": "https://www.ayzeze.com/en/products/61a0302be357ec01eb2f95ff",
+      "sourceTitle": "EKEL Peeling Gel 100ml, 180ml (9 Options)",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Ekel Natural Clean Peeling Gel Acai Berry",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Ekel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly gives peeling-gel form and Acai Berry ingredient. Retailer product page labels Natural Clean Peeling Gel and enumerates this exact ingredient option; all six Grace ingredients are separately enumerated.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:45:04.394Z"
+}

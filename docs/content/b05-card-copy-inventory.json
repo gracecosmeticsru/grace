@@ -34,8 +34,8 @@
     "brandUnconfirmed": 23,
     "hiddenReviewed": 6,
     "activeCandidates": 1741,
-    "verified": 924,
-    "activePending": 817
+    "verified": 1056,
+    "activePending": 685
   },
   "brands": [
     [
@@ -8035,7 +8035,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace only names cushion foundation, shade 3.0 and weight. Located Candy Glow products include legacy names and Strawberry/Banana variants with overlapping numbered shades. Grace lacks scent/edition or packaging evidence; no flavor qualifier is chosen.",
+      "contentEvidence": "docs/content/b05-copy-chupa-chups-proposals.json"
     },
     {
       "productId": "gc000643",
@@ -8330,7 +8332,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Refill form and shades 2.0 Shell/3.0 Fair are explicit, but the same shade labels occur in different Candy Glow editions. The source does not identify the flavor/edition of Grace's refill group.",
+      "contentEvidence": "docs/content/b05-copy-chupa-chups-proposals.json"
     },
     {
       "productId": "parent-0022",
@@ -8632,7 +8636,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace identifies mineral compact powder and shades 10/11, but no series. A retailer has Variete Compact Mineral Face Powder 10/11, while current official Variete Mineral foundation in a powder uses 01/02/03 and other Eveline powder families reuse numbers. The old model is not uniquely linked by numeric shades.",
+      "contentEvidence": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
     },
     {
       "productId": "gc001862",
@@ -8905,12 +8911,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|жидкаяматоваяпомада",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0062",
@@ -9175,7 +9183,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace называет румяна 5 г без указания одинарной пудры или дуэта. Хотя все пять названий оттенков сегодня представлены в Major Headlines Double-Take, вариант She Seductive также существует как отдельные Monochrome Moment Velvet Blush. Состав текущей группировки Grace может смешивать формы; совпадение оттенков не доказывает Duo для каждого варианта. Пока нельзя добавлять Crème & Powder Duo к общей карточке.",
+      "contentEvidence": "docs/content/b05-copy-patrick-ta-proposals.json"
     },
     {
       "productId": "gc004545",
@@ -9290,12 +9300,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|румянамини",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0085",
@@ -9892,12 +9904,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|спаркдляглазтенидлявек",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004803",
@@ -10241,12 +10255,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|гельфиксатордлябровей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003531",
@@ -10344,7 +10360,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace gives creamy lipstick, vitamin E and numeric shades, but no Instyle/ProHD series or PT code. Numeric shades are reused across Topface lines; the candidate Instyle label alone is insufficient.",
+      "contentEvidence": "docs/content/b05-copy-topface-proposals.json"
     },
     {
       "productId": "parent-0134",
@@ -10363,7 +10381,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Matte finish and vitamin E occur in both Instyle Matte and ProHD Rich Matte; Grace only has numeric shades and does not distinguish these lipstick models.",
+      "contentEvidence": "docs/content/b05-copy-topface-proposals.json"
     },
     {
       "productId": "gc002398",
@@ -10930,12 +10950,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chupachups|жидкийтинтдлягубкола",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000584",
@@ -10949,12 +10971,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chupachups|жидкийтинтдлягубмалинаисливки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000585",
@@ -10968,12 +10992,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chupachups|жидкийтинтдлягубманго",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000586",
@@ -10987,12 +11013,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chupachups|жидкийтинтдлягубчерри",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002396",
@@ -12341,12 +12369,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|бальзамдлягуб",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0185",
@@ -12658,12 +12688,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|маслодлярукиногтей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003015",
@@ -12682,7 +12714,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "«Обрезная ручка» не устанавливает модель; возможно сокращение/ошибка исходного описания. В официальной серии есть отдельные 441, 442 и 443 с обрезиненной ручкой. Без номера нельзя выбрать конкретный инструмент.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc003016",
@@ -12701,7 +12735,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Цветная ручка встречается у нескольких моделей: 434 и 435, а также цветных книпсеров. Grace не содержит номер и размер/геометрию для выбора.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc003151",
@@ -12823,7 +12859,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Найден кандидат Mertz 644 «Аист», однако Grace содержит только название формы без номера, длины или маркировки. Полное имя конкретной модели не подтверждено одним внешним силуэтом.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc003665",
@@ -12925,7 +12963,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Указана только металлическая пилка без номера, размера и типа абразива; нельзя выбрать одну модель Mertz.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc004289",
@@ -12964,7 +13004,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Указан только маникюрный инструмент Mertz, без вида инструмента и модели.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc004292",
@@ -12978,13 +13020,15 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "|пилкасапфироваянождлякутикулы75",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty",
         "identity_requires_evidence"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004294",
@@ -13061,12 +13105,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|гидрофильноегельмаслодляумываниязрелойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000618",
@@ -13080,12 +13126,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|гидрофильноегельмаслодляумыванияпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000619",
@@ -13099,12 +13147,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|гидрофильноегельмаслодляумываниясухойчувствительнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000620",
@@ -13118,12 +13168,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|гидрофильноегельмаслодляумываниячувствительнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001932",
@@ -13269,12 +13321,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|гидрофильноемаслоотчёрныхточек",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002711",
@@ -13288,12 +13342,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|гидрофильноемаслосженьшенем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002712",
@@ -13862,12 +13918,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|гельдляумыванияскислотами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002981",
@@ -14073,12 +14131,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|нежныйгельпенкадляумыванияскомплексомцерамидов",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003727",
@@ -14092,12 +14152,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|освежающийгельдляумываниясзелёнойсливой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004013",
@@ -14116,7 +14178,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace gives only cleansing foam for problem skin. The official Miracle Acne Clear Foam is a plausible 100 ml candidate, but Grace supplies neither Miracle/AHA-BHA-PHA nor a distinguishing ingredient; shared skin concern and volume do not prove the line.",
+      "contentEvidence": "docs/content/b05-copy-some-by-mi-proposals.json"
     },
     {
       "productId": "gc004014",
@@ -14438,7 +14502,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace содержит только слабокислотную очищающую пенку, без Madecica/Derma Nature, Cica BHA или другого названия линии. Найден подходящий Madecica pH Balancing кандидат, но свойство кислотности и объём не подтверждают полное имя линии.",
+      "contentEvidence": "docs/content/b05-copy-celimax-proposals.json"
     },
     {
       "productId": "gc004728",
@@ -14478,7 +14544,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace gives only moisturizing-soothing cleansing gel and 150 ml. Facemed+ aloe gel is a candidate, but Grace omits Facemed+, aloe or other distinguishing formulation; the generic effects do not establish this line.",
+      "contentEvidence": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
     },
     {
       "productId": "gc005051",
@@ -14884,12 +14952,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|тонерсфруктовымикислотами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000943",
@@ -15365,12 +15435,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|барьерныйкремовыйтонер",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002683",
@@ -15735,12 +15807,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|тонерэссенциясженьшенем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004968",
@@ -15880,12 +15954,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|увлажняющийтоникдлялицасэкстрактомнони",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005105",
@@ -16161,12 +16237,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|сыворотка97гиалуроноваякислота",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000797",
@@ -16185,7 +16263,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace указана только сыворотка с бифидобактериями. Официальный каталог содержит Bifida Pure Ample и Bifida Premium Ample, обе по 50 мл; нет слов Pure/Premium, состава или упаковки для выбора.",
+      "contentEvidence": "docs/content/b05-copy-elizavecca-proposals.json"
     },
     {
       "productId": "gc000798",
@@ -16199,12 +16279,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|сыворотказолото",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000799",
@@ -16218,12 +16300,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|сывороткаколлаген",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000800",
@@ -16237,12 +16321,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|сывороткаласточкиногнездо",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000801",
@@ -16256,12 +16342,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|сывороткасэпидермальнымфакторомроста",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000913",
@@ -16567,12 +16655,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "somebymi|сывороткасэкстрактомюдзу",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002231",
@@ -16877,7 +16967,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace указывает антиоксидантную успокаивающую сыворотку без зелёного чая, пантенола или имени линии. Есть прежняя Calming Serum и новая Calming Barrier Serum; общий эффект не выбирает название/издание.",
+      "contentEvidence": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
     },
     {
       "productId": "gc002515",
@@ -16952,12 +17044,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|восстанавливающаясыворотканаосновенони",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002566",
@@ -16995,7 +17089,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace gives acid serum for problem skin without the Miracle line or Light qualifier. Official standard AHA-BHA-PHA 30 Days Miracle Serum and Serum Light both exist at 50 ml, so type/effect/volume cannot choose between them.",
+      "contentEvidence": "docs/content/b05-copy-some-by-mi-proposals.json"
     },
     {
       "productId": "gc003277",
@@ -17030,12 +17126,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|липосомнаяомолаживающаясывороткадлявек",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003301",
@@ -17096,7 +17194,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Набор миниатюр с сыворотками-бестселлерами не содержит в Grace числа, состава или названия. Официальный каталог имеет Hanbang Serum Discovery Kit и Pretty Hanbang Palette Serum Set; нельзя выбрать комплект только по общей категории.",
+      "contentEvidence": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
     },
     {
       "productId": "gc003703",
@@ -17294,7 +17394,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Увлажнение и осветление — общие эффекты нескольких сывороток: Glow Deep Rice + Alpha-Arbutin, Glow Propolis + Niacinamide и Light On Centella + Vita C. В Grace отсутствуют ингредиенты или имя линии.",
+      "contentEvidence": "docs/content/b05-copy-beauty-of-joseon-proposals.json"
     },
     {
       "productId": "gc005145",
@@ -17657,12 +17759,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "evelinecosmetics|компонентовкремомолаживающийпротивморщинфранцузскаярозадневнойиночной",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000822",
@@ -17676,12 +17780,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "evelinecosmetics|компонентовкремпротивморщингиалуроноваякислотаизеленаяоливадневнойиночной",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000883",
@@ -17695,12 +17801,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "evelinecosmetics|биооливкикремэксклюзивныйинтенсивновосстанавливающий",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000889",
@@ -17719,7 +17827,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace says whitening cream for all skin types and 200 ml, with no Extra Soft or other series. Extra Soft Whitening is a candidate, but volume and generic whitening purpose are insufficient to establish the exact line.",
+      "contentEvidence": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
     },
     {
       "productId": "gc000890",
@@ -18206,12 +18316,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|кремдлялицасвитаминомс",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001946",
@@ -18765,12 +18877,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|восстанавливающийкремнаосновенони",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002585",
@@ -19327,12 +19441,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|подтягивающийбустеркремсретиналем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004336",
@@ -19548,12 +19664,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|увлажняющийуспокаивающийгельсмуциномулитки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001561",
@@ -19899,12 +20017,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|кремдлякоживокругглаз",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002081",
@@ -20101,12 +20221,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|пептидныйкремдляглазслифтингэффектом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0240",
@@ -20246,12 +20368,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|карбонизированнаяглинянопузырьковаямаска",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000795",
@@ -20767,12 +20891,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "somebymi|ночнаямаскасэкстрактомюдзу",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001885",
@@ -20829,7 +20955,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Указана только маска для лица 65 мл. Официальный каталог содержит очищающую, тонизирующую, матирующую, ночную и другие маски; в Grace нет эффекта/состава/линии, выбирающих одну.",
+      "contentEvidence": "docs/content/b05-copy-the-act-proposals.json"
     },
     {
       "productId": "gc001952",
@@ -20862,12 +20990,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|маскадляволопротиввыпадения",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002050",
@@ -21639,12 +21769,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|осветляющаятканеваямаскадлялицасмолочнымипротеинами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003749",
@@ -21719,12 +21851,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|очищающаямаскаскраснойфасолью",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004020",
@@ -21757,12 +21891,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|питательнаятканеваямаскадлялицасэкстрактоммёда",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004305",
@@ -21856,12 +21992,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|регенерирующаятканеваямаскадлялицасэкстрактомкрасногоженьшеня",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004883",
@@ -21959,12 +22097,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|тонизирующаятканеваямаскадлялицасфруктовымиэкстрактами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005032",
@@ -22077,12 +22217,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "elizavecca|успокаивающаятканеваямаскадлялицасэкстрактомчайногодерева",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005155",
@@ -22096,12 +22238,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|успокаивающаятканеваямасканаосновенони",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005156",
@@ -22115,12 +22259,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|успокаивающаятканеваямасканаосновецентеллы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005160",
@@ -22233,12 +22379,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|гидрогелевыепатчидлявексмуциномулиткииколлоиднымзолотом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002694",
@@ -22271,12 +22419,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|гидрогелевыепатчидлявексчёрнымжемчугом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002697",
@@ -22309,12 +22459,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|гидрогелевыепатчисколлагеном",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002699",
@@ -22354,7 +22506,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace указывает тканевые осветляющие патчи с витаминным комплексом без линии и количества. В официальном каталоге есть Pink Vita Brightening Eye Mask и 10 Day Vitamin Eye Mask - Brightening; оба подходят общему описанию. Нельзя выбрать серию по одному эффекту и витаминам.",
+      "contentEvidence": "docs/content/b05-copy-petitfee-proposals.json"
     },
     {
       "productId": "gc003995",
@@ -22368,12 +22522,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|охлаждающиегидрогелевыепатчисэкстрактомагавы",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004195",
@@ -22483,12 +22639,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|патчипротивтемныхкруговсэкстрактомромашки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004393",
@@ -22502,12 +22660,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|противоотёчныегидрогелевыепатчисартишоком",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004971",
@@ -22521,12 +22681,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|тонизирующиегидрогелевыепатчискакао",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005116",
@@ -22540,12 +22702,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "petitfee|укрепляющиетканевыепатчидляглазсбетаглюканом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005164",
@@ -22709,7 +22873,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Указано только «Пилинг для лица», 80 мл. У Compliment есть разные скатки/гоммажи и ингредиентные варианты этого объёма; в Grace отсутствуют тип пилинга, ингредиент и линия.",
+      "contentEvidence": "docs/content/b05-copy-compliment-proposals.json"
     },
     {
       "productId": "gc000625",
@@ -22723,12 +22889,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|пилингскаткадлялицасдревеснымуглем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000626",
@@ -22747,7 +22915,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace указывает скатку с муцином улитки, но без линии. У производителя есть базовая омолаживающая скатка и SNAIL VITAL восстанавливающая скатка с муцином, обе 80 мл. Нет признака для выбора полного имени линии.",
+      "contentEvidence": "docs/content/b05-copy-compliment-proposals.json"
     },
     {
       "productId": "gc000627",
@@ -22761,12 +22931,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|пилингскаткадлялицасфруктовымикислотами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000668",
@@ -22799,12 +22971,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткаабрикос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000783",
@@ -22818,12 +22992,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткавиноград",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000784",
@@ -22837,12 +23013,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткарисовыеотруби",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000785",
@@ -22856,12 +23034,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткауголь",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000786",
@@ -22875,12 +23055,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткачернаяулитка",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000787",
@@ -22894,12 +23076,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ekel|пилингскаткаяголаакаи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000910",
@@ -23203,12 +23387,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beautyofjoseon|пилинггоммажсэкстрактомяпонскогоабрикоса",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004279",
@@ -23243,12 +23429,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|эксфолиантэнергетикдляочищениялицанониифруктовыеанакислоты",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000963",
@@ -23304,12 +23492,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|скрабдлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001944",
@@ -23403,12 +23593,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|очищающийдетоксскрабдлялицасглинойимасломмяты",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004644",
@@ -23848,7 +24040,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace specifies a matcha pore-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "contentEvidence": "docs/content/b05-copy-some-by-mi-proposals.json"
     },
     {
       "productId": "gc003624",
@@ -23867,7 +24061,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace specifies a snail mucin miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "contentEvidence": "docs/content/b05-copy-some-by-mi-proposals.json"
     },
     {
       "productId": "gc003626",
@@ -23886,7 +24082,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace specifies a yuja tone-care miniature set but no component names/count or edition. The located Starter Kit is a candidate, not an established match; the set cannot be named by assigning an unverified composition.",
+      "contentEvidence": "docs/content/b05-copy-some-by-mi-proposals.json"
     },
     {
       "productId": "gc003639",
@@ -23967,12 +24165,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalaurum",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0003",
@@ -23986,12 +24186,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalaurumwinter",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0011",
@@ -24035,7 +24237,9 @@
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace Musk Kashmir has no concentration qualifier. Official EDP and documented Extrait de Parfum coexist; 100 ml and shared fragrance name do not establish which version this group contains. The separate explicitly EDP 1 ml Grace card is not evidence for this group.",
+      "contentEvidence": "docs/content/b05-copy-attar-collection-proposals.json"
     },
     {
       "productId": "gc000452",
@@ -24054,7 +24258,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Интерьерный парфюм аромат By Kaori 50 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "perf-0029",
@@ -24647,12 +24853,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalambrepimente",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0175",
@@ -24666,12 +24874,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalcerise",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0005",
@@ -24690,7 +24900,9 @@
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace says only Ajmal Shadow. Official sources show multiple Shadow names including Shadow II/02 and male/female listings; no sex, version number or pack identifier in Grace distinguishes the fragrance.",
+      "contentEvidence": "docs/content/b05-copy-ajmal-proposals.json"
     },
     {
       "productId": "perf-0036",
@@ -25059,12 +25271,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalaristokratedpwoman",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0002",
@@ -25078,12 +25292,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "ajmal|ajmalaurum",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0004",
@@ -25102,7 +25318,9 @@
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Cashmere Musc appears as Eau de Parfum on official Qatar source and Hair Mist on official KSA source. Grace's title/decant/bottle labels give no product type or concentration; the 100 ml size cannot distinguish them.",
+      "contentEvidence": "docs/content/b05-copy-ajmal-proposals.json"
     },
     {
       "productId": "gc003819",
@@ -25121,7 +25339,9 @@
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace gives only Violet Musc decant 1 ml. Official product pages show Violet Musc Eau de Parfum and Violet Musc Hair Mist; a decant label does not establish which type was decanted.",
+      "contentEvidence": "docs/content/b05-copy-ajmal-proposals.json"
     },
     {
       "productId": "perf-0006",
@@ -25211,12 +25431,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionannabella",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0010",
@@ -25230,12 +25452,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionareej",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003776",
@@ -25249,12 +25473,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionazoraedp",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003826",
@@ -25268,12 +25494,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectioncapella",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0012",
@@ -25287,12 +25515,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectioncrystalloveforher",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0013",
@@ -25306,12 +25536,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionhayati",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003778",
@@ -25325,12 +25557,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionmuskkashmiredp",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0015",
@@ -25344,12 +25578,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionrosagalore",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0016",
@@ -25363,12 +25599,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "attarcollection|attarcollectionsierra",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0017",
@@ -28255,14 +28493,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "dior|diorjadorelor",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true,
-      "reviewReason": "Product name/type and note verified, but existing formatter appends «Отливант Заводская миниатюра» to miniature variant: 4 DOM lines at both required widths. RU copy alone is 2 lines. Raw variants/formatter are out of this proposal scope.",
-      "contentEvidence": "docs/content/b05-copy-dior-proposals.json"
+      "activeBacklog": false,
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change.",
+      "contentEvidence": "docs/content/b05-card-copy-sources.json"
     },
     {
       "productId": "perf-0181",
@@ -28276,14 +28514,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "dior|dioressence",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true,
-      "reviewReason": "Product name/type and note verified, but existing formatter appends «Отливант Заводская миниатюра» to miniature variant: 4 DOM lines at both required widths. RU copy alone is 2 lines. Raw variants/formatter are out of this proposal scope.",
-      "contentEvidence": "docs/content/b05-copy-dior-proposals.json"
+      "activeBacklog": false,
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change.",
+      "contentEvidence": "docs/content/b05-card-copy-sources.json"
     },
     {
       "productId": "perf-0182",
@@ -28905,7 +29143,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace называет колбу-диффузор с 125/250 мл. Официальная страница описывает полные S/M наборы: пустая ёмкость, рефиллы и палочки. Не установлено, что Grace продаёт только пустую колбу или комплект; номер/исполнение отдельной ёмкости отсутствует.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000496",
@@ -28924,7 +29164,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace содержит только палочки для диффузора. У производителя в S/M наборах разные длины и количества (25 см/10 и 30 см/12); отдельное исполнение палочек Grace неизвестно.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc001113",
@@ -29195,7 +29437,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «By Kaori рефил для диффузора». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000498",
@@ -29214,7 +29458,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Свеча By Kaori 160 мл». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "parent-0257",
@@ -29506,7 +29752,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Ароматическое саше By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000188",
@@ -29796,7 +30044,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace says only balancing shampoo, with no Hair 2 Love line, sea salt or intended normal/oily scalp. The retailer candidate fits the generic effect and volume but lacks a distinguishing Grace feature.",
+      "contentEvidence": "docs/content/b05-copy-eveline-cosmetics-proposals.json"
     },
     {
       "productId": "gc001395",
@@ -29831,12 +30081,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|шампуньглубокоочищающийспробиотиками",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0268",
@@ -29850,12 +30102,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|шампуньпротивперхоти",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002068",
@@ -30077,12 +30331,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|восстанавливающийпрофессиональныйшампуньскерамидами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002725",
@@ -30096,12 +30352,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|глубокоочищающийшампуньспробиотиками5",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003477",
@@ -30248,12 +30506,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|тонирующийшампуньдляосветленныхволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0271",
@@ -30559,12 +30819,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|шампуньдляобъемаволосспробиотиками",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005282",
@@ -30597,12 +30859,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|шампуньотперхотисяблочнымуксусом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005289",
@@ -30656,12 +30920,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "masil|шампуньспробиотикамидлязащитыцвета",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005295",
@@ -31303,12 +31569,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|кондиционердляволостричапчерныйтмин",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003038",
@@ -31322,12 +31590,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|кондиционердляволостричупконтрольвыпаденияволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003039",
@@ -31568,12 +31838,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|маскадляволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001992",
@@ -31587,12 +31859,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|маскадляволосдлинныеисильные",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002164",
@@ -32277,7 +32551,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Восстанавливающее масло для всех типов волос — общие свойства. Найдены EXTRA и EVERYDAY продукты; Grace не содержит линии и исходной маркировки. Название EXTRA не добавляется по сходному эффекту.",
+      "contentEvidence": "docs/content/b05-copy-the-act-proposals.json"
     },
     {
       "productId": "gc002517",
@@ -32354,12 +32630,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "trichup|маслотричупдлялечениявыпаденияволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003652",
@@ -32599,7 +32877,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace identifies only a hair-restoration set. It gives no component list, item count or numbered MASIL line; multiple shampoo/mask sets can fit, so no complete set name is established.",
+      "contentEvidence": "docs/content/b05-copy-masil-proposals.json"
     },
     {
       "productId": "gc003599",
@@ -32864,12 +33144,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|гельдлядушаананасимедоваядыня",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001030",
@@ -32883,12 +33165,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|гельдлядушагранат",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001031",
@@ -32902,12 +33186,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|гельдлядушаоригинальный",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001032",
@@ -32921,12 +33207,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|гельдлядушатройноеувлажнение",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001223",
@@ -34054,7 +34342,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Твердое мыло By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000756",
@@ -35594,12 +35884,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "theact|кофейныйскрабшоколаддлятелаотрастяжекантицеллюлитный",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002177",
@@ -35802,12 +36094,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "celimax|осветляющиепэдыдлятела",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004646",
@@ -35949,7 +36243,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Крем для тела By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000624",
@@ -35963,12 +36259,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|обертываниескраснымперцемкремилилосьондлятела",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000752",
@@ -36045,12 +36343,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "evelinecosmetics|алоэмногофункциональныйгельдлятелаилица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001022",
@@ -36967,12 +37267,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "patrickta|кремдлятелассияющимэффектом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003161",
@@ -37201,7 +37503,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace identifies only Apricot body moisturizer, while located products specify the two-part scent Apricot & Clementine. Grace omits Clementine and has no packaging/model evidence establishing the shortened alias; the missing scent half is not invented.",
+      "contentEvidence": "docs/content/b05-copy-hempz-proposals.json"
     },
     {
       "productId": "gc003509",
@@ -37215,12 +37519,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|увлажняющеемолочкодлятелабелаяперсиковаярозаипион",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003510",
@@ -37234,12 +37540,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "hempz|увлажняющеемолочкодлятеларозовыйлимонимимоза",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004318",
@@ -38161,7 +38469,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Крем для рук By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc000741",
@@ -38558,7 +38868,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace ламеллярный крем для рук 65 мл без аромата/линии. Официальные обычный крем и VIRGIN имеют ламеллярную структуру, такой объём и увлажняющее питание; есть также XX. Нельзя выбрать одно полное имя.",
+      "contentEvidence": "docs/content/b05-copy-the-act-proposals.json"
     },
     {
       "productId": "gc002140",
@@ -39257,12 +39569,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "compliment|скрабдляногкомплиментжидкаяпемза",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004833",
@@ -39874,7 +40188,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Three miniature body lotions are stated, but Grace gives no scents, set name or edition. Multiple Hempz trios exist and item count does not identify their contents.",
+      "contentEvidence": "docs/content/b05-copy-hempz-proposals.json"
     },
     {
       "productId": "gc001278",
@@ -40447,12 +40763,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "topface|коническаякистьдляпудры",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001957",
@@ -40466,12 +40784,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "topface|средняякистьдлятональныхсредств",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001958",
@@ -40485,12 +40805,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "topface|кистьдляконсилера",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001959",
@@ -40504,12 +40826,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "topface|большаякистьдлятеней",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001960",
@@ -40528,7 +40852,9 @@
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace says lip brush №14, while the branded catalog labels F14 Precise Smudge Brush and the retailer catalog assigns lip brush to F17. No exact source supports the combination lip brush +14, so neither number nor purpose is corrected.",
+      "contentEvidence": "docs/content/b05-copy-topface-proposals.json"
     },
     {
       "productId": "gc002543",
@@ -40667,7 +40993,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace указана кисть 06 без назначения, формы и точного имени. Официальный каталог содержит несколько разных кистей; код 06 не удалось связать с конкретной моделью. Результат поиска с №6 относился к другой марке и не принят.",
+      "contentEvidence": "docs/content/b05-copy-patrick-ta-proposals.json"
     },
     {
       "productId": "gc003005",
@@ -40968,7 +41296,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Grace называет спонж 06. Официально найден Major Skin 5-In-1 Blending Sponge, но код 06 в его имени/данных не подтверждён, а формы или фото Grace нет. Код не удаляется по догадке, соответствие остаётся открытым.",
+      "contentEvidence": "docs/content/b05-copy-patrick-ta-proposals.json"
     },
     {
       "productId": "gc004710",
@@ -41165,12 +41495,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "mertz|профессиональныйпинцета140",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004398",
@@ -41184,12 +41516,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mertz|профессиональныйпинцета201пинцет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004399",
@@ -41203,12 +41537,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mertz|профессиональныйпинцета208пинцет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004400",
@@ -41227,7 +41563,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Буква «а» не содержит номера модели пинцета. В каталоге много разных A-моделей; марка и тип не выбирают полное имя.",
+      "contentEvidence": "docs/content/b05-copy-mertz-proposals.json"
     },
     {
       "productId": "gc004401",
@@ -41241,12 +41579,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mertz|профессиональныйпинцета242пинцет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004402",
@@ -41260,12 +41600,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "mertz|профессиональныйпинцета257пинцет",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004992",
@@ -42800,7 +43142,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "В Grace отсутствует название аромата для товара «Автопарфюм ароматизатор для автомобиля By Kaori». У BY KAORI это ароматизированная линейка; общий тип и объём не определяют полное товарное имя. Аромат не заимствуется из случайного примера.",
+      "contentEvidence": "docs/content/b05-copy-by-kaori-proposals.json"
     },
     {
       "productId": "gc001174",
@@ -43177,12 +43521,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|зубнаяпастаклассическаянасыщеннаямята",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001486",
@@ -43196,12 +43542,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|зубнаяпасталакрицаамарелли",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002827",
@@ -43234,12 +43582,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|зубнаяпастамятаиимбирь",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002836",
@@ -43330,12 +43680,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|марвисзубнаяпастамятаижасмин",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004191",
@@ -43349,12 +43701,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|пастазубнаялакрицаамарелли",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004192",
@@ -43368,12 +43722,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|пастазубнаяотбеливающаямята",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004193",
@@ -43387,12 +43743,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|пастазубнаяотбеливающаямятаантитабак",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004194",
@@ -43406,12 +43764,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|пастазубнаясвежаямята",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005303",
@@ -43425,12 +43785,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "marvis|щетказубнаяснейлоновойщетиноймягкая",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     }
   ],
   "hiddenReview": {
@@ -44007,16 +44369,22 @@
     ]
   },
   "progress": {
-    "updatedAt": "2026-12-02T23:12:34.937Z",
-    "verified": 924,
-    "pending": 817,
+    "updatedAt": "2026-12-03T00:02:05.315Z",
+    "verified": 1056,
+    "pending": 685,
     "hidden": 6,
     "initialCandidateCount": 1747,
     "byBrand": [
       {
         "brand": "Compliment",
-        "verified": 2,
-        "pending": 12,
+        "verified": 12,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "Chupa Chups",
+        "verified": 4,
+        "pending": 2,
         "hidden": 0
       },
       {
@@ -44051,8 +44419,8 @@
       },
       {
         "brand": "Eveline Cosmetics",
-        "verified": 1,
-        "pending": 8,
+        "verified": 5,
+        "pending": 4,
         "hidden": 0
       },
       {
@@ -44062,9 +44430,15 @@
         "hidden": 0
       },
       {
+        "brand": "PATRICK TA",
+        "verified": 6,
+        "pending": 3,
+        "hidden": 0
+      },
+      {
         "brand": "Dior",
-        "verified": 8,
-        "pending": 6,
+        "verified": 10,
+        "pending": 4,
         "hidden": 0
       },
       {
@@ -44088,6 +44462,18 @@
       {
         "brand": "PUSY",
         "verified": 12,
+        "pending": 3,
+        "hidden": 0
+      },
+      {
+        "brand": "",
+        "verified": 1,
+        "pending": 50,
+        "hidden": 2
+      },
+      {
+        "brand": "Topface",
+        "verified": 4,
         "pending": 3,
         "hidden": 0
       },
@@ -44141,8 +44527,14 @@
       },
       {
         "brand": "The Act",
-        "verified": 1,
-        "pending": 9,
+        "verified": 7,
+        "pending": 3,
+        "hidden": 0
+      },
+      {
+        "brand": "Mertz",
+        "verified": 5,
+        "pending": 6,
         "hidden": 0
       },
       {
@@ -44161,6 +44553,18 @@
         "brand": "Anua",
         "verified": 5,
         "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Celimax",
+        "verified": 10,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Beauty of Joseon",
+        "verified": 6,
+        "pending": 3,
         "hidden": 0
       },
       {
@@ -44200,6 +44604,18 @@
         "hidden": 0
       },
       {
+        "brand": "Petitfee",
+        "verified": 10,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "SOME BY MI",
+        "verified": 2,
+        "pending": 5,
+        "hidden": 0
+      },
+      {
         "brand": "Aravia",
         "verified": 20,
         "pending": 4,
@@ -44207,8 +44623,14 @@
       },
       {
         "brand": "Elizavecca",
-        "verified": 1,
-        "pending": 13,
+        "verified": 13,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Ekel",
+        "verified": 7,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44224,15 +44646,21 @@
         "hidden": 0
       },
       {
+        "brand": "Trichup",
+        "verified": 6,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "Ajmal",
-        "verified": 1,
-        "pending": 9,
+        "verified": 7,
+        "pending": 3,
         "hidden": 0
       },
       {
         "brand": "Attar Collection",
-        "verified": 1,
-        "pending": 10,
+        "verified": 10,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -44262,6 +44690,24 @@
       {
         "brand": "Tom Ford",
         "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Masil",
+        "verified": 7,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Hempz",
+        "verified": 6,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "Marvis",
+        "verified": 9,
         "pending": 0,
         "hidden": 0
       }

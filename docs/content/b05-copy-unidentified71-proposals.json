@@ -1,0 +1,2715 @@
+{
+  "schemaVersion": 1,
+  "brandScope": [
+    "",
+    "Бренд не подтверждён"
+  ],
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assignment of 71 active missing-field records without an established brand; all existing complete fields remain unchanged.",
+  "method": "All 71 raw cards read. Online searches limited to the three explicit model-like tokens; the remaining 68 generic descriptions were not searched for lookalikes. Manufacturer model 75 with exact tool type was verified; unresolved records retain specific missing identity evidence.",
+  "assignmentFile": ".unlazy/b05-unidentified71/assignment.json",
+  "assignmentSha256": "3bc9015fa43020467afe59ae8eae727312d93fcbd3b3803af4084029acabf319",
+  "evidenceLimitations": [
+    "No card has an image or existing source URL. GC identifiers derive from catalog migration and are not manufacturer model numbers.",
+    "Only one product-name identity is verified. This is not a SKU, stock, barcode, size or physical-unit match.",
+    "For Mertz 75, the manufacturer page was retrieved with HTTP 200 through a direct native request; web open could not extract it. The saved page and exact heading are the primary evidence.",
+    "The official catalog PDF URL returned HTTP 404 HTML and is not accepted as verification evidence.",
+    "The other 70 decisions are insufficient_identity; 68 are local-only reviews, and two have bounded online searches without an accepted match."
+  ],
+  "summary": {
+    "total": 71,
+    "reviewed": 71,
+    "verified": 1,
+    "pending": 70,
+    "missingEnFilled": 1,
+    "missingRuFilled": 0,
+    "blankBrand": 51,
+    "unconfirmedBrand": 20,
+    "localReadCount": 71,
+    "onlineResearched": 3,
+    "onlineVerified": 1,
+    "onlineUnresolved": 2,
+    "localOnly": 68
+  },
+  "ruLayoutPreflight": {
+    "status": "not_applicable",
+    "reason": "All 71 records already have RU; this proposal contains zero RU writes."
+  },
+  "records": [
+    {
+      "productId": "gc003248",
+      "originalName": "Кушон авокадо",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003248",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Кушон с упоминанием авокадо",
+      "missingIdentityEvidence": [
+        "бренд производителя",
+        "полное название линии кушона",
+        "модель или маркировка упаковки"
+      ],
+      "reason": "Кушон с упоминанием авокадо. Для подтверждения полного имени отсутствуют: бренд производителя; полное название линии кушона; модель или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002972",
+      "originalName": "Карандаш толстый",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002972",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Указан только толстый карандаш",
+      "missingIdentityEvidence": [
+        "бренд",
+        "назначение и линия карандаша",
+        "номер модели или полная маркировка"
+      ],
+      "reason": "Указан только толстый карандаш. Для подтверждения полного имени отсутствуют: бренд; назначение и линия карандаша; номер модели или полная маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003646",
+      "originalName": "Набор щеток для ресниц и бровей",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003646",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор щёток для ресниц и бровей",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "состав и число инструментов"
+      ],
+      "reason": "Набор щёток для ресниц и бровей. Для подтверждения полного имени отсутствуют: бренд; модель набора; состав и число инструментов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002976",
+      "originalName": "Карандаш-помада 2 в 1",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002976",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Карандаш-помада формата 2 в 1",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии",
+        "модель или маркировка упаковки"
+      ],
+      "reason": "Карандаш-помада формата 2 в 1. Для подтверждения полного имени отсутствуют: бренд; название линии; модель или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002479",
+      "originalName": "Блеск для увеличения губ",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002479",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Блеск с эффектом увеличения губ",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии блеска",
+        "полная маркировка продукта"
+      ],
+      "reason": "Блеск с эффектом увеличения губ. Для подтверждения полного имени отсутствуют: бренд; название линии блеска; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004839",
+      "originalName": "Тинт вино",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004839",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Тинт, обозначенный словом «вино»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "линия тинта",
+        "уточнение: вино — оттенок, аромат или форма упаковки"
+      ],
+      "reason": "Тинт, обозначенный словом «вино». Для подтверждения полного имени отсутствуют: бренд; линия тинта; уточнение: вино — оттенок, аромат или форма упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004843",
+      "originalName": "тинт лампочка",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004843",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Тинт в обозначении «лампочка»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии",
+        "модель: форма флакона не определяет производителя"
+      ],
+      "reason": "Тинт в обозначении «лампочка». Для подтверждения полного имени отсутствуют: бренд; название линии; модель: форма флакона не определяет производителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004848",
+      "originalName": "Тинт-алоэ красный",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004848",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Красный тинт с упоминанием алоэ",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии",
+        "полная маркировка продукта"
+      ],
+      "reason": "Красный тинт с упоминанием алоэ. Для подтверждения полного имени отсутствуют: бренд; название линии; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004851",
+      "originalName": "Тинт-цветочек в стике",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004851",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Тинт-стик с обозначением «цветочек»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "линия и модель стика",
+        "маркировка: цветок не является уникальным названием"
+      ],
+      "reason": "Тинт-стик с обозначением «цветочек». Для подтверждения полного имени отсутствуют: бренд; линия и модель стика; маркировка: цветок не является уникальным названием. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002388",
+      "originalName": "Бальзам для губ мини квадрат",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002388",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Мини-бальзам в квадратной упаковке",
+      "missingIdentityEvidence": [
+        "бренд",
+        "линия бальзама",
+        "аромат или маркировка упаковки"
+      ],
+      "reason": "Мини-бальзам в квадратной упаковке. Для подтверждения полного имени отсутствуют: бренд; линия бальзама; аромат или маркировка упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003241",
+      "originalName": "Кусачки маленькие",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003241",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Маленькие кусачки",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель инструмента",
+        "назначение: ногти или кутикула"
+      ],
+      "reason": "Маленькие кусачки. Для подтверждения полного имени отсутствуют: бренд; модель инструмента; назначение: ногти или кутикула. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003459",
+      "originalName": "Мини маникюрный набор Китай",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003459",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Мини-маникюрный набор, указана страна Китай",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель набора",
+        "перечень и количество инструментов"
+      ],
+      "reason": "Мини-маникюрный набор, указана страна Китай. Для подтверждения полного имени отсутствуют: бренд или производитель; модель набора; перечень и количество инструментов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004285",
+      "originalName": "Пилка для блеска",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004285",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Пилка для придания блеска",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель пилки/полировщика",
+        "материал и конструкция инструмента"
+      ],
+      "reason": "Пилка для придания блеска. Для подтверждения полного имени отсутствуют: бренд; модель пилки/полировщика; материал и конструкция инструмента. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004289",
+      "originalName": "ПИЛКА САПФИРОВАНАЯ",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004289",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Сапфированная пилка",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и маркировка инструмента"
+      ],
+      "reason": "Сапфированная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; форма и маркировка инструмента. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004292",
+      "originalName": "Пилка сапфировая+нож для кутикулы 75",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004292",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Sapphire Nail File with Cuticle Trimmer 75"
+      },
+      "sourceUrl": "https://www.mertz.ru/catalog/manicure/pilki-metallicheskie-s-plastikovoy-ruchkoy/mertz-75-pilka-sapfirovaya-s-nozhom-dlya-kutikuly/",
+      "sourceTitle": "MERTZ / 75 /  Пилка сапфировая с ножом для кутикулы",
+      "officialTitle": "MERTZ / 75 /  Пилка сапфировая с ножом для кутикулы",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200_native_fetch",
+      "evidenceFile": ".unlazy/b05-unidentified71/mertz-75-official-page.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 75 /  Пилка сапфировая с ножом для кутикулы",
+      "verifiedName": "Mertz Sapphire Nail File with Cuticle Trimmer 75",
+      "resolvedDisplayBrand": "Mertz",
+      "corroboratingSources": [
+        {
+          "sourceUrl": "https://www.anael.kz/hand-tools/mertz-pilka-dlia-nogtei-sapfirovaia-so-vstroennym-nozhom-dlia-kutikuly-75-1-sht",
+          "sourceTitle": "Mertz Пилка для ногтей сапфировая со встроенным ножом для кутикулы 75 (1 шт)",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-unidentified71/web-search-log.json"
+        }
+      ],
+      "onlineReview": {
+        "attempted": true,
+        "verified": true,
+        "searchKeys": [
+          "unidentified_a_0",
+          "unidentified_b_0",
+          "unidentified_b_1",
+          "unidentified_c_1"
+        ],
+        "outcome": "Официальная карточка Mertz содержит точный номер 75 и сочетание сапфировой пилки с ножом для кутикулы. Категория отдельно показывает 75 и 75-2; исходный номер 75 не заменён на другую модель.",
+        "acceptedSourceUrls": [
+          "https://www.mertz.ru/catalog/manicure/pilki-metallicheskie-s-plastikovoy-ruchkoy/mertz-75-pilka-sapfirovaya-s-nozhom-dlya-kutikuly/"
+        ],
+        "evidenceFile": ".unlazy/b05-unidentified71/mertz-75-official-page.json"
+      },
+      "identityBasis": {
+        "brand": "Mertz",
+        "exactModel": "75",
+        "exactTypeAndName": true,
+        "scope": "name_identity_only",
+        "basis": "Исходная карточка прямо называет «Пилка сапфировая+нож для кутикулы 75». Официальная страница Mertz прямо называет модель 75 с тем же типом пилки и ножом для кутикулы. Совпадение основано на модели и типе инструмента, а не на общем внешнем виде или цене.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Подтверждается только имя модели для отображения. Исходный бренд, GC-код, вариант, размер и остальные поля каталога не меняются; производственный SKU и физическая единица товара не сопоставлялись."
+      }
+    },
+    {
+      "productId": "gc004294",
+      "originalName": "Пилка стекляная большая",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004294",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Большая стеклянная пилка",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "точный размер или маркировка: «большая» не уникально"
+      ],
+      "reason": "Большая стеклянная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; точный размер или маркировка: «большая» не уникально. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004295",
+      "originalName": "Пилка стекляная маленькая",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004295",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Маленькая стеклянная пилка",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "точный размер или маркировка: «маленькая» не уникально"
+      ],
+      "reason": "Маленькая стеклянная пилка. Для подтверждения полного имени отсутствуют: бренд; модель; точный размер или маркировка: «маленькая» не уникально. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc005301",
+      "originalName": "Щетка для умывания с ручкой",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc005301",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Щётка для умывания с ручкой",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "материал рабочей части или маркировка"
+      ],
+      "reason": "Щётка для умывания с ручкой. Для подтверждения полного имени отсутствуют: бренд; модель; материал рабочей части или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003353",
+      "originalName": "Маска для лица",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003353",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Указано только «Маска для лица»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "полное название линии",
+        "тип маски и отличительные свойства"
+      ],
+      "reason": "Указано только «Маска для лица». Для подтверждения полного имени отсутствуют: бренд; полное название линии; тип маски и отличительные свойства. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004198",
+      "originalName": "Патчи одноразовые",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004198",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Одноразовые патчи",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии",
+        "область применения и тип патчей"
+      ],
+      "reason": "Одноразовые патчи. Для подтверждения полного имени отсутствуют: бренд; название линии; область применения и тип патчей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003599",
+      "originalName": "Набор для окраски волос",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003599",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор для окраски волос",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "состав: инструменты либо красящие средства"
+      ],
+      "reason": "Набор для окраски волос. Для подтверждения полного имени отсутствуют: бренд; модель набора; состав: инструменты либо красящие средства. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003534",
+      "originalName": "Мыло с маслом змеи 3 в 1",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003534",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Мыло с маслом змеи, 3 в 1",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "линия мыла",
+        "маркировка упаковки: ингредиент и эффект не уникальны"
+      ],
+      "reason": "Мыло с маслом змеи, 3 в 1. Для подтверждения полного имени отсутствуют: бренд или производитель; линия мыла; маркировка упаковки: ингредиент и эффект не уникальны. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004650",
+      "originalName": "Скраб для тело авокадо",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc004650",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Скраб для тела с авокадо",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии",
+        "полная маркировка продукта"
+      ],
+      "reason": "Скраб для тела с авокадо. Для подтверждения полного имени отсутствуют: бренд; название линии; полная маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003149",
+      "originalName": "Крем для рук абрикосовый",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003149",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Абрикосовый крем для рук",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии крема",
+        "маркировка упаковки: аромат не определяет бренд"
+      ],
+      "reason": "Абрикосовый крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003150",
+      "originalName": "Крем для рук банановый",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003150",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Банановый крем для рук",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии крема",
+        "маркировка упаковки: аромат не определяет бренд"
+      ],
+      "reason": "Банановый крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003152",
+      "originalName": "Крем для рук клубничный",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc003152",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Клубничный крем для рук",
+      "missingIdentityEvidence": [
+        "бренд",
+        "название линии крема",
+        "маркировка упаковки: аромат не определяет бренд"
+      ],
+      "reason": "Клубничный крем для рук. Для подтверждения полного имени отсутствуют: бренд; название линии крема; маркировка упаковки: аромат не определяет бренд. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002436",
+      "originalName": "Биогель для пяток",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002436",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Биогель для пяток",
+      "missingIdentityEvidence": [
+        "бренд",
+        "полное название линии",
+        "тип/маркировка продукта: общее название используется разными производителями"
+      ],
+      "reason": "Биогель для пяток. Для подтверждения полного имени отсутствуют: бренд; полное название линии; тип/маркировка продукта: общее название используется разными производителями. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003105",
+      "originalName": "Косметичка 2022-14",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003105",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Косметичка с обозначением 2022-14",
+      "missingIdentityEvidence": [
+        "производитель или поставщик, которому принадлежит код 2022-14",
+        "подтверждённая карточка этой модели",
+        "материал/размер или маркировка для сверки"
+      ],
+      "reason": "Косметичка с обозначением 2022-14. Для подтверждения полного имени отсутствуют: производитель или поставщик, которому принадлежит код 2022-14; подтверждённая карточка этой модели; материал/размер или маркировка для сверки. Поиск точного обозначения 2022-14 вместе с типом косметички не нашёл карточку модели. Результаты содержали даты и посторонние торговые документы; соответствие не установлено.",
+      "onlineReview": {
+        "attempted": true,
+        "verified": false,
+        "searchKeys": [
+          "unidentified_a_1",
+          "unidentified_b_2"
+        ],
+        "outcome": "Поиск точного обозначения 2022-14 вместе с типом косметички не нашёл карточку модели. Результаты содержали даты и посторонние торговые документы; соответствие не установлено.",
+        "acceptedSourceUrls": [],
+        "evidenceFile": ".unlazy/b05-unidentified71/web-search-log.json"
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003114",
+      "originalName": "Косметички китай",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003114",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Косметички, указана страна Китай",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель косметички",
+        "материал, форма и размер"
+      ],
+      "reason": "Косметички, указана страна Китай. Для подтверждения полного имени отсутствуют: бренд или производитель; модель косметички; материал, форма и размер. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003005",
+      "originalName": "Кисть для масок 2 в 1 мишка",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003005",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Кисть для масок 2 в 1, «мишка»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "конструкция и материал обеих сторон"
+      ],
+      "reason": "Кисть для масок 2 в 1, «мишка». Для подтверждения полного имени отсутствуют: бренд; модель; конструкция и материал обеих сторон. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003007",
+      "originalName": "Кисть для масок без штрихкода",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003007",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Кисть для масок, явно указано отсутствие штрихкода",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель кисти",
+        "иная маркировка или исходная карточка поставщика"
+      ],
+      "reason": "Кисть для масок, явно указано отсутствие штрихкода. Для подтверждения полного имени отсутствуют: бренд или производитель; модель кисти; иная маркировка или исходная карточка поставщика. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003009",
+      "originalName": "Кисть для окраски волос",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003009",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Кисть для окраски волос",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма/материал или маркировка"
+      ],
+      "reason": "Кисть для окраски волос. Для подтверждения полного имени отсутствуют: бренд; модель; форма/материал или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003609",
+      "originalName": "Набор кистей в тубе",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003609",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор кистей в тубе",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "число и назначение кистей"
+      ],
+      "reason": "Набор кистей в тубе. Для подтверждения полного имени отсутствуют: бренд; модель набора; число и назначение кистей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003642",
+      "originalName": "Набор спонжиков 1+1",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003642",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор спонжей 1+1",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "вид и назначение каждого спонжа"
+      ],
+      "reason": "Набор спонжей 1+1. Для подтверждения полного имени отсутствуют: бренд; модель набора; вид и назначение каждого спонжа. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004707",
+      "originalName": "Спонжик для кистей",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004707",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Спонж для кистей",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "уточнение назначения/конструкции очистителя"
+      ],
+      "reason": "Спонж для кистей. Для подтверждения полного имени отсутствуют: бренд; модель; уточнение назначения/конструкции очистителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004710",
+      "originalName": "Спонжик для макияжа баночка",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004710",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Спонж для макияжа в баночке",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель спонжа",
+        "форма, материал и состав упаковки"
+      ],
+      "reason": "Спонж для макияжа в баночке. Для подтверждения полного имени отсутствуют: бренд; модель спонжа; форма, материал и состав упаковки. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004711",
+      "originalName": "Спонжик для макияжа мини",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004711",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Мини-спонж для макияжа",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и материал"
+      ],
+      "reason": "Мини-спонж для макияжа. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004712",
+      "originalName": "Спонжик для умывания 1шт",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004712",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Один спонж для умывания",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "материал и форма"
+      ],
+      "reason": "Один спонж для умывания. Для подтверждения полного имени отсутствуют: бренд; модель; материал и форма. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004713",
+      "originalName": "Спонжик для умывания 2шт",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004713",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Два спонжа для умывания",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "материал и форма спонжей"
+      ],
+      "reason": "Два спонжа для умывания. Для подтверждения полного имени отсутствуют: бренд; модель набора; материал и форма спонжей. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004714",
+      "originalName": "Спонжик медуза",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004714",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Спонж с обозначением «медуза»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "назначение и материал: внешний образ не уникален"
+      ],
+      "reason": "Спонж с обозначением «медуза». Для подтверждения полного имени отсутствуют: бренд; модель; назначение и материал: внешний образ не уникален. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002824",
+      "originalName": "Зеркало сумочное",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002824",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Сумочное зеркало",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма/конструкция или маркировка"
+      ],
+      "reason": "Сумочное зеркало. Для подтверждения полного имени отсутствуют: бренд; модель; форма/конструкция или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004992",
+      "originalName": "Точилка двойная розовая",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004992",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Розовая двойная точилка",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "маркировка: цвет и число отверстий недостаточны"
+      ],
+      "reason": "Розовая двойная точилка. Для подтверждения полного имени отсутствуют: бренд; модель; маркировка: цвет и число отверстий недостаточны. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002516",
+      "originalName": "Варежка кесса",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002516",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Варежка кесса",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель/линия",
+        "материал и маркировка"
+      ],
+      "reason": "Варежка кесса. Для подтверждения полного имени отсутствуют: бренд или производитель; модель/линия; материал и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003094",
+      "originalName": "Корейская массажная мочалка (рулон)",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003094",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Корейская массажная мочалка в рулоне",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "материал и размер: страна не является брендом"
+      ],
+      "reason": "Корейская массажная мочалка в рулоне. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал и размер: страна не является брендом. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003517",
+      "originalName": "Мочалка полотенце корея",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003517",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Мочалка-полотенце, указана Корея",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "материал и размер"
+      ],
+      "reason": "Мочалка-полотенце, указана Корея. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал и размер. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004135",
+      "originalName": "Палочка уно",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004135",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Инструмент уно",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма рабочих концов и маркировка"
+      ],
+      "reason": "Инструмент уно. Для подтверждения полного имени отсутствуют: бренд; модель; форма рабочих концов и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc005297",
+      "originalName": "Щетка для сухого массажа 2 в 1",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc005297",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Щётка для сухого массажа 2 в 1",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "конструкция двух функций и материал щетины"
+      ],
+      "reason": "Щётка для сухого массажа 2 в 1. Для подтверждения полного имени отсутствуют: бренд; модель; конструкция двух функций и материал щетины. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc005298",
+      "originalName": "Щетка для сухого массажа. Натуральный кактус. Без ручки",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc005298",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Щётка для сухого массажа из натурального кактуса без ручки",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "форма/размер или маркировка"
+      ],
+      "reason": "Щётка для сухого массажа из натурального кактуса без ручки. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; форма/размер или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc005299",
+      "originalName": "Щетка для сухого массажа. Натуральный кактус. С ручкой",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc005299",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Щётка для сухого массажа из натурального кактуса с ручкой",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "форма/размер ручки или маркировка"
+      ],
+      "reason": "Щётка для сухого массажа из натурального кактуса с ручкой. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; форма/размер ручки или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc005300",
+      "originalName": "Щетка для сухого массажа. Натуральный кактус. Средняя",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc005300",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Средняя щётка для сухого массажа из натурального кактуса",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "точные размеры/форма или маркировка"
+      ],
+      "reason": "Средняя щётка для сухого массажа из натурального кактуса. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; точные размеры/форма или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc003641",
+      "originalName": "Набор скребок Гуаша и роллер натуральный кварц",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc003641",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор гуаша и роллера, заявлен натуральный кварц",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "форма инструментов и маркировка"
+      ],
+      "reason": "Набор гуаша и роллера, заявлен натуральный кварц. Для подтверждения полного имени отсутствуют: бренд; модель набора; форма инструментов и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004511",
+      "originalName": "Роллер натуральный камень",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004511",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Роллер из натурального камня",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "вид камня и конструкция"
+      ],
+      "reason": "Роллер из натурального камня. Для подтверждения полного имени отсутствуют: бренд; модель; вид камня и конструкция. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004655",
+      "originalName": "Скребок гуаша натуральный камень",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004655",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Гуаша из натурального камня",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "вид камня и форма скребка"
+      ],
+      "reason": "Гуаша из натурального камня. Для подтверждения полного имени отсутствуют: бренд; модель; вид камня и форма скребка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004656",
+      "originalName": "Скребок гуаша стекло",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004656",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Стеклянный гуаша",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и маркировка скребка"
+      ],
+      "reason": "Стеклянный гуаша. Для подтверждения полного имени отсутствуют: бренд; модель; форма и маркировка скребка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004487",
+      "originalName": "Расческа детская квадрат",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004487",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Детская расчёска квадратной формы",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "тип зубьев/щетины или маркировка"
+      ],
+      "reason": "Детская расчёска квадратной формы. Для подтверждения полного имени отсутствуют: бренд; модель; тип зубьев/щетины или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004488",
+      "originalName": "Расческа детская мишка",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004488",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Детская расчёска «мишка»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "тип зубьев/щетины или маркировка"
+      ],
+      "reason": "Детская расчёска «мишка». Для подтверждения полного имени отсутствуют: бренд; модель; тип зубьев/щетины или маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004490",
+      "originalName": "Расческа массажная",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004490",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Массажная расчёска",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и материал зубьев"
+      ],
+      "reason": "Массажная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004491",
+      "originalName": "Расческа палочка",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004491",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Расчёска «палочка»",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "конструкция и назначение"
+      ],
+      "reason": "Расчёска «палочка». Для подтверждения полного имени отсутствуют: бренд; модель; конструкция и назначение. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004493",
+      "originalName": "Расческа складная черная",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004493",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Чёрная складная расчёска",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и материал зубьев"
+      ],
+      "reason": "Чёрная складная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004494",
+      "originalName": "Расческа стандарт черная",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004494",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Стандартная чёрная расчёска",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "форма и материал зубьев"
+      ],
+      "reason": "Стандартная чёрная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; форма и материал зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004738",
+      "originalName": "Сумочная расческа",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004738",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Сумочная расчёска",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель",
+        "конструкция: складная или цельная, тип зубьев"
+      ],
+      "reason": "Сумочная расчёска. Для подтверждения полного имени отсутствуют: бренд; модель; конструкция: складная или цельная, тип зубьев. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004320",
+      "originalName": "Повязка бантик",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004320",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Повязка с бантиком",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "материал/маркировка: декор не уникален"
+      ],
+      "reason": "Повязка с бантиком. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; материал/маркировка: декор не уникален. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002785",
+      "originalName": "Дорожный набор флаконов розовый",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002785",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Розовый дорожный набор флаконов",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель набора",
+        "число, материал и типы флаконов"
+      ],
+      "reason": "Розовый дорожный набор флаконов. Для подтверждения полного имени отсутствуют: бренд; модель набора; число, материал и типы флаконов. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002550",
+      "originalName": "Воск гранулированный баночка 400гр",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002550",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Гранулированный воск, банка 400 г",
+      "missingIdentityEvidence": [
+        "бренд",
+        "линия воска",
+        "тип/аромат или маркировка продукта"
+      ],
+      "reason": "Гранулированный воск, банка 400 г. Для подтверждения полного имени отсутствуют: бренд; линия воска; тип/аромат или маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002551",
+      "originalName": "Воск гранулярный 300гр пакетик",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002551",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Гранулированный воск, пакет 300 г",
+      "missingIdentityEvidence": [
+        "бренд",
+        "линия воска",
+        "тип/аромат или маркировка продукта"
+      ],
+      "reason": "Гранулированный воск, пакет 300 г. Для подтверждения полного имени отсутствуют: бренд; линия воска; тип/аромат или маркировка продукта. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002552",
+      "originalName": "Воскоплав баночный",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002552",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Баночный воскоплав",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель аппарата",
+        "маркировка корпуса/производителя"
+      ],
+      "reason": "Баночный воскоплав. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; маркировка корпуса/производителя. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002553",
+      "originalName": "Воскоплав баночный набор",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002553",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Набор с баночным воскоплавом",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель аппарата",
+        "состав набора и маркировка"
+      ],
+      "reason": "Набор с баночным воскоплавом. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; состав набора и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002554",
+      "originalName": "Воскоплав картриджный",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc002554",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Картриджный воскоплав",
+      "missingIdentityEvidence": [
+        "бренд",
+        "модель аппарата",
+        "тип конструкции и маркировка"
+      ],
+      "reason": "Картриджный воскоплав. Для подтверждения полного имени отсутствуют: бренд; модель аппарата; тип конструкции и маркировка. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004339",
+      "originalName": "Полоски для депиляции 0618",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004339",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Полоски для депиляции с обозначением 0618",
+      "missingIdentityEvidence": [
+        "производитель или поставщик, которому принадлежит код 0618",
+        "подтверждённая карточка полосок с этим кодом",
+        "тип полосок, материал/пропитка и упаковка"
+      ],
+      "reason": "Полоски для депиляции с обозначением 0618. Для подтверждения полного имени отсутствуют: производитель или поставщик, которому принадлежит код 0618; подтверждённая карточка полосок с этим кодом; тип полосок, материал/пропитка и упаковка. Полоски для депиляции с точным обозначением 0618 не найдены. Совпадение номера с RuNail RU-0618 относится к ножницам, а с Nice View 0618 — к жидким теням; оба типа не соответствуют исходной карточке.",
+      "onlineReview": {
+        "attempted": true,
+        "verified": false,
+        "searchKeys": [
+          "unidentified_a_2",
+          "unidentified_b_3"
+        ],
+        "outcome": "Полоски для депиляции с точным обозначением 0618 не найдены. Совпадение номера с RuNail RU-0618 относится к ножницам, а с Nice View 0618 — к жидким теням; оба типа не соответствуют исходной карточке.",
+        "acceptedSourceUrls": [],
+        "rejectedCandidates": [
+          {
+            "sourceUrl": "https://bonbon-rus.ru/collection/nozhnitsy",
+            "title": "RuNail RU-0618 — маникюрные ножницы",
+            "reason": "Несовместимый тип товара: ножницы, а в Grace полоски для депиляции."
+          }
+        ],
+        "evidenceFile": ".unlazy/b05-unidentified71/web-search-log.json"
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc004136",
+      "originalName": "Палочки для воска",
+      "originalBrand": "",
+      "graceVariants": [
+        {
+          "id": "gc004136",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Палочки для воска",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель/наименование поставщика",
+        "материал и размер палочек"
+      ],
+      "reason": "Палочки для воска. Для подтверждения полного имени отсутствуют: бренд или производитель; модель/наименование поставщика; материал и размер палочек. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    },
+    {
+      "productId": "gc002837",
+      "originalName": "ЗУБНАЯ ЩЕТКА КОРЕЯ",
+      "originalBrand": "Бренд не подтверждён",
+      "graceVariants": [
+        {
+          "id": "gc002837",
+          "label": "Стандарт"
+        }
+      ],
+      "localReview": {
+        "read": true,
+        "inventoryFile": ".unlazy/b05-unidentified71/batch-inventory.json",
+        "rawRecordFile": ".unlazy/b05-unidentified71/raw-records-reviewed.json",
+        "imageAvailable": false,
+        "existingSourceUrls": [],
+        "skuNature": "catalog_migration_identifier_not_manufacturer_model",
+        "limitation": "Стандарт — общее обозначение варианта; GC-код миграции не является артикулом производителя. Фото и исходные ссылки в карточке отсутствуют."
+      },
+      "decision": "pending",
+      "copy": {},
+      "reasonCode": "insufficient_identity",
+      "knownDetails": "Зубная щётка, указана страна Корея",
+      "missingIdentityEvidence": [
+        "бренд или производитель",
+        "модель",
+        "тип и жёсткость щетины"
+      ],
+      "reason": "Зубная щётка, указана страна Корея. Для подтверждения полного имени отсутствуют: бренд или производитель; модель; тип и жёсткость щетины. Общее описание не позволяет выбрать одного производителя и товарную линию.",
+      "onlineReview": {
+        "attempted": false,
+        "verified": false,
+        "outcome": "Исходное описание содержит только общий тип, внешний признак, эффект или материал. Нет уникального названия, модели или исходной ссылки для проверяемого поиска; поиск похожих товаров не выполнялся.",
+        "acceptedSourceUrls": []
+      },
+      "evidenceFile": ".unlazy/b05-unidentified71/local-review-annotations.json"
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:02:16.566Z"
+}

@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "brand": "PATRICK TA",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Named shade sets verify product families; missing apostrophes/spaces are documented and raw labels stay unchanged.",
+    "Accessory code 06 is not established by the official catalogue.",
+    "parent-0077: all shade names occur in the current duo, but one also has a documented legacy single-powder product. Entire grouped card stays pending; no mixed-form group inferred."
+  ],
+  "summary": {
+    "total": 9,
+    "reviewed": 9,
+    "verified": 6,
+    "pending": 3,
+    "missingEnFilled": 6,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0061",
+      "originalName": "Жидкая матовая помада PATRICK TA",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc002788",
+          "label": "Blushing"
+        },
+        {
+          "id": "gc002789",
+          "label": "Flushed"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Silky Lip Crème"
+      },
+      "sourceUrl": "https://patrickta.com/products/monochrome-moment-silky-lip-creme",
+      "sourceTitle": "Silky Lip Crème",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Silky Lip Crème",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Grace liquid matte type and both named shades Blushing/Flushed exist in official Silky Lip Crème variants.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0077",
+      "originalName": "Румяна PATRICK TA 5 г",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc004537",
+          "label": "Not Too Much"
+        },
+        {
+          "id": "gc000061",
+          "label": "She goes to the gym"
+        },
+        {
+          "id": "gc004538",
+          "label": "She Seductive"
+        },
+        {
+          "id": "gc004540",
+          "label": "Soft Launch"
+        },
+        {
+          "id": "gc004541",
+          "label": "Thank me later"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace называет румяна 5 г без указания одинарной пудры или дуэта. Хотя все пять названий оттенков сегодня представлены в Major Headlines Double-Take, вариант She Seductive также существует как отдельные Monochrome Moment Velvet Blush. Состав текущей группировки Grace может смешивать формы; совпадение оттенков не доказывает Duo для каждого варианта. Пока нельзя добавлять Crème & Powder Duo к общей карточке.",
+      "missingIdentityEvidence": [
+        "форма и линия каждого варианта, особенно She Seductive",
+        "подтверждение упаковки/маркировки румян 5 г"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://patrickta.com/products/creme-powder-blush-duos",
+          "sourceTitle": "Major Headlines Double-Take Crème & Powder Blush Duo",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json"
+        },
+        {
+          "sourceUrl": "https://www.cultbeauty.com/p/patrick-ta-monochrome-moment-velvet-blush/13321744/?variation=13321745",
+          "sourceTitle": "PATRICK TA Monochrome Moment - Velvet Blush She's Seductive",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0084",
+      "originalName": "Румяна мини PATRICK TA",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc004577",
+          "label": "She goes to the gym"
+        },
+        {
+          "id": "gc004578",
+          "label": "She left me on red"
+        },
+        {
+          "id": "gc004579",
+          "label": "She Seductive"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Mini Major Headlines Double-Take Crème & Powder Blush Duo"
+      },
+      "sourceUrl": "https://patrickta.com/products/mini-major-headlines-double-take-creme-powder-blush-duo",
+      "sourceTitle": "Mini Major Headlines Double-Take Crème & Powder Blush Duo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Mini Major Headlines Double-Take Crème & Powder Blush Duo",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly mini blush; all three named shades match the official mini duo variants.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0113",
+      "originalName": "Спарк для глаз тени для век PATRICK TA",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc004694",
+          "label": "always on your mind"
+        },
+        {
+          "id": "gc004695",
+          "label": "in yourdreams"
+        },
+        {
+          "id": "gc004696",
+          "label": "We Need Better Lighting"
+        },
+        {
+          "id": "gc004697",
+          "label": "when the sun sets"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Major Dimension Eye Illusion Eyeshadow Duo"
+      },
+      "sourceUrl": "https://patrickta.com/products/major-dimension-eye-illusion-eyeshadow-duo",
+      "sourceTitle": "Major Dimension Eye Illusion Eyeshadow Duo",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Major Dimension Eye Illusion Eyeshadow Duo",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All four distinctive shade names in Grace occur in this exact sparkle eyeshadow duo.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002680",
+      "originalName": "Гель-фиксатор для бровей PATRICK TA 2,5 мл",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc002680",
+          "label": "2.5 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Mini Major Brow Lamination Gel"
+      },
+      "sourceUrl": "https://patrickta.com/products/mini-major-brow-lamination-gel",
+      "sourceTitle": "Mini Major Brow Lamination Gel",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Mini Major Brow Lamination Gel",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace brow fixing gel and 2.5 ml mini format match the official mini lamination gel; not shaping wax.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0184",
+      "originalName": "Бальзам для губ PATRICK TA 15 мл",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc002362",
+          "label": "Cocoa Butter"
+        },
+        {
+          "id": "gc002363",
+          "label": "Espresso"
+        },
+        {
+          "id": "gc002364",
+          "label": "Milk Tea"
+        },
+        {
+          "id": "gc002365",
+          "label": "Pink Salted Caramel"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Major Moisture Smoothing Lip Balm"
+      },
+      "sourceUrl": "https://patrickta.com/products/major-moisture-smoothing-lip-balm",
+      "sourceTitle": "Major Moisture Smoothing Lip Balm",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Major Moisture Smoothing Lip Balm",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "All four Grace flavours/shades Cocoa Butter, Espresso, Milk Tea, Pink Salted Caramel are official variants.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003158",
+      "originalName": "Крем для тела с сияющим эффектом PATRICK TA 220 мл",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc003158",
+          "label": "220мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "PATRICK TA Major Glow High Shine Skin Perfecting Body Crème"
+      },
+      "sourceUrl": "https://patrickta.com/products/major-glow-skin-perfecting-body-creme",
+      "sourceTitle": "Major Glow High Shine Skin Perfecting Body Crème",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_public_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json",
+      "provenance": "official_english",
+      "verifiedName": "PATRICK TA Major Glow High Shine Skin Perfecting Body Crème",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace shining body cream is the official body crème; distinct from body oil, balm and mist.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003003",
+      "originalName": "Кисть для макияжа 06 PATRICK TA",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc003003",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "В Grace указана кисть 06 без назначения, формы и точного имени. Официальный каталог содержит несколько разных кистей; код 06 не удалось связать с конкретной моделью. Результат поиска с №6 относился к другой марке и не принят.",
+      "missingIdentityEvidence": [
+        "подтверждение модели 06",
+        "назначение/форма или маркировка"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://patrickta.com/products/dual-ended-foundation-brush",
+          "sourceTitle": "Dual Ended Foundation Brush",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json"
+        },
+        {
+          "sourceUrl": "https://patrickta.com/products/major-sculpt-dual-ended-precision-brush",
+          "sourceTitle": "Major Sculpt Dual-Ended Precision Brush",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004708",
+      "originalName": "Спонжик для макияжа 06 спонж или аппликатор PATRICK TA",
+      "originalBrand": "PATRICK TA",
+      "graceVariants": [
+        {
+          "id": "gc004708",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace называет спонж 06. Официально найден Major Skin 5-In-1 Blending Sponge, но код 06 в его имени/данных не подтверждён, а формы или фото Grace нет. Код не удаляется по догадке, соответствие остаётся открытым.",
+      "missingIdentityEvidence": [
+        "связь исходного кода 06 с моделью",
+        "форма/упаковка спонжа"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://patrickta.com/products/major-skin-5-in-1-blending-sponge",
+          "sourceTitle": "Major Skin 5-In-1 Blending Sponge",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_public_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/patrick-ta.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "PATRICK TA",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:21:49.215Z"
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "brand": "Hempz",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Official current feed is available. Legacy labels from retailers are preserved without adding newer scent qualifiers or claiming reformulation equality. Apricot alone is not expanded into Apricot & Clementine."
+  ],
+  "summary": {
+    "total": 8,
+    "reviewed": 8,
+    "verified": 6,
+    "pending": 2,
+    "missingEnFilled": 6,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001029",
+      "originalName": "Гель для душа ананас и медовая дыня Hempz 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc001029",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz Sweet Pineapple & Honey Melon Body Wash"
+      },
+      "sourceUrl": "https://hempz.com/products/sweet-pineapple-honey-melon-body-wash",
+      "sourceTitle": "Sweet Pineapple & Honey Melon Body Wash",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/hempz.json",
+      "provenance": "official_english",
+      "verifiedName": "Hempz Sweet Pineapple & Honey Melon Body Wash",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names body wash and pineapple/honey melon. Exact English scent pair and product type occur together in the official feed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001030",
+      "originalName": "Гель для душа гранат Hempz 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc001030",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz Pomegranate Herbal Body Wash"
+      },
+      "sourceUrl": "https://hempzuk.com/products/pomegranate-herbal-body-wash-1",
+      "sourceTitle": "Pomegranate Herbal Body Wash",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Hempz Pomegranate Herbal Body Wash",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact pomegranate scent and body-wash type match Grace. Regional store English label is cited as retailer evidence; ownership by the manufacturer was not independently verified.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001031",
+      "originalName": "Гель для душа оригинальный Hempz 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc001031",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz Original Body Wash"
+      },
+      "sourceUrl": "https://www.dev.am-beauty.ru/brand/hempz/",
+      "sourceTitle": "HEMPZ Original гель для душа 250мл",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "HEMPZ Original гель для душа",
+      "verifiedName": "Hempz Original Body Wash",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer catalog explicitly lists Original body wash, matching Grace Original shower gel. Literal translation preserves the verified old name; newer Floral Banana words are not injected. Bottle size is outside this name-only check.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Verified old Russian product label translated literally; no assertion that the current Floral Banana formula or bottle matches Grace."
+      }
+    },
+    {
+      "productId": "gc001032",
+      "originalName": "Гель для душа тройное увлажнение Hempz 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc001032",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz Triple Moisture Herbal Body Wash"
+      },
+      "sourceUrl": "https://www.saloncentric.com/hempz-triple-moisture-herbal-body-wash.html",
+      "sourceTitle": "Hempz Triple Moisture Herbal Body Wash",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Hempz Triple Moisture Herbal Body Wash",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names Triple Moisture and body wash; exact legacy English name is observed. No current Fresh Citrus extension is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003508",
+      "originalName": "Молочко для тела увлажняющее Абрикос крем или лосьон для тела Hempz 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc003508",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace identifies only Apricot body moisturizer, while located products specify the two-part scent Apricot & Clementine. Grace omits Clementine and has no packaging/model evidence establishing the shortened alias; the missing scent half is not invented.",
+      "missingIdentityEvidence": [
+        "full scent name or verified Apricot-only alias",
+        "packaging/model link"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.saloncentric.com/hempz-apricot-clementine-moisturizer.html",
+          "sourceTitle": "Hempz Apricot & Clementine Herbal Body Moisturizer",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003509",
+      "originalName": "Увлажняющее молочко для тела Hempz Белая персиковая роза и пион 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc003509",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz White Peach Rose & Peony Moisturizing Body Lotion"
+      },
+      "sourceUrl": "https://hempz.com/products/white-peach-rose-peony-moisturizing-body-lotion",
+      "sourceTitle": "White Peach Rose & Peony Moisturizing Body Lotion",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_product_feed_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/hempz.json",
+      "provenance": "official_english",
+      "verifiedName": "Hempz White Peach Rose & Peony Moisturizing Body Lotion",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names White Peach Rose & Peony and moisturizing body milk. Exact scent phrase and lotion form match the official feed.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003510",
+      "originalName": "Увлажняющее молочко для тела Hempz Розовый лимон и мимоза 500 мл",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc003510",
+          "label": "500 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Hempz Pink Citron & Mimosa Flower Herbal Body Moisturizer"
+      },
+      "sourceUrl": "https://cosmeticbrand.ru/products/uxod-za-telom/uvlazhnenie-telo/hempz/",
+      "sourceTitle": "Молочко для тела увлажняющее Розовый Лимон и Мимоза / Pink Citron & Mimosa Flower Herbal Body Moisturizer 500 мл Hempz",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Hempz Pink Citron & Mimosa Flower Herbal Body Moisturizer",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Bilingual retailer title directly bridges the exact Grace Russian scent Розовый Лимон и Мимоза to Pink Citron & Mimosa Flower and body moisturizer. No mapping to Pink Pomelo is used.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001051",
+      "originalName": "Набор с молочками для тела по Hempz 3 шт",
+      "originalBrand": "Hempz",
+      "graceVariants": [
+        {
+          "id": "gc001051",
+          "label": "66 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Three miniature body lotions are stated, but Grace gives no scents, set name or edition. Multiple Hempz trios exist and item count does not identify their contents.",
+      "missingIdentityEvidence": [
+        "three lotion scents",
+        "set name or edition"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://hempz.com/products.json?limit=250",
+          "sourceTitle": "Hempz public product feed",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_product_feed_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/hempz.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Hempz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:50:19.399Z"
+}

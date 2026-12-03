@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "brand": "Chupa Chups",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Exact liquid tint flavors confirm Lip Locker. Cushion flavor/edition is absent; identical shade numbering does not choose between legacy and Strawberry/Banana variants."
+  ],
+  "summary": {
+    "total": 6,
+    "reviewed": 6,
+    "verified": 4,
+    "pending": 2,
+    "missingEnFilled": 4,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc000589",
+      "originalName": "Тональная основа-кушон в оттенке 3.0 Chupa Chups 14 г",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000589",
+          "label": "14 г"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace only names cushion foundation, shade 3.0 and weight. Located Candy Glow products include legacy names and Strawberry/Banana variants with overlapping numbered shades. Grace lacks scent/edition or packaging evidence; no flavor qualifier is chosen.",
+      "missingIdentityEvidence": [
+        "cushion flavor/edition",
+        "exact pack title or model"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://hellobeauty.kg/shop/filter/2.html?brand=78",
+          "sourceTitle": "Chupa Chups Тональная основа-кушон 3.0 Fair Персик светлый,14 г",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://hoolly.ru/tonalnye-osnovy/chupa-chups",
+          "sourceTitle": "Chupa Chups Candy Glow Cushion Strawberry SPF 50+ PA++++ 3.0 Fair",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "parent-0020",
+      "originalName": "Сменный блок для тональной основы-кушона в оттенке Chupa Chups",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000581",
+          "label": "2.0 Shell"
+        },
+        {
+          "id": "gc000582",
+          "label": "3.0 FAIR"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Refill form and shades 2.0 Shell/3.0 Fair are explicit, but the same shade labels occur in different Candy Glow editions. The source does not identify the flavor/edition of Grace's refill group.",
+      "missingIdentityEvidence": [
+        "refill flavor/edition",
+        "packaging or full model title"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.promakeup.shop/magazin/product/blok-smennyj-dlya-tonalnoj-osnovy-kushona-candy-glow-cushion-spf-50-pa-refill-chupa-chups-3",
+          "sourceTitle": "Candy Glow Cushion SPF 50+ PA++++ Refill Chupa Chups",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        },
+        {
+          "sourceUrl": "https://hoolly.ru/tonalnye-osnovy/chupa-chups",
+          "sourceTitle": "Chupa Chups Candy Glow Cushion Strawberry Refill",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-008.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc000583",
+      "originalName": "Жидкий тинт для губ Chupa Chups кола",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000583",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chupa Chups Lip Locker Cola"
+      },
+      "sourceUrl": "https://makecolor.ru/brand/Chupa-Chups/",
+      "sourceTitle": "Тинт для губ Chupa Chups жидкий - Lip Locker Cola с ароматом колы",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Chupa Chups Lip Locker Cola",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names liquid lip tint and the exact Cola flavor. The bilingual retailer title names Lip Locker and that same flavor; no mapping by colour alone.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000584",
+      "originalName": "Жидкий тинт для губ Chupa Chups малина и сливки",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000584",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chupa Chups Lip Locker Raspberry & Cream"
+      },
+      "sourceUrl": "https://makecolor.ru/product/tint-dlya-gub-chupa-chups-zhidkiy-lip-locker-raspberry-cream-malina-i-slivki/",
+      "sourceTitle": "Тинт для губ Chupa Chups жидкий - Lip Locker Raspberry & Cream малина и сливки",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Chupa Chups Lip Locker Raspberry & Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names liquid lip tint and the exact Raspberry & Cream flavor. The bilingual retailer title names Lip Locker and that same flavor; no mapping by colour alone.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000585",
+      "originalName": "Жидкий тинт для губ Chupa Chups манго",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000585",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chupa Chups Lip Locker Mango"
+      },
+      "sourceUrl": "https://makecolor.ru/brand/Chupa-Chups/",
+      "sourceTitle": "Тинт для губ Chupa Chups жидкий - Lip Locker Mango с ароматом манго",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Chupa Chups Lip Locker Mango",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names liquid lip tint and the exact Mango flavor. The bilingual retailer title names Lip Locker and that same flavor; no mapping by colour alone.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc000586",
+      "originalName": "Жидкий тинт для губ Chupa Chups черри",
+      "originalBrand": "Chupa Chups",
+      "graceVariants": [
+        {
+          "id": "gc000586",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chupa Chups Lip Locker Cherry"
+      },
+      "sourceUrl": "https://glowbeauty.kz/product/chupa-chups-zhidkaya-pomada-tint-lip-locker-cherry",
+      "sourceTitle": "Жидкая помада-тинт / Lip Locker - Cherry",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-009.json",
+      "provenance": "retailer_english",
+      "verifiedName": "Chupa Chups Lip Locker Cherry",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Chupa Chups",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names liquid lip tint and the exact Cherry flavor. The bilingual retailer title names Lip Locker and that same flavor; no mapping by colour alone.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:50:19.532Z"
+}

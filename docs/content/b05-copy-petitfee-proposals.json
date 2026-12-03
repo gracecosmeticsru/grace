@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "brand": "Petitfee",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "One vitamin fabric-patch record is ambiguous between Pink Vita and 10 Day. Ingredient-labelled hydrogel patches retain eye-area identity, not same-name face masks."
+  ],
+  "summary": {
+    "total": 11,
+    "reviewed": 11,
+    "verified": 10,
+    "pending": 1,
+    "missingEnFilled": 10,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc002650",
+      "originalName": "Гель для умывания с кислотами Petitfee 100 мл",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc002650",
+          "label": "100мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Clarifying AHA Gel Cleanser"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/clarifying-aha-gel-cleanser/862/category/211/display/1/",
+      "sourceTitle": "Clarifying AHA Gel Cleanser",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-cleanser.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Clarifying AHA Gel Cleanser",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies acid cleansing gel; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004264",
+      "originalName": "Пептидный крем для глаз с лифтинг-эффектом Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc004264",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Pep-Tightening Eye Cream"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/petitfee-pep-tightening-eye-cream/624",
+      "sourceTitle": "Pep-Tightening Eye Cream",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-004.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Pep-Tightening Eye Cream",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace specifically peptide tightening eye cream; exact manufacturer Pep-Tightening Eye Cream, not eye-mask patches.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002685",
+      "originalName": "Гидро-гелевые патчи для век с муцином улитки и коллоидным золотом Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc002685",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Gold & Snail Hydrogel Eye Patch"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/gold-snail-hydrogel-eye-patch/601/category/207/display/1/",
+      "sourceTitle": "Gold & Snail Hydrogel Eye Patch",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-1.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Gold & Snail Hydrogel Eye Patch",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies gold and snail hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002695",
+      "originalName": "Гидрогелевые патчи для век с чёрным жемчугом Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc002695",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Black Pearl & Gold Hydrogel Eye Patch"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/black-pearl-gold-hydrogel-eye-patch/599/category/207/display/1/",
+      "sourceTitle": "Black Pearl & Gold Hydrogel Eye Patch",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-1.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Black Pearl & Gold Hydrogel Eye Patch",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies black pearl hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc002698",
+      "originalName": "Гидрогелевые патчи с коллагеном Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc002698",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Collagen & CoQ10 Hydrogel Eye Patch"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/collagen-coq10-hydrogel-eye-patch/603/category/207/display/1/",
+      "sourceTitle": "Collagen & CoQ10 Hydrogel Eye Patch",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-1.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Collagen & CoQ10 Hydrogel Eye Patch",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies collagen hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003756",
+      "originalName": "Осветляющие тканевые патчи для глаз с витаминным комплексом Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc003756",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Grace указывает тканевые осветляющие патчи с витаминным комплексом без линии и количества. В официальном каталоге есть Pink Vita Brightening Eye Mask и 10 Day Vitamin Eye Mask - Brightening; оба подходят общему описанию. Нельзя выбрать серию по одному эффекту и витаминам.",
+      "missingIdentityEvidence": [
+        "название Pink Vita либо 10 Day",
+        "количество/маркировка упаковки"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://en.petitfee.com/product/pink-vita-brightening-eye-mask/955/category/207/display/1/",
+          "sourceTitle": "Pink Vita Brightening Eye Mask",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_catalog_record_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-2.json"
+        },
+        {
+          "sourceUrl": "https://en.petitfee.com/product/10-day-vitamin-eye-mask-brightening/871/category/207/display/1/",
+          "sourceTitle": "10 Day Vitamin Eye Mask - Brightening",
+          "sourceKind": "official_source",
+          "sourceMethod": "official_catalog_record_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-2.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003995",
+      "originalName": "Охлаждающие гидрогелевые патчи с экстрактом агавы Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc003995",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Agave Cooling Hydrogel Eye Mask"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/agave-cooling-hydrogel-eye-mask/958/category/207/display/1/",
+      "sourceTitle": "Agave Cooling Hydrogel Eye Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-2.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Agave Cooling Hydrogel Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies agave cooling hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004201",
+      "originalName": "Патчи против темных кругов с экстрактом ромашки Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc004201",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Chamomile Lightening Hydrogel Eye Mask"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/chamomile-lightening-hydrogel-eye-mask/961/category/207/display/1/",
+      "sourceTitle": "Chamomile Lightening Hydrogel Eye Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-1.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Chamomile Lightening Hydrogel Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies chamomile eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004393",
+      "originalName": "Противоотёчные гидрогелевые патчи с артишоком Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc004393",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Artichoke Soothing Hydrogel Eye Mask"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/artichoke-soothing-hydrogel-eye-mask/959/category/207/display/1/",
+      "sourceTitle": "Artichoke Soothing Hydrogel Eye Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-2.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Artichoke Soothing Hydrogel Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies artichoke hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004971",
+      "originalName": "Тонизирующие гидрогелевые патчи с какао Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc004971",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee Cacao Energizing Hydrogel Eye Mask"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/cacao-energizing-hydrogel-eye-mask/960/category/207/display/1/",
+      "sourceTitle": "Cacao Energizing Hydrogel Eye Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-1.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee Cacao Energizing Hydrogel Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies cacao hydrogel eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc005116",
+      "originalName": "Укрепляющие тканевые патчи для глаз с бета-глюканом Petitfee",
+      "originalBrand": "Petitfee",
+      "graceVariants": [
+        {
+          "id": "gc005116",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Petitfee β-Glucan Deep Firming Eye Mask"
+      },
+      "sourceUrl": "https://en.petitfee.com/product/β-glucan-deep-firming-eye-mask/953/category/207/display/1/",
+      "sourceTitle": "β-Glucan Deep Firming Eye Mask_",
+      "sourceKind": "official_source",
+      "sourceMethod": "official_catalog_record_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/petitfee-eye-2.json",
+      "provenance": "official_english",
+      "verifiedName": "Petitfee β-Glucan Deep Firming Eye Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Petitfee",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly identifies beta-glucan firming fabric eye patches; the official catalogue has the matching named ingredient/type family. Eye patches are not replaced with same-ingredient full-face masks.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:23:49.109Z"
+}

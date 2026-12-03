@@ -1,0 +1,232 @@
+{
+  "scope": "Two existing Dior layout dependencies only",
+  "applied": false,
+  "baselineCommit": "4733c583a6f58d148f626d5ae04a588294fb9d4d",
+  "frozenCopySha256": "d07a11233a337bafef172151a67c0bb80839ce3c7a23bd9721e652672e766147",
+  "summary": {
+    "reviewed": 2,
+    "applied": 0,
+    "domPreflightPass": 2,
+    "domPreflightOverflow": 0,
+    "domWordSplitFailures": 0,
+    "verifiedProposals": 2,
+    "actualDomMeasurements": 16
+  },
+  "records": [
+    {
+      "productId": "perf-0180",
+      "originalName": "Dior J'adore L'Or",
+      "decision": "verified_source_layout_preflight_pass_pending_independent_review",
+      "applied": false,
+      "field": "ru",
+      "copy": {
+        "ru": "Духи с жасмином"
+      },
+      "shortRu": "Духи с жасмином",
+      "beforeRuOverride": null,
+      "provenance": "localized_ru_description",
+      "sourceUrl": "https://www.dior.com/fr_fr/beauty/products/jadore-lor-Y0997096.html",
+      "sourceTitle": "L'Or de J'adore : essence de parfum notes florales et intenses | DIOR FR",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official L'Or de J'adore essence de parfum, floral jasmine. RU describes fragrance and note without claiming EDP or concentration percentage.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "priorProposal": {
+        "file": "docs/content/b05-copy-dior-proposals.json",
+        "sha256": "4803a9ef803d230f16adffe45da81ece90dcca4b44a8f3c9fde392a35636736c",
+        "decision": "pending",
+        "pendingKind": "layout_dependency",
+        "previousProposedRu": "Цветочные духи с жасмином",
+        "previousDomEvidence": ".unlazy/b05-dior/dom-preflight-with-miniature-overflow.json"
+      },
+      "reason": "Short source-backed fragrance description; the exact contradictory variant tail now displays Миниатюра. Original name and English remain unchanged. No raw-data/SKU/formula/volume claim.",
+      "requiresFormatterSha256": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+      "applicationBoundary": "Proposal only. Apply in a future separately authorized content package after independent formatter QA; keep historical proposal unchanged.",
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с жасмином · Миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с жасмином · Миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с жасмином",
+            "wordSplits": []
+          }
+        ]
+      }
+    },
+    {
+      "productId": "perf-0181",
+      "originalName": "Miss Dior Essence",
+      "decision": "verified_source_layout_preflight_pass_pending_independent_review",
+      "applied": false,
+      "field": "ru",
+      "copy": {
+        "ru": "Духи с ежевикой"
+      },
+      "shortRu": "Духи с ежевикой",
+      "beforeRuOverride": null,
+      "provenance": "localized_ru_description",
+      "sourceUrl": "https://www.dior.com/en_int/beauty/products/miss-dior-essence-E000000264.html",
+      "sourceTitle": "Miss Dior Essence: the fruity, floral and woody essence de parfum | Dior",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-dior/web-evidence.json",
+      "identityBasis": {
+        "brand": "Dior",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Miss Dior Essence essence de parfum, floral blackberry accord. No EDP or concentration percentage inferred.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name only; no SKU, formula, shade, volume, set edition or raw catalog changes."
+      },
+      "priorProposal": {
+        "file": "docs/content/b05-copy-dior-proposals.json",
+        "sha256": "4803a9ef803d230f16adffe45da81ece90dcca4b44a8f3c9fde392a35636736c",
+        "decision": "pending",
+        "pendingKind": "layout_dependency",
+        "previousProposedRu": "Цветочные духи с ежевикой",
+        "previousDomEvidence": ".unlazy/b05-dior/dom-preflight-with-miniature-overflow.json"
+      },
+      "reason": "Short source-backed fragrance description; the exact contradictory variant tail now displays Миниатюра. Original name and English remain unchanged. No raw-data/SKU/formula/volume claim.",
+      "requiresFormatterSha256": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+      "applicationBoundary": "Proposal only. Apply in a future separately authorized content package after independent formatter QA; keep historical proposal unchanged.",
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Духи с ежевикой · Миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Духи с ежевикой · Миниатюра",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Духи с ежевикой",
+            "wordSplits": []
+          }
+        ]
+      }
+    }
+  ],
+  "domPreflightEvidence": ".unlazy/b05-miniature-format/dior-proposal-dom.json"
+}

@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "brand": "Mertz",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [
+    "Only the five explicit A-model numbers are confirmed. Generic tool/handle/shape descriptions do not select a model.",
+    "The legacy manufacturer PDF currently returns 404; indexed PDF snippets are not used to close identity."
+  ],
+  "summary": {
+    "total": 11,
+    "reviewed": 11,
+    "verified": 5,
+    "pending": 6,
+    "missingEnFilled": 5,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc003015",
+      "originalName": "Книпсер с обрезной ручкой маникюрный инструмент Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc003015",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "«Обрезная ручка» не устанавливает модель; возможно сокращение/ошибка исходного описания. В официальной серии есть отдельные 441, 442 и 443 с обрезиненной ручкой. Без номера нельзя выбрать конкретный инструмент.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/manicure/knipsery/",
+          "sourceTitle": "Книпсеры",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-clippers.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003016",
+      "originalName": "Книпсер с цветной ручкой маникюрный инструмент Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc003016",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Цветная ручка встречается у нескольких моделей: 434 и 435, а также цветных книпсеров. Grace не содержит номер и размер/геометрию для выбора.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/manicure/knipsery/",
+          "sourceTitle": "Книпсеры",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-clippers.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc003664",
+      "originalName": "Ножницы Аист маникюрный инструмент Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc003664",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Найден кандидат Mertz 644 «Аист», однако Grace содержит только название формы без номера, длины или маркировки. Полное имя конкретной модели не подтверждено одним внешним силуэтом.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/manicure/scissors/",
+          "sourceTitle": "Ножницы",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-scissors.json"
+        },
+        {
+          "sourceUrl": "https://market.yandex.ru/card/nozhnitsy-manikyurnyye-mertz-644-aist/103201652739",
+          "sourceTitle": "Ножницы маникюрные Mertz 644 Аист",
+          "sourceKind": "retailer_source",
+          "sourceMethod": "web_index",
+          "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-002.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004288",
+      "originalName": "Пилка металлическая маникюрный инструмент Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004288",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Указана только металлическая пилка без номера, размера и типа абразива; нельзя выбрать одну модель Mertz.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/manicure/pilki-metallicheskie-s-plastikovoy-ruchkoy/",
+          "sourceTitle": "Пилки металлические с пластиковой ручкой",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-unidentified71/mertz-categories.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004290",
+      "originalName": "Маникюрный инструмент Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004290",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Указан только маникюрный инструмент Mertz, без вида инструмента и модели.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/manicure/knipsery/",
+          "sourceTitle": "Книпсеры",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-clippers.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004397",
+      "originalName": "ПРОФЕССИОНАЛЬНЫЙ ПИНЦЕТ А140",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004397",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Decorated Slant Tweezers A140"
+      },
+      "sourceUrl": "https://mertz.ru/catalog/cosmetic/tweezers/mertz-140-pintset-diagonalnyy-s-dekorom/",
+      "sourceTitle": "MERTZ / 140 / Пинцет диагональный с декором",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-model-140.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 140 / Пинцет диагональный с декором",
+      "verifiedName": "Mertz Decorated Slant Tweezers A140",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact manufacturer model A140 is present in Grace and printed as Арт. A140 on the official tool page. Exact tweezer type; no colour/length/SKU mutation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004398",
+      "originalName": "Профессиональный пинцет а201 пинцет Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004398",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Coloured Slant Tweezers A201"
+      },
+      "sourceUrl": "https://mertz.ru/catalog/cosmetic/tweezers/mertz-201-pintset-diagonalnyy-tsvetnoy/",
+      "sourceTitle": "MERTZ / 201 / Пинцет диагональный цветной",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-model-201.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 201 / Пинцет диагональный цветной",
+      "verifiedName": "Mertz Coloured Slant Tweezers A201",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact manufacturer model A201 is present in Grace and printed as Арт. A201 on the official tool page. Exact tweezer type; no colour/length/SKU mutation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004399",
+      "originalName": "Профессиональный пинцет а208 пинцет Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004399",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Diamond-Grit Slant Tweezers A208"
+      },
+      "sourceUrl": "https://mertz.ru/catalog/cosmetic/tweezers/mertz-208-pintset-diagonalnyy-s-almaznoy-kroshkoy/",
+      "sourceTitle": "MERTZ / 208 / Пинцет диагональный с алмазной крошкой",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-model-208.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 208 / Пинцет диагональный с алмазной крошкой",
+      "verifiedName": "Mertz Diamond-Grit Slant Tweezers A208",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact manufacturer model A208 is present in Grace and printed as Арт. A208 on the official tool page. Exact tweezer type; no colour/length/SKU mutation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004400",
+      "originalName": "Профессиональный пинцет а пинцет Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004400",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "pendingKind": "identity",
+      "reasonCode": "insufficient_identity",
+      "reason": "Буква «а» не содержит номера модели пинцета. В каталоге много разных A-моделей; марка и тип не выбирают полное имя.",
+      "missingIdentityEvidence": [
+        "точный номер модели или исходная маркировка",
+        "подтверждающая карточка именно этой модели"
+      ],
+      "candidateSources": [
+        {
+          "sourceUrl": "https://www.mertz.ru/catalog/cosmetic/pincet/",
+          "sourceTitle": "Профессиональные пинцеты",
+          "sourceKind": "official_source",
+          "sourceMethod": "live_http_200",
+          "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-prof-tweezers.json"
+        }
+      ],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "uniqueIdentity": false
+      }
+    },
+    {
+      "productId": "gc004401",
+      "originalName": "Профессиональный пинцет а242 пинцет Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004401",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Professional Tweezers A242"
+      },
+      "sourceUrl": "https://mertz.ru/catalog/cosmetic/pincet/mertz-242-pintset-professional/",
+      "sourceTitle": "MERTZ / 242 / Пинцет профессионал",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-model-242.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 242 / Пинцет профессионал",
+      "verifiedName": "Mertz Professional Tweezers A242",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact manufacturer model A242 is present in Grace and printed as Арт. A242 on the official tool page. Exact tweezer type; no colour/length/SKU mutation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc004402",
+      "originalName": "Профессиональный пинцет а257 пинцет Mertz",
+      "originalBrand": "Mertz",
+      "graceVariants": [
+        {
+          "id": "gc004402",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Mertz Decorated Slant Tweezers A257"
+      },
+      "sourceUrl": "https://mertz.ru/catalog/cosmetic/tweezers/mertz-257-pintset-diagonalnyy-s-dekorom/",
+      "sourceTitle": "MERTZ / 257 / Пинцет диагональный с декором",
+      "sourceKind": "official_source",
+      "sourceMethod": "live_http_200",
+      "evidenceFile": ".unlazy/b05-next-twenty180/sources/mertz-model-257.json",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "MERTZ / 257 / Пинцет диагональный с декором",
+      "verifiedName": "Mertz Decorated Slant Tweezers A257",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Mertz",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact manufacturer model A257 is present in Grace and printed as Арт. A257 on the official tool page. Exact tweezer type; no colour/length/SKU mutation.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:16:43.796Z"
+}

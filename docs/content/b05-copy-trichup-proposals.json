@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "brand": "Trichup",
+  "status": "PROPOSALS_REQUIRING_COORDINATOR_REVIEW",
+  "scope": "Fixed assigned active missing fields only; already complete fields and raw catalog remain unchanged.",
+  "method": "Per-card identity review using product type, explicit model/line, ingredients, scent or named shades present in Grace; generic effects alone do not select a line.",
+  "assignmentFile": ".unlazy/b05-next-twenty180/assignment.json",
+  "evidenceLimitations": [],
+  "summary": {
+    "total": 6,
+    "reviewed": 6,
+    "verified": 6,
+    "pending": 0,
+    "missingEnFilled": 6,
+    "missingRuFilled": 0
+  },
+  "records": [
+    {
+      "productId": "gc001991",
+      "originalName": "Маска для воло против выпадения Trichup 500 мл",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc001991",
+          "label": "500мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Hair Fall Control Hot Oil Treatment Hair Mask"
+      },
+      "sourceUrl": "https://www.trichup.com/en/hair-fall-control/",
+      "sourceTitle": "Trichup Hair Fall Control Hot Oil Treatment Hair Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-006.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Hair Fall Control Hot Oil Treatment Hair Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Hair Fall Control Hot Oil Treatment Hair Mask. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "parent-0268",
+      "originalName": "Шампунь против перхоти Trichup",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc001996",
+          "label": "200 мл"
+        },
+        {
+          "id": "gc001997",
+          "label": "700 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Anti-Dandruff Shampoo"
+      },
+      "sourceUrl": "https://trichup.com/trichup-anti-dandruff-shampoo/",
+      "sourceTitle": "Trichup Anti-Dandruff Shampoo",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-006.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Anti-Dandruff Shampoo",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Anti-Dandruff Shampoo. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003037",
+      "originalName": "Кондиционер для волос Тричап Черный тмин Trichup",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc003037",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Black Seed Hair Conditioner"
+      },
+      "sourceUrl": "https://www.trichup.com/en/trichup-black-seed-hair-conditioner/",
+      "sourceTitle": "Trichup Black Seed Hair Conditioner",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Black Seed Hair Conditioner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Black Seed Hair Conditioner. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003038",
+      "originalName": "Кондиционер для волос Тричуп Контроль выпадения волос Trichup",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc003038",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Hair Fall Control Conditioner"
+      },
+      "sourceUrl": "https://www.trichup.com/en/trichup-hair-fall-control-conditioner/",
+      "sourceTitle": "Trichup Hair Fall Control Conditioner",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-006.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Hair Fall Control Conditioner",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Hair Fall Control Conditioner. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc001992",
+      "originalName": "Маска для волос Длинные и сильные Trichup 500 мл",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc001992",
+          "label": "500мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Healthy, Long & Strong Hot Oil Treatment Hair Mask"
+      },
+      "sourceUrl": "https://www.trichup.com/en/trichup-healthy-long-strong-hot-oil-treatment-hair-mask/",
+      "sourceTitle": "Trichup Healthy, Long & Strong Hot Oil Treatment Hair Mask",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Healthy, Long & Strong Hot Oil Treatment Hair Mask",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Healthy, Long & Strong Hot Oil Treatment Hair Mask. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    },
+    {
+      "productId": "gc003422",
+      "originalName": "Масло Тричуп для лечения выпадения волос Trichup 100 мл",
+      "originalBrand": "Trichup",
+      "graceVariants": [
+        {
+          "id": "gc003422",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Trichup Hair Fall Control Hair Oil"
+      },
+      "sourceUrl": "https://www.trichup.com/en/trichup-hair-fall-control-hair-oil/",
+      "sourceTitle": "Trichup Hair Fall Control Hair Oil",
+      "sourceKind": "official_source",
+      "sourceMethod": "web_index",
+      "evidenceFile": ".unlazy/b05-next-twenty180/web-evidence-007.json",
+      "provenance": "official_english",
+      "verifiedName": "Trichup Hair Fall Control Hair Oil",
+      "corroboratingSources": [],
+      "identityBasis": {
+        "brand": "Trichup",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Grace explicitly names the product form and corresponding branded line in Russian: Hair Fall Control Hair Oil. The manufacturer lists this type and line together. No medical effectiveness claim is added.",
+        "sizeStatus": "size_not_verified",
+        "limitation": "Display name or short description only; no physical SKU, formula, size, shade, variant, stock or raw catalog change."
+      }
+    }
+  ],
+  "reviewedAt": "2026-12-02T23:45:04.504Z"
+}

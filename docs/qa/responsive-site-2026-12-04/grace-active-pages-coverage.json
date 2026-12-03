@@ -1,0 +1,1874 @@
+{
+  "date": "2026-12-04",
+  "method": "Separate headless Chrome contexts and isolated browser storage; representative active route states, not every dynamic slug or SKU. Baseline plus targeted reruns; not a new whole-site final-build pass.",
+  "inventoryAt": "2026-12-03T22:39:30.866Z",
+  "counts": {
+    "pageFiles": 17,
+    "navigation": 117,
+    "brands": 350,
+    "rawProducts": 4526,
+    "visibleProducts": 4520,
+    "hiddenProducts": 6
+  },
+  "pageFiles": [
+    "app/bag/page.tsx",
+    "app/blog/autumn-skincare/page.tsx",
+    "app/blog/page.tsx",
+    "app/blog/[slug]/page.tsx",
+    "app/brands/page.tsx",
+    "app/brands/[slug]/page.tsx",
+    "app/catalog/page.tsx",
+    "app/catalog/[...path]/page.tsx",
+    "app/checkout/page.tsx",
+    "app/collections/page.tsx",
+    "app/collections/[slug]/page.tsx",
+    "app/favorites/page.tsx",
+    "app/info/page.tsx",
+    "app/legal/[slug]/page.tsx",
+    "app/page.tsx",
+    "app/product/[id]/page.tsx",
+    "app/search/page.tsx"
+  ],
+  "widths": [
+    320,
+    428,
+    768,
+    992,
+    1440,
+    2560
+  ],
+  "stateCount": 28,
+  "snapshotCount": 168,
+  "referenceToMethod": "The IAB reference usually has a15px scrollbar; these headless snapshots can have clientWidth equal to requested viewport. Compare like client widths.",
+  "states": [
+    {
+      "name": "category-long",
+      "path": "/catalog/skincare/extra/6",
+      "actualURL": "http://127.0.0.1:5195/catalog/skincare/extra/6",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [
+        {
+          "viewport": 320,
+          "clientWidth": 320,
+          "documentWidth": 349
+        }
+      ],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "category-deep",
+      "path": "/catalog/makeup/brows/4",
+      "actualURL": "http://127.0.0.1:5195/catalog/makeup/brows/4",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "category-empty",
+      "path": "/catalog/makeup/eyes/5",
+      "actualURL": "http://127.0.0.1:5195/catalog/makeup/eyes/5",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "brands-index",
+      "path": "/brands",
+      "actualURL": "http://127.0.0.1:5195/brands",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "brand-anua",
+      "path": "/brands/anua",
+      "actualURL": "http://127.0.0.1:5195/brands/anua",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "brand-long",
+      "path": "/brands/brand-c3292b47",
+      "actualURL": "http://127.0.0.1:5195/brands/brand-c3292b47",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-k-beauty",
+      "path": "/collections/k-beauty",
+      "actualURL": "http://127.0.0.1:5195/collections/k-beauty",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-luxury",
+      "path": "/collections/luxury",
+      "actualURL": "http://127.0.0.1:5195/collections/luxury",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-gifts",
+      "path": "/collections/gifts",
+      "actualURL": "http://127.0.0.1:5195/collections/gifts",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-miniatures",
+      "path": "/collections/miniatures",
+      "actualURL": "http://127.0.0.1:5195/collections/miniatures",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-reels",
+      "path": "/collections/reels",
+      "actualURL": "http://127.0.0.1:5195/collections/reels",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "generic-sale",
+      "path": "/collections/sale",
+      "actualURL": "http://127.0.0.1:5195/collections/sale",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "info",
+      "path": "/info",
+      "actualURL": "http://127.0.0.1:5195/info",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          840
+        ],
+        [
+          1440,
+          840
+        ],
+        [
+          2560,
+          840
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "legal-offer",
+      "path": "/legal/offer",
+      "actualURL": "http://127.0.0.1:5195/legal/offer",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          840
+        ],
+        [
+          1440,
+          840
+        ],
+        [
+          2560,
+          840
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "legal-privacy",
+      "path": "/legal/privacy",
+      "actualURL": "http://127.0.0.1:5195/legal/privacy",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          840
+        ],
+        [
+          1440,
+          840
+        ],
+        [
+          2560,
+          840
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "legal-consent",
+      "path": "/legal/consent",
+      "actualURL": "http://127.0.0.1:5195/legal/consent",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          840
+        ],
+        [
+          1440,
+          840
+        ],
+        [
+          2560,
+          840
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "legal-returns",
+      "path": "/legal/returns",
+      "actualURL": "http://127.0.0.1:5195/legal/returns",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          840
+        ],
+        [
+          1440,
+          840
+        ],
+        [
+          2560,
+          840
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "not-found",
+      "path": "/responsive-check-missing-page",
+      "actualURL": "http://127.0.0.1:5195/responsive-check-missing-page",
+      "status": 404,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          288
+        ],
+        [
+          428,
+          396
+        ],
+        [
+          768,
+          720
+        ],
+        [
+          992,
+          944
+        ],
+        [
+          1440,
+          1200
+        ],
+        [
+          2560,
+          1200
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "search-results",
+      "path": "/search?q=Anua",
+      "actualURL": "http://127.0.0.1:5195/search?q=Anua",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "search-empty",
+      "path": "/search?q=zzresponsivechecknomatches20261204",
+      "actualURL": "http://127.0.0.1:5195/search?q=zzresponsivechecknomatches20261204",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "favorites-empty",
+      "path": "/favorites",
+      "actualURL": "http://127.0.0.1:5195/favorites",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "favorites-saved",
+      "path": "/favorites",
+      "actualURL": "http://127.0.0.1:5195/favorites",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "bag-empty",
+      "path": "/bag",
+      "actualURL": "http://127.0.0.1:5195/bag",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "bag-saved",
+      "path": "/bag",
+      "actualURL": "http://127.0.0.1:5195/bag",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "checkout-empty",
+      "path": "/checkout",
+      "actualURL": "http://127.0.0.1:5195/checkout",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "checkout-cdek",
+      "path": "/checkout",
+      "actualURL": "http://127.0.0.1:5195/checkout",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "checkout-cdek-courier",
+      "path": "/checkout",
+      "actualURL": "http://127.0.0.1:5195/checkout",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    },
+    {
+      "name": "checkout-store-pickup",
+      "path": "/checkout",
+      "actualURL": "http://127.0.0.1:5195/checkout",
+      "status": 200,
+      "snapshots": 6,
+      "clientWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          2560
+        ]
+      ],
+      "mainWidths": [
+        [
+          320,
+          320
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          992,
+          992
+        ],
+        [
+          1440,
+          1440
+        ],
+        [
+          2560,
+          1560
+        ]
+      ],
+      "baselineOverflow": [],
+      "skeletonSnapshots": [],
+      "observedNonGetRequests": []
+    }
+  ],
+  "targetedAfterChecks": {
+    "categoryLongWrap": [
+      {
+        "viewport": 320,
+        "client": 320,
+        "documentWidth": 320,
+        "overflow": false,
+        "wrap": "wrap",
+        "count": {
+          "x": 16,
+          "w": 73.15625,
+          "right": 89.15625,
+          "text": "Вариантов: 14"
+        }
+      },
+      {
+        "viewport": 428,
+        "client": 428,
+        "documentWidth": 428,
+        "overflow": false,
+        "wrap": "wrap",
+        "count": {
+          "x": 16,
+          "w": 73.15625,
+          "right": 89.15625,
+          "text": "Вариантов: 14"
+        }
+      }
+    ],
+    "font": {
+      "measurements": 16,
+      "errors": []
+    },
+    "personalRerun": {
+      "states": 8,
+      "measurements": 48,
+      "source": "active-pages-coverage.md; updated personal rows in matrix"
+    }
+  },
+  "scopeLimits": [
+    "Common route templates are covered by representative states;117navigation paths,350brands and4520visible products are inventory counts, not individual browser-test counts.",
+    "No order submission, remote city/PVZ requests, account mutation, or physical phone/Safari claim.",
+    "Homepage, main catalog, product detail, blog and B06 are covered by coordinator independent QA, not duplicated in this28-state matrix.",
+    "Baseline category-long320 overflow is intentionally preserved; targeted320/428 after records prove its scoped wrap correction.",
+    "Typography/H1/root changes can postdate baseline snapshots; see targeted tests and coordinator final gate."
+  ],
+  "freeze": {
+    "frozenAt": "2026-12-03T22:41:28.732Z",
+    "files": {
+      "app/globals.css": "f291f23a7e202deb33132aac258bd1a5cb099383631c068413097767e22c79fc",
+      "components/catalog-view.module.css": "9a8b7fd67cb6eefae59807baf237cd6f33b8b3b758b633fcc614b6679b441303",
+      "components/variant-product-card.module.css": "d47f17490f03b507b6fac8fa302f4ec8114d637ce7d1ef98e6d042893821e998",
+      "components/product-detail.module.css": "4cbd2ac39928deffbfc0e1562ffef4e0667368076220f3e0b301f7ef8b7a8d19"
+    }
+  },
+  "sources": [
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-inventory.json",
+      "sha256": "71bf78049e4217c9349f87cb1aa83707381a9cd5a522e1047786ab2f97042fd2",
+      "bytes": 5351
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-matrix.json",
+      "sha256": "d4d4021a8825705a2c2923ebf18327eed128365a5280ec3697e722e56126122b",
+      "bytes": 818647
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-coverage.md",
+      "sha256": "957f0b69c1ffd582588f1c227920f300e30e4659244c53d773613f61c6a0f2ed",
+      "bytes": 15451
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-category-overflow-after.json",
+      "sha256": "c677258ea5e30fc1e6e109d171e059c790ecc74553dce9b9eecd5d2a247bfa2b",
+      "bytes": 480
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-font-check.json",
+      "sha256": "4f516a250d366725d5ff921de16cf3d0428fcf67b9817544d539d66e5daa719f",
+      "bytes": 16004
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/active-pages-final-freeze.json",
+      "sha256": "c8da1519bd5493bdf6c106a30357b50b558d536c4ecb18659d0c68e2ebb8ed06",
+      "bytes": 492
+    }
+  ]
+}

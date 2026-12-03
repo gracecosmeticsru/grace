@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "head": "82f06c9e4dd74b19e4ec5c61a3afa074cc18eb73",
+  "scope": "Final authorized responsive additions only; baseline broad responsive PASS retained separately.",
+  "gates": {
+    "baseline": true,
+    "headerGeometry": true,
+    "headerInteractions": true,
+    "headerStable": true,
+    "hairFresh": true,
+    "newRules": true,
+    "blogCap": true,
+    "anua": true,
+    "autumn": true,
+    "collectionFont": true,
+    "freeze": true,
+    "protected": true,
+    "decodedAnua": true
+  },
+  "counts": {
+    "sharedHeaderRoutes": 5,
+    "sharedHeaderWidths": 2,
+    "headerInteractionFlows": 3,
+    "newRulesMeasurements": 27,
+    "newRulesAssertions": 73,
+    "initialNewRulesPassed": 72,
+    "editorialCapTargeted": 4,
+    "anuaTargeted": 6,
+    "collectionFontTargeted": 1,
+    "anuaArrowTargeted": 4,
+    "autumnArticleTargeted": 3
+  },
+  "resolved": [
+    {
+      "case": "Anua next arrow overflow13px at992/1200",
+      "evidence": "qa-anua-arrow-overflow.json",
+      "resolution": "Root right:-27px to-14px. qa-anua-arrow-recheck.json4/4; exact inverse replacement hash matches prior tested owner CSS."
+    },
+    {
+      "case": "Footer overlap992",
+      "evidence": "qa-baseline-pass-report.md / footer-recheck.json",
+      "resolution": "Scoped right reserve78px; prior baseline retains5 targeted passes."
+    },
+    {
+      "case": "Blog index at2560 expanded2497px",
+      "evidence": "qa-new-rules.json",
+      "resolution": "Scoped journal/article max1200; qa-editorial-cap-recheck.json4/4."
+    },
+    {
+      "case": "Hair detail transient overflow15px",
+      "evidence": "all-routes-header-qa.json",
+      "resolution": "Not reproduced on fresh load, hydrated state,840→428; qa-hair-overflow.json. Original cause not proven; no runtime change attributed."
+    }
+  ],
+  "methodCorrections": [
+    {
+      "case": "Anua desktop44px CTA assertion",
+      "resolution": "Unrequested constraint removed. Original rawFAIL kept; geometry/CTA fit passed, but two real document overflow cases remained and are closed by the separate arrow recheck."
+    },
+    {
+      "case": "Anua screenshots before decoding/temporary hidden main",
+      "resolution": "Early screenshots not image completeness proof. Visible selector and decode refreshed only screenshot; qa-anua-shot.json and qa-anua-final-1920-decoded.png."
+    }
+  ],
+  "currentRuntimeHashes": {
+    "app/globals.css": "f291f23a7e202deb33132aac258bd1a5cb099383631c068413097767e22c79fc",
+    "components/autumn-editorial.module.css": "42c3b97b623df03942e4f7e3091b34650d04e72c726bdd647e5ee6bd1c5dbc46",
+    "components/autumn-promo.module.css": "13724f1570e03ad154b46f5037d0c822fe247b37d571a38bea1205a9c2f9e3ac",
+    "components/brand-focus.module.css": "70dee146c677d2e690d60b250629b832bcc793d53d3039ededae903fba4ed1f1",
+    "components/catalog-view.module.css": "9a8b7fd67cb6eefae59807baf237cd6f33b8b3b758b633fcc614b6679b441303",
+    "components/grace-collection-page.module.css": "167c8f3311271c9b1987fc6ae3dc20fba05112b04793df1c837ce5d8e010b485",
+    "components/hero.module.css": "749a792b9afaba517ad31cf6636da135f1bec323044aa64c0db256ced539e973",
+    "components/hero.tsx": "b8525949ffa0e76a9c3dbc8019bdbd13c7868c6ffeea2c2f2aac2297c5790141",
+    "components/homepage-category-icon.module.css": "4e2817cbfde9673f3e32177b53f7722f1dded6001ba035515f0ea7e6fa26ec97",
+    "components/homepage-mobile-catalog.tsx": "de8569bfa6903efdcbeb8f1c5888562e09f36d7b1d53119e1ca068b5b989ef52",
+    "components/homepage-mobile-header.module.css": "416abe436f32f1f4f45e0368e739aa7e77b80ae86cff9a955c8916bf2dac67a0",
+    "components/homepage-owner.module.css": "490c8a4e3a093310ee28e21105a1e47c0a2630908c4b820863fba4f77689652e",
+    "components/journal.module.css": "8c66e7aeffbdfd4f5373ec2527245fa08c574b80e38e556eae8712bc77a1f678",
+    "components/product-detail.module.css": "4cbd2ac39928deffbfc0e1562ffef4e0667368076220f3e0b301f7ef8b7a8d19",
+    "components/site-footer.module.css": "afa79f14ca31ef32bca7cf6370c215c7dd2564725d645d9ff1b403dfb6900baa",
+    "components/store-shell.tsx": "ab4f800faac8812a683b77fceafd732c595974eb27660c0dfebe0dd94ffe4121",
+    "components/storefront.tsx": "e47e969f54b41c5fce50d90b7e85a278b8dd5dcb86bc735e72bc60095d0d78a6",
+    "components/variant-product-card.module.css": "d47f17490f03b507b6fac8fa302f4ec8114d637ce7d1ef98e6d042893821e998",
+    "lib/account-focus.ts": "02e0908d0efc527a451b2b710721e5b6df916296b27efbd58268103d53d4bf5f"
+  },
+  "changedAfterRules": [
+    "components/journal.module.css",
+    "components/grace-collection-page.module.css"
+  ],
+  "protectedDiff": [],
+  "untrackedProtected": [],
+  "artifacts": [
+    "qa-baseline-pass-report.md",
+    "qa-baseline-pass-summary.json",
+    "all-routes-header-qa.json",
+    "qa-hair-overflow.json",
+    "qa-new-rules.json",
+    "qa-editorial-cap-recheck.json",
+    "qa-anua-final.json",
+    "qa-anua-final-assessed.json",
+    "qa-final-visual-and-ru.json",
+    "qa-anua-shot.json",
+    "qa-anua-arrow-overflow.json",
+    "qa-anua-arrow-recheck.json",
+    "qa-autumn-article.json",
+    "qa-new-collections-501.png",
+    "qa-blog-cap-fixed-2560.png",
+    "qa-new-blog-article-428.png",
+    "qa-anua-final-320.png",
+    "qa-anua-final-1920-decoded.png"
+  ],
+  "limits": [
+    "Local Chrome CSS viewport with15px desktop scrollbar; not physical iPhone/Safari.",
+    "Baseline finite suite retained; no repeated all-site/catalogue/content/security/backend audit.",
+    "Personal-page exhaustive matrix is separately authored by b06_implementation; not represented as this child independent coverage.",
+    "No order/authentication submitted, no public deployment, no user tabs changed.",
+    "Original Hero implementation authored by this child; root owns its independent acceptance. Final root Anua sizing independently measured here."
+  ]
+}

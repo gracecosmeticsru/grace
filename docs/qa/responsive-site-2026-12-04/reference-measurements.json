@@ -1,0 +1,1033 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "purpose": "Read-only reference geometry consolidated from current recorded observations; not a claim that every route or product was tested.",
+  "units": "CSS px. requestedWidth is requested viewport, clientWidth excludes browser scrollbar. Raster pixels/DPR are not substituted for CSS viewport.",
+  "method": "Coordinator read-only DOM measurements in isolated IAB tabs; height926; approximately15px desktop scrollbar; 601/501/1025 requests round to next integer innerWidth in this engine",
+  "homepage": {
+    "url": "https://www.heybabescosmetics.com/",
+    "evidenceKind": "live coordinator DOM measurements; separate isolated IAB tab",
+    "viewportHeight": 926,
+    "rows": [
+      {
+        "requestedWidth": 320,
+        "widthNote": null,
+        "clientWidth": 305,
+        "heroHeight": 209.69,
+        "productTrackWidth": 127.5,
+        "productImage": [
+          118.5,
+          157.99
+        ],
+        "editorialCover": [
+          261,
+          357.56
+        ]
+      },
+      {
+        "requestedWidth": 390,
+        "widthNote": null,
+        "clientWidth": 375,
+        "heroHeight": 257.81,
+        "productTrackWidth": 162.5,
+        "productImage": [
+          153.5,
+          204.66
+        ],
+        "editorialCover": [
+          261,
+          357.56
+        ]
+      },
+      {
+        "requestedWidth": 428,
+        "widthNote": null,
+        "clientWidth": 413,
+        "heroHeight": 283.94,
+        "productTrackWidth": 181.5,
+        "productImage": [
+          172.5,
+          229.99
+        ],
+        "editorialCover": [
+          261,
+          357.56
+        ]
+      },
+      {
+        "requestedWidth": 600,
+        "widthNote": null,
+        "clientWidth": 585,
+        "heroHeight": 402.19,
+        "productTrackWidth": 262.5,
+        "productImage": [
+          253.5,
+          337.99
+        ],
+        "editorialCover": [
+          261,
+          357.56
+        ]
+      },
+      {
+        "requestedWidth": 601,
+        "widthNote": "(actual 602)",
+        "clientWidth": 586,
+        "heroHeight": 402.88,
+        "productTrackWidth": 247,
+        "productImage": [
+          198,
+          263.99
+        ],
+        "editorialCover": [
+          261.2,
+          391.8
+        ]
+      },
+      {
+        "requestedWidth": 760,
+        "widthNote": null,
+        "clientWidth": 745,
+        "heroHeight": 512.19,
+        "productTrackWidth": 326.5,
+        "productImage": [
+          277.5,
+          369.99
+        ],
+        "editorialCover": [
+          340.4,
+          510.6
+        ]
+      },
+      {
+        "requestedWidth": 768,
+        "widthNote": null,
+        "clientWidth": 753,
+        "heroHeight": 380,
+        "productTrackWidth": 231,
+        "productImage": [
+          182,
+          242.66
+        ],
+        "editorialCover": [
+          330.4,
+          495.6
+        ]
+      },
+      {
+        "requestedWidth": 840,
+        "widthNote": null,
+        "clientWidth": 825,
+        "heroHeight": 380,
+        "productTrackWidth": 255,
+        "productImage": [
+          206,
+          274.66
+        ],
+        "editorialCover": [
+          366.4,
+          549.6
+        ]
+      },
+      {
+        "requestedWidth": 991,
+        "widthNote": "(fractional boundary)",
+        "clientWidth": 976,
+        "heroHeight": 450,
+        "productTrackWidth": 305.33,
+        "productImage": [
+          256.33,
+          341.76
+        ],
+        "editorialCover": [
+          442,
+          289.06
+        ]
+      },
+      {
+        "requestedWidth": 992,
+        "widthNote": null,
+        "clientWidth": 977,
+        "heroHeight": 480,
+        "productTrackWidth": 305.66,
+        "productImage": [
+          256.66,
+          342.21
+        ],
+        "editorialCover": [
+          205.2,
+          282.55
+        ]
+      },
+      {
+        "requestedWidth": 1024,
+        "widthNote": null,
+        "clientWidth": 1009,
+        "heroHeight": 480,
+        "productTrackWidth": 316.33,
+        "productImage": [
+          267.33,
+          356.43
+        ],
+        "editorialCover": [
+          213.2,
+          293.58
+        ]
+      },
+      {
+        "requestedWidth": 1200,
+        "widthNote": null,
+        "clientWidth": 1185,
+        "heroHeight": 480,
+        "productTrackWidth": 281.25,
+        "productImage": [
+          232.25,
+          309.66
+        ],
+        "editorialCover": [
+          257.2,
+          354.16
+        ]
+      },
+      {
+        "requestedWidth": 1280,
+        "widthNote": null,
+        "clientWidth": 1265,
+        "heroHeight": 480,
+        "productTrackWidth": 301.25,
+        "productImage": [
+          252.25,
+          336.33
+        ],
+        "editorialCover": [
+          277.2,
+          381.7
+        ]
+      },
+      {
+        "requestedWidth": 1360,
+        "widthNote": null,
+        "clientWidth": 1345,
+        "heroHeight": 480,
+        "productTrackWidth": 257,
+        "productImage": [
+          208,
+          277.33
+        ],
+        "editorialCover": [
+          297.2,
+          409.24
+        ]
+      },
+      {
+        "requestedWidth": 1440,
+        "widthNote": null,
+        "clientWidth": 1425,
+        "heroHeight": 480,
+        "productTrackWidth": 273,
+        "productImage": [
+          224,
+          298.66
+        ],
+        "editorialCover": [
+          317.2,
+          436.77
+        ]
+      },
+      {
+        "requestedWidth": 1920,
+        "widthNote": null,
+        "clientWidth": 1905,
+        "heroHeight": 480,
+        "productTrackWidth": 300,
+        "productImage": [
+          251,
+          334.66
+        ],
+        "editorialCover": [
+          351,
+          483.33
+        ]
+      },
+      {
+        "requestedWidth": 2560,
+        "widthNote": null,
+        "clientWidth": 2545,
+        "heroHeight": 480,
+        "productTrackWidth": 300,
+        "productImage": [
+          251,
+          334.66
+        ],
+        "editorialCover": [
+          351,
+          483.33
+        ]
+      }
+    ]
+  },
+  "innerPages": {
+    "method": "Coordinator read-only DOM measurements in isolated IAB tabs; height926; approximately15px desktop scrollbar; 601/501/1025 requests round to next integer innerWidth in this engine",
+    "catalogRoute": "https://www.heybabescosmetics.com/catalog/osnovnoy_ukhod/",
+    "catalogColumns": [
+      "requested",
+      "client",
+      "columns",
+      "totalProducts",
+      "cardWidth",
+      "imageWidth",
+      "imageHeight"
+    ],
+    "catalog": [
+      [
+        320,
+        305,
+        2,
+        20,
+        151.9,
+        142.9,
+        190.53
+      ],
+      [
+        428,
+        413,
+        2,
+        20,
+        205.9,
+        196.9,
+        262.52
+      ],
+      [
+        600,
+        585,
+        2,
+        20,
+        291.9,
+        282.9,
+        377.19
+      ],
+      [
+        601,
+        586,
+        2,
+        20,
+        292.7,
+        243.7,
+        324.93
+      ],
+      [
+        768,
+        753,
+        2,
+        20,
+        345.9,
+        296.9,
+        395.86
+      ],
+      [
+        991,
+        976,
+        2,
+        20,
+        457.5,
+        408.5,
+        544.66
+      ],
+      [
+        992,
+        977,
+        3,
+        20,
+        305.26,
+        256.26,
+        341.68
+      ],
+      [
+        1200,
+        1185,
+        4,
+        20,
+        280.95,
+        231.95,
+        309.26
+      ],
+      [
+        1440,
+        1425,
+        4,
+        20,
+        340.95,
+        291.95,
+        389.26
+      ],
+      [
+        1920,
+        1905,
+        4,
+        20,
+        374.75,
+        325.75,
+        434.33
+      ],
+      [
+        2560,
+        2545,
+        4,
+        20,
+        374.75,
+        325.75,
+        434.33
+      ]
+    ],
+    "catalogNotes": "No sidebar in sampled reference category; same first data-src at all widths; max outer1560. Grace keeps its existing filter sidebar and pagination24; columns may match while absolute card width differs.",
+    "blogRoute": "https://www.heybabescosmetics.com/blog/",
+    "blogColumns": [
+      "requested",
+      "client",
+      "columns",
+      "totalArticles",
+      "coverWidth",
+      "coverHeight"
+    ],
+    "blog": [
+      [
+        320,
+        305,
+        1,
+        6,
+        272.8,
+        369.36
+      ],
+      [
+        428,
+        413,
+        1,
+        6,
+        380.8,
+        515.6
+      ],
+      [
+        500,
+        485,
+        1,
+        6,
+        452.8,
+        613.09
+      ],
+      [
+        501,
+        486,
+        2,
+        6,
+        211.2,
+        285.96
+      ],
+      [
+        600,
+        585,
+        2,
+        6,
+        260.4,
+        352.58
+      ],
+      [
+        768,
+        753,
+        2,
+        6,
+        330.4,
+        447.35
+      ],
+      [
+        992,
+        977,
+        3,
+        6,
+        189.59,
+        256.7
+      ],
+      [
+        1440,
+        1425,
+        3,
+        6,
+        334.26,
+        452.59
+      ],
+      [
+        1920,
+        1905,
+        3,
+        6,
+        379.33,
+        513.6
+      ],
+      [
+        2560,
+        2545,
+        3,
+        6,
+        379.33,
+        513.6
+      ]
+    ],
+    "blogNotes": "Same cover data-bg all widths. Sidebar hidden below992,244px at992,258px at1440+. Sidebar appears on right although class is left_block. Homepage Blog uses different four-column/rail template.",
+    "articleRoute": "https://www.heybabescosmetics.com/blog/6-busterov-iz-korei-kakoy-vybrat/",
+    "articleCoverColumns": [
+      "requested",
+      "bodyWidth",
+      "loadedCoverWidth",
+      "loadedCoverHeight"
+    ],
+    "articleCover": [
+      [
+        428,
+        380.8,
+        380.79,
+        521.09
+      ],
+      [
+        768,
+        692.8,
+        692.79,
+        948.04
+      ],
+      [
+        992,
+        632.8,
+        632.79,
+        865.92
+      ],
+      [
+        1440,
+        1074.8,
+        1074.79,
+        1470.78
+      ],
+      [
+        1920,
+        1210,
+        1140,
+        1560
+      ],
+      [
+        2560,
+        1210,
+        1140,
+        1560
+      ]
+    ],
+    "articleNotes": "Loaded cover natural1140x1560; six inline images had data-src and width1080/height1350 but remained1x1 lazy placeholders during sampled states. Their measured1350px height is NOT validated loaded artwork behavior and must not be copied as a rule.",
+    "productRoute": "https://www.heybabescosmetics.com/catalog/uvlazhnyayushchiy_loson_dlya_litsa_s_niatsinamidom_i_kollagenom_arencia_red_smoothie_lotion_5/",
+    "productColumns": [
+      "requested",
+      "client",
+      "galleryWidth",
+      "galleryHeight"
+    ],
+    "product": [
+      [
+        320,
+        305,
+        304.8,
+        406.4
+      ],
+      [
+        428,
+        413,
+        412.8,
+        550.4
+      ],
+      [
+        576,
+        561,
+        560.8,
+        747.73
+      ],
+      [
+        768,
+        753,
+        462,
+        616
+      ],
+      [
+        1024,
+        1009,
+        462,
+        616
+      ],
+      [
+        1025,
+        1010,
+        462,
+        616
+      ],
+      [
+        1440,
+        1425,
+        512,
+        682.66
+      ],
+      [
+        1920,
+        1905,
+        562,
+        749.33
+      ],
+      [
+        2560,
+        2545,
+        562,
+        749.33
+      ]
+    ],
+    "productNotes": "Loaded first photo natural675x900; same src at all widths, fitcover; thumbnails hidden through576. This proves sample geometry, not every gallery state or photo ratio in the shop. Grace retains contain to avoid cropping its own product photos. No images or product descriptions copied."
+  },
+  "sourceDocuments": [
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/home-reference.md",
+      "sha256": "5267fc58b3317797ee7b522b35cf3680bf3a98b8a2aa1e671727a6c34a568598",
+      "bytes": 5389
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/catalog-reference.md",
+      "sha256": "897bceb5e951a8d52eb7b6ed769aa8e1eb7b3d94255ee13cccfcbb54b8e5e777",
+      "bytes": 20636
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/editorial-reference.md",
+      "sha256": "3312f02d7bbb2c2966cc87d9bb5927370d76b75eeef11db633d246eebaa7e01d",
+      "bytes": 21449
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/inner-live.json",
+      "sha256": "79de34217bb2866d241fb59c2dff7665da931914c040376154ffecf39524d7a6",
+      "bytes": 3028
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/card-sizing-implementation.md",
+      "sha256": "511b66c4e4f0548178117fe94f356759c96dbf667b0d55ab1d8ea2aaf214a9fa",
+      "bytes": 7535
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/hero-anua-implementation.md",
+      "sha256": "8de0caa2852093b31189737ad2c3d3ddcb125ea269dcb76792c1a52c99e4fd18",
+      "bytes": 3995
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/editorial-implementation.md",
+      "sha256": "6de5cc8b82b10a43eb0f235ce57cb0113f0d32b4629a50eade5f803505b68c02",
+      "bytes": 3644
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/editorial-implementation-freeze.json",
+      "sha256": "d2e276ff906cb1da966f1182b02b20b41509d5e0da3b69af9ed128fb6d60ee7f",
+      "bytes": 744
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/qa-editorial-cap-recheck.json",
+      "sha256": "edf5f2d0185e91c94f314c3ed9230b3f258f30c3e6ab0203da5a171b7f6befb5",
+      "bytes": 3341
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/qa-anua-arrow-overflow.json",
+      "sha256": "f5d162fecb8b64b799f58519cf92b1333e88eeaa853934fd90aefc8f2601f65e",
+      "bytes": 1174
+    },
+    {
+      "path": "docs/qa/responsive-site-2026-12-04/qa-current-rules-summary.json",
+      "sha256": "0107e3504d08ab8b2c01ee63c430bbdcc2c1009f2d58a6cd8b6008cc3dc9735f",
+      "bytes": 5806
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/qa-anua-arrow-recheck.json",
+      "sha256": "e8538e7edd30a0727fce84b3aa47152091d1e8ef490eb57bf1150f6c19dd1712",
+      "bytes": 4102
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/qa-autumn-article.json",
+      "sha256": "578bc9d169ceabda1494888a6981f357ed0f9a891bc059c131d902ed31f5c367",
+      "bytes": 39668
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/autumn-final-report.md",
+      "sha256": "baeaeff99b6cc6517311b7220244cd631b75d54fcceaa2e0e6e5fb37c20c59bb",
+      "bytes": 2420
+    },
+    {
+      "path": ".unlazy/responsive-site-2026-12-04/autumn-final-proof.json",
+      "sha256": "feae76073fe2821809adee11dc8d8b4c32716b0b8cc7e8fd92de17310e6ab447",
+      "bytes": 47601
+    }
+  ],
+  "exclusions": [
+    "No competitor HTML/CSS or image files are included in this tracked artifact.",
+    "No physical Safari/iPhone or public deployment claim.",
+    "Article inline images that remained lazy placeholders do not establish loaded-image sizing.",
+    "Grace retains catalog24 vs reference20, filter sidebar, own products/content and CSS hero composition. Latest owner instruction supersedes the previous two-column phone collection-index exception."
+  ],
+  "implementationEvidence": "Implementation author reports are listed in sourceDocuments. Independent integration QA, rollback and ContextOS are maintained by coordinator; no pass status is inferred here.",
+  "confirmedTypography": {
+    "source": "Coordinator live article checks at428/600/768/1440/2560 plus saved primary CSS",
+    "h1": {
+      "desktop": {
+        "size": 29.862,
+        "lineHeight": 33.6246,
+        "weight": 500
+      },
+      "mobileThrough": 767,
+      "mobile": {
+        "size": 23.996,
+        "lineHeight": 27.0195,
+        "weight": 500
+      },
+      "selector": "h1#pagetitle",
+      "sourceFile": "source/css/40ab5759a072-custom.css",
+      "line": 261
+    },
+    "articleP": {
+      "size": 14,
+      "lineHeight": 22,
+      "weight": 400,
+      "marginBottom": 23.324
+    },
+    "h2": {
+      "size": 26.138,
+      "lineHeight": 29.4314,
+      "weight": 500,
+      "evidence": "CSS only; no H2 node in sampled article"
+    },
+    "homepageHeading": {
+      "size": 22.4,
+      "lineHeight": 25.2224,
+      "weight": 500,
+      "sectionPaddingTop": 30,
+      "headingPaddingTop": 8,
+      "headingMarginBottom": 33
+    },
+    "caption": {
+      "size": 14.9338,
+      "lineHeight": 23.3341,
+      "weight": 500
+    },
+    "homepageProductRU": {
+      "evidence": "Coordinator live homepage normal rail and Arencia in latest turn; distinct from catalog template",
+      "mobileThrough": 600,
+      "mobile": {
+        "size": 11,
+        "lineHeight": 18.7,
+        "weight": 500
+      },
+      "desktop": {
+        "size": 14,
+        "lineHeight": 23.8,
+        "weight": 500
+      }
+    },
+    "catalogProductRU": {
+      "mobileThrough": 600,
+      "mobile": {
+        "size": 12,
+        "lineHeight": 20.4,
+        "weight": 500
+      },
+      "desktop": {
+        "size": 14,
+        "lineHeight": 23.8,
+        "weight": 500
+      },
+      "note": "11px home/Arencia and12px catalog are confirmed separate reference templates, not an unresolved mismatch."
+    }
+  },
+  "arenciaRefinement": {
+    "evidence": "Additional coordinator live/source measurements after initial author report, 2026-12-04",
+    "outerCap": 1560,
+    "containerPadding": 30,
+    "rowNegativeMargin": 16,
+    "rowWidthAtCap": 1532,
+    "halfColumnWidth": 766,
+    "leftColumnPadding": 25,
+    "artWidthAtCap": 715.987,
+    "artAspect": 1.4684,
+    "imageVerticalPadding": {
+      "desktop": {
+        "top": 45,
+        "bottom": 45
+      },
+      "from992to1199": {
+        "top": 65,
+        "bottom": 35
+      }
+    },
+    "rightColumnPadding": {
+      "top": 45,
+      "inline": 30,
+      "bottom": 25
+    },
+    "owlPadding": 20,
+    "cardInnerPadding": 12,
+    "cardMargin": 10,
+    "productImageWidthAtCap": 192.33,
+    "visibleGapComposition": [
+      25,
+      30
+    ],
+    "mobile": {
+      "imagePaddingTop": 35,
+      "leftColumnPadding": 16,
+      "rightColumnPadding": {
+        "top": 35,
+        "inline": 0,
+        "bottom": 25
+      },
+      "rowMargin": -16
+    },
+    "graceLatestContract": {
+      "layoutDesktopPadding": 14,
+      "layoutGap": 0,
+      "artAspect": 1.4684,
+      "railDesktopPadding": {
+        "top": 77,
+        "inline": 30,
+        "bottom": 45
+      },
+      "cardInset": 21.5,
+      "railGap": 0,
+      "mobileRailMargin": -16,
+      "mobileRailPaddingTop": 67
+    }
+  },
+  "editorialFreeze": {
+    "date": "2026-12-04",
+    "hashes": {
+      "components/journal.module.css": "8c66e7aeffbdfd4f5373ec2527245fa08c574b80e38e556eae8712bc77a1f678",
+      "components/brand-focus.module.css": "70dee146c677d2e690d60b250629b832bcc793d53d3039ededae903fba4ed1f1"
+    },
+    "status": "Author CSS parse/diff passed; independent explicit-cap recheck passed4/4. Not a whole-site final pass.",
+    "note": "Initial blog2560 global-wrap expansion corrected by scoped max1200 and30/16 gutters. qa-editorial-cap-recheck.json verifies blog428/768/2560 and article2560; stable hashes, errors[].",
+    "independentCapRecheck": {
+      "path": ".unlazy/responsive-site-2026-12-04/qa-editorial-cap-recheck.json",
+      "status": "PASS",
+      "count": 4,
+      "stable": true
+    }
+  },
+  "editorialCapIndependentCheck": {
+    "source": ".unlazy/responsive-site-2026-12-04/qa-editorial-cap-recheck.json",
+    "status": "PASS",
+    "stable": true,
+    "errors": [],
+    "rows": [
+      {
+        "route": "/blog",
+        "width": 428,
+        "client": 413,
+        "scrollWidth": 413,
+        "main": {
+          "x": 16,
+          "w": 381,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "h1": {
+          "x": 16,
+          "w": 381,
+          "size": "23.996px",
+          "line": "27.0195px",
+          "cols": "none"
+        },
+        "grid": {
+          "x": 16,
+          "w": 381,
+          "size": "14px",
+          "line": "22px",
+          "cols": "381px"
+        },
+        "articleBody": null,
+        "p": null,
+        "pass": true
+      },
+      {
+        "route": "/blog",
+        "width": 768,
+        "client": 753,
+        "scrollWidth": 753,
+        "main": {
+          "x": 30,
+          "w": 693,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "h1": {
+          "x": 30,
+          "w": 693,
+          "size": "29.862px",
+          "line": "33.6246px",
+          "cols": "none"
+        },
+        "grid": {
+          "x": 30,
+          "w": 693,
+          "size": "14px",
+          "line": "22px",
+          "cols": "330.5px 330.5px"
+        },
+        "articleBody": null,
+        "p": null,
+        "pass": true
+      },
+      {
+        "route": "/blog",
+        "width": 2560,
+        "client": 2545,
+        "scrollWidth": 2545,
+        "main": {
+          "x": 672.5,
+          "w": 1200,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "h1": {
+          "x": 672.5,
+          "w": 730,
+          "size": "29.862px",
+          "line": "33.6246px",
+          "cols": "none"
+        },
+        "grid": {
+          "x": 672.5,
+          "w": 1200,
+          "size": "14px",
+          "line": "22px",
+          "cols": "378.656px 378.672px 378.656px"
+        },
+        "articleBody": null,
+        "p": null,
+        "pass": true
+      },
+      {
+        "route": "/blog/daily-body-care",
+        "width": 2560,
+        "client": 2545,
+        "scrollWidth": 2545,
+        "main": {
+          "x": 672.5,
+          "w": 1200,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "h1": {
+          "x": 872.5,
+          "w": 800,
+          "size": "29.862px",
+          "line": "33.6246px",
+          "cols": "none"
+        },
+        "grid": null,
+        "articleBody": {
+          "x": 902.5,
+          "w": 740,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "p": {
+          "x": 902.5,
+          "w": 740,
+          "size": "14px",
+          "line": "22px",
+          "cols": "none"
+        },
+        "pass": true
+      }
+    ]
+  },
+  "resolvedIntegrationChecks": {
+    "anuaArrow": {
+      "source": ".unlazy/responsive-site-2026-12-04/qa-anua-arrow-recheck.json",
+      "status": "PASS",
+      "count": 4,
+      "rows": [
+        {
+          "viewport": 992,
+          "client": 977,
+          "scrollWidth": 977,
+          "pass": true
+        },
+        {
+          "viewport": 1200,
+          "client": 1185,
+          "scrollWidth": 1185,
+          "pass": true
+        },
+        {
+          "viewport": 1920,
+          "client": 1905,
+          "scrollWidth": 1905,
+          "pass": true
+        },
+        {
+          "viewport": 320,
+          "client": 305,
+          "scrollWidth": 305,
+          "pass": true
+        }
+      ],
+      "correction": "right:-27px to-14px; original overflow remains in before evidence"
+    },
+    "autumnArticle": {
+      "authorSource": ".unlazy/responsive-site-2026-12-04/autumn-final-proof.json",
+      "authorCount": 3,
+      "source": ".unlazy/responsive-site-2026-12-04/qa-autumn-article.json",
+      "status": "PASS",
+      "count": 3,
+      "rows": [
+        {
+          "viewport": 320,
+          "client": 305,
+          "pass": true
+        },
+        {
+          "viewport": 768,
+          "client": 753,
+          "pass": true
+        },
+        {
+          "viewport": 2560,
+          "client": 2545,
+          "pass": true
+        }
+      ],
+      "cssSha256": "42c3b97b623df03942e4f7e3091b34650d04e72c726bdd647e5ee6bd1c5dbc46"
+    }
+  },
+  "finalIndependentGate": {
+    "source": "docs/qa/responsive-site-2026-12-04/qa-current-rules-summary.json",
+    "status": "PASS",
+    "scope": "Final authorized responsive additions only; baseline broad responsive PASS retained separately.",
+    "counts": {
+      "sharedHeaderRoutes": 5,
+      "sharedHeaderWidths": 2,
+      "headerInteractionFlows": 3,
+      "newRulesMeasurements": 27,
+      "newRulesAssertions": 73,
+      "initialNewRulesPassed": 72,
+      "editorialCapTargeted": 4,
+      "anuaTargeted": 6,
+      "collectionFontTargeted": 1,
+      "anuaArrowTargeted": 4,
+      "autumnArticleTargeted": 3
+    },
+    "limits": [
+      "Local Chrome CSS viewport with15px desktop scrollbar; not physical iPhone/Safari.",
+      "Baseline finite suite retained; no repeated all-site/catalogue/content/security/backend audit.",
+      "Personal-page exhaustive matrix is separately authored by b06_implementation; not represented as this child independent coverage.",
+      "No order/authentication submitted, no public deployment, no user tabs changed.",
+      "Original Hero implementation authored by this child; root owns its independent acceptance. Final root Anua sizing independently measured here."
+    ]
+  }
+}

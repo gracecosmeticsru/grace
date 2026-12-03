@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "head": "74bf488afcc9f02e96d9fbd18037bc20f6789645",
+  "scope": "Independent QA of others header/categories/rails/cards/catalog/detail/blog/footer sizing changes. Hero/Anua not independent acceptance in this report.",
+  "counts": {
+    "homeWidths": 14,
+    "catalogLayouts": 5,
+    "blogIndexLayouts": 4,
+    "detailLayouts": 3,
+    "additionalCollectionCuratedBrands": 15,
+    "reusedPassedAssertions": 26,
+    "mainBatchAssertions": 113,
+    "footerTargetedRechecks": 5
+  },
+  "resolvedIssue": {
+    "name": "Footer back-to-top overlaps legal text at992",
+    "initial": "independent-qa.json",
+    "fix": "Root added scoped padding-right78px for footer bottom at width>=768",
+    "after": "footer-recheck.json",
+    "status": "PASS"
+  },
+  "runtimeChangedAfterMainBatch": [
+    "components/site-footer.module.css"
+  ],
+  "finalHashes": {
+    "app/globals.css": "be25313707af7e9966205c6d7582dc01cc8338dedad5e45eea5be62cfd2b4158",
+    "components/autumn-promo.module.css": "13724f1570e03ad154b46f5037d0c822fe247b37d571a38bea1205a9c2f9e3ac",
+    "components/catalog-view.module.css": "8548897a63b9600b7c7684777757edf6a3756e062d4a52111807a2e34cd95136",
+    "components/grace-collection-page.module.css": "20e465a7536b8449213ad204ce7517750028f4ac72189bf6cb98ca4aa9019e79",
+    "components/hero.module.css": "749a792b9afaba517ad31cf6636da135f1bec323044aa64c0db256ced539e973",
+    "components/hero.tsx": "b8525949ffa0e76a9c3dbc8019bdbd13c7868c6ffeea2c2f2aac2297c5790141",
+    "components/homepage-category-icon.module.css": "4e2817cbfde9673f3e32177b53f7722f1dded6001ba035515f0ea7e6fa26ec97",
+    "components/homepage-mobile-catalog.tsx": "de8569bfa6903efdcbeb8f1c5888562e09f36d7b1d53119e1ca068b5b989ef52",
+    "components/homepage-mobile-header.module.css": "416abe436f32f1f4f45e0368e739aa7e77b80ae86cff9a955c8916bf2dac67a0",
+    "components/homepage-owner.module.css": "a6a9437b684867c13e8c9dd1ff3fe96daed3bb38708879e85498599014a28371",
+    "components/journal.module.css": "5dffea2a4751747db8da735a5afc92dd3d8c6f5c582738be7e4e8539abcc96f3",
+    "components/product-detail.module.css": "4cbd2ac39928deffbfc0e1562ffef4e0667368076220f3e0b301f7ef8b7a8d19",
+    "components/site-footer.module.css": "afa79f14ca31ef32bca7cf6370c215c7dd2564725d645d9ff1b403dfb6900baa",
+    "components/store-shell.tsx": "d9f417df85dc7304371265d3c263744cd2f3b56fdc18247bb4bf2f41b8d54b3e",
+    "components/storefront.tsx": "e47e969f54b41c5fce50d90b7e85a278b8dd5dcb86bc735e72bc60095d0d78a6",
+    "components/variant-product-card.module.css": "007143043445a9c8e767b1436487e4503985281e77280f5dcd3ba738cc57c4af"
+  },
+  "protectedDiff": [],
+  "newProtected": [],
+  "artifacts": [
+    "independent-qa.json",
+    "qa-initial-helper-failure.json",
+    "footer-recheck.json",
+    "qa-home-header-428.png",
+    "qa-reels-centered-428.png",
+    "qa-catalog-filtered-428.png",
+    "qa-footer-fixed-992.png"
+  ],
+  "limits": [
+    "CSS viewport Chromium with15px desktop scrollbar, not physical iPhone/Safari.",
+    "Hero/Anua implementation belongs to this agent; their independent visual acceptance belongs to coordinator.",
+    "Only k-beauty generic collection and clean-start B06 detail measured here; other generic pages covered by separate inventory agent.",
+    "No broad backend/security/content/checkout/order testing.",
+    "No runtime edits by QA agent; root fixed the one reported footer issue."
+  ]
+}

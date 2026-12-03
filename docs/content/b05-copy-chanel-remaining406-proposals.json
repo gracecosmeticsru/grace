@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Chanel",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 5,
+    "verified": 4,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003106",
+      "originalName": "Косметичка Chanel",
+      "graceVariants": [
+        {
+          "id": "gc003106",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://www.chanel.com/ru/makeup/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-016.json",
+      "pendingReason": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference.",
+      "originalBrand": "Chanel",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-016.json",
+        "sha256": "31f727a8a430dcf04d3b9f40c25bf276ae55c1648fdd5b5cc54f9db4c257351f",
+        "basis": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference."
+      }
+    },
+    {
+      "productId": "parent-0017",
+      "originalName": "Тональный флюд для лица тональное средство Chanel 30 мл",
+      "graceVariants": [
+        {
+          "id": "gc004955",
+          "label": "Light"
+        },
+        {
+          "id": "gc004957",
+          "label": "Medium"
+        },
+        {
+          "id": "gc004956",
+          "label": "Medium-Light"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chanel Les Beiges Water-Fresh Tint"
+      },
+      "sourceUrl": "https://www.chanel.com/us/makeup/p/158840/les-beiges-water-fresh-tint/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Chanel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Fluid foundation and exact three named shades Light/Medium Light/Medium match; unlike numeric-shade Water-Fresh Complexion Touch.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+      "originalBrand": "Chanel",
+      "provenance": "official_english",
+      "verifiedName": "Chanel Les Beiges Water-Fresh Tint",
+      "before": {
+        "ru": "Тональный флюид"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+        "sha256": "ce38737ea34c9220a3e46a9a1c25f67d2f53ab14ae87ac31b158456e39b862ad",
+        "basis": {
+          "brand": "Chanel",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Fluid foundation and exact three named shades Light/Medium Light/Medium match; unlike numeric-shade Water-Fresh Complexion Touch.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "parent-0087",
+      "originalName": "Румяна флюд для лица Chanel 15 мл",
+      "graceVariants": [
+        {
+          "id": "gc004588",
+          "label": "light pink"
+        },
+        {
+          "id": "gc004589",
+          "label": "Warm Pink"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chanel Les Beiges Water-Fresh Blush"
+      },
+      "sourceUrl": "https://www.chanel.com/hk-en/makeup/complexion/c/5x1x6x33/blush/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Chanel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Fluid blush15ml and Light Pink exact shade identify Water-Fresh Blush; Grace Warm Pink preserved.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-014.json",
+      "originalBrand": "Chanel",
+      "provenance": "official_english",
+      "verifiedName": "Chanel Les Beiges Water-Fresh Blush",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-014.json",
+        "sha256": "39706feb2c024afc9323a2aad96e0d03f17e884af4b61104a9c7b4c4d1f28be0",
+        "basis": {
+          "brand": "Chanel",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Fluid blush15ml and Light Pink exact shade identify Water-Fresh Blush; Grace Warm Pink preserved.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "parent-0088",
+      "originalName": "Румяна-бальзам для губ и щек Chanel",
+      "graceVariants": [
+        {
+          "id": "gc004590",
+          "label": "3 Vital Beige"
+        },
+        {
+          "id": "gc004591",
+          "label": "2 Healthy Pink"
+        },
+        {
+          "id": "gc004592",
+          "label": "5 Lively Rosewood"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm"
+      },
+      "sourceUrl": "https://www.chanel.com/hk-en/makeup/complexion/c/5x1x6x33/blush/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Chanel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Lip/cheek balm with Healthy Pink02 exact official match; Vital Beige03/Lively Rosewood05 preserved.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-014.json",
+      "originalBrand": "Chanel",
+      "provenance": "official_english",
+      "verifiedName": "Chanel N°1 de Chanel Lip and Cheek Balm",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-014.json",
+        "sha256": "39706feb2c024afc9323a2aad96e0d03f17e884af4b61104a9c7b4c4d1f28be0",
+        "basis": {
+          "brand": "Chanel",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Lip/cheek balm with Healthy Pink02 exact official match; Vital Beige03/Lively Rosewood05 preserved.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0026",
+      "originalName": "Chanel CHANCE EAU TENDRE",
+      "graceVariants": [
+        {
+          "id": "perf-0026-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0026-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0026-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0026-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0026-3c867eda",
+          "label": "Флакон 35 мл"
+        },
+        {
+          "id": "perf-0026-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0026-960372f7",
+          "label": "Флакон 100 мл"
+        },
+        {
+          "id": "perf-0026-e69f99d8",
+          "label": "Флакон 150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочный аромат"
+      },
+      "sourceUrl": "https://www.chanel.com/us/fragrance/p/126270/chance-eau-tendre-eau-de-parfum-spray/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Chanel",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Chance Eau Tendre exact family; official EDT and EDP both floral-fruity. Neutral floral descriptor does not invent concentration.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-014.json",
+      "originalBrand": "Chanel",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Цветочный аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0026-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-3c867eda",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-e69f99d8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-3c867eda",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0026-e69f99d8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-014.json",
+        "sha256": "39706feb2c024afc9323a2aad96e0d03f17e884af4b61104a9c7b4c4d1f28be0",
+        "basis": {
+          "brand": "Chanel",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Chance Eau Tendre exact family; official EDT and EDP both floral-fruity. Neutral floral descriptor does not invent concentration.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

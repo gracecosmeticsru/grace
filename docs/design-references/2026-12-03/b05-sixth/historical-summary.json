@@ -1,0 +1,543 @@
+{
+  "status": "PASS_CHANGED_DATA_WITH_KNOWN_UNCHANGED_RU_GAP",
+  "baseline": "dcee920853340e3ecfb3af9330c8ce03f7d804ac",
+  "mapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+  "manifestSha256": "ec02d64852682e1000f9c50e5396df5016d9d019ebf22b737184c73de7dc70e0",
+  "startedAt": "2026-12-03T00:27:14.642Z",
+  "completedAt": "2026-12-03T00:29:32.154Z",
+  "summary": {
+    "status": "PASS",
+    "expected": 768,
+    "actual": 768,
+    "passed": 768,
+    "failed": 0,
+    "knownGapRows": 6,
+    "knownGapProducts": 1,
+    "knownGapVariants": 3,
+    "errors": 0,
+    "pageErrors": 0,
+    "blockedWrites": 0
+  },
+  "coverage": {
+    "products": 143,
+    "variants": 360,
+    "uniqueMeasurements": 768,
+    "missing": [],
+    "widthCounts": {
+      "320": 360,
+      "390": 8,
+      "428": 8,
+      "600": 8,
+      "760": 8,
+      "761": 360,
+      "1440": 8,
+      "1920": 8
+    },
+    "groups": {
+      "changedRU": {
+        "products": 55,
+        "variants": 261,
+        "rows": 564,
+        "failed": 0
+      },
+      "resolvedDependencies": {
+        "products": 8,
+        "variants": 9,
+        "rows": 48,
+        "failed": 0
+      },
+      "ENonly": {
+        "products": 88,
+        "variants": 99,
+        "rows": 204,
+        "failed": 0
+      },
+      "wideSample": {
+        "products": 7,
+        "variants": 8,
+        "rows": 64,
+        "failed": 0
+      }
+    }
+  },
+  "allChangedEN": {
+    "products": 96,
+    "variants": 108,
+    "rows": 252,
+    "exactDomPass": true,
+    "note": "Exact full textContent/ARIA, not proof of EN being fully visible beyond existing two-line clamp"
+  },
+  "alignment": [
+    {
+      "viewport": 320,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 390,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 428,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 600,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 760,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 761,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "cards": 24,
+      "pass": true
+    },
+    {
+      "viewport": 1920,
+      "cards": 24,
+      "pass": true
+    }
+  ],
+  "fullAriaIdentity": {
+    "rows": 768,
+    "passed": 768
+  },
+  "native15pxScrollbar": {
+    "rows": 768,
+    "passed": 768
+  },
+  "specialCases": [
+    {
+      "productId": "gc000204",
+      "variants": [
+        "gc000204"
+      ],
+      "measurements": 8,
+      "widths": [
+        320,
+        390,
+        428,
+        600,
+        760,
+        761,
+        1440,
+        1920
+      ],
+      "passed": true,
+      "texts": [
+        "Светло-бежевый тональный крем | Art-Visage Long-Lasting Foundation 202"
+      ]
+    },
+    {
+      "productId": "parent-0085",
+      "variants": [
+        "gc004581",
+        "gc004582"
+      ],
+      "measurements": 16,
+      "widths": [
+        320,
+        390,
+        428,
+        600,
+        760,
+        761,
+        1440,
+        1920
+      ],
+      "passed": true,
+      "texts": [
+        "Румяна 4 в 1 · Mousseline Lilas | Givenchy Prisme Libre Blush",
+        "Румяна 4 в 1 · Taffetas Rose | Givenchy Prisme Libre Blush"
+      ]
+    },
+    {
+      "productId": "gc003652",
+      "variants": [
+        "gc003652"
+      ],
+      "measurements": 8,
+      "widths": [
+        320,
+        390,
+        428,
+        600,
+        760,
+        761,
+        1440,
+        1920
+      ],
+      "passed": true,
+      "texts": [
+        "Несмываемая сыворотка | CP-1 Premium Silk Ampoule Hair Serum"
+      ]
+    },
+    {
+      "productId": "gc003478",
+      "variants": [
+        "gc003478"
+      ],
+      "measurements": 8,
+      "widths": [
+        320,
+        390,
+        428,
+        600,
+        760,
+        761,
+        1440,
+        1920
+      ],
+      "passed": true,
+      "texts": [
+        "Мицеллярный шампунь | Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp"
+      ]
+    }
+  ],
+  "explicitTranslationRevisions": [
+    {
+      "productId": "gc003478",
+      "proposalValue": "Ecolatier Aloe Vera & Verbena Micellar Shampoo",
+      "currentValue": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+      "provenance": "translated_verified_russian",
+      "translatedDescriptor": null,
+      "sourceUrl": "https://market.yandex.ru/card/ecolatier--mitsellyarnyy-shampun-dlya-chuvstvitelnoy-kozhi-golovy-aloe-vera-i-verbena--600-ml/102619797736",
+      "note": "Explicit approved translation refinement; not claimed as verbatim manufacturer English."
+    },
+    {
+      "productId": "gc003652",
+      "proposalValue": "CP-1 Premium Silk Ampoule",
+      "currentValue": "CP-1 Premium Silk Ampoule Hair Serum",
+      "provenance": "retailer_english_with_translated_verified_russian_descriptor",
+      "translatedDescriptor": "Hair Serum",
+      "sourceUrl": "https://drjartshop.ru/shop/nesmyvaemaya-shyolkovaya-syvorotka-dlya-volos-cp-1-premium-silk-ampoule/",
+      "note": "Explicit approved translation refinement; not claimed as verbatim manufacturer English."
+    }
+  ],
+  "ENvisibility": {
+    "artifact": "en-visibility.json",
+    "summary": {
+      "status": "MEASURED_FULL_DOM_AND_ARIA_PASS",
+      "measured": 16,
+      "clipped": 8,
+      "notClipped": 8,
+      "limitation": "Natural EN beyond the existing two-line clamp is visually clipped; this is explicitly not an EN fully-visible acceptance claim. RU whole-two-lines criterion is evaluated in the separate main gate."
+    },
+    "measurements": [
+      {
+        "id": "gc003652",
+        "width": 320,
+        "naturalLines": 3,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 390,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 428,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 600,
+        "naturalLines": 1,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 760,
+        "naturalLines": 1,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 761,
+        "naturalLines": 3,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 1440,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003652",
+        "width": 1920,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 320,
+        "naturalLines": 4,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 390,
+        "naturalLines": 4,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 428,
+        "naturalLines": 3,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 600,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 760,
+        "naturalLines": 2,
+        "lineClamp": "2",
+        "clipped": false,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 761,
+        "naturalLines": 4,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 1440,
+        "naturalLines": 3,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      },
+      {
+        "id": "gc003478",
+        "width": 1920,
+        "naturalLines": 3,
+        "lineClamp": "2",
+        "clipped": true,
+        "fullTextExact": true,
+        "fullAriaExact": true
+      }
+    ],
+    "visualAdditional": "Art-Visage202 exists in full DOM and ARIA; the320 screenshot visibly clips the end of English, including202. No full-visible EN claim."
+  },
+  "knownUnchangedRUGap": {
+    "products": 1,
+    "variants": 3,
+    "rows": 6,
+    "records": [
+      {
+        "productId": "parent-0088",
+        "variant": "gc004590",
+        "viewport": 320,
+        "ru": "Румяна-бальзам для губ и щек · 3 Vital Beige",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 130,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 3 Vital Beige",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      },
+      {
+        "productId": "parent-0088",
+        "variant": "gc004590",
+        "viewport": 761,
+        "ru": "Румяна-бальзам для губ и щек · 3 Vital Beige",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 3 Vital Beige",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      },
+      {
+        "productId": "parent-0088",
+        "variant": "gc004591",
+        "viewport": 320,
+        "ru": "Румяна-бальзам для губ и щек · 2 Healthy Pink",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 130,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 2 Healthy Pink",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      },
+      {
+        "productId": "parent-0088",
+        "variant": "gc004591",
+        "viewport": 761,
+        "ru": "Румяна-бальзам для губ и щек · 2 Healthy Pink",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 2 Healthy Pink",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      },
+      {
+        "productId": "parent-0088",
+        "variant": "gc004592",
+        "viewport": 320,
+        "ru": "Румяна-бальзам для губ и щек · 5 Lively Rosewood",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 130,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 5 Lively Rosewood",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      },
+      {
+        "productId": "parent-0088",
+        "variant": "gc004592",
+        "viewport": 761,
+        "ru": "Румяна-бальзам для губ и щек · 5 Lively Rosewood",
+        "en": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "zoneWidth": 156.328125,
+        "lines": 3,
+        "wordBreaks": [],
+        "beforeRu": "Румяна-бальзам для губ и щек · 5 Lively Rosewood",
+        "beforeRuSame": true,
+        "reason": "Existing unsummarised RU on EN-only changed product; compared with before copy using unchanged formatter/CSS"
+      }
+    ],
+    "baselineTextEqual": true,
+    "openA13Record": {
+      "productId": "parent-0088",
+      "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+      "reason": "Exact shade 5 Lively Rosewood plus both application areas lips/cheeks requires three lines. Do not abbreviate the shade or drop an application area to manufacture a PASS.",
+      "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+    }
+  },
+  "derivedRuChanges": [],
+  "protectedBoundary": {
+    "changedProductFiles": [
+      "data/product-card-copy.json"
+    ],
+    "rawHiddenRuntimeCssAcceptedBlocksUnchanged": true
+  },
+  "hashesStable": true,
+  "sourceBefore": {
+    "data/product-card-copy.json": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-sixth-changed-ids.json": "ec02d64852682e1000f9c50e5396df5016d9d019ebf22b737184c73de7dc70e0"
+  },
+  "sourceAfter": {
+    "data/product-card-copy.json": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-sixth-changed-ids.json": "ec02d64852682e1000f9c50e5396df5016d9d019ebf22b737184c73de7dc70e0"
+  },
+  "visualReview": {
+    "status": "PASS_WITH_EXISTING_EN_CLAMP_LIMIT",
+    "screenshots": [
+      "example-gc003652-gc003652-1440.png",
+      "example-parent-0085-gc004581-761.png",
+      "example-gc000204-gc000204-320.png"
+    ],
+    "observations": [
+      "Art-Visage RU has two whole lines at320;202 remains in full EN/ARIA but is clipped visually.",
+      "Givenchy 4 в 1 and complete Mousseline Lilas are visible in two whole RU lines at761. Taffetas Rose also passed the real route on all8 widths.",
+      "CP-1 at1440 shows full Hair Serum descriptor. Narrow clipping measured separately."
+    ]
+  },
+  "remainingOpen": {
+    "A9TotalPending": 542,
+    "A9ThisPackage": 49,
+    "A13Original": 43,
+    "A13Supplemental": 11,
+    "otherUnidentified70": {
+      "included": false,
+      "reason": "Known research-pending70 retained in historical proposal; final first-pass registry separate, no overrides or new hiding."
+    },
+    "tail214": {
+      "included": false
+    },
+    "separateA13Research21": {
+      "included": false
+    }
+  },
+  "limits": [
+    "Independent actual-route QA covers only this frozen143-product/360-variant package. Previous434/860/miniature suites and full census were not rerun.",
+    "RU whole-two-lines criterion:55 changedRU/261 variants. The unchanged parent-0088 RU failure remains open and does not become accepted because EN was verified.",
+    "EN full DOM/ARIA verified; existing two-line visual clipping explicitly measured and preserved per coordinator instruction.",
+    "No complete source-provenance re-audit, physical phone/Safari, deployment or owner acceptance.",
+    "No user tabs, order writes, purchases, runtime/data/docs/ContextOS changes or commits."
+  ]
+}

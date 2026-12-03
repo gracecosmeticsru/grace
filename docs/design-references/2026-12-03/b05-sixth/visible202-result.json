@@ -1,0 +1,572 @@
+{
+  "startedAt": "2026-12-03T00:35:27.010Z",
+  "oldMapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+  "newMapSha256": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+  "sourceBefore": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-sixth-changed-ids.json": "d6187ec52e292d0c9709a322eff44db52fad63ae1ab60612eaa3d3596fec7eed",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "diff": [
+    {
+      "productId": "gc000204",
+      "field": "ru",
+      "before": "Светло-бежевый тональный крем",
+      "after": "Тональный крем 202"
+    }
+  ],
+  "protectedUnchanged": true,
+  "rows": [
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 130,
+      "height": 37.390625,
+      "left": 16,
+      "right": 146,
+      "textLeft": 16,
+      "textRight": 136.125,
+      "lineHeight": 18.7,
+      "scrollHeight": 37,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "11px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "cardLeft": 16,
+      "cardRight": 146,
+      "viewport": 320,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 116.15625,
+            "y": 728.875,
+            "left": 116.15625,
+            "right": 136.125,
+            "top": 728.875,
+            "bottom": 742.875,
+            "width": 19.96875,
+            "height": 14
+          }
+        ],
+        "zone": {
+          "left": 16,
+          "right": 146,
+          "top": 726.875,
+          "bottom": 764.265625
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 165,
+      "height": 37.390625,
+      "left": 16,
+      "right": 181,
+      "textLeft": 16,
+      "textRight": 136.125,
+      "lineHeight": 18.7,
+      "scrollHeight": 37,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "11px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cardLeft": 16,
+      "cardRight": 181,
+      "viewport": 390,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 116.15625,
+            "y": 775.546875,
+            "left": 116.15625,
+            "right": 136.125,
+            "top": 775.546875,
+            "bottom": 789.546875,
+            "width": 19.96875,
+            "height": 14
+          }
+        ],
+        "zone": {
+          "left": 16,
+          "right": 181,
+          "top": 773.546875,
+          "bottom": 810.9375
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 184,
+      "height": 37.390625,
+      "left": 16,
+      "right": 200,
+      "textLeft": 16,
+      "textRight": 136.125,
+      "lineHeight": 18.7,
+      "scrollHeight": 37,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "11px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "cardLeft": 16,
+      "cardRight": 200,
+      "viewport": 428,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 116.15625,
+            "y": 800.875,
+            "left": 116.15625,
+            "right": 136.125,
+            "top": 800.875,
+            "bottom": 814.875,
+            "width": 19.96875,
+            "height": 14
+          }
+        ],
+        "zone": {
+          "left": 16,
+          "right": 200,
+          "top": 798.875,
+          "bottom": 836.265625
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 270,
+      "height": 37.390625,
+      "left": 16,
+      "right": 286,
+      "textLeft": 16,
+      "textRight": 136.125,
+      "lineHeight": 18.7,
+      "scrollHeight": 37,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "11px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 600,
+      "clientWidth": 585,
+      "scrollWidth": 585,
+      "cardLeft": 16,
+      "cardRight": 286,
+      "viewport": 600,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 116.15625,
+            "y": 915.546875,
+            "left": 116.15625,
+            "right": 136.125,
+            "top": 915.546875,
+            "bottom": 929.546875,
+            "width": 19.96875,
+            "height": 14
+          }
+        ],
+        "zone": {
+          "left": 16,
+          "right": 286,
+          "top": 913.546875,
+          "bottom": 950.9375
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 350,
+      "height": 37.390625,
+      "left": 16,
+      "right": 366,
+      "textLeft": 16,
+      "textRight": 136.125,
+      "lineHeight": 18.7,
+      "scrollHeight": 37,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "11px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "cardLeft": 16,
+      "cardRight": 366,
+      "viewport": 760,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 116.15625,
+            "y": 1022.203125,
+            "left": 116.15625,
+            "right": 136.125,
+            "top": 1022.203125,
+            "bottom": 1036.203125,
+            "width": 19.96875,
+            "height": 14
+          }
+        ],
+        "zone": {
+          "left": 16,
+          "right": 366,
+          "top": 1020.203125,
+          "bottom": 1057.59375
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 156.328125,
+      "height": 47.59375,
+      "left": 213,
+      "right": 369.328125,
+      "textLeft": 213,
+      "textRight": 365.890625,
+      "lineHeight": 23.8,
+      "scrollHeight": 48,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "14px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "cardLeft": 213,
+      "cardRight": 369.328125,
+      "viewport": 761,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 340.46875,
+            "y": 813.03125,
+            "left": 340.46875,
+            "right": 365.890625,
+            "top": 813.03125,
+            "bottom": 831.03125,
+            "width": 25.421875,
+            "height": 18
+          }
+        ],
+        "zone": {
+          "left": 213,
+          "right": 369.328125,
+          "top": 811.03125,
+          "bottom": 858.625
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 230,
+      "height": 47.59375,
+      "left": 332.5,
+      "right": 562.5,
+      "textLeft": 332.5,
+      "textRight": 485.390625,
+      "lineHeight": 23.8,
+      "scrollHeight": 48,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "14px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "cardLeft": 332.5,
+      "cardRight": 562.5,
+      "viewport": 1440,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 459.96875,
+            "y": 803.25,
+            "left": 459.96875,
+            "right": 485.390625,
+            "top": 803.25,
+            "bottom": 821.25,
+            "width": 25.421875,
+            "height": 18
+          }
+        ],
+        "zone": {
+          "left": 332.5,
+          "right": 562.5,
+          "top": 801.25,
+          "bottom": 848.84375
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    },
+    {
+      "wordBreaks": [],
+      "productId": "gc000204",
+      "variant": "gc000204",
+      "ru": "Тональный крем 202",
+      "en": "Art-Visage Long-Lasting Foundation 202",
+      "aria": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл · Тональный крем 202 · Art-Visage Long-Lasting Foundation 202",
+      "title": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "href": "/product/gc000204?variant=gc000204",
+      "zoneWidth": 230,
+      "height": 47.59375,
+      "left": 572.5,
+      "right": 802.5,
+      "textLeft": 572.5,
+      "textRight": 725.390625,
+      "lineHeight": 23.8,
+      "scrollHeight": 48,
+      "lines": 1,
+      "ruFits": true,
+      "fontFamily": "\"Grace Cards Montserrat\", Arial, sans-serif",
+      "fontSize": "14px",
+      "display": "flow-root",
+      "fontLoaded": true,
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "cardLeft": 572.5,
+      "cardRight": 802.5,
+      "viewport": 1920,
+      "visible202": {
+        "index": 15,
+        "rects": [
+          {
+            "x": 699.96875,
+            "y": 803.25,
+            "left": 699.96875,
+            "right": 725.390625,
+            "top": 803.25,
+            "bottom": 821.25,
+            "width": 25.421875,
+            "height": 18
+          }
+        ],
+        "zone": {
+          "left": 572.5,
+          "right": 802.5,
+          "top": 801.25,
+          "bottom": 848.84375
+        },
+        "lineClamp": "2",
+        "pass": true
+      },
+      "checks": {
+        "exactRU": true,
+        "twoWholeLines": true,
+        "visible202": true,
+        "ENUnchanged": true,
+        "identity": true,
+        "font": true,
+        "gutter": true,
+        "noHorizontalOverflow": true
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pageErrors": [],
+  "blockedWrites": [],
+  "screenshots": [
+    "visible202-320.png",
+    "visible202-761.png"
+  ],
+  "sourceAfter": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-sixth-changed-ids.json": "d6187ec52e292d0c9709a322eff44db52fad63ae1ab60612eaa3d3596fec7eed",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "hashesStable": true,
+  "completedAt": "2026-12-03T00:35:30.461Z",
+  "summary": {
+    "status": "PASS",
+    "measurements": 8,
+    "passed": 8,
+    "diffRU": 1,
+    "diffEN": 0,
+    "reusedMeasurements": 760,
+    "replacedMeasurements": 8,
+    "combinedCoverage": 768,
+    "errors": 0,
+    "pageErrors": 0,
+    "writes": 0
+  }
+}

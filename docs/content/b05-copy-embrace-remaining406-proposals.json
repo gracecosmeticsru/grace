@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Embrace",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 2,
+    "pending": 2,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003577",
+      "originalName": "Набор для волос для восстановления в путешествие Embrace",
+      "graceVariants": [
+        {
+          "id": "gc003577",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Embrace Hair Revival Travel Kit"
+      },
+      "sourceUrl": "https://visagehall.ru/catalog/ukhod/professionalnyy-ukhod/filter/tip_aromata-is-d25c9754-3b24-11ec-a1b1-3cecef80c85f/apply/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Embrace",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hair recovery travel kit Russian/English bridge, distinct from Boost.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-025.json",
+      "originalBrand": "Embrace",
+      "provenance": "retailer_english",
+      "verifiedName": "Embrace Hair Revival Travel Kit",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-025.json",
+        "sha256": "081c4c3b5c27740ca3ab0c4bc4c9958b38f824daf6555ac345ff7c9bfa001d19",
+        "basis": {
+          "brand": "Embrace",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact hair recovery travel kit Russian/English bridge, distinct from Boost.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003578",
+      "originalName": "Набор для волос для объема в путешествие Embrace",
+      "graceVariants": [
+        {
+          "id": "gc003578",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Embrace Hair Boost Travel Kit"
+      },
+      "sourceUrl": "https://osima.kz/catalog/nabory-1/nabory-dlia-telavolos/embrace-hair-boost-travel-kit",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Embrace",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact hair volume travel kit paired name; no changed kit contents.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-025.json",
+      "originalBrand": "Embrace",
+      "provenance": "retailer_english",
+      "verifiedName": "Embrace Hair Boost Travel Kit",
+      "before": {
+        "ru": "Дорожный набор для объёма"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-025.json",
+        "sha256": "081c4c3b5c27740ca3ab0c4bc4c9958b38f824daf6555ac345ff7c9bfa001d19",
+        "basis": {
+          "brand": "Embrace",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact hair volume travel kit paired name; no changed kit contents.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004043",
+      "originalName": "Пакет Embrace",
+      "graceVariants": [
+        {
+          "id": "gc004043",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceKind": "unresolved",
+      "sourceMethod": "web_index",
+      "identityBasis": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-026.json",
+      "pendingReason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "originalBrand": "Embrace",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+        "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39",
+        "basis": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace."
+      }
+    },
+    {
+      "productId": "gc004384",
+      "originalName": "Пробники Embrace",
+      "graceVariants": [
+        {
+          "id": "gc004384",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": null,
+      "sourceKind": "unresolved",
+      "sourceMethod": "web_index",
+      "identityBasis": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-026.json",
+      "pendingReason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "originalBrand": "Embrace",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+        "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39",
+        "basis": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace."
+      }
+    }
+  ]
+}

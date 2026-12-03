@@ -1,0 +1,81 @@
+{
+  "startedAt": "2026-12-03T00:35:27.010Z",
+  "oldMapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+  "newMapSha256": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+  "sourceBefore": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-sixth-changed-ids.json": "d6187ec52e292d0c9709a322eff44db52fad63ae1ab60612eaa3d3596fec7eed",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "diff": [
+    {
+      "productId": "gc000204",
+      "field": "ru",
+      "before": "Светло-бежевый тональный крем",
+      "after": "Тональный крем 202"
+    }
+  ],
+  "protectedUnchanged": true,
+  "errors": [],
+  "pageErrors": [],
+  "blockedWrites": [],
+  "screenshots": [
+    "visible202-320.png",
+    "visible202-761.png"
+  ],
+  "sourceAfter": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-sixth-changed-ids.json": "d6187ec52e292d0c9709a322eff44db52fad63ae1ab60612eaa3d3596fec7eed",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/catalog.ts": "00eadbded0f92824e5a2052d79d518460b93cc98e7d7a286683e6cd37a526ac9",
+    "lib/product-visibility.ts": "099a7f1cbf50358f896487912a8cfef06f6ea0fdc7eb95eea789ca40043a78f2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97"
+  },
+  "hashesStable": true,
+  "completedAt": "2026-12-03T00:35:30.461Z",
+  "summary": {
+    "status": "PASS",
+    "measurements": 8,
+    "passed": 8,
+    "diffRU": 1,
+    "diffEN": 0,
+    "reusedMeasurements": 760,
+    "replacedMeasurements": 8,
+    "combinedCoverage": 768,
+    "errors": 0,
+    "pageErrors": 0,
+    "writes": 0
+  },
+  "protectedDiffFromSixthBaseline": "data/product-card-copy.json",
+  "visualReview": {
+    "status": "PASS",
+    "screenshots": [
+      "visible202-320.png",
+      "visible202-761.png"
+    ],
+    "observation": "Viewed both320/761 images. Full RU Тональный крем 202 is visible on a single unclipped line. Range202 lies fully inside RU and link boxes on all8 widths."
+  },
+  "reuse": {
+    "priorResult": "../sixth-milestone/result.json",
+    "priorMapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "currentMapSha256": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "proof": "Exact1RU/0EN/0other-field diff plus unchanged protected source hashes. Replace8 gc000204 rows and reuse760 untouched rows; historical768 result is preserved.",
+    "reused": 760,
+    "fresh": 8,
+    "combined": 768
+  },
+  "limits": [
+    "Existing parent-0088 gap and CP-1/Ecolatier EN clamp measurements remain unchanged and open as documented.",
+    "Original full accessible name remains, with new RU appended according to unchanged helper; EN full text is byte-for-byte unchanged.",
+    "No physical device/Safari, owner acceptance, orders, user tabs, product edits, commits or deployment."
+  ]
+}

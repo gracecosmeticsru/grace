@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Essential Parfums",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 5,
+    "verified": 5,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0045",
+      "originalName": "Essential Parfums Bois Imperial",
+      "graceVariants": [
+        {
+          "id": "perf-0045-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0045-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0045-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0045-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0045-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.essentialparfums.com/en/products/discovery-set",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Essential Parfums",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "originalBrand": "Essential Parfums",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0045-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0045-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+        "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae",
+        "basis": {
+          "brand": "Essential Parfums",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0046",
+      "originalName": "Essential Parfums Mon Vetiver",
+      "graceVariants": [
+        {
+          "id": "perf-0046-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0046-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0046-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0046-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0046-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.essentialparfums.com/en/products/discovery-set",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Essential Parfums",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "originalBrand": "Essential Parfums",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0046-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0046-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+        "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae",
+        "basis": {
+          "brand": "Essential Parfums",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0047",
+      "originalName": "Essential Parfums Nice Bergamote",
+      "graceVariants": [
+        {
+          "id": "perf-0047-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0047-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0047-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0047-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0047-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.essentialparfums.com/en/products/discovery-set",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Essential Parfums",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "originalBrand": "Essential Parfums",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0047-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0047-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+        "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae",
+        "basis": {
+          "brand": "Essential Parfums",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0048",
+      "originalName": "Essential Parfums Orange x Santal",
+      "graceVariants": [
+        {
+          "id": "perf-0048-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0048-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0048-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0048-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0048-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.essentialparfums.com/en/products/discovery-set",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Essential Parfums",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "originalBrand": "Essential Parfums",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0048-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0048-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+        "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae",
+        "basis": {
+          "brand": "Essential Parfums",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0049",
+      "originalName": "Essential Parfums Rose Magnetic",
+      "graceVariants": [
+        {
+          "id": "perf-0049-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0049-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0049-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0049-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0049-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.essentialparfums.com/en/products/discovery-set",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Essential Parfums",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "originalBrand": "Essential Parfums",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0049-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0049-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+        "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae",
+        "basis": {
+          "brand": "Essential Parfums",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Five exact named scents listed among collection eaux de parfums; raw names remain, no quantities copied from discovery set.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "COSRX",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 5,
+    "verified": 2,
+    "pending": 3,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000629",
+      "originalName": "Очищающие подушечки диски тонер для лица COSRX 70 шт",
+      "graceVariants": [
+        {
+          "id": "gc000629",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://bb-mania.kz/catalog/cosrx/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "pendingReason": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode.",
+      "originalBrand": "COSRX",
+      "provenance": "unresolved",
+      "before": {
+        "ru": "Очищающие тонер-пэды"
+      },
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+        "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1",
+        "basis": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode."
+      }
+    },
+    {
+      "productId": "gc002600",
+      "originalName": "Высокоактивная эссенция COSRX 100 мл",
+      "graceVariants": [
+        {
+          "id": "gc002600",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "COSRX Advanced Snail 96 Mucin Power Essence"
+      },
+      "sourceUrl": "https://limecosmetics.ru/catalog/products/vysokoaktivnaya-essentsiya-cosrx-advanced-snail-96-mucin-power-essence-100ml-1-10/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "COSRX",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact abbreviated Russian Highly active essence100ml appears with full English name; hyaluronic product separately called moisturizing.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "originalBrand": "COSRX",
+      "provenance": "retailer_english",
+      "verifiedName": "COSRX Advanced Snail 96 Mucin Power Essence",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+        "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1",
+        "basis": {
+          "brand": "COSRX",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact abbreviated Russian Highly active essence100ml appears with full English name; hyaluronic product separately called moisturizing.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002601",
+      "originalName": "Высокоактивный крем с муцином улитки COSRX 100 мл",
+      "graceVariants": [
+        {
+          "id": "gc002601",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "COSRX Advanced Snail 92 All In One Cream"
+      },
+      "sourceUrl": "https://www.flip.kz/catalog?prod=5304649",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "COSRX",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact highly active snail mucin cream100ml Russian/English bridge. No package Jar/Tube generation inferred.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "originalBrand": "COSRX",
+      "provenance": "retailer_english",
+      "verifiedName": "COSRX Advanced Snail 92 All In One Cream",
+      "before": {
+        "ru": "Крем с муцином улитки"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+        "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1",
+        "basis": {
+          "brand": "COSRX",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact highly active snail mucin cream100ml Russian/English bridge. No package Jar/Tube generation inferred.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003545",
+      "originalName": "Мягкий гель для умывания COSRX",
+      "graceVariants": [
+        {
+          "id": "gc003545",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/category/umyvalki-cosrx",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "pendingReason": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label.",
+      "originalBrand": "COSRX",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+        "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1",
+        "basis": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label."
+      }
+    },
+    {
+      "productId": "gc004248",
+      "originalName": "Пенка для умывания с салициловой кислотой для проблемной кожи COSRX",
+      "graceVariants": [
+        {
+          "id": "gc004248",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/offers/cosrx-gel-penka-dlia-umyvaniia-low-ph-good-morning-gel-cleanser/6322548123",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "pendingReason": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone.",
+      "originalBrand": "COSRX",
+      "provenance": "unresolved",
+      "before": {
+        "ru": "Салициловая пенка для умывания"
+      },
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+        "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1",
+        "basis": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone."
+      }
+    }
+  ]
+}

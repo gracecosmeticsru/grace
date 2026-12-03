@@ -34,8 +34,8 @@
     "brandUnconfirmed": 23,
     "hiddenReviewed": 6,
     "activeCandidates": 1741,
-    "verified": 1056,
-    "activePending": 685
+    "verified": 1199,
+    "activePending": 542
   },
   "brands": [
     [
@@ -7959,7 +7959,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw hydrating base with effect omits the effect itself; Magic Base BB and Glass Skin are different products. Need line/full label or barcode.",
+      "contentEvidence": "docs/content/b05-copy-bielenda-remaining406-proposals.json"
     },
     {
       "productId": "gc002416",
@@ -7973,12 +7975,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bielenda|золотаябазасэффектом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002435",
@@ -7992,12 +7996,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bielenda|жемчужнаябазаподмакияж",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000204",
@@ -8011,12 +8017,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "artvisage|устойчивыйтональныйкремсветлобежевый",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000589",
@@ -8056,7 +8064,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation.",
+      "contentEvidence": "docs/content/b05-copy-ddk-remaining406-proposals.json"
     },
     {
       "productId": "parent-0003",
@@ -8212,7 +8222,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw collagen foundation13 lacks specific line/SPF; original Collagen Moisture and3X product families coexist. Need full bottle label, not infer from shade13.",
+      "contentEvidence": "docs/content/b05-copy-enough-remaining406-proposals.json"
     },
     {
       "productId": "gc004937",
@@ -8226,12 +8238,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "artvisage|тональныйкремустойчивыйсувлажняющимкомплексомивитаминоме203тонбежевый",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0017",
@@ -8245,12 +8259,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chanel|тональныйфлюддлялицатональноесредство",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0018",
@@ -8612,12 +8628,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "belordesign|рисоваяпудрафиксатор",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0041",
@@ -8794,7 +8812,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw moisturizing collagen powder with refill lacks Hydro/Whitening line andSPF; several Two Way Cake editions observed. Need compact label/model.",
+      "contentEvidence": "docs/content/b05-copy-enough-remaining406-proposals.json"
     },
     {
       "productId": "gc000999",
@@ -8813,7 +8833,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution.",
+      "contentEvidence": "docs/content/b05-copy-givenchy-remaining406-proposals.json"
     },
     {
       "productId": "gc001843",
@@ -9321,12 +9343,14 @@
       "missingRu": false,
       "enReason": "brand_plus_code_only",
       "familyKey": "givenchy|румянарассыпчатые4в",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0087",
@@ -9340,12 +9364,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chanel|румянафлюддлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0088",
@@ -9359,12 +9385,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "chanel|румянабальзамдлягубищек",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0091",
@@ -9544,12 +9572,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gucci|бронзердлялица01",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002502",
@@ -9563,12 +9593,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "gucci|бронзердлялицалимитка01",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0100",
@@ -9627,7 +9659,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "4-pan Glow in Love is candidate only; raw item lacks series/model/shades or image. Do not equate any four highlighters with exact HL-0601.",
+      "contentEvidence": "docs/content/b05-copy-alvin-d-or-remaining406-proposals.json"
     },
     {
       "productId": "gc000276",
@@ -9747,7 +9781,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Exact Chanlanya crystal highlighter search produced no source. Need packaging spelling, product code or barcode; do not silently substitute similar brand.",
+      "contentEvidence": "docs/content/b05-copy-chanlanya-remaining406-proposals.json"
     },
     {
       "productId": "gc005234",
@@ -9930,7 +9966,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+      "contentEvidence": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
     },
     {
       "productId": "gc001011",
@@ -9944,12 +9982,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "goldenrose|косметическийкарандаш405",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0116",
@@ -9987,7 +10027,9 @@
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+      "contentEvidence": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
     },
     {
       "productId": "gc002859",
@@ -10006,7 +10048,9 @@
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+      "contentEvidence": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
     },
     {
       "productId": "gc002887",
@@ -10083,7 +10127,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "contentEvidence": "docs/content/b05-copy-farres-remaining406-proposals.json"
     },
     {
       "productId": "gc004330",
@@ -10140,7 +10186,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "contentEvidence": "docs/content/b05-copy-farres-remaining406-proposals.json"
     },
     {
       "productId": "parent-0126",
@@ -10215,12 +10263,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "artvisage|гельдлябровейиресницсуперфиксацияпрозрачный",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002644",
@@ -10281,7 +10331,9 @@
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant.",
+      "contentEvidence": "docs/content/b05-copy-farres-remaining406-proposals.json"
     },
     {
       "productId": "gc005191",
@@ -10397,12 +10449,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "clinique|бальзампомададлягуб06",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002976",
@@ -10689,7 +10743,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat.",
+      "contentEvidence": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
     },
     {
       "productId": "parent-0150",
@@ -10743,12 +10799,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "fentybeauty|блескдлягубвстике",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002479",
@@ -11073,12 +11131,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "estrade|тинтдлягубтинтдлягуб",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004843",
@@ -11223,7 +11283,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model.",
+      "contentEvidence": "docs/content/b05-copy-farres-remaining406-proposals.json"
     },
     {
       "productId": "parent-0168",
@@ -11353,12 +11415,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eva|евакарандашдлягуббархат",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002787",
@@ -11372,12 +11436,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eva|евакарандашдлягубнежнорозовый",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002890",
@@ -11391,12 +11457,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eva|карандашдлягубфлирт",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0173",
@@ -11533,12 +11601,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "evamosaic|карандашдлягубевакофейнорозовый",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003608",
@@ -12594,7 +12664,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+      "contentEvidence": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
     },
     {
       "productId": "gc004132",
@@ -13281,12 +13353,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dralthea|гидрофильноемаслодляочищенияпорсрозмарином",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002708",
@@ -13483,12 +13557,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dralthea|мягкийгидрофильныйбальзамдляочищениякожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004030",
@@ -13549,7 +13625,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+      "contentEvidence": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
     },
     {
       "productId": "gc000727",
@@ -13939,12 +14017,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "blackrice|кислороднаяпенкадляумывания3в1",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003281",
@@ -13977,12 +14057,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "apieu|лечебнаяпенкадляумывания",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003527",
@@ -14053,12 +14135,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "banilaco|мягкаягельпенкадляумываниясконоплёй",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003542",
@@ -14098,7 +14182,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label.",
+      "contentEvidence": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
     },
     {
       "productId": "gc003648",
@@ -14194,12 +14280,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "etudehouse|очищающаяпенкадляснятияbbкремассодой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004034",
@@ -14321,7 +14409,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone.",
+      "contentEvidence": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
     },
     {
       "productId": "gc004249",
@@ -14478,12 +14568,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "etudehouse|силиконоваящеточкадляумыванияосьминожка",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004664",
@@ -14607,7 +14699,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw Foreo brush lacks Luna generation/mini/model. Do not assign availableLunaMini manual to unknowndevice. Need underside model/photo.",
+      "contentEvidence": "docs/content/b05-copy-foreo-remaining406-proposals.json"
     },
     {
       "productId": "gc005301",
@@ -14641,12 +14735,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bywishtrend|энзимнаяпенкадляумываниясзелёнымчаем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000085",
@@ -14875,7 +14971,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode.",
+      "contentEvidence": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
     },
     {
       "productId": "gc000769",
@@ -15538,12 +15636,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "drjart|лечебныйтонерсчайнымдеревомдляпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003465",
@@ -15578,12 +15678,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "fentybeauty|молочкодлялицатонердлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0214",
@@ -15935,12 +16037,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "drjart|увлажняющиймистдлялицасцерамидами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005103",
@@ -16100,12 +16204,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cosrx|высокоактивнаяэссенция",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005138",
@@ -16161,12 +16267,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biomatrix|пептиднаясывороткапротивакне",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000405",
@@ -16180,12 +16288,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biomatrix|ревитализирующаясывороткадляусиленияэффектабиоматриксации",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000630",
@@ -16199,12 +16309,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "currentstate|гиалуроноваяарникаувлажняющаясыворотка",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000631",
@@ -16218,12 +16330,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "currentstate|сывороткуретинолмаруладляобновлениякожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000796",
@@ -16943,12 +17057,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dralthea|антиоксидантнаясывороткасоблепихойдляпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002331",
@@ -16983,12 +17099,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dralthea|бустингсывороткасвитаминнымкомплексом20",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002555",
@@ -17292,12 +17410,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bywishtrend|противовоспалительнаясывороткаспрополисом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004754",
@@ -17316,7 +17436,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw serum30ml lacks active/line. Niacinamide5% is candidate only; Black Rice also appears in another brand line. Need packaging or ingredient/model.",
+      "contentEvidence": "docs/content/b05-copy-black-rice-remaining406-proposals.json"
     },
     {
       "productId": "gc004771",
@@ -17330,12 +17452,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "blithe|сывороткас5ниацинамидаотпостакне",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004783",
@@ -17349,12 +17473,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "axisy|сывороткасроллеромдлявекоттемныхкругов",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004798",
@@ -17658,12 +17784,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biomatrix|ламеллярныйлипидовосполняющийкрем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000644",
@@ -17682,7 +17810,9 @@
         "brand_plus_code_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "13 shade and50g suggest Violet CC, but raw only cream, category skincare; brand also Color Combo13. Need CC/BB or full label before assigning specific line.",
+      "contentEvidence": "docs/content/b05-copy-deoproce-remaining406-proposals.json"
     },
     {
       "productId": "gc000737",
@@ -18032,12 +18162,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "genosys|интенсивныймногофункциональныйкрем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0225",
@@ -18051,12 +18183,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "genosys|интенсивныйувлажняющийуспокаивающийкрем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0226",
@@ -18070,12 +18204,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "genosys|интенсивныйкремдляпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001291",
@@ -18797,12 +18933,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bioworld|антицеллюлитныйкремэстетикохлаждающий",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002336",
@@ -18816,12 +18954,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bioworld|антицеллюлитныйкремэстетиксогревающий",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002404",
@@ -18919,12 +19059,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cosrx|высокоактивныйкремсмуциномулитки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002755",
@@ -19025,7 +19167,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw ambiguously contains2%and4 in oneStandardvariant; distinct strengths not interchangeable. Need actualtube strength/barcode; cannot assign either or silently erase concentration.",
+      "contentEvidence": "docs/content/b05-copy-expigment-remaining406-proposals.json"
     },
     {
       "productId": "gc003168",
@@ -19100,12 +19244,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "deoproce|кремсозмеинымядом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003179",
@@ -19145,7 +19291,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Several screen/spray sunscreens for face/body/decollete with different SPF. Raw name lacks SPF/line/package; no exact model chosen.",
+      "contentEvidence": "docs/content/b05-copy-bio-world-remaining406-proposals.json"
     },
     {
       "productId": "gc003287",
@@ -19180,12 +19328,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "drjart|лечебныйкремдляпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003303",
@@ -19260,12 +19410,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bywishtrend|ночнойкремсретиноломибакучиолом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003762",
@@ -19483,12 +19635,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biomatrix|распивламеллярныйлипидовосполняющийкрем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004498",
@@ -19523,12 +19677,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "blackrice|увлажняющийвосстанавливающийлифтингкрем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005062",
@@ -19589,7 +19745,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Collagen moisturizing cream50ml matches Essential,3X andUltraX10; raw lacks identity beyond benefit/volume. Need full label.",
+      "contentEvidence": "docs/content/b05-copy-enough-remaining406-proposals.json"
     },
     {
       "productId": "gc005119",
@@ -19624,12 +19782,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dralthea|успокаивающийбарьерныйкремсцерамидами147",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005168",
@@ -19893,12 +20053,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "3wclinic|антивозрастнойкремдлякоживокругглазсэкстрактомчёрногожемчуга",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000273",
@@ -20106,7 +20268,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it.",
+      "contentEvidence": "docs/content/b05-copy-a-h-c-remaining406-proposals.json"
     },
     {
       "productId": "gc002319",
@@ -20120,12 +20284,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "3wclinic|антивозрастнойкремдлякоживокругглазсэкстрактомслизиулитки",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002651",
@@ -21596,12 +21762,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "мастерскаяолесимустаевой|глинагассулмарокканскаямаскадлялицамастерскаяолесимустаевой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003668",
@@ -21615,12 +21783,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biodance|ночнаягидрогелеваямаскаскерамидамидлявосстановлениякожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003669",
@@ -21634,12 +21804,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biodance|ночнаягидрогелеваямаскаскерамидамидлявосстановлениякожинабор",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003670",
@@ -21653,12 +21825,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biodance|ночнаягидрогелеваямаскасколлагеномдляэластичностикожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003671",
@@ -21672,12 +21846,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biodance|ночнаягидрогелеваямаскасколлагеномдляэластичностикожинабор",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003672",
@@ -21691,12 +21867,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "biodance|ночнаягидрогелеваямаскаспдрниикрой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003678",
@@ -21715,7 +21893,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient.",
+      "contentEvidence": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
     },
     {
       "productId": "gc003679",
@@ -21832,12 +22012,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "dreamworks|очищающаяглинянаямаскашрекапротивчерныхточекпрыщейакнеугрейсредстводля",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004006",
@@ -21872,12 +22054,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "drjart|очищающаятканеваямаскадляпроблемнойкожи",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004303",
@@ -22139,12 +22323,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "drjart|укрепляющаяночнаямаскасбиопептидами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005124",
@@ -22400,12 +22586,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beauugreen|гидрогелевыелифтингпатчисморскимогурцом",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002695",
@@ -22440,12 +22628,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beauugreen|гидрогелевыепатчисгранатомирубиновойпудрой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002698",
@@ -22543,12 +22733,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "beauugreen|патчигидрогелевыесэкстрактомкораллаиморскойводойдляглаз",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004196",
@@ -22567,7 +22759,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Found algae/niacinamide patches and separate hyaluronic patches. Raw says hyaluronic plus algae; no exact label or product code to establish combined model.",
+      "contentEvidence": "docs/content/b05-copy-bioaqua-remaining406-proposals.json"
     },
     {
       "productId": "gc004197",
@@ -22620,12 +22814,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "anua|патчиотвысыпанийсмикроигламиикислотами",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004201",
@@ -22765,12 +22961,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bywishtrend|энзимнаяпудрасзелёнымчаем",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005312",
@@ -22957,7 +23155,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+      "contentEvidence": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
     },
     {
       "productId": "gc000782",
@@ -23574,12 +23774,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "bywishtrend|мягкийтоникэксфолиантсминдальнойкислотой5",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004036",
@@ -23614,12 +23816,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "etudehouse|скрабдлялицассодой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000185",
@@ -23654,12 +23858,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ciracle|салфеткидлясуженияпорточечноесредстводлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000591",
@@ -23678,7 +23884,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode.",
+      "contentEvidence": "docs/content/b05-copy-ciracle-remaining406-proposals.json"
     },
     {
       "productId": "gc000592",
@@ -23692,12 +23900,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ciracle|салфеткидляудалениячерныхточекточечноесредстводлялица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "parent-0246",
@@ -23716,7 +23926,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Only poorly specified marketplace/social Gangster lotion listings; no manufacturer/model/name trustworthy enough to identify100/250pair. Need original label/manufacturer.",
+      "contentEvidence": "docs/content/b05-copy-gangster-remaining406-proposals.json"
     },
     {
       "productId": "gc001154",
@@ -23796,7 +24008,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw generic SPF sample lacks collagen/line/SPF number. Do not assign Collagen Bouncing from brand plus broad sunscreen type alone.",
+      "contentEvidence": "docs/content/b05-copy-bliv-u-remaining406-proposals.json"
     },
     {
       "productId": "gc004674",
@@ -23899,7 +24113,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+      "contentEvidence": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
     },
     {
       "productId": "gc000130",
@@ -23918,7 +24134,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Multiple firming kits exist with different contents; raw set lacks contents/model, so 7 Days or Resilient & Firm cannot be chosen.",
+      "contentEvidence": "docs/content/b05-copy-allies-of-skin-remaining406-proposals.json"
     },
     {
       "productId": "gc002784",
@@ -24000,7 +24218,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Snail face set raw lacks composition; several Black Snail Prestige/Royal kits differ in contents. Need kit list or boxbarcode.",
+      "contentEvidence": "docs/content/b05-copy-dr-g-remaining406-proposals.json"
     },
     {
       "productId": "gc003600",
@@ -25257,7 +25477,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+      "contentEvidence": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
     },
     {
       "productId": "gc003775",
@@ -25355,12 +25577,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "alexandrej|alexandrejmorningmuscs",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0007",
@@ -25374,12 +25598,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "amouage|amouageashore",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0008",
@@ -25393,12 +25619,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "amouage|amouageguidance",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0009",
@@ -25417,7 +25645,9 @@
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity.",
+      "contentEvidence": "docs/content/b05-copy-amouage-remaining406-proposals.json"
     },
     {
       "productId": "gc003824",
@@ -25620,12 +25850,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "boadiceathevictorious|boadiceathevictoriousbluesapphire",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0018",
@@ -25639,12 +25871,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "boadiceathevictorious|boadiceathevictoriousdragon",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0019",
@@ -25658,12 +25892,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "bvlgari|bvlgarilegemmetygar",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0020",
@@ -25696,12 +25932,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "byredo|byredobaldafrique",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0022",
@@ -25715,12 +25953,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "byredo|byredoblanche",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0023",
@@ -25734,12 +25974,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "byredo|byredogypsywater",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0024",
@@ -25753,12 +25995,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "byredo|byredoinflorescence",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0025",
@@ -25772,12 +26016,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "byredo|byredoyoungrose",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0026",
@@ -25791,12 +26037,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "chanel|chanelchanceeautendre",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0027",
@@ -25810,12 +26058,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "chopard|chopardcollectionmieldarabie",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0028",
@@ -25829,12 +26079,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "chopard|chopardvetiverdhaitiauthevert",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0030",
@@ -25855,7 +26107,9 @@
         "parser_places_numeric_product_name_1872_in_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "1872 Feminine and Masculine are distinct official fragrances; raw does not distinguish. Need bottle label or gender/model.",
+      "contentEvidence": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
     },
     {
       "productId": "perf-0031",
@@ -25869,12 +26123,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "clivechristian|clivechristiancashmeremusk",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0032",
@@ -25888,12 +26144,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "clivechristian|clivechristianhedonistic",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0033",
@@ -25907,12 +26165,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "clivechristian|clivechristianmatsukita",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0034",
@@ -25926,12 +26186,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "creed|creedaventusedpwoman",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0035",
@@ -25945,12 +26207,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "creed|creedsilvermountainwateredpman",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003844",
@@ -26006,12 +26270,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "dolcegabbana|dolcegabbanadglimperatricelimited",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003851",
@@ -26025,12 +26291,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "giorgioarmani|emporioarmanistrongerwithyouabsolutely",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0042",
@@ -26044,12 +26312,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesmolecule01mandarin",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0043",
@@ -26063,12 +26333,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesmolecule02",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0044",
@@ -26082,12 +26354,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesmolecule05",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0045",
@@ -26101,12 +26375,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "essentialparfums|essentialparfumsboisimperial",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0046",
@@ -26120,12 +26396,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "essentialparfums|essentialparfumsmonvetiver",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0047",
@@ -26139,12 +26417,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "essentialparfums|essentialparfumsnicebergamote",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0048",
@@ -26158,12 +26438,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "essentialparfums|essentialparfumsorangexsantal",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0049",
@@ -26177,12 +26459,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "essentialparfums|essentialparfumsrosemagnetic",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003859",
@@ -26196,12 +26480,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "exnihilo|exnihiloatlasfever",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0050",
@@ -26215,12 +26501,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "exnihilo|exnihilobluetalisman",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0051",
@@ -26234,12 +26522,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "exnihilo|exnihilodeviltender",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0052",
@@ -26253,12 +26543,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "exnihilo|exnihilofleurnarcotique",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0053",
@@ -26272,12 +26564,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "exnihilo|exnihilofleurnarcotiqueextraitdeparfum",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0054",
@@ -26310,12 +26604,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "genyum|genyumpainter",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0055",
@@ -26329,12 +26625,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesmolecule01iris",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003864",
@@ -26348,12 +26646,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "giardiniditoscana|giardiniditoscanabiancolatte",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003790",
@@ -26410,12 +26710,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "givenchy|givenchylinterdit",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0057",
@@ -26429,12 +26731,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "gucci|guccifloragorgeousgardenia",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0058",
@@ -26448,12 +26752,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "gucci|guccifloragorgeousmagnolia",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0059",
@@ -26467,12 +26773,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "gucci|guccifloragorgeousorchid",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0060",
@@ -26486,12 +26794,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "guerlain|guerlainaquaallegorianeroliavetiver",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000049",
@@ -26505,12 +26815,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "guerlain|guerlainaquaallegorianeroliavetiver",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0062",
@@ -27566,12 +27878,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesescentric01",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0119",
@@ -27585,12 +27899,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "escentricmolecules|escentricmoleculesescentric02",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0120",
@@ -28436,12 +28752,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "chloé|chloéatelierdesfleurscedrus",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0178",
@@ -28474,12 +28792,14 @@
       "missingRu": true,
       "enReason": null,
       "familyKey": "chloé|chloéeaudeparfumlumineuse",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "missing_meaningful_ru"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "perf-0180",
@@ -28578,7 +28898,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "contentEvidence": "docs/content/b05-copy-embrace-remaining406-proposals.json"
     },
     {
       "productId": "gc004385",
@@ -29899,7 +30221,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "contentEvidence": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
     },
     {
       "productId": "gc000729",
@@ -30373,12 +30697,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ecolatier|мицеллярныйшампуньдлявсехтиповволоскокосшелковица",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003478",
@@ -30392,12 +30718,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ecolatier|мицеллярныйшампуньдлячувствительнойкожиголовыалоэверавербена",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003606",
@@ -30487,12 +30815,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cp1|протеиновыйшампуньдляволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004990",
@@ -30880,12 +31210,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "ecolatier|шампуньпитательныйдлясухихволосавокадомальва",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc005291",
@@ -30988,7 +31320,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "All-hair200ml applies to Original,Blush,Cherry,Fresh,Tropical etc; raw fragrance/line absent. Need package or SKU.",
+      "contentEvidence": "docs/content/b05-copy-batiste-remaining406-proposals.json"
     },
     {
       "productId": "gc000144",
@@ -31091,7 +31425,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "contentEvidence": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
     },
     {
       "productId": "gc000718",
@@ -32275,12 +32611,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "capellidorati|молочкодляволоснесмываемыйуходдляволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001132",
@@ -32651,12 +32989,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cp1|несмываемаяшёлковаясывороткадляволос",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003667",
@@ -32834,12 +33174,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "embrace|набордляволосдлявосстановлениявпутешествие",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003578",
@@ -32853,12 +33195,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "embrace|набордляволосдляобъемавпутешествие",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc003579",
@@ -34297,12 +34641,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "eolaboratorie|маслодлядушапитание",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004203",
@@ -35029,12 +35375,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cafemimi|подарочныйнаборбурлящиешарыдляваннывесёлыеигры",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000525",
@@ -35048,12 +35396,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "cafemimi|подарочныйнаборбурлящиешарыдляваннылетниерадости",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc000658",
@@ -35219,7 +35569,9 @@
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Mixed all-varieties bath bombs; no fragrance, line, barcode or exact model. A single confirmed product name cannot represent all kinds.",
+      "contentEvidence": "docs/content/b05-copy-cafe-krasoty-remaining406-proposals.json"
     },
     {
       "productId": "gc004202",
@@ -36364,12 +36716,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "graceday|питательныйуспокаивающийгельдлялицаителаскокосомдлявсехтипов",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001120",
@@ -39595,7 +39949,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Foot file candidates differ in abrasive/handle/model; raw only generic heel grater, no identifying model or image.",
+      "contentEvidence": "docs/content/b05-copy-camillen-60-remaining406-proposals.json"
     },
     {
       "productId": "gc000079",
@@ -39861,12 +40217,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "habibinatural|дезодоранталунитсалоэ",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002774",
@@ -39899,12 +40257,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "habibinatural|дезодоранталунитсчернымтмином",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002777",
@@ -39937,12 +40297,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "habibinatural|индийскийкристальныйалунитовыйдезодорантскуркумой",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc002841",
@@ -39956,12 +40318,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "habibinatural|индийскийкристальныйалунитовыйдезодорантнатуральный",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004165",
@@ -40169,7 +40533,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Numerous numbered gift sets with different contents; raw has no number or components.",
+      "contentEvidence": "docs/content/b05-copy-beauterica-remaining406-proposals.json"
     },
     {
       "productId": "gc001051",
@@ -40563,7 +40929,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference.",
+      "contentEvidence": "docs/content/b05-copy-chanel-remaining406-proposals.json"
     },
     {
       "productId": "gc003107",
@@ -40915,7 +41283,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Brand sells many different brushes CR01/02/03/05 etc; raw only says brush. Need brush number/photo or intended use.",
+      "contentEvidence": "docs/content/b05-copy-chichodo-remaining406-proposals.json"
     },
     {
       "productId": "gc002996",
@@ -41252,12 +41622,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "etudehouse|спонжконнякуспонжилиаппликатор",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004707",
@@ -41641,12 +42013,14 @@
       "missingRu": false,
       "enReason": "brand_only",
       "familyKey": "artvisage|точилкадлякарандашей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001306",
@@ -43243,7 +43617,9 @@
         "brand_only"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": true,
+      "reviewReason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+      "contentEvidence": "docs/content/b05-copy-embrace-remaining406-proposals.json"
     },
     {
       "productId": "gc004136",
@@ -43277,12 +43653,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "gracecosmetics|сертификат10000рублей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004632",
@@ -43296,12 +43674,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "gracecosmetics|сертификат2000рублей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004633",
@@ -43315,12 +43695,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "gracecosmetics|сертификат3000рублей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc004634",
@@ -43334,12 +43716,14 @@
       "missingRu": false,
       "enReason": "empty",
       "familyKey": "gracecosmetics|сертификат5000рублей",
-      "status": "pending",
+      "status": "verified",
       "reasons": [
         "empty"
       ],
       "existingSourceUrls": [],
-      "activeBacklog": true
+      "activeBacklog": false,
+      "contentEvidence": "docs/content/b05-card-copy-sources.json",
+      "reviewReason": "Missing display field verified against exact named product; source/provenance retained. Name identity only; no SKU, formula, volume or raw catalog change."
     },
     {
       "productId": "gc001353",
@@ -44369,9 +44753,9 @@
     ]
   },
   "progress": {
-    "updatedAt": "2026-12-03T00:02:05.315Z",
-    "verified": 1056,
-    "pending": 685,
+    "updatedAt": "2026-12-03T00:22:59.658Z",
+    "verified": 1199,
+    "pending": 542,
     "hidden": 6,
     "initialCandidateCount": 1747,
     "byBrand": [
@@ -44379,6 +44763,18 @@
         "brand": "Compliment",
         "verified": 12,
         "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "Bielenda",
+        "verified": 2,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Art-Visage",
+        "verified": 4,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44391,6 +44787,12 @@
         "brand": "Rare Beauty",
         "verified": 10,
         "pending": 5,
+        "hidden": 0
+      },
+      {
+        "brand": "Chanel",
+        "verified": 4,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -44418,9 +44820,21 @@
         "hidden": 0
       },
       {
+        "brand": "Belor Design",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "Eveline Cosmetics",
         "verified": 5,
         "pending": 4,
+        "hidden": 0
+      },
+      {
+        "brand": "Givenchy",
+        "verified": 2,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -44448,9 +44862,21 @@
         "hidden": 0
       },
       {
+        "brand": "Gucci",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "Belita",
         "verified": 21,
         "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Golden Rose",
+        "verified": 1,
+        "pending": 2,
         "hidden": 0
       },
       {
@@ -44479,8 +44905,8 @@
       },
       {
         "brand": "Clinique",
-        "verified": 1,
-        "pending": 1,
+        "verified": 2,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44496,6 +44922,12 @@
         "hidden": 0
       },
       {
+        "brand": "Fenty Beauty",
+        "verified": 2,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
         "brand": "Dabur Vatika",
         "verified": 24,
         "pending": 2,
@@ -44505,6 +44937,24 @@
         "brand": "Gisou",
         "verified": 7,
         "pending": 11,
+        "hidden": 0
+      },
+      {
+        "brand": "Estrade",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "EVA",
+        "verified": 3,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Eva Mosaic",
+        "verified": 1,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44551,8 +45001,14 @@
       },
       {
         "brand": "Anua",
+        "verified": 6,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Dr. Althea",
         "verified": 5,
-        "pending": 1,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44610,9 +45066,45 @@
         "hidden": 0
       },
       {
+        "brand": "Black Rice",
+        "verified": 2,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "A'Pieu",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Banila Co",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "COSRX",
+        "verified": 2,
+        "pending": 3,
+        "hidden": 0
+      },
+      {
         "brand": "SOME BY MI",
         "verified": 2,
         "pending": 5,
+        "hidden": 0
+      },
+      {
+        "brand": "Etude House",
+        "verified": 4,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "By Wishtrend",
+        "verified": 5,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44624,6 +45116,54 @@
       {
         "brand": "Elizavecca",
         "verified": 13,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Dr. Jart+",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "BIOMATRIX",
+        "verified": 4,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Current State",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Blithe",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "AXIS-Y",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Deoproce",
+        "verified": 1,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Genosys",
+        "verified": 3,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Bio World",
+        "verified": 2,
         "pending": 1,
         "hidden": 0
       },
@@ -44640,6 +45180,12 @@
         "hidden": 0
       },
       {
+        "brand": "3W Clinic",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "I'm Sorry For My Skin",
         "verified": 8,
         "pending": 4,
@@ -44649,6 +45195,36 @@
         "brand": "Trichup",
         "verified": 6,
         "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Мастерская Олеси Мустаевой",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Biodance",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Dreamworks",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "BeauuGreen",
+        "verified": 3,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Ciracle",
+        "verified": 2,
+        "pending": 1,
         "hidden": 0
       },
       {
@@ -44665,8 +45241,8 @@
       },
       {
         "brand": "Dolce & Gabbana",
-        "verified": 1,
-        "pending": 1,
+        "verified": 2,
+        "pending": 0,
         "hidden": 0
       },
       {
@@ -44682,6 +45258,96 @@
         "hidden": 0
       },
       {
+        "brand": "Alexandre.J",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Amouage",
+        "verified": 2,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Boadicea the Victorious",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Bvlgari",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Byredo",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Chopard",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Clive Christian",
+        "verified": 3,
+        "pending": 1,
+        "hidden": 0
+      },
+      {
+        "brand": "Creed",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Giorgio Armani",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Escentric Molecules",
+        "verified": 6,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Essential Parfums",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Ex Nihilo",
+        "verified": 5,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Genyum",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Giardini di Toscana",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Guerlain",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "Mancera",
         "verified": 15,
         "pending": 0,
@@ -44694,15 +45360,75 @@
         "hidden": 0
       },
       {
+        "brand": "Chloé",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Embrace",
+        "verified": 2,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "Capelli Dorati",
+        "verified": 1,
+        "pending": 2,
+        "hidden": 0
+      },
+      {
         "brand": "Masil",
         "verified": 7,
         "pending": 1,
         "hidden": 0
       },
       {
+        "brand": "Ecolatier",
+        "verified": 3,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "CP-1",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
         "brand": "Hempz",
         "verified": 6,
         "pending": 2,
+        "hidden": 0
+      },
+      {
+        "brand": "EO Laboratorie",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Cafe Mimi",
+        "verified": 2,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Grace Day",
+        "verified": 1,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Habibi Natural",
+        "verified": 4,
+        "pending": 0,
+        "hidden": 0
+      },
+      {
+        "brand": "Grace Cosmetics",
+        "verified": 4,
+        "pending": 0,
         "hidden": 0
       },
       {

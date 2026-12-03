@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Biodance",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 5,
+    "verified": 5,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003668",
+      "originalName": "Ночная гидрогелевая маска с керамидами для восстановления кожи Biodance 1 шт",
+      "graceVariants": [
+        {
+          "id": "gc003668",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Biodance Hydro Cera-nol Real Deep Mask"
+      },
+      "sourceUrl": "https://biodance.com/pages/key-ingredients-lineup",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Biodance",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Ceramide barrier overnight hydrogel mask exactly matches Hydro Cera-nol type.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "originalBrand": "Biodance",
+      "provenance": "official_english",
+      "verifiedName": "Biodance Hydro Cera-nol Real Deep Mask",
+      "before": {
+        "ru": "Ночная маска с керамидами"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+        "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22",
+        "basis": {
+          "brand": "Biodance",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Ceramide barrier overnight hydrogel mask exactly matches Hydro Cera-nol type.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003669",
+      "originalName": "Ночная гидрогелевая маска с керамидами для восстановления кожи набор Biodance 4 шт",
+      "graceVariants": [
+        {
+          "id": "gc003669",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Biodance Hydro Cera-nol Real Deep Mask Set"
+      },
+      "sourceUrl": "https://biodance.com/collections/masks",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Biodance",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Same exact Hydro Cera-nol mask; Set retains raw multiple-mask package without quantity in title.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "originalBrand": "Biodance",
+      "provenance": "official_english",
+      "verifiedName": "Biodance Hydro Cera-nol Real Deep Mask Set",
+      "englishMethod": "Official English mask family with editorial Set qualifier preserving explicit raw package distinction; no quantity inserted.",
+      "before": {
+        "ru": "Набор масок с керамидами"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+        "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22",
+        "basis": {
+          "brand": "Biodance",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Same exact Hydro Cera-nol mask; Set retains raw multiple-mask package without quantity in title.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003670",
+      "originalName": "Ночная гидрогелевая маска с коллагеном для эластичности кожи Biodance 1 шт",
+      "graceVariants": [
+        {
+          "id": "gc003670",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Biodance Bio Collagen Real Deep Mask"
+      },
+      "sourceUrl": "https://biodance.com/pages/key-ingredients-lineup",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Biodance",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Collagen elasticity hydrogel mask exactly matches named family.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "originalBrand": "Biodance",
+      "provenance": "official_english",
+      "verifiedName": "Biodance Bio Collagen Real Deep Mask",
+      "before": {
+        "ru": "Ночная маска с коллагеном"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+        "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22",
+        "basis": {
+          "brand": "Biodance",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Collagen elasticity hydrogel mask exactly matches named family.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003671",
+      "originalName": "Ночная гидрогелевая маска с коллагеном для эластичности кожи набор Biodance 4 шт",
+      "graceVariants": [
+        {
+          "id": "gc003671",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Biodance Bio Collagen Real Deep Mask Set"
+      },
+      "sourceUrl": "https://biodance.com/collections/masks",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Biodance",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Same Bio Collagen mask; raw set distinction retained without quantity.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "originalBrand": "Biodance",
+      "provenance": "official_english",
+      "verifiedName": "Biodance Bio Collagen Real Deep Mask Set",
+      "englishMethod": "Official English mask family with editorial Set qualifier preserving explicit raw package distinction; no quantity inserted.",
+      "before": {
+        "ru": "Набор масок с коллагеном"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+        "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22",
+        "basis": {
+          "brand": "Biodance",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Same Bio Collagen mask; raw set distinction retained without quantity.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003672",
+      "originalName": "Ночная гидрогелевая маска с ПДРН и икрой Biodance 34 г",
+      "graceVariants": [
+        {
+          "id": "gc003672",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Biodance Rejuvenating Caviar PDRN Real Deep Mask"
+      },
+      "sourceUrl": "https://biodance.com/pages/clinical-proof-library",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Biodance",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact caviar plus PDRN hydrogel mask. No new effect or package quantity assigned.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "originalBrand": "Biodance",
+      "provenance": "official_english",
+      "verifiedName": "Biodance Rejuvenating Caviar PDRN Real Deep Mask",
+      "before": {
+        "ru": "Ночная маска с ПДРН и икрой"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+        "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22",
+        "basis": {
+          "brand": "Biodance",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact caviar plus PDRN hydrogel mask. No new effect or package quantity assigned.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

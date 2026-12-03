@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Grace Cosmetics",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 4,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc004631",
+      "originalName": "Сертификат 10000 рублей",
+      "graceVariants": [
+        {
+          "id": "gc004631",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Grace Cosmetics Gift Certificate 10000 RUB"
+      },
+      "sourceUrl": "data/products.json",
+      "sourceKind": "first_party_catalog",
+      "sourceMethod": "first_party_issuer_catalog",
+      "identityBasis": {
+        "brand": "Grace Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Grace Cosmetics",
+      "verifiedName": "Grace Cosmetics Gift Certificate 10000 RUB",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+        "sha256": "84074ed64a692b787341081512ad06835722948338fdd56f4b9aaa4197a094fe",
+        "basis": {
+          "brand": "Grace Cosmetics",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004632",
+      "originalName": "Сертификат 2000 рублей",
+      "graceVariants": [
+        {
+          "id": "gc004632",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Grace Cosmetics Gift Certificate 2000 RUB"
+      },
+      "sourceUrl": "data/products.json",
+      "sourceKind": "first_party_catalog",
+      "sourceMethod": "first_party_issuer_catalog",
+      "identityBasis": {
+        "brand": "Grace Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Grace Cosmetics",
+      "verifiedName": "Grace Cosmetics Gift Certificate 2000 RUB",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+        "sha256": "84074ed64a692b787341081512ad06835722948338fdd56f4b9aaa4197a094fe",
+        "basis": {
+          "brand": "Grace Cosmetics",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004633",
+      "originalName": "Сертификат 3000 рублей",
+      "graceVariants": [
+        {
+          "id": "gc004633",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Grace Cosmetics Gift Certificate 3000 RUB"
+      },
+      "sourceUrl": "data/products.json",
+      "sourceKind": "first_party_catalog",
+      "sourceMethod": "first_party_issuer_catalog",
+      "identityBasis": {
+        "brand": "Grace Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Grace Cosmetics",
+      "verifiedName": "Grace Cosmetics Gift Certificate 3000 RUB",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+        "sha256": "84074ed64a692b787341081512ad06835722948338fdd56f4b9aaa4197a094fe",
+        "basis": {
+          "brand": "Grace Cosmetics",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004634",
+      "originalName": "Сертификат 5000 рублей",
+      "graceVariants": [
+        {
+          "id": "gc004634",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Grace Cosmetics Gift Certificate 5000 RUB"
+      },
+      "sourceUrl": "data/products.json",
+      "sourceKind": "first_party_catalog",
+      "sourceMethod": "first_party_issuer_catalog",
+      "identityBasis": {
+        "brand": "Grace Cosmetics",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Grace Cosmetics",
+      "verifiedName": "Grace Cosmetics Gift Certificate 5000 RUB",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+        "sha256": "84074ed64a692b787341081512ad06835722948338fdd56f4b9aaa4197a094fe",
+        "basis": {
+          "brand": "Grace Cosmetics",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Issuer Grace gift certificate and denomination are explicit in own authoritative catalog. Literal translation only, no assumed digital/physical format. External search does not establish a separate source. Monetary denomination is identity, not volume.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

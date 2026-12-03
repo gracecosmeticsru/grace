@@ -1,0 +1,81 @@
+{
+  "currentMap": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+  "historicalMap": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+  "originalRun": {
+    "measurements": 768,
+    "passed": 768,
+    "resultSha256": "bc0029b103e7b9ef5ceaf01045d046841ff045b28e88bde0f96eaae98bf26c92",
+    "gzip": "historical-result.json.gz",
+    "gzipSha256": "ff8828257e9fc28e2b25a8909cc8e36138efdeec5132b317d01f277b96432e5d",
+    "summary": "historical-summary.json"
+  },
+  "targetedRecheck": {
+    "measurements": 8,
+    "passed": 8,
+    "summary": "visible202-summary.json",
+    "result": "visible202-result.json"
+  },
+  "reuse": {
+    "unchanged": 760,
+    "replaced": 8,
+    "combined": 768,
+    "proof": "Strict1RU/0EN/0other-field map diff and unchanged protected source hashes. Not a new complete768-run."
+  },
+  "files": [
+    {
+      "file": "historical-summary.json",
+      "sha256": "e822784cb99d2840ac40903c15e477b4c5f7c28b75b00ca7f6058843db058a98",
+      "source": ".unlazy/b05-qa/sixth-milestone/summary.json"
+    },
+    {
+      "file": "historical-en-visibility.json",
+      "sha256": "8e8a2c543cd3375abe9dbfd4d8ad52b57baf8dedc67485494c477ad5b0e451ec",
+      "source": ".unlazy/b05-qa/sixth-milestone/en-visibility.json"
+    },
+    {
+      "file": "visible202-summary.json",
+      "sha256": "8f318a36a5cca6e6b8bc6c37278077b7c15d58fbdf30343d0b1d1066756c40ed",
+      "source": ".unlazy/b05-qa/sixth-visible202/summary.json"
+    },
+    {
+      "file": "visible202-result.json",
+      "sha256": "8297ca05380785a2a87fa8df7ee23f810b517ffefd7829faafb052c5c5af4af2",
+      "source": ".unlazy/b05-qa/sixth-visible202/result.json"
+    },
+    {
+      "file": "visible202-320.png",
+      "sha256": "71f2ad5340202f08cfa1274455c94c40269f9b8ed0c134cb1bbfe3e722bcf5fa",
+      "source": ".unlazy/b05-qa/sixth-visible202/visible202-320.png"
+    },
+    {
+      "file": "visible202-761.png",
+      "sha256": "800f9fbd7ec0314b5a5ec0b6262a2c810209d5b0c9daa23540bc0c0195c8c965",
+      "source": ".unlazy/b05-qa/sixth-visible202/visible202-761.png"
+    },
+    {
+      "file": "givenchy-761.png",
+      "sha256": "bdcc2a3b2c115cc8dfe0625e860f35411776eb228e61a886e5e98b35e69de3fb",
+      "source": ".unlazy/b05-qa/sixth-milestone/example-parent-0085-gc004581-761.png"
+    },
+    {
+      "file": "root-data-verification.json",
+      "sha256": "c20decf81ff28c5c1d01c439c95058dda03b4275f95aa3d2d180de131af80a53",
+      "source": ".unlazy/b05-content-packages/root-sixth-check.json"
+    },
+    {
+      "file": "root-source-review-first192.json",
+      "sha256": "58e6acca5c19b3ae4544751f9e9364eb6491ce746df3ed145843069fc6413b48",
+      "source": ".unlazy/b05-content-packages/root-source-review-remaining406.json"
+    },
+    {
+      "file": "first192-registry.json",
+      "sha256": "90e976610d4fadf48cef36dce3b993e897679bd09399799e1c9b7e669d81cb99",
+      "source": ".unlazy/b05-remaining-first-pass/first192-registry.json"
+    }
+  ],
+  "limits": [
+    "Full EN textContent/ARIA equality is not full visual visibility; existing clamp clips long names at some widths.",
+    "Old parent-0088 RU gap in3 variants remains explicitly deferred.",
+    "No physical Safari/device or owner acceptance."
+  ]
+}

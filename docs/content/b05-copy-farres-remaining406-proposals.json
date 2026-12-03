@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Farres",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 0,
+    "pending": 4,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000975",
+      "originalName": "Подводка д глаз подводка для глаз Farres",
+      "graceVariants": [
+        {
+          "id": "gc000975",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://postelka.ru/farres/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-033.json",
+      "pendingReason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "originalBrand": "Farres",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-033.json",
+        "sha256": "dac691dc20c8c3fb1f4edc57e9279e8b6f15f849afce0b50a13230317b2af21d",
+        "basis": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode."
+      }
+    },
+    {
+      "productId": "gc003531",
+      "originalName": "Мыло для бровей",
+      "graceVariants": [
+        {
+          "id": "gc003531",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://atami-jap.ru/katalog/dekorativnaya_kosmetika/makiyazh_glaz/podvodki_karandashi_dlya_brovey_i_glaz/mylo_fiksator_dlya_brovey_brow_fixing_soap_13g",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-030.json",
+      "pendingReason": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant.",
+      "originalBrand": "Farres",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-030.json",
+        "sha256": "7ba0ff3692b008df44992196106c25aff3d7ea91698b88760fdf2d53b551e8f3",
+        "basis": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant."
+      }
+    },
+    {
+      "productId": "parent-0125",
+      "originalName": "Карандаш для бровей Farres",
+      "graceVariants": [
+        {
+          "id": "gc002863",
+          "label": "02"
+        },
+        {
+          "id": "gc002864",
+          "label": "03"
+        },
+        {
+          "id": "gc002865",
+          "label": "04"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://postelka.ru/farres/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-033.json",
+      "pendingReason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+      "originalBrand": "Farres",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-033.json",
+        "sha256": "dac691dc20c8c3fb1f4edc57e9279e8b6f15f849afce0b50a13230317b2af21d",
+        "basis": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode."
+      }
+    },
+    {
+      "productId": "parent-0167",
+      "originalName": "Карандаш для губ Farres",
+      "graceVariants": [
+        {
+          "id": "gc000970",
+          "label": "086"
+        },
+        {
+          "id": "gc000971",
+          "label": "099"
+        },
+        {
+          "id": "gc002911",
+          "label": "300"
+        },
+        {
+          "id": "gc002912",
+          "label": "301"
+        },
+        {
+          "id": "gc002913",
+          "label": "302"
+        },
+        {
+          "id": "gc002914",
+          "label": "303"
+        },
+        {
+          "id": "gc002915",
+          "label": "304"
+        },
+        {
+          "id": "gc002916",
+          "label": "305"
+        },
+        {
+          "id": "gc002917",
+          "label": "306"
+        },
+        {
+          "id": "gc002918",
+          "label": "307"
+        },
+        {
+          "id": "gc002919",
+          "label": "308"
+        },
+        {
+          "id": "gc002920",
+          "label": "309"
+        },
+        {
+          "id": "gc002921",
+          "label": "310"
+        },
+        {
+          "id": "gc002922",
+          "label": "311"
+        },
+        {
+          "id": "gc002923",
+          "label": "312"
+        },
+        {
+          "id": "gc002924",
+          "label": "313"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://market.yandex.ru/category/karandashi-dlya-gub-farres",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-030.json",
+      "pendingReason": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model.",
+      "originalBrand": "Farres",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-030.json",
+        "sha256": "7ba0ff3692b008df44992196106c25aff3d7ea91698b88760fdf2d53b551e8f3",
+        "basis": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model."
+      }
+    }
+  ]
+}

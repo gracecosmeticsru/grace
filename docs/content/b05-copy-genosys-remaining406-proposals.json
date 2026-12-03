@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Genosys",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 3,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "parent-0224",
+      "originalName": "Интенсивный многофункциональный крем Genosys",
+      "graceVariants": [
+        {
+          "id": "gc000986",
+          "label": "250 мл"
+        },
+        {
+          "id": "gc000987",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Genosys Intensive Multi Functional Cream"
+      },
+      "sourceUrl": "https://procosmetics.pro/collection/genosys",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Genosys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact intensive multi-functional cream English/RUbridge; preserve250/50variants.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-032.json",
+      "originalBrand": "Genosys",
+      "provenance": "retailer_english",
+      "verifiedName": "Genosys Intensive Multi Functional Cream",
+      "before": {
+        "ru": "Многоцелевой крем"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-032.json",
+        "sha256": "d0d7d53a1543b844c9e59d94f759fb785101e4a375fab27366c2847c6359f780",
+        "basis": {
+          "brand": "Genosys",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact intensive multi-functional cream English/RUbridge; preserve250/50variants.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "parent-0225",
+      "originalName": "Интенсивный увлажняющий успокаивающий крем Genosys",
+      "graceVariants": [
+        {
+          "id": "gc000988",
+          "label": "250 мл"
+        },
+        {
+          "id": "gc000989",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Genosys Intensive Hydro Soothing Cream"
+      },
+      "sourceUrl": "https://procosmetics.pro/collection/genosys",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Genosys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact intensive hydrating soothing cream English/RUbridge; preserve250/50variants.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-032.json",
+      "originalBrand": "Genosys",
+      "provenance": "retailer_english",
+      "verifiedName": "Genosys Intensive Hydro Soothing Cream",
+      "before": {
+        "ru": "Успокаивающий крем"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-032.json",
+        "sha256": "d0d7d53a1543b844c9e59d94f759fb785101e4a375fab27366c2847c6359f780",
+        "basis": {
+          "brand": "Genosys",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact intensive hydrating soothing cream English/RUbridge; preserve250/50variants.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "parent-0226",
+      "originalName": "Интенсивный крем для проблемной кожи Genosys",
+      "graceVariants": [
+        {
+          "id": "gc000995",
+          "label": "250 мл"
+        },
+        {
+          "id": "gc000996",
+          "label": "50 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Genosys Intensive Problem Control Cream"
+      },
+      "sourceUrl": "https://pudra.by/brand/Genosys/5586",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Genosys",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact intensive problem-skin cream English/RUbridge; preserve250/50variants.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-032.json",
+      "originalBrand": "Genosys",
+      "provenance": "retailer_english",
+      "verifiedName": "Genosys Intensive Problem Control Cream",
+      "before": {
+        "ru": "Крем для проблемной кожи"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-032.json",
+        "sha256": "d0d7d53a1543b844c9e59d94f759fb785101e4a375fab27366c2847c6359f780",
+        "basis": {
+          "brand": "Genosys",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact intensive problem-skin cream English/RUbridge; preserve250/50variants.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

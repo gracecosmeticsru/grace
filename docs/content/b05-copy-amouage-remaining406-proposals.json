@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Amouage",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 2,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0007",
+      "originalName": "Amouage Ashore",
+      "graceVariants": [
+        {
+          "id": "perf-0007-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0007-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0007-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0007-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0007-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с жасмином"
+      },
+      "sourceUrl": "https://amouage.com/en-uk/products/ashore-1",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Amouage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official Ashore floral fragrance; jasmine sambac heart note, no formula concentration claim.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-040.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://amouage.com/en-eu/collections/featured-homepage",
+          "previousIdentityBasis": "Exact Ashore and standard Guidance names listed. Neutral product type only; no notes or concentration inferred."
+        }
+      ],
+      "originalBrand": "Amouage",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с жасмином",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0007-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0007-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с жасмином",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-040.json",
+        "sha256": "9a07aa3f334b62e84ee324380cc621d7dca0e4ea11ee831c6075703c2f4cd6be",
+        "basis": {
+          "brand": "Amouage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Official Ashore floral fragrance; jasmine sambac heart note, no formula concentration claim.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0008",
+      "originalName": "Amouage Guidance",
+      "graceVariants": [
+        {
+          "id": "perf-0008-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0008-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0008-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0008-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0008-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с розой"
+      },
+      "sourceUrl": "https://amouage.com/en-eu/products/100ml-guidance",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Amouage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official standard Guidance, rose heart note, distinct Guidance46 not assigned.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-040.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://amouage.com/en-eu/collections/featured-homepage",
+          "previousIdentityBasis": "Exact Ashore and standard Guidance names listed. Neutral product type only; no notes or concentration inferred."
+        }
+      ],
+      "originalBrand": "Amouage",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с розой",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0008-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0008-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-040.json",
+        "sha256": "9a07aa3f334b62e84ee324380cc621d7dca0e4ea11ee831c6075703c2f4cd6be",
+        "basis": {
+          "brand": "Amouage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Official standard Guidance, rose heart note, distinct Guidance46 not assigned.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0009",
+      "originalName": "Amouage Honour",
+      "graceVariants": [
+        {
+          "id": "perf-0009-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0009-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0009-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0009-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0009-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://amouage.com/en-eu/collections/featured-homepage",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-005.json",
+      "pendingReason": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity.",
+      "originalBrand": "Amouage",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-005.json",
+        "sha256": "f1572a8155877f83de85d8764c9b9805b411a6e73c6320fcfa2be8cbabfaa0ce",
+        "basis": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity."
+      }
+    }
+  ]
+}

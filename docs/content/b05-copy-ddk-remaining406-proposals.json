@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "DDK",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 1,
+    "verified": 0,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000643",
+      "originalName": "Тональная основа DDK",
+      "graceVariants": [
+        {
+          "id": "gc000643",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://russian.alibaba.com/f/%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9-%D1%82%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D1%80%D0%B5%D0%BC.html",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-020.json",
+      "pendingReason": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation.",
+      "originalBrand": "DDK",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-020.json",
+        "sha256": "edb625b9b325aec7b63f135bd5bd7eb1fb0f8e651250c2fe7d0cfc6d6948ebec",
+        "basis": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation."
+      }
+    }
+  ]
+}

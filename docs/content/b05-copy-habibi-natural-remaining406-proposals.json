@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Habibi Natural",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 4,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc002773",
+      "originalName": "Дезодорант алунит с алоэ Habibi Natural",
+      "graceVariants": [
+        {
+          "id": "gc002773",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Habibi Natural Alunite Crystal Deodorant with Aloe Vera"
+      },
+      "sourceUrl": "https://cosmart.kz/brands/habibi-natural/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Habibi Natural",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Habibi Natural",
+      "verifiedName": "Habibi Natural Alunite Crystal Deodorant with Aloe Vera",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+        "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7",
+        "basis": {
+          "brand": "Habibi Natural",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002775",
+      "originalName": "Дезодорант алунит с черным тмином Habibi Natural",
+      "graceVariants": [
+        {
+          "id": "gc002775",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Habibi Natural Alunite Crystal Deodorant with Black Cumin"
+      },
+      "sourceUrl": "https://cosmart.kz/brands/habibi-natural/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Habibi Natural",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Habibi Natural",
+      "verifiedName": "Habibi Natural Alunite Crystal Deodorant with Black Cumin",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+        "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7",
+        "basis": {
+          "brand": "Habibi Natural",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002840",
+      "originalName": "Индийский Кристальный Алунитовый дезодорант С КУРКУМОЙ Habibi Natural 60 г",
+      "graceVariants": [
+        {
+          "id": "gc002840",
+          "label": "60 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Habibi Natural Alunite Crystal Deodorant with Turmeric"
+      },
+      "sourceUrl": "https://cosmart.kz/brands/habibi-natural/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Habibi Natural",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Habibi Natural",
+      "verifiedName": "Habibi Natural Alunite Crystal Deodorant with Turmeric",
+      "before": {
+        "ru": "Дезодорант с куркумой"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+        "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7",
+        "basis": {
+          "brand": "Habibi Natural",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002841",
+      "originalName": "ИНДИЙСКИЙ Кристальный Алунитовый дезодорант НАТУРАЛЬНЫЙ Habibi Natural 60 г",
+      "graceVariants": [
+        {
+          "id": "gc002841",
+          "label": "60 г"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Habibi Natural Natural Alunite Crystal Deodorant"
+      },
+      "sourceUrl": "https://cosmart.kz/brands/habibi-natural/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Habibi Natural",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Habibi Natural",
+      "verifiedName": "Habibi Natural Natural Alunite Crystal Deodorant",
+      "before": {
+        "ru": "Алунитовый дезодорант"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+        "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7",
+        "basis": {
+          "brand": "Habibi Natural",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer exact crystal alunite deodorant and ingredient/plain variant, all four catalog entries. Literal translation of verified Russian title; no additional treatment claim.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

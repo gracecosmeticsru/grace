@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "CP-1",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 2,
+    "verified": 2,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003652",
+      "originalName": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
+      "graceVariants": [
+        {
+          "id": "gc003652",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "CP-1 Premium Silk Ampoule"
+      },
+      "sourceUrl": "https://drjartshop.ru/shop/nesmyvaemaya-shyolkovaya-syvorotka-dlya-volos-cp-1-premium-silk-ampoule/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "CP-1",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact leave-in silk hair serum Russian title paired with Premium Silk Ampoule.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-019.json",
+      "originalBrand": "CP-1",
+      "provenance": "retailer_english",
+      "verifiedName": "CP-1 Premium Silk Ampoule",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-019.json",
+        "sha256": "b2c45dd35b83a66ed7678a8ea8d8ab9a8c93b9a9037dd33798f5dfec505fe3db",
+        "basis": {
+          "brand": "CP-1",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact leave-in silk hair serum Russian title paired with Premium Silk Ampoule.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004389",
+      "originalName": "Протеиновый шампунь для волос CP-1 100 мл",
+      "graceVariants": [
+        {
+          "id": "gc004389",
+          "label": "100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "CP-1 BC Intense Nourishing Shampoo"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/esthetic-house-proteinovyy-shampun-dlya-volos-100ml-cp-1-bc-intense-nourishing-shampoo/103167459681",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "CP-1",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact protein shampoo100ml family bridge. No Version2.0 assigned because raw does not establish generation.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-019.json",
+      "originalBrand": "CP-1",
+      "provenance": "retailer_english",
+      "verifiedName": "CP-1 BC Intense Nourishing Shampoo",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-019.json",
+        "sha256": "b2c45dd35b83a66ed7678a8ea8d8ab9a8c93b9a9037dd33798f5dfec505fe3db",
+        "basis": {
+          "brand": "CP-1",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact protein shampoo100ml family bridge. No Version2.0 assigned because raw does not establish generation.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

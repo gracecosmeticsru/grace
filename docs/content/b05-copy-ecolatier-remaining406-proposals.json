@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Ecolatier",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 3,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003477",
+      "originalName": "Мицеллярный шампунь для всех типов волос кокос & шелковица Ecolatier 600 мл",
+      "graceVariants": [
+        {
+          "id": "gc003477",
+          "label": "600 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolatier Coconut & Mulberry Micellar Shampoo"
+      },
+      "sourceUrl": "https://globalhealingweb.com/brands/ecolatier",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Ecolatier",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact coconut+mulberry micellar shampoo600ml listed, not400ml conditioner.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-025.json",
+      "originalBrand": "Ecolatier",
+      "provenance": "retailer_english",
+      "verifiedName": "Ecolatier Coconut & Mulberry Micellar Shampoo",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-025.json",
+        "sha256": "081c4c3b5c27740ca3ab0c4bc4c9958b38f824daf6555ac345ff7c9bfa001d19",
+        "basis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact coconut+mulberry micellar shampoo600ml listed, not400ml conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003478",
+      "originalName": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
+      "graceVariants": [
+        {
+          "id": "gc003478",
+          "label": "600 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolatier Aloe Vera & Verbena Micellar Shampoo"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/ecolatier--mitsellyarnyy-shampun-dlya-chuvstvitelnoy-kozhi-golovy-aloe-vera-i-verbena--600-ml/102619797736",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Ecolatier",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Literal translation of verified exact Russian aloe/verbena micellar shampoo sensitive scalp600ml.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-026.json",
+      "originalBrand": "Ecolatier",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Ecolatier Aloe Vera & Verbena Micellar Shampoo",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+        "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39",
+        "basis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of verified exact Russian aloe/verbena micellar shampoo sensitive scalp600ml.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc005289",
+      "originalName": "Шампунь Питательный для сухих волос авокадо&мальва Ecolatier 600 мл",
+      "graceVariants": [
+        {
+          "id": "gc005289",
+          "label": "600 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ecolatier Avocado & Mallow Nourishing Shampoo"
+      },
+      "sourceUrl": "https://market.yandex.ru/category/ecolatier-shampun-avokado-malva",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Ecolatier",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Literal translation of exact nourishing dry-hair avocado/mallow shampoo600ml; not conditioner.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-026.json",
+      "originalBrand": "Ecolatier",
+      "provenance": "translated_verified_russian",
+      "verifiedName": "Ecolatier Avocado & Mallow Nourishing Shampoo",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+        "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39",
+        "basis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of exact nourishing dry-hair avocado/mallow shampoo600ml; not conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

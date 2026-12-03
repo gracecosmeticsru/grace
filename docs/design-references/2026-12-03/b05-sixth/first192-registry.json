@@ -1,0 +1,932 @@
+{
+  "schemaVersion": 1,
+  "status": "FINITE_FIRST_PASS_COMPLETE_PROPOSALS_NOT_APPLIED",
+  "scope": "first192 only of remaining406",
+  "createdAt": "2026-12-03T00:03:07.918Z",
+  "assignment": {
+    "path": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+    "sha256": "75623e24b0b487859a343fa3680a93fd811495f18a99c2a2c375f5e5852cb5ea",
+    "count": 192
+  },
+  "parentAssignment": {
+    "path": ".unlazy/b05-remaining-first-pass/assignment.json",
+    "sha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+    "count": 406
+  },
+  "excludedTail": {
+    "path": ".unlazy/b05-remaining-first-pass/tail214-assignment.json",
+    "sha256": "63109840716cde6df9a613cd7f11eb3141ab25b15472cfdf408655242cd55f88",
+    "count": 214,
+    "overlap": 0
+  },
+  "reserved180Overlap": 0,
+  "previousProposalsOverlap": 0,
+  "counts": {
+    "total": 192,
+    "verified": 143,
+    "pending": 49,
+    "newEnglish": 96,
+    "newRussian": 47,
+    "applied": 0,
+    "brandFiles": 81
+  },
+  "provenance": {
+    "official_english": 21,
+    "translated_verified_russian": 22,
+    "retailer_english": 48,
+    "localized_ru_description": 47,
+    "regional_brand_english": 5
+  },
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "historicalProposalComparison": {
+    "count": 42,
+    "changed": [
+      {
+        "path": "docs/content/b05-copy-patrick-ta-proposals.json",
+        "before": "a5b27d36990703317fbd75022a3695a7fc1b175439380343752b220019776372",
+        "now": "cad57fd00625c0ae8dc4595d34dfb5bddbaf5d0d56aa98287fb18c281ab2b772"
+      }
+    ]
+  },
+  "dom": {
+    "path": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+    "sha256": "7104ac1514bccd754c6af165db7041ed9d38f91acef0fc38ec50b0525714e25a",
+    "summary": {
+      "products": 47,
+      "variants": 252,
+      "checks": 504,
+      "failures": []
+    },
+    "sourceStable": true,
+    "limitation": "Actual-font isolated DOM preflight, not merged-site acceptance."
+  },
+  "evidenceFiles": [
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-001.json",
+      "sha256": "9b8d6d184ba06da163d7f637caf31791b4f1653c0c3203a94543dd0451de5f39"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-004.json",
+      "sha256": "7212f7eb5b2a58d75fd93eb5f1ca9f08e3dcb37c6d643bb93feb0a9cc5f7e0ee"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-003.json",
+      "sha256": "7089b1f5d3ef24c907c79e72993c4b54e9944792bc0cb7c08ea7bcfbdea1c043"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-040.json",
+      "sha256": "9a07aa3f334b62e84ee324380cc621d7dca0e4ea11ee831c6075703c2f4cd6be"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-007.json",
+      "sha256": "e068279f7a67509beed3cd77b96425168657acc28952e0e718dcd98e0afeb4ab"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-042.json",
+      "sha256": "2617fe5fa70495a37c1a52e0a3572c72f81eadac421d8f88e6280ccb4ffcaf8d"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+      "sha256": "ce38737ea34c9220a3e46a9a1c25f67d2f53ab14ae87ac31b158456e39b862ad"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-008a.json",
+      "sha256": "ed9e8370cbeba6bf90c0c9c6bf9e7720fb1c653764d9a6c437211cd1fbf6d371"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-013.json",
+      "sha256": "0f75af5a7aa466cc847b192e8d8a6937bc24badaa54ab3802f826031641537ec"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-008b.json",
+      "sha256": "c32a6102bd207da93c91481c1b5d17bd273061c70116f1693bee3b92f6b67e22"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-010a.json",
+      "sha256": "eb0b2b35501c7edfa4ece4a0bc5d0cd4bbe71125fcb0a4209faab4f7ef326d60"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-011d.json",
+      "sha256": "f08f8e17e433a56336f137189e469a1b9e8b8b5f221f422cc13910935e1c30b9"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-011b.json",
+      "sha256": "afb739fa662be35cdc5db7d0f0e205d5cae40d100a159c75e0a411f386435c2c"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-005.json",
+      "sha256": "f1572a8155877f83de85d8764c9b9805b411a6e73c6320fcfa2be8cbabfaa0ce"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-restored-011c.json",
+      "sha256": "2d99622c618d1126cfd5ab6ad63419277b8e12257e6660e2cbeaa97f5c05d3db"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-014.json",
+      "sha256": "39706feb2c024afc9323a2aad96e0d03f17e884af4b61104a9c7b4c4d1f28be0"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-016.json",
+      "sha256": "31f727a8a430dcf04d3b9f40c25bf276ae55c1648fdd5b5cc54f9db4c257351f"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-018.json",
+      "sha256": "27691538394e789ab7fd4efb64ad6ef0371bd4834946db0dab9d30147c2232f1"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-019.json",
+      "sha256": "b2c45dd35b83a66ed7678a8ea8d8ab9a8c93b9a9037dd33798f5dfec505fe3db"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-039.json",
+      "sha256": "998b18d46f9ae1f21f52b589f2f9d957e38a213d543732f1bbd395c30f3afe86"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-020.json",
+      "sha256": "edb625b9b325aec7b63f135bd5bd7eb1fb0f8e651250c2fe7d0cfc6d6948ebec"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-024.json",
+      "sha256": "73edcce1b476a1e2ace174b534a01c65c1486f0d386559faa2e15fdd6429e40b"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-022.json",
+      "sha256": "ffabd85ef72b37d8c690c7b13bd1d91faf434c4fbc5bb4448c4b4d946a71014d"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-021.json",
+      "sha256": "e98a475cc22dc952d79cfac304c0c2d23e56b6ba87926a21b8a34be298462600"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-023.json",
+      "sha256": "ef16a11af9d4e80d2532319ead6f1e48817cd3dab938cdb52e2d2edf8b632163"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-027.json",
+      "sha256": "41b89329d7cd8a58d984122a50e612bee02a1911ea519711feccf0f98f45b3da"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-025.json",
+      "sha256": "081c4c3b5c27740ca3ab0c4bc4c9958b38f824daf6555ac345ff7c9bfa001d19"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+      "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-028.json",
+      "sha256": "1e6d35c06dc5348098cf197d14152ed5e7d4648d99ca0e649b051433330890ae"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-033.json",
+      "sha256": "dac691dc20c8c3fb1f4edc57e9279e8b6f15f849afce0b50a13230317b2af21d"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-029.json",
+      "sha256": "d040fc0c762ec62bc31c171d2c18ff1262b888f05ebbc89af1e9ef223f040e37"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-030.json",
+      "sha256": "7ba0ff3692b008df44992196106c25aff3d7ea91698b88760fdf2d53b551e8f3"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-031.json",
+      "sha256": "cb8906d630b4574063bfe082716255bf6cce9bd3ff013dff0c8448a33bf3615d"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-044-fenty-shades.json",
+      "sha256": "493fc3e4840b0932953004365f326ce21ed3cc38b7301bedfe9a4bba9dcef6fa"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-032.json",
+      "sha256": "d0d7d53a1543b844c9e59d94f759fb785101e4a375fab27366c2847c6359f780"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-034.json",
+      "sha256": "fab81d4140a9d849bc63f125f05feb156be8f2f61dc68d29f2140ae40f501f8f"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-035.json",
+      "sha256": "3a02f245bd0335b7be70f356a4f04b4c6ca856a612243e839ebd66fb6ed80d5c"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/issuer-certificates-primary-evidence.json",
+      "sha256": "84074ed64a692b787341081512ad06835722948338fdd56f4b9aaa4197a094fe"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-036.json",
+      "sha256": "6b29471ddec265c1706b3ab3e56e1bfe32f8f4d9b77b27aa5c94e6b98c93e59c"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7"
+    },
+    {
+      "path": ".unlazy/b05-remaining-first-pass/web-037.json",
+      "sha256": "6fd6c6af01d1d51b9edbf1b6f84b7ba1c82e5a114fe9c3683bdec17068729e78"
+    }
+  ],
+  "files": [
+    {
+      "path": "docs/content/b05-copy-3w-clinic-remaining406-proposals.json",
+      "brand": "3W Clinic",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "8ef869aa3219f09c1f88d5b9720505bc7909e6de83daa91c993fa64554bf6c65"
+    },
+    {
+      "path": "docs/content/b05-copy-cafe-krasoty-remaining406-proposals.json",
+      "brand": "Кафе Красоты",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "0b504bef9db9296f66a174956a5c32a196b7ad6bae053307e2674589bbb0a9f7"
+    },
+    {
+      "path": "docs/content/b05-copy-mustaeva-remaining406-proposals.json",
+      "brand": "Мастерская Олеси Мустаевой",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "0df951f4f7d73944a925c9047900e6ec2505f94ca178fabbf066207bc85b7f42"
+    },
+    {
+      "path": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json",
+      "brand": "A.G.E.STOP",
+      "records": 2,
+      "verified": 0,
+      "pending": 2,
+      "sha256": "35300ae8694df2aa4dc70a387667e95fc047836576743c60020d713fde70b7f0"
+    },
+    {
+      "path": "docs/content/b05-copy-a-h-c-remaining406-proposals.json",
+      "brand": "A.H.C",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "86ea8c24018071f73ce6e9f81820241423592a4b1b2100f2bfea0b16d7641d59"
+    },
+    {
+      "path": "docs/content/b05-copy-a-pieu-remaining406-proposals.json",
+      "brand": "A'Pieu",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "10385b53d7d57c8dc85521371f9fce180c9eb131f1d003aa5d90c647406e7895"
+    },
+    {
+      "path": "docs/content/b05-copy-alexandre-j-remaining406-proposals.json",
+      "brand": "Alexandre.J",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "75984faec09595463ea09c19b617881b816585a344223c7a79c8b26b03f561fb"
+    },
+    {
+      "path": "docs/content/b05-copy-allies-of-skin-remaining406-proposals.json",
+      "brand": "Allies of Skin",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "8e7180107dae6691034f4987190cd7f58d8e0d65ae751e8e700f1569b4dea72c"
+    },
+    {
+      "path": "docs/content/b05-copy-alvin-d-or-remaining406-proposals.json",
+      "brand": "Alvin D'or",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "57a26ab2bea3fb295062de8fc3486cb762ea8fea05e258b09dabec51b6b73c9d"
+    },
+    {
+      "path": "docs/content/b05-copy-amouage-remaining406-proposals.json",
+      "brand": "Amouage",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "6a51086c6d3099a47753cb9dfaa657d54e8849a90deb1c05ea6c16d14fc31155"
+    },
+    {
+      "path": "docs/content/b05-copy-anua-remaining406-proposals.json",
+      "brand": "Anua",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "1af8abfef1fc3a10913f714b4b9ace1e8944cb9ea6e83f98af2e93da0a1ff20c"
+    },
+    {
+      "path": "docs/content/b05-copy-art-visage-remaining406-proposals.json",
+      "brand": "Art-Visage",
+      "records": 4,
+      "verified": 4,
+      "pending": 0,
+      "sha256": "d6da6fff26b623b71cd11369f82201ddc424a531bc9ae5eda399d8e3284926b4"
+    },
+    {
+      "path": "docs/content/b05-copy-axis-y-remaining406-proposals.json",
+      "brand": "AXIS-Y",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "93537d64958b6b8eb613cf6dc57312638094042350fdb517d79af119b9764463"
+    },
+    {
+      "path": "docs/content/b05-copy-banila-co-remaining406-proposals.json",
+      "brand": "Banila Co",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "e7cbb2f3b816f4a8021919073f11b43d5b2fb68f96a8b1aca7957c82cc7672b8"
+    },
+    {
+      "path": "docs/content/b05-copy-batiste-remaining406-proposals.json",
+      "brand": "Batiste",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "37d7aa58ddfee2820ea3dbb38e80ae87111447298e79bbdea75f7eb7600ce5d1"
+    },
+    {
+      "path": "docs/content/b05-copy-beauterica-remaining406-proposals.json",
+      "brand": "Beauterica",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "9e4bbbaf23eeee7e3ed91dd6958bed6603c70b86883c9ebf759fbf458d736aea"
+    },
+    {
+      "path": "docs/content/b05-copy-beauugreen-remaining406-proposals.json",
+      "brand": "BeauuGreen",
+      "records": 3,
+      "verified": 3,
+      "pending": 0,
+      "sha256": "c9199c42783408762336f305eb2707a2f6a2ac38f773111990175a72886cc213"
+    },
+    {
+      "path": "docs/content/b05-copy-belor-design-remaining406-proposals.json",
+      "brand": "Belor Design",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "30a0e9d3e3cd2881bf6780e7b21a834b799076173732788a7d77da728fea0e1e"
+    },
+    {
+      "path": "docs/content/b05-copy-bielenda-remaining406-proposals.json",
+      "brand": "Bielenda",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "bbe34af9374dd12d329e0024a73c0bb872564e68a389725349f62b0c9b7d1b10"
+    },
+    {
+      "path": "docs/content/b05-copy-bio-world-remaining406-proposals.json",
+      "brand": "Bio World",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "e8b8fbb47d365b33a45354521620095e32c1fb1f72172996e5bf832383d50962"
+    },
+    {
+      "path": "docs/content/b05-copy-bioaqua-remaining406-proposals.json",
+      "brand": "Bioaqua",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "31ac0d0ee5ec855b5f20ad993f90250dd704db8f905ca728eccd9b55362e0ec8"
+    },
+    {
+      "path": "docs/content/b05-copy-biodance-remaining406-proposals.json",
+      "brand": "Biodance",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "3dddb5b5b3c320963d46d33c1d6daa86e1963d9aebbeaa56d1b4694b989fcd22"
+    },
+    {
+      "path": "docs/content/b05-copy-biomatrix-remaining406-proposals.json",
+      "brand": "BIOMATRIX",
+      "records": 4,
+      "verified": 4,
+      "pending": 0,
+      "sha256": "1d87f07d73b5ac6c8411a05c706ef4ea1f16b00788cd41846eda705f45a0c035"
+    },
+    {
+      "path": "docs/content/b05-copy-black-rice-remaining406-proposals.json",
+      "brand": "Black Rice",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "43dfa25c8084f5f976c3c78020befb8ac373c193b08ea42f8c16cc98a06c166d"
+    },
+    {
+      "path": "docs/content/b05-copy-blithe-remaining406-proposals.json",
+      "brand": "Blithe",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "f35a671ba650ed135692dd9937826225a21995c6b026493e5a125637a01e7d9e"
+    },
+    {
+      "path": "docs/content/b05-copy-bliv-u-remaining406-proposals.json",
+      "brand": "BLIV:U",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "3e0a9212a3c07d46541dcb606b1b07c45eb73fdd63e0e65e3a08aa3cbce072a5"
+    },
+    {
+      "path": "docs/content/b05-copy-boadicea-the-victorious-remaining406-proposals.json",
+      "brand": "Boadicea the Victorious",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "f34291ae42e6f6f363f55aee7f199a439f3e579fc4e330660420f4f0f409861b"
+    },
+    {
+      "path": "docs/content/b05-copy-bvlgari-remaining406-proposals.json",
+      "brand": "Bvlgari",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "72909c82531b59f68cdd25546e72d09f136955a32eda77d6d5cb3aa51708cfe6"
+    },
+    {
+      "path": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json",
+      "brand": "By Wishtrend",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "6836a6542e242001a253536cfeaa062f2d3c524f24ba02c51a5e542419f0fb8f"
+    },
+    {
+      "path": "docs/content/b05-copy-byredo-remaining406-proposals.json",
+      "brand": "Byredo",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "4faa15f305ffb7a7e0b7db0f17c43e5c89722c5c4f7691b44cbc6e2838e2eead"
+    },
+    {
+      "path": "docs/content/b05-copy-cafe-mimi-remaining406-proposals.json",
+      "brand": "Cafe Mimi",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "a364af0754884e37944a96ab29ef7cee3b4fc0b941b9faa36997bb431e90ddfc"
+    },
+    {
+      "path": "docs/content/b05-copy-camillen-60-remaining406-proposals.json",
+      "brand": "Camillen 60",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "76e659f48669f330d041c22c74f5a9cd66440547e77de983055b4c33e5de8e39"
+    },
+    {
+      "path": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json",
+      "brand": "Capelli Dorati",
+      "records": 3,
+      "verified": 1,
+      "pending": 2,
+      "sha256": "43fc20a97d1de5c14572719a2af3476eb3583e5b16125b536be03cc78fee1d5f"
+    },
+    {
+      "path": "docs/content/b05-copy-chanel-remaining406-proposals.json",
+      "brand": "Chanel",
+      "records": 5,
+      "verified": 4,
+      "pending": 1,
+      "sha256": "b2973c489f8c1c07a489cc7e3614c0c96479cc0c30474f6c7a77c75eff90c6eb"
+    },
+    {
+      "path": "docs/content/b05-copy-chanlanya-remaining406-proposals.json",
+      "brand": "Chanlanya",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "4964369d69b094bd46e56d8db8c598ddc465f1e95f08419c47963bd8e7ca0f2b"
+    },
+    {
+      "path": "docs/content/b05-copy-chichodo-remaining406-proposals.json",
+      "brand": "CHICHODO",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "53ccad5f87cd2a3555d12c68cda1045dbcc62105344eb5e34da75d02296d34d4"
+    },
+    {
+      "path": "docs/content/b05-copy-chloe-remaining406-proposals.json",
+      "brand": "Chloé",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "eb9d6e7274ed64074b2486040b11c461ee25413ebfc8a8c50249682c9429b6bb"
+    },
+    {
+      "path": "docs/content/b05-copy-chopard-remaining406-proposals.json",
+      "brand": "Chopard",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "73c64091f17de2f684db9180ea3c9ca28bbf2507a68694fe8e15832fbae87b27"
+    },
+    {
+      "path": "docs/content/b05-copy-ciracle-remaining406-proposals.json",
+      "brand": "Ciracle",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "71b8391aa33f9945026d49ffb764220344f1394e3e9fd95b76f41b5d6c1c95fa"
+    },
+    {
+      "path": "docs/content/b05-copy-clinique-remaining406-proposals.json",
+      "brand": "Clinique",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "1ae2bde68adb3f4cc9a698a1807fce9eaf30f6bd5c8e8f6cc1c67fcd0684cf5b"
+    },
+    {
+      "path": "docs/content/b05-copy-clive-christian-remaining406-proposals.json",
+      "brand": "Clive Christian",
+      "records": 4,
+      "verified": 3,
+      "pending": 1,
+      "sha256": "cfe44149144a725b6b579f74c2ee8d98b2e0d7b10286a508dedd39e61334d515"
+    },
+    {
+      "path": "docs/content/b05-copy-cosrx-remaining406-proposals.json",
+      "brand": "COSRX",
+      "records": 5,
+      "verified": 2,
+      "pending": 3,
+      "sha256": "d09f391151b866843660b6e9be287697f9766cae3acbbac9b19bde42e375b38a"
+    },
+    {
+      "path": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+      "brand": "CP-1",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "b9870df2b94c667b08db65cf5bb7a98c21b23c454d92465a00c31019c54c87bb"
+    },
+    {
+      "path": "docs/content/b05-copy-creed-remaining406-proposals.json",
+      "brand": "Creed",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "2eb161f48484d9e094c25507fb9b09b70aa31ae979456b00db0f891fee77cda9"
+    },
+    {
+      "path": "docs/content/b05-copy-current-state-remaining406-proposals.json",
+      "brand": "Current State",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "c6a044a9d355adcb314ed3f10095dca42414c2f5821cf567772871dc39e3e724"
+    },
+    {
+      "path": "docs/content/b05-copy-ddk-remaining406-proposals.json",
+      "brand": "DDK",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "697c6ca762ceb530df6211a49ef3b262e4e6ef8157498a60368fa8404c44d3d0"
+    },
+    {
+      "path": "docs/content/b05-copy-deoproce-remaining406-proposals.json",
+      "brand": "Deoproce",
+      "records": 2,
+      "verified": 1,
+      "pending": 1,
+      "sha256": "db7f2c22f254d15a0c28dc3ba65ba1372c1079c6463283446ee49fbd3edcf10c"
+    },
+    {
+      "path": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json",
+      "brand": "DoDo Girl",
+      "records": 2,
+      "verified": 0,
+      "pending": 2,
+      "sha256": "7ef6479118e3b96cefadfa98e05cb9029ed847b0bef08d7979d752e8a5b650c4"
+    },
+    {
+      "path": "docs/content/b05-copy-dolce-gabbana-remaining406-proposals.json",
+      "brand": "Dolce & Gabbana",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "35107c20665fda65916a0c0e345bbeaf7790cab6a5cc046c18f44c58e482f20f"
+    },
+    {
+      "path": "docs/content/b05-copy-dr-althea-remaining406-proposals.json",
+      "brand": "Dr. Althea",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "c611a936ee02fe332136b9e799c6ceaf1f5e1312ba7ff1c259259c56b10b27d7"
+    },
+    {
+      "path": "docs/content/b05-copy-dr-jart-remaining406-proposals.json",
+      "brand": "Dr. Jart+",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "011e60ec74eba9886f349078839bb285342e300445ae76b8f1d22f7f8a7c1533"
+    },
+    {
+      "path": "docs/content/b05-copy-dr-g-remaining406-proposals.json",
+      "brand": "Dr.G",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "777155d79093cbe1c08e6e0cc50c7959cd36f8bc96cad4b6f0fb64d23c0bfc7e"
+    },
+    {
+      "path": "docs/content/b05-copy-dr-j-remaining406-proposals.json",
+      "brand": "DR.J",
+      "records": 2,
+      "verified": 0,
+      "pending": 2,
+      "sha256": "29f184ed378364a15b0dc1ce2f412867137230ee7662d5a207552dfa671b0563"
+    },
+    {
+      "path": "docs/content/b05-copy-dreamworks-remaining406-proposals.json",
+      "brand": "Dreamworks",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "6597e9ac0dd244aa4ccb241779a93c65ff65d7cab8a1aa3f8dc8f4a0b821cc86"
+    },
+    {
+      "path": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+      "brand": "Ecolatier",
+      "records": 3,
+      "verified": 3,
+      "pending": 0,
+      "sha256": "76b62ebbb95af54fb674106272e266d92b82d6a01d74fd2f68d639d1aedb9c53"
+    },
+    {
+      "path": "docs/content/b05-copy-embrace-remaining406-proposals.json",
+      "brand": "Embrace",
+      "records": 4,
+      "verified": 2,
+      "pending": 2,
+      "sha256": "7f98c3834ab167c089f6a8174ef7fe39c9f71b3b370490d9e7625e24536a665c"
+    },
+    {
+      "path": "docs/content/b05-copy-enough-remaining406-proposals.json",
+      "brand": "Enough",
+      "records": 3,
+      "verified": 0,
+      "pending": 3,
+      "sha256": "f0147fa981360dbfc2e5838dc7f91135c74446c3fe40ecafdb830e44d1022d57"
+    },
+    {
+      "path": "docs/content/b05-copy-eo-laboratorie-remaining406-proposals.json",
+      "brand": "EO Laboratorie",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "0f07dfa3c2f4e6641786a6858213a11bab65f941dcf1b6f3a049c2e5704be103"
+    },
+    {
+      "path": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json",
+      "brand": "Escentric Molecules",
+      "records": 6,
+      "verified": 6,
+      "pending": 0,
+      "sha256": "dac7529c47232ef8fe09285e526b787cb807b5baad596eacfe22c25d8d3fac08"
+    },
+    {
+      "path": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json",
+      "brand": "Essential Parfums",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "e4f5b715f0dd8bacb5497b817a3778459e61b21e659c1f5f35994d094b002f10"
+    },
+    {
+      "path": "docs/content/b05-copy-estrade-remaining406-proposals.json",
+      "brand": "Estrade",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "a3061cf1f50fbb0a58308ce8956004ed81cc3c41bcafca58d506c0f589562844"
+    },
+    {
+      "path": "docs/content/b05-copy-etude-house-remaining406-proposals.json",
+      "brand": "Etude House",
+      "records": 4,
+      "verified": 4,
+      "pending": 0,
+      "sha256": "854b0bd4ee743d516608872d150528fc5af6c703f2251d324641b39fa8f3e175"
+    },
+    {
+      "path": "docs/content/b05-copy-eva-remaining406-proposals.json",
+      "brand": "EVA",
+      "records": 3,
+      "verified": 3,
+      "pending": 0,
+      "sha256": "76ddd5b98582463f8fcac007cc3b7b555733fa9bda7f6afdd6b4959eec6e2488"
+    },
+    {
+      "path": "docs/content/b05-copy-eva-mosaic-remaining406-proposals.json",
+      "brand": "Eva Mosaic",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "d1b7ecb1651586c7c4361506f2ffa006ed2b2b2bcf836152e673cb2a15ece7e5"
+    },
+    {
+      "path": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json",
+      "brand": "Ex Nihilo",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "f77d419e40da61a031110743958444c1ef587104d6a13350356230e49f2e61d8"
+    },
+    {
+      "path": "docs/content/b05-copy-expigment-remaining406-proposals.json",
+      "brand": "Expigment",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "3dadecb61237724c1cf4b40861fae1b8ee5fd8b0c96dbc377ca014499c1be09f"
+    },
+    {
+      "path": "docs/content/b05-copy-farres-remaining406-proposals.json",
+      "brand": "Farres",
+      "records": 4,
+      "verified": 0,
+      "pending": 4,
+      "sha256": "a7a44821b4d73bbef882b52fc388e2367777cd6915f15f042423e146ae6625c6"
+    },
+    {
+      "path": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json",
+      "brand": "Fenty Beauty",
+      "records": 4,
+      "verified": 2,
+      "pending": 2,
+      "sha256": "a16dc3e3d8eaf664bb405094783ee369fe5fd8d87d67debbe6f46f4419097113"
+    },
+    {
+      "path": "docs/content/b05-copy-foreo-remaining406-proposals.json",
+      "brand": "Foreo",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "7e26e426fd34bb09c7c1d20fbd40810926319d5a604f9380d2302d6d8f041c7d"
+    },
+    {
+      "path": "docs/content/b05-copy-gangster-remaining406-proposals.json",
+      "brand": "Gangster",
+      "records": 1,
+      "verified": 0,
+      "pending": 1,
+      "sha256": "ae6efe74235f0d682ffcd4f72b25b8ceb0e2b267206f28feb3c2e49a4e618cae"
+    },
+    {
+      "path": "docs/content/b05-copy-genosys-remaining406-proposals.json",
+      "brand": "Genosys",
+      "records": 3,
+      "verified": 3,
+      "pending": 0,
+      "sha256": "573050a2058fbeab4628359a886f8c9027bcb7e51dd10accf220a7e03f68196e"
+    },
+    {
+      "path": "docs/content/b05-copy-genyum-remaining406-proposals.json",
+      "brand": "Genyum",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "51c393d1b0c47d591cf48d0cafa8d2664313dcb1e3352884b5752bf36b22ee52"
+    },
+    {
+      "path": "docs/content/b05-copy-giardini-di-toscana-remaining406-proposals.json",
+      "brand": "Giardini di Toscana",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "01fda772d5af89d8776bc9c93aa5857a600e143eaf4d7daaf12138ef028bb865"
+    },
+    {
+      "path": "docs/content/b05-copy-giorgio-armani-remaining406-proposals.json",
+      "brand": "Giorgio Armani",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "4986acdb2fd18508c8db29036a04efcb32c5695808b7ac7999cea9b12084147c"
+    },
+    {
+      "path": "docs/content/b05-copy-givenchy-remaining406-proposals.json",
+      "brand": "Givenchy",
+      "records": 3,
+      "verified": 2,
+      "pending": 1,
+      "sha256": "2f7c8a0859158b204f037d618e1de6415fdd0d5f9c7ff9a3347c506911d9f1e0"
+    },
+    {
+      "path": "docs/content/b05-copy-golden-rose-remaining406-proposals.json",
+      "brand": "Golden Rose",
+      "records": 3,
+      "verified": 1,
+      "pending": 2,
+      "sha256": "d9b48e858d3968bb9470e48412850ec82919076fdc7f92aed07145760e34d322"
+    },
+    {
+      "path": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json",
+      "brand": "Grace Cosmetics",
+      "records": 4,
+      "verified": 4,
+      "pending": 0,
+      "sha256": "346fe1c710be066854596d06272c9a13f5317e29163e385b91b7828588d98995"
+    },
+    {
+      "path": "docs/content/b05-copy-grace-day-remaining406-proposals.json",
+      "brand": "Grace Day",
+      "records": 1,
+      "verified": 1,
+      "pending": 0,
+      "sha256": "607fd4678ae9ab09c590d04685087eda0fe83912ccd330358ee7a07e09966eec"
+    },
+    {
+      "path": "docs/content/b05-copy-gucci-remaining406-proposals.json",
+      "brand": "Gucci",
+      "records": 5,
+      "verified": 5,
+      "pending": 0,
+      "sha256": "36efb215c8d7e75d4b88d0973578f99e040e0dba2116259d3b1cbe5db4263fc9"
+    },
+    {
+      "path": "docs/content/b05-copy-guerlain-remaining406-proposals.json",
+      "brand": "Guerlain",
+      "records": 2,
+      "verified": 2,
+      "pending": 0,
+      "sha256": "ab134ffb58ea43f75f670682fa1ff64162687d0c34e1e40fc30ed1e4848e1328"
+    },
+    {
+      "path": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json",
+      "brand": "Habibi Natural",
+      "records": 4,
+      "verified": 4,
+      "pending": 0,
+      "sha256": "60fe18796932efd03da0cc0c8c7aebb517832f8c2df76f7e03d95b30f8860cfc"
+    }
+  ],
+  "limitations": [
+    "Only names/descriptions proposed; no source product, variant, size, formula, photograph, price, stock or runtime writes.",
+    "Pending identities require stated package/model/label facts; no repeated research started.",
+    "7 pending records have explicitly unavailable historical captures; no unverified copy proposed.",
+    "Grace own gift certificates use issuer catalog literal translation, explicitly approved; denominations retained."
+  ],
+  "readbackValidation": {
+    "pass": true,
+    "records": 192,
+    "unique": 192,
+    "reservedCount": 180,
+    "counts": {
+      "verified": 143,
+      "pending": 49,
+      "ru": 47,
+      "en": 96
+    },
+    "pendingMissingCaptureCount": 7
+  },
+  "revisions": [
+    {
+      "at": "2026-12-03T00:15:57.636Z",
+      "reason": "Preserve confirmed shade202 from the original name and official shade chart; no formula, raw variant or A9 status change.",
+      "before": "Art-Visage Long-Lasting Foundation",
+      "after": "Art-Visage Long-Lasting Foundation 202",
+      "sourceUrl": "https://art-visage.ru/product/av_cover_face",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "exactEvidence": "202 — светло-бежевый",
+      "notApplied": true,
+      "productId": "gc000204",
+      "proposal": "docs/content/b05-copy-art-visage-remaining406-proposals.json",
+      "previousProposalSha256": "4dafe3718cf470b9577c7d4aa4cbb0f6c96b4ef11caadf210f668c750131393a",
+      "proposalSha256": "d6da6fff26b623b71cd11369f82201ddc424a531bc9ae5eda399d8e3284926b4",
+      "previousRegistrySha256": "91279ce5edc46fb362df27d223974211904f72cd4f0a51700c2ecfed52b06107",
+      "previousDecisionsSha256": "0e3be1f1c7bdabfdda192e0a41458d4161e2b0089198eab557bcd514f291bc1c",
+      "currentDecisionsSha256": "d7be9adf7e36deb340675294fa5bd0d260d3b4c733e25d76f753dce98ddf2773",
+      "countsUnchanged": true,
+      "ruDomEvidenceUnchanged": "Existing47-RU/504-check report remains historical evidence for unchanged RU texts. This EN-only shade correction is not a new whole-site QA."
+    }
+  ]
+}

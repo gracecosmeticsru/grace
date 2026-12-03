@@ -4,18 +4,18 @@
   "status": "APPLIED_PENDING_INDEPENDENT_DOM",
   "createdAt": "2026-12-02T21:09:48.937Z",
   "summary": {
-    "reviewed": 1793,
-    "changed": 1788,
+    "reviewed": 1800,
+    "changed": 1795,
     "unchanged": 5,
     "initialEstimateProducts": 1843,
-    "overlapWithMissingInventory": 730,
-    "missingFieldVerified": 1056,
-    "initialEstimateRemaining": 50,
-    "deferredReviewed": 50,
+    "overlapWithMissingInventory": 737,
+    "missingFieldVerified": 1199,
+    "initialEstimateRemaining": 43,
+    "deferredReviewed": 43,
     "totalReviewedIncludingDeferred": 1843,
-    "supplementalOutsideInitialEstimate": 107,
-    "allShortenedIncludingSupplemental": 1895,
-    "supplementalDeferred": 12,
+    "supplementalOutsideInitialEstimate": 108,
+    "allShortenedIncludingSupplemental": 1903,
+    "supplementalDeferred": 11,
     "supplementalReviewed": 119
   },
   "baselineHashes": {
@@ -8090,29 +8090,62 @@
       "productId": "gc000204",
       "originalName": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
       "originalRu": "Устойчивый тональный крем светло-бежевый",
-      "shortRu": "Светло-бежевый тональный крем",
+      "shortRu": "Тональный крем 202",
       "type": "Тональный крем",
-      "keyFeature": "светло-бежевый оттенок",
-      "reason": "Сохранён тип средства и прямо названная область применения либо ключевой признак; убраны второстепенные уточнения и повторы.",
+      "keyFeature": "точный номер оттенка202",
+      "reason": "Shade202 was preserved in full English DOM/ARIA but clipped visually at320px after the full English name was filled. Keep shade visibly alongside product type in RU. Full light-beige descriptor stays in original accessible name/PDP; no shade substitution.",
       "source": "existing_catalog_russian_name",
       "beforeRu": null,
-      "fitstatus": "CANVAS_PASS_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_TARGETED_SITE_QA",
       "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "method": "Isolated DOM with actual loaded card Montserrat500; pending targeted real-card recheck.",
         "variants": 1,
-        "maxLines": 2,
+        "maxLines": 1,
         "widths": [
-          156.328125,
-          130
+          130,
+          156.328125
         ],
         "fontSizes": [
-          14,
-          11
+          11,
+          14
         ]
       },
       "proposal": "docs/content/b05-ru-shortcopy-batch01.json",
       "applied": true,
-      "beforeCopyExists": false
+      "beforeCopyExists": false,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 1,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Тональный крем 202",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 1,
+            "text": "Тональный крем 202",
+            "wordSplits": []
+          }
+        ]
+      },
+      "correctionHistory": [
+        {
+          "at": "2026-12-03T00:33:17.029Z",
+          "beforeShortRu": "Светло-бежевый тональный крем",
+          "afterShortRu": "Тональный крем 202",
+          "reason": "Shade202 was preserved in full English DOM/ARIA but clipped visually at320px after the full English name was filled. Keep shade visibly alongside product type in RU. Full light-beige descriptor stays in original accessible name/PDP; no shade substitution.",
+          "artifact": "docs/content/b05-sixth-visible202-correction.json",
+          "previousSnapshot": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5"
+        }
+      ],
+      "status": "APPLIED_PENDING_TARGETED_SITE_QA"
     },
     "gc000207": {
       "productId": "gc000207",
@@ -85709,10 +85742,591 @@
       },
       "beforeCopyExists": true,
       "appliedAt": "2026-12-03T00:02:05.314Z"
+    },
+    "gc003433": {
+      "productId": "gc003433",
+      "originalName": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой 150 г",
+      "originalRu": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой",
+      "shortRu": "Глина гассул для лица",
+      "beforeRu": null,
+      "englishAtDraft": "",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара",
+      "reason": "Сохранён тип/область применения; отличительный признак «Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 1,
+            "text": "Глина гассул для лица",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Глина гассул для лица",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.519Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-mustaeva-remaining406-proposals.json",
+        "sourceUrl": "https://4fresh.ru/upload/files/4fresh-guides/4fresh-guide_summer-17.pdf#page=33",
+        "provenance": "translated_verified_russian",
+        "english": "Masterskaya Olesi Mustaevoi Moroccan Ghassoul Clay",
+        "identityBasis": {
+          "brand": "Мастерская Олеси Мустаевой",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Confirmed Russian title Глина Гассул марокканская translated literally; original brand retained, not an asserted official English title.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z"
+      },
+      "previousShortRu": "Марокканская глина гассул",
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc005307": {
+      "productId": "gc005307",
+      "originalName": "Энзимная пенка для умывания с зелёным чаем By Wishtrend 140 мл",
+      "originalRu": "Энзимная пенка для умывания с зелёным чаем",
+      "shortRu": "Энзимная пенка для умывания",
+      "beforeRu": null,
+      "englishAtDraft": "By Wishtrend",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "энзимный тип и умывание; зелёный чай требует сохранения при неполном EN",
+      "reason": "Сохранён тип/область применения; отличительный признак «энзимный тип и умывание; зелёный чай требует сохранения при неполном EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Энзимная пенка для умывания",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Энзимная пенка для умывания",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.525Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json",
+        "sourceUrl": "https://bywishtrend.com/collections/all-products",
+        "provenance": "official_english",
+        "english": "By Wishtrend Green Tea & Enzyme Milky Foaming Wash",
+        "identityBasis": {
+          "brand": "By Wishtrend",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact green tea enzyme foaming wash, not the powder wash.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z"
+      },
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003652": {
+      "productId": "gc003652",
+      "originalName": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
+      "originalRu": "Несмываемая шёлковая сыворотка для волос",
+      "shortRu": "Несмываемая сыворотка",
+      "beforeRu": null,
+      "englishAtDraft": "CP-1",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "шёлковая; волосы",
+      "reason": "Область волос сохранена; шёлковый тип нельзя убирать при EN только CP-1. Короткий вариант отложен до полного подтверждённого EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Несмываемая сыворотка",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Несмываемая сыворотка",
+            "wordSplits": []
+          }
+        ]
+      },
+      "fitRevision": "Natural wording after actual DOM overflow; no CSS truncation.",
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+        "sourceUrl": "https://drjartshop.ru/shop/nesmyvaemaya-shyolkovaya-syvorotka-dlya-volos-cp-1-premium-silk-ampoule/",
+        "provenance": "retailer_english_with_translated_verified_russian_descriptor",
+        "english": "CP-1 Premium Silk Ampoule Hair Serum",
+        "identityBasis": {
+          "brand": "CP-1",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact leave-in silk hair serum Russian title paired with Premium Silk Ampoule.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z",
+        "translationRevision": {
+          "file": "docs/content/b05-sixth-translation-revisions.json",
+          "productId": "gc003652",
+          "proposalValue": "CP-1 Premium Silk Ampoule",
+          "value": "CP-1 Premium Silk Ampoule Hair Serum",
+          "reason": "Keep source hair application beside the complete retailer core name while RU preserves leave-in. Hair Serum is a literal verified Russian type descriptor, not claimed as part of the verbatim manufacturer title."
+        }
+      },
+      "previousShortRu": "Сыворотка для волос",
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "reviewConcernResolved": "Keep source hair application beside the complete retailer core name while RU preserves leave-in. Hair Serum is a literal verified Russian type descriptor, not claimed as part of the verbatim manufacturer title.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003477": {
+      "productId": "gc003477",
+      "originalName": "Мицеллярный шампунь для всех типов волос кокос & шелковица Ecolatier 600 мл",
+      "originalRu": "Мицеллярный шампунь для всех типов волос кокос & шелковица",
+      "shortRu": "Мицеллярный шампунь",
+      "beforeRu": null,
+      "englishAtDraft": "Ecolatier",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "кокос и шелковица; EN только бренд",
+      "reason": "Сохранён тип/область применения; отличительный признак «кокос и шелковица; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мицеллярный шампунь",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мицеллярный шампунь",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://globalhealingweb.com/brands/ecolatier",
+        "provenance": "retailer_english",
+        "english": "Ecolatier Coconut & Mulberry Micellar Shampoo",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact coconut+mulberry micellar shampoo600ml listed, not400ml conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003478": {
+      "productId": "gc003478",
+      "originalName": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
+      "originalRu": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена",
+      "shortRu": "Мицеллярный шампунь",
+      "beforeRu": null,
+      "englishAtDraft": "Ecolatier",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "алоэ вера и вербена; чувствительная кожа головы; EN только бренд",
+      "reason": "Сохранён тип/область применения; отличительный признак «алоэ вера и вербена; чувствительная кожа головы; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Мицеллярный шампунь",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Мицеллярный шампунь",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://market.yandex.ru/card/ecolatier--mitsellyarnyy-shampun-dlya-chuvstvitelnoy-kozhi-golovy-aloe-vera-i-verbena--600-ml/102619797736",
+        "provenance": "translated_verified_russian",
+        "english": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of verified exact Russian aloe/verbena micellar shampoo sensitive scalp600ml.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z",
+        "translationRevision": {
+          "file": "docs/content/b05-sixth-translation-revisions.json",
+          "productId": "gc003478",
+          "proposalValue": "Ecolatier Aloe Vera & Verbena Micellar Shampoo",
+          "value": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+          "reason": "Keep source sensitive-scalp purpose in the pair while short RU fits two lines; this is a literal verified Russian translation, not a quoted official English title."
+        }
+      },
+      "reviewConcern": "Current complete EN retains Aloe Vera & Verbena identity but not explicitly the source sensitive-scalp purpose. Hold RU until root resolves this semantic concern.",
+      "previousShortRu": "Мицеллярный шампунь",
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "reviewConcernResolved": "Keep source sensitive-scalp purpose in the pair while short RU fits two lines; this is a literal verified Russian translation, not a quoted official English title.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc005289": {
+      "productId": "gc005289",
+      "originalName": "Шампунь Питательный для сухих волос авокадо&мальва Ecolatier 600 мл",
+      "originalRu": "Шампунь Питательный для сухих волос авокадо&мальва",
+      "shortRu": "Шампунь для сухих волос",
+      "beforeRu": null,
+      "englishAtDraft": "Ecolatier",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять",
+      "reason": "Сохранён тип/область применения; отличительный признак «сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Шампунь для сухих волос",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Шампунь для сухих волос",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.525Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://market.yandex.ru/category/ecolatier-shampun-avokado-malva",
+        "provenance": "translated_verified_russian",
+        "english": "Ecolatier Avocado & Mallow Nourishing Shampoo",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of exact nourishing dry-hair avocado/mallow shampoo600ml; not conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003577": {
+      "productId": "gc003577",
+      "originalName": "Набор для волос для восстановления в путешествие Embrace",
+      "originalRu": "Набор для волос для восстановления в путешествие",
+      "shortRu": "Дорожный набор для волос",
+      "beforeRu": null,
+      "englishAtDraft": "Embrace",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "восстановление; дорожный формат; EN только бренд",
+      "reason": "Сохранён тип/область применения; отличительный признак «восстановление; дорожный формат; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "fit": {
+        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+        "variants": 1,
+        "maxLines": 2,
+        "widths": [
+          156.328125,
+          130
+        ],
+        "fontSizes": [
+          14,
+          11
+        ]
+      },
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Дорожный набор для волос",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Дорожный набор для волос",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T22:39:48.520Z",
+      "outsideInitialEstimate": false,
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-embrace-remaining406-proposals.json",
+        "sourceUrl": "https://visagehall.ru/catalog/ukhod/professionalnyy-ukhod/filter/tip_aromata-is-d25c9754-3b24-11ec-a1b1-3cecef80c85f/apply/",
+        "provenance": "retailer_english",
+        "english": "Embrace Hair Revival Travel Kit",
+        "identityBasis": {
+          "brand": "Embrace",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact hair recovery travel kit Russian/English bridge, distinct from Boost.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
     }
   },
   "rollback": "Restore each prior ru from beforeRu; when null, delete only ru. Keep current en and all other fields. Delete an empty copy entry only when no fields remain. Never replace the whole map with an older snapshot after later merges.",
-  "updatedAt": "2026-12-03T00:02:05.330Z",
+  "updatedAt": "2026-12-03T00:33:17.029Z",
   "deferredRecords": {
     "gc002105": {
       "productId": "gc002105",
@@ -86490,174 +87104,6 @@
       "applied": false,
       "heldAt": "2026-12-02T22:39:48.516Z"
     },
-    "gc003433": {
-      "productId": "gc003433",
-      "originalName": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой 150 г",
-      "originalRu": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой",
-      "shortRu": "Марокканская глина гассул",
-      "beforeRu": null,
-      "englishAtDraft": "",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара",
-      "reason": "Сохранён тип/область применения; отличительный признак «Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Марокканская глина гассул",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Марокканская глина гассул",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.519Z"
-    },
-    "gc003477": {
-      "productId": "gc003477",
-      "originalName": "Мицеллярный шампунь для всех типов волос кокос & шелковица Ecolatier 600 мл",
-      "originalRu": "Мицеллярный шампунь для всех типов волос кокос & шелковица",
-      "shortRu": "Мицеллярный шампунь",
-      "beforeRu": null,
-      "englishAtDraft": "Ecolatier",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "кокос и шелковица; EN только бренд",
-      "reason": "Сохранён тип/область применения; отличительный признак «кокос и шелковица; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Мицеллярный шампунь",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Мицеллярный шампунь",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.520Z"
-    },
-    "gc003478": {
-      "productId": "gc003478",
-      "originalName": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
-      "originalRu": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена",
-      "shortRu": "Мицеллярный шампунь",
-      "beforeRu": null,
-      "englishAtDraft": "Ecolatier",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "алоэ вера и вербена; чувствительная кожа головы; EN только бренд",
-      "reason": "Сохранён тип/область применения; отличительный признак «алоэ вера и вербена; чувствительная кожа головы; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Мицеллярный шампунь",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Мицеллярный шампунь",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.520Z"
-    },
     "gc003557": {
       "productId": "gc003557",
       "originalName": "Набор маска масло дымка для волос и масло для губ Gisou",
@@ -86703,62 +87149,6 @@
             "fontSize": 14,
             "lines": 2,
             "text": "Набор для волос и губ",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.520Z"
-    },
-    "gc003577": {
-      "productId": "gc003577",
-      "originalName": "Набор для волос для восстановления в путешествие Embrace",
-      "originalRu": "Набор для волос для восстановления в путешествие",
-      "shortRu": "Дорожный набор для волос",
-      "beforeRu": null,
-      "englishAtDraft": "Embrace",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "восстановление; дорожный формат; EN только бренд",
-      "reason": "Сохранён тип/область применения; отличительный признак «восстановление; дорожный формат; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Дорожный набор для волос",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Дорожный набор для волос",
             "wordSplits": []
           }
         ]
@@ -86932,63 +87322,6 @@
           }
         ]
       },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.520Z"
-    },
-    "gc003652": {
-      "productId": "gc003652",
-      "originalName": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
-      "originalRu": "Несмываемая шёлковая сыворотка для волос",
-      "shortRu": "Сыворотка для волос",
-      "beforeRu": null,
-      "englishAtDraft": "CP-1",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "шёлковая; волосы",
-      "reason": "Область волос сохранена; шёлковый тип нельзя убирать при EN только CP-1. Короткий вариант отложен до полного подтверждённого EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 1,
-            "text": "Сыворотка для волос",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Сыворотка для волос",
-            "wordSplits": []
-          }
-        ]
-      },
-      "fitRevision": "Natural wording after actual DOM overflow; no CSS truncation.",
       "dependencyType": "VERIFIED_FULL_EN",
       "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
       "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
@@ -87943,62 +88276,6 @@
       "applied": false,
       "heldAt": "2026-12-02T22:39:48.525Z"
     },
-    "gc005289": {
-      "productId": "gc005289",
-      "originalName": "Шампунь Питательный для сухих волос авокадо&мальва Ecolatier 600 мл",
-      "originalRu": "Шампунь Питательный для сухих волос авокадо&мальва",
-      "shortRu": "Шампунь для сухих волос",
-      "beforeRu": null,
-      "englishAtDraft": "Ecolatier",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять",
-      "reason": "Сохранён тип/область применения; отличительный признак «сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Шампунь для сухих волос",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Шампунь для сухих волос",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.525Z"
-    },
     "gc005298": {
       "productId": "gc005298",
       "originalName": "Щетка для сухого массажа. Натуральный кактус. Без ручки",
@@ -88156,62 +88433,6 @@
             "fontSize": 14,
             "lines": 2,
             "text": "Щётка для сухого массажа",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
-      "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T22:39:48.525Z"
-    },
-    "gc005307": {
-      "productId": "gc005307",
-      "originalName": "Энзимная пенка для умывания с зелёным чаем By Wishtrend 140 мл",
-      "originalRu": "Энзимная пенка для умывания с зелёным чаем",
-      "shortRu": "Энзимная пенка для умывания",
-      "beforeRu": null,
-      "englishAtDraft": "By Wishtrend",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "энзимный тип и умывание; зелёный чай требует сохранения при неполном EN",
-      "reason": "Сохранён тип/область применения; отличительный признак «энзимный тип и умывание; зелёный чай требует сохранения при неполном EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
-      "manualPairReview": true,
-      "fit": {
-        "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
-        "variants": 1,
-        "maxLines": 2,
-        "widths": [
-          156.328125,
-          130
-        ],
-        "fontSizes": [
-          14,
-          11
-        ]
-      },
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Энзимная пенка для умывания",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Энзимная пенка для умывания",
             "wordSplits": []
           }
         ]
@@ -90118,6 +90339,574 @@
         "resolvedAt": "2026-12-03T00:01:08.082Z"
       },
       "resolvedAt": "2026-12-03T00:02:05.314Z"
+    },
+    "gc003433": {
+      "previous": {
+        "productId": "gc003433",
+        "originalName": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой 150 г",
+        "originalRu": "Глина Гассул марокканская маска для лица Мастерская Олеси Мустаевой",
+        "shortRu": "Марокканская глина гассул",
+        "beforeRu": null,
+        "englishAtDraft": "",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара",
+        "reason": "Сохранён тип/область применения; отличительный признак «Мастерская Олеси Мустаевой; Гассул; в текущей EN нет бренда и товара» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Марокканская глина гассул",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Марокканская глина гассул",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.519Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-mustaeva-remaining406-proposals.json",
+        "sourceUrl": "https://4fresh.ru/upload/files/4fresh-guides/4fresh-guide_summer-17.pdf#page=33",
+        "provenance": "translated_verified_russian",
+        "english": "Masterskaya Olesi Mustaevoi Moroccan Ghassoul Clay",
+        "identityBasis": {
+          "brand": "Мастерская Олеси Мустаевой",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Confirmed Russian title Глина Гассул марокканская translated literally; original brand retained, not an asserted official English title.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc005307": {
+      "previous": {
+        "productId": "gc005307",
+        "originalName": "Энзимная пенка для умывания с зелёным чаем By Wishtrend 140 мл",
+        "originalRu": "Энзимная пенка для умывания с зелёным чаем",
+        "shortRu": "Энзимная пенка для умывания",
+        "beforeRu": null,
+        "englishAtDraft": "By Wishtrend",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "энзимный тип и умывание; зелёный чай требует сохранения при неполном EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «энзимный тип и умывание; зелёный чай требует сохранения при неполном EN» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Энзимная пенка для умывания",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Энзимная пенка для умывания",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.525Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json",
+        "sourceUrl": "https://bywishtrend.com/collections/all-products",
+        "provenance": "official_english",
+        "english": "By Wishtrend Green Tea & Enzyme Milky Foaming Wash",
+        "identityBasis": {
+          "brand": "By Wishtrend",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact green tea enzyme foaming wash, not the powder wash.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003652": {
+      "previous": {
+        "productId": "gc003652",
+        "originalName": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
+        "originalRu": "Несмываемая шёлковая сыворотка для волос",
+        "shortRu": "Сыворотка для волос",
+        "beforeRu": null,
+        "englishAtDraft": "CP-1",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "шёлковая; волосы",
+        "reason": "Область волос сохранена; шёлковый тип нельзя убирать при EN только CP-1. Короткий вариант отложен до полного подтверждённого EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 1,
+              "text": "Сыворотка для волос",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Сыворотка для волос",
+              "wordSplits": []
+            }
+          ]
+        },
+        "fitRevision": "Natural wording after actual DOM overflow; no CSS truncation.",
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.520Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+        "sourceUrl": "https://drjartshop.ru/shop/nesmyvaemaya-shyolkovaya-syvorotka-dlya-volos-cp-1-premium-silk-ampoule/",
+        "provenance": "retailer_english_with_translated_verified_russian_descriptor",
+        "english": "CP-1 Premium Silk Ampoule Hair Serum",
+        "identityBasis": {
+          "brand": "CP-1",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact leave-in silk hair serum Russian title paired with Premium Silk Ampoule.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.689Z",
+        "translationRevision": {
+          "file": "docs/content/b05-sixth-translation-revisions.json",
+          "productId": "gc003652",
+          "proposalValue": "CP-1 Premium Silk Ampoule",
+          "value": "CP-1 Premium Silk Ampoule Hair Serum",
+          "reason": "Keep source hair application beside the complete retailer core name while RU preserves leave-in. Hair Serum is a literal verified Russian type descriptor, not claimed as part of the verbatim manufacturer title."
+        }
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003477": {
+      "previous": {
+        "productId": "gc003477",
+        "originalName": "Мицеллярный шампунь для всех типов волос кокос & шелковица Ecolatier 600 мл",
+        "originalRu": "Мицеллярный шампунь для всех типов волос кокос & шелковица",
+        "shortRu": "Мицеллярный шампунь",
+        "beforeRu": null,
+        "englishAtDraft": "Ecolatier",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "кокос и шелковица; EN только бренд",
+        "reason": "Сохранён тип/область применения; отличительный признак «кокос и шелковица; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Мицеллярный шампунь",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Мицеллярный шампунь",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.520Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://globalhealingweb.com/brands/ecolatier",
+        "provenance": "retailer_english",
+        "english": "Ecolatier Coconut & Mulberry Micellar Shampoo",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact coconut+mulberry micellar shampoo600ml listed, not400ml conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003478": {
+      "previous": {
+        "productId": "gc003478",
+        "originalName": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
+        "originalRu": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена",
+        "shortRu": "Мицеллярный шампунь",
+        "beforeRu": null,
+        "englishAtDraft": "Ecolatier",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "алоэ вера и вербена; чувствительная кожа головы; EN только бренд",
+        "reason": "Сохранён тип/область применения; отличительный признак «алоэ вера и вербена; чувствительная кожа головы; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Мицеллярный шампунь",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Мицеллярный шампунь",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.520Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://market.yandex.ru/card/ecolatier--mitsellyarnyy-shampun-dlya-chuvstvitelnoy-kozhi-golovy-aloe-vera-i-verbena--600-ml/102619797736",
+        "provenance": "translated_verified_russian",
+        "english": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of verified exact Russian aloe/verbena micellar shampoo sensitive scalp600ml.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z",
+        "translationRevision": {
+          "file": "docs/content/b05-sixth-translation-revisions.json",
+          "productId": "gc003478",
+          "proposalValue": "Ecolatier Aloe Vera & Verbena Micellar Shampoo",
+          "value": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+          "reason": "Keep source sensitive-scalp purpose in the pair while short RU fits two lines; this is a literal verified Russian translation, not a quoted official English title."
+        }
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc005289": {
+      "previous": {
+        "productId": "gc005289",
+        "originalName": "Шампунь Питательный для сухих волос авокадо&мальва Ecolatier 600 мл",
+        "originalRu": "Шампунь Питательный для сухих волос авокадо&мальва",
+        "shortRu": "Шампунь для сухих волос",
+        "beforeRu": null,
+        "englishAtDraft": "Ecolatier",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять",
+        "reason": "Сохранён тип/область применения; отличительный признак «сухие волосы, авокадо и мальва не сохранены полным EN; до его подтверждения не применять» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Шампунь для сухих волос",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Шампунь для сухих волос",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.525Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "sourceUrl": "https://market.yandex.ru/category/ecolatier-shampun-avokado-malva",
+        "provenance": "translated_verified_russian",
+        "english": "Ecolatier Avocado & Mallow Nourishing Shampoo",
+        "identityBasis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of exact nourishing dry-hair avocado/mallow shampoo600ml; not conditioner.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch06.json",
+        "previousReason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
+    },
+    "gc003577": {
+      "previous": {
+        "productId": "gc003577",
+        "originalName": "Набор для волос для восстановления в путешествие Embrace",
+        "originalRu": "Набор для волос для восстановления в путешествие",
+        "shortRu": "Дорожный набор для волос",
+        "beforeRu": null,
+        "englishAtDraft": "Embrace",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "восстановление; дорожный формат; EN только бренд",
+        "reason": "Сохранён тип/область применения; отличительный признак «восстановление; дорожный формат; EN только бренд» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "CANVAS_AND_ISOLATED_DOM_PASS_PENDING_SITE_QA",
+        "manualPairReview": true,
+        "fit": {
+          "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+          "variants": 1,
+          "maxLines": 2,
+          "widths": [
+            156.328125,
+            130
+          ],
+          "fontSizes": [
+            14,
+            11
+          ]
+        },
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Дорожный набор для волос",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Дорожный набор для волос",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T22:39:48.520Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-embrace-remaining406-proposals.json",
+        "sourceUrl": "https://visagehall.ru/catalog/ukhod/professionalnyy-ukhod/filter/tip_aromata-is-d25c9754-3b24-11ec-a1b1-3cecef80c85f/apply/",
+        "provenance": "retailer_english",
+        "english": "Embrace Hair Revival Travel Kit",
+        "identityBasis": {
+          "brand": "Embrace",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact hair recovery travel kit Russian/English bridge, distinct from Boost.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-batch05.json",
+        "previousReason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "ORIGINAL1843",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
     }
   },
   "supplementalRecords": {
@@ -96835,6 +97624,105 @@
       },
       "beforeCopyExists": true,
       "appliedAt": "2026-12-03T00:02:05.314Z"
+    },
+    "parent-0085": {
+      "productId": "parent-0085",
+      "originalName": "Румяна рассыпчатые 4 в Givenchy 1",
+      "originalRu": "Румяна рассыпчатые 4 в · Mousseline Lilas",
+      "shortRu": "Румяна 4 в 1",
+      "beforeRu": null,
+      "englishAtDraft": "Givenchy 1",
+      "source": "existing_catalog_russian_name",
+      "sourceFeature": "текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются",
+      "reason": "Сохранён тип/область применения; отличительный признак «текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+      "identityPreservation": "DEFER_EN",
+      "mergeReadiness": "ROOT_SEMANTIC_APPROVED_PENDING_DOM",
+      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+      "manualPairReview": true,
+      "domPreflight": {
+        "status": "PASS_PENDING_MERGED_SITE_QA",
+        "maxLines": 2,
+        "measurements": [
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Румяна 4 в 1 · Mousseline Lilas",
+            "wordSplits": []
+          },
+          {
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "lines": 2,
+            "text": "Румяна 4 в 1 · Taffetas Rose",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Румяна 4 в 1 · Mousseline Lilas",
+            "wordSplits": []
+          },
+          {
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "lines": 2,
+            "text": "Румяна 4 в 1 · Taffetas Rose",
+            "wordSplits": []
+          }
+        ]
+      },
+      "dependencyType": "VERIFIED_FULL_EN",
+      "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+      "fit": {
+        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+        "variants": 2,
+        "maxLines": 2,
+        "widths": [
+          130,
+          156.328125
+        ],
+        "fontSizes": [
+          11,
+          14
+        ]
+      },
+      "outsideInitialEstimate": true,
+      "proposal": "docs/content/b05-ru-sixth-resolved-dependencies.json",
+      "status": "APPLIED_PENDING_SITE_QA",
+      "applied": true,
+      "heldAt": "2026-12-02T23:17:13.035Z",
+      "resolvedDependency": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-givenchy-remaining406-proposals.json",
+        "sourceUrl": "https://www.givenchybeauty.com/gb/p/prisme-libre-blush-P080564.html",
+        "provenance": "official_english",
+        "english": "Givenchy Prisme Libre Blush",
+        "identityBasis": {
+          "brand": "Givenchy",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact loose four-colour blush, Mousseline Lilas and Taffetas Rose supported in official collection; existing variants preserved.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "SUPPLEMENTAL119",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "previousShortRu": "Румяна",
+      "numericPreservationNote": "Source malformed 4 в Givenchy 1 is the 4-in-1 presentation, not shade 1. Complete named shades are retained by the unchanged formatter.",
+      "additionalReview": ".unlazy/b05-remaining-first-pass/two-card-number-review.json",
+      "rootReview": "Accepted type/purpose with preflight gate; sensitive-scalp purpose must stay in RU or explicitly translated EN.",
+      "beforeCopyExists": true,
+      "appliedAt": "2026-12-03T00:22:59.657Z"
     }
   },
   "supplementalDeferredRecords": {
@@ -97460,79 +98348,6 @@
       "applied": false,
       "heldAt": "2026-12-02T23:17:13.035Z"
     },
-    "parent-0085": {
-      "productId": "parent-0085",
-      "originalName": "Румяна рассыпчатые 4 в Givenchy 1",
-      "originalRu": "Румяна рассыпчатые 4 в · Mousseline Lilas",
-      "shortRu": "Румяна",
-      "beforeRu": null,
-      "englishAtDraft": "Givenchy 1",
-      "source": "existing_catalog_russian_name",
-      "sourceFeature": "текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются",
-      "reason": "Сохранён тип/область применения; отличительный признак «текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
-      "identityPreservation": "DEFER_EN",
-      "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
-      "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
-      "manualPairReview": true,
-      "domPreflight": {
-        "status": "PASS_PENDING_MERGED_SITE_QA",
-        "maxLines": 2,
-        "measurements": [
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 2,
-            "text": "Румяна · Mousseline Lilas",
-            "wordSplits": []
-          },
-          {
-            "viewport": 320,
-            "width": 130,
-            "fontSize": 11,
-            "lines": 1,
-            "text": "Румяна · Taffetas Rose",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Румяна · Mousseline Lilas",
-            "wordSplits": []
-          },
-          {
-            "viewport": 761,
-            "width": 156.328125,
-            "fontSize": 14,
-            "lines": 2,
-            "text": "Румяна · Taffetas Rose",
-            "wordSplits": []
-          }
-        ]
-      },
-      "dependencyType": "VERIFIED_FULL_EN",
-      "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
-      "fit": {
-        "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
-        "variants": 2,
-        "maxLines": 2,
-        "widths": [
-          130,
-          156.328125
-        ],
-        "fontSizes": [
-          11,
-          14
-        ]
-      },
-      "outsideInitialEstimate": true,
-      "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
-      "status": "DEFER_UNTIL_VERIFIED_EN",
-      "applied": false,
-      "heldAt": "2026-12-02T23:17:13.035Z"
-    },
     "parent-0104": {
       "productId": "parent-0104",
       "originalName": "Кремовый хайлайтер Pixi",
@@ -98091,6 +98906,102 @@
         "resolvedAt": "2026-12-03T00:01:08.082Z"
       },
       "resolvedAt": "2026-12-03T00:02:05.314Z"
+    },
+    "parent-0085": {
+      "previous": {
+        "productId": "parent-0085",
+        "originalName": "Румяна рассыпчатые 4 в Givenchy 1",
+        "originalRu": "Румяна рассыпчатые 4 в · Mousseline Lilas",
+        "shortRu": "Румяна",
+        "beforeRu": null,
+        "englishAtDraft": "Givenchy 1",
+        "source": "existing_catalog_russian_name",
+        "sourceFeature": "текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются",
+        "reason": "Сохранён тип/область применения; отличительный признак «текущий Givenchy1 не сохраняет рассыпчатый тип и точную линию; полные Mousseline Lilas и Taffetas Rose не обрезаются» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "identityPreservation": "DEFER_EN",
+        "mergeReadiness": "DEFER_UNTIL_VERIFIED_EN",
+        "fitstatus": "DOM_PASS_PENDING_MERGED_SITE_QA",
+        "manualPairReview": true,
+        "domPreflight": {
+          "status": "PASS_PENDING_MERGED_SITE_QA",
+          "maxLines": 2,
+          "measurements": [
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 2,
+              "text": "Румяна · Mousseline Lilas",
+              "wordSplits": []
+            },
+            {
+              "viewport": 320,
+              "width": 130,
+              "fontSize": 11,
+              "lines": 1,
+              "text": "Румяна · Taffetas Rose",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Румяна · Mousseline Lilas",
+              "wordSplits": []
+            },
+            {
+              "viewport": 761,
+              "width": 156.328125,
+              "fontSize": 14,
+              "lines": 2,
+              "text": "Румяна · Taffetas Rose",
+              "wordSplits": []
+            }
+          ]
+        },
+        "dependencyType": "VERIFIED_FULL_EN",
+        "dependencyReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "fit": {
+          "method": "Isolated DOM with actual computed CSS and loaded Montserrat500; no final real-route acceptance claim",
+          "variants": 2,
+          "maxLines": 2,
+          "widths": [
+            130,
+            156.328125
+          ],
+          "fontSizes": [
+            11,
+            14
+          ]
+        },
+        "outsideInitialEstimate": true,
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "applied": false,
+        "heldAt": "2026-12-02T23:17:13.035Z"
+      },
+      "resolution": {
+        "kind": "exact_verified_EN_in_same_authorized_package",
+        "sourceProposal": "docs/content/b05-copy-givenchy-remaining406-proposals.json",
+        "sourceUrl": "https://www.givenchybeauty.com/gb/p/prisme-libre-blush-P080564.html",
+        "provenance": "official_english",
+        "english": "Givenchy Prisme Libre Blush",
+        "identityBasis": {
+          "brand": "Givenchy",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact loose four-colour blush, Mousseline Lilas and Taffetas Rose supported in official collection; existing variants preserved.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        },
+        "originalProposal": "docs/content/b05-ru-shortcopy-supplemental118.json",
+        "previousReason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "previousStatus": "DEFER_UNTIL_VERIFIED_EN",
+        "scope": "SUPPLEMENTAL119",
+        "preparedAt": "2026-12-03T00:21:03.690Z"
+      },
+      "resolvedAt": "2026-12-03T00:22:59.657Z"
     }
   }
 }

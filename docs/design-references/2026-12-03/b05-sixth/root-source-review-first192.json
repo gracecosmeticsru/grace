@@ -1,0 +1,23 @@
+{
+  "status": "FIRST192_FINAL_PROPOSALS_REVIEWED_UNAPPLIED",
+  "reviewedAt": "2026-12-03",
+  "pairsRead": 192,
+  "finalRegistrySha256":"90e976610d4fadf48cef36dce3b993e897679bd09399799e1c9b7e669d81cb99",
+  "rootStructuralCheck":{"count":192,"unique":192,"verified":143,"pending":49,"proposalHashesMatch":true,"rawNamesMatch":true,"noAlreadySetCopyField":true,"failures":[]},
+  "scope": "First192 ordered working decisions, through Habibi Natural gc002841. All19 revised fragrance RU pairs read, selected official evidence checked. Art-Visage202 correction independently rerun through actual formatter; no shade number loss remains. Givenchy4-in-1 is a product feature, not shade1; apply its existing A13 RU correction together with the verified EN. This is not a finished406 proposal package.",
+  "checks": [
+    {"id":"parent-0154","result":"PASS_OFFICIAL_SHADE_FAMILY","source":"https://fentybeauty.com/en-gm/collections/mothers-day-gift-guide/products/gloss-bomb-stix-high-shine-gloss-stick-shimmering-fu-y","evidence":"Root opened official variant selector: original Fenty Glow and Is it Fu$$y have separate Gloss Bomb Stix links and ingredient grouping from Shimmering variants. Raw Grace shades and generic family name retained; no Shimmer added."},
+    {"ids":["perf-0042","perf-0043","perf-0044","perf-0055","perf-0118","perf-0119"],"result":"PASS_OFFICIAL_RU_NOTE_SAMPLE","source":"https://www.escentric.com/en-eu/blogs/news/the-line-up","evidence":"Root opened exact sections: M01+Mandarin citrus, M02 mineral amber, M05 warm woodiness, M01+Iris iris, E01 orris, E02 amber. Notes support short RU descriptions without certifying physical formula or concentration."},
+    {"ids":["perf-0031","perf-0033"],"result":"PASS_OFFICIAL_RU_NOTE_SAMPLE","source":"https://us.clivechristian.com/gifts","evidence":"Root opened entries for E Cashmere Musk with musk and Matsukita with mate tea; matching source entry checked separately from adjacent products."},
+    {"id":"gc003433","result":"PASS_OFFICIAL_BRAND_WORD_ELEMENT","source":"https://ised-isde.canada.ca/cipo/trademark-search/pdf/2096328?lang=eng","evidence":"Root opened CIPO record2096328; trademark description and Index headings explicitly name MASTERSKAYA OLESI MUSTAEVOI, distinct from owner name. Product name remains translated_verified_russian, not official English."},
+    {"id":"gc003289","result":"PASS_RETAILER_NAME_BRIDGE","source":"https://aidaparfum.ru/glavnaya/product/3491621909","evidence":"Opened retailer title directly pairs the exact Russian cleansing-foam label and130ml context with A'Pieu Madecassoside Cleansing Foam. Name correspondence only; no therapeutic claim or physical SKU certification."},
+    {"ids":["gc003693","gc005307","gc005311"],"result":"OFFICIAL_NAMES_PRESENT_IDENTITY_LIMITS_RETAINED","source":"https://bywishtrend.com/collections/all-products","evidence":"Official listing separately names Vitamin A-mazing Bakuchiol Night Cream, Green Tea & Enzyme Milky Foaming Wash and Green Tea & Enzyme Powder Wash. Researcher asked to preserve retinol/retinal and generation limitations, not assert formula equality."}
+  ],
+  "reviewRequests": [
+    {"id":"gc003678","issue":"Generic Fenty overnight face mask75ml does not establish exact Dew N Plump75g model. Researcher moved to pending with no copy; root accepted this correction."},
+    {"scope":"19 revised fragrance RU","issue":"All before/after pairs read. Informative supported note/family replaces tautological description. Selective official source checks recorded; no claim of independent full source re-audit."},
+    {"id":"gc003433","issue":"Verify any official Latin brand spelling; otherwise retain original Cyrillic brand and record exception, never invent a different brand."},
+    {"scope":"all verified EN rows","issue":"Final proposals need explicit consistent provenance, sourceKind, sourceMethod, URL, identityBasis and evidence. Working decisions are not final registry rows."}
+  ],
+  "limits": ["Only the cited sources were independently opened. Other first192 pairs were compared to raw names and researcher decisions, not fully re-researched.","No working decision is counted as applied content."]
+}

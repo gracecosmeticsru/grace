@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Creed",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 2,
+    "verified": 2,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0034",
+      "originalName": "Creed AVENTUS edp WOMAN",
+      "graceVariants": [
+        {
+          "id": "perf-0034-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0034-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0034-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0034-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0034-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0034-69670907",
+          "label": "Флакон 75 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с розой"
+      },
+      "sourceUrl": "https://www.creedfragrance.com/p/aventus-for-her/12870031/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Creed",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Aventus For Her perfume, official Bulgarian rose. No candle evidence used.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-039.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.creedfragrance.com/c/summer-fragrances/?pageNumber=1",
+          "previousIdentityBasis": "Exact Aventus For Her and Silver Mountain Water perfume names, distinct from candles/washes; original EDP labels unchanged."
+        }
+      ],
+      "originalBrand": "Creed",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с розой",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0034-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-69670907",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0034-69670907",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с розой",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-039.json",
+        "sha256": "998b18d46f9ae1f21f52b589f2f9d957e38a213d543732f1bbd395c30f3afe86",
+        "basis": {
+          "brand": "Creed",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Aventus For Her perfume, official Bulgarian rose. No candle evidence used.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0035",
+      "originalName": "Creed SILVER MOUNTAIN WATER edp MAN",
+      "graceVariants": [
+        {
+          "id": "perf-0035-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0035-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0035-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0035-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0035-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0035-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0035-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с чаем"
+      },
+      "sourceUrl": "https://www.creedfragrance.com/c/musk-perfumes/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Creed",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official Silver Mountain Water paragraph explicitly central tea note; not Aventus adjacent pineapple.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-019.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.creedfragrance.com/c/summer-fragrances/?pageNumber=1",
+          "previousIdentityBasis": "Exact Aventus For Her and Silver Mountain Water perfume names, distinct from candles/washes; original EDP labels unchanged."
+        }
+      ],
+      "originalBrand": "Creed",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с чаем",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0035-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0035-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с чаем",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-019.json",
+        "sha256": "b2c45dd35b83a66ed7678a8ea8d8ab9a8c93b9a9037dd33798f5dfec505fe3db",
+        "basis": {
+          "brand": "Creed",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Official Silver Mountain Water paragraph explicitly central tea note; not Aventus adjacent pineapple.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

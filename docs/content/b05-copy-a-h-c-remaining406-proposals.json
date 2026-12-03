@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "A.H.C",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 1,
+    "verified": 0,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc002318",
+      "originalName": "Антивозрастной крем для век с эффектом лифтинга A.H.C",
+      "graceVariants": [
+        {
+          "id": "gc002318",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://m.integration.vs.market.yandex.net/category/kremy-dlya-glaz-ahc",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "identityBasis": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-004.json",
+      "pendingReason": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it.",
+      "originalBrand": "A.H.C",
+      "provenance": "unresolved",
+      "before": {
+        "ru": "Лифтинг-крем для век"
+      },
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-004.json",
+        "sha256": "7212f7eb5b2a58d75fd93eb5f1ca9f08e3dcb37c6d643bb93feb0a9cc5f7e0ee",
+        "basis": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it."
+      }
+    }
+  ]
+}

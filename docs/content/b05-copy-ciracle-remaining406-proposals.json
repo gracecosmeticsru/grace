@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Ciracle",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 2,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000590",
+      "originalName": "Салфетки для сужения пор точечное средство для лица Ciracle 1 шт",
+      "graceVariants": [
+        {
+          "id": "gc000590",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ciracle Pore Control Tightening Sheet"
+      },
+      "sourceUrl": "https://market.yandex.ru/offers/ciracle-salfetki-dlia-suzheniia-por-osvetliaiushchie-pore-control-tightening-sheet-40-sht/5855496871",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Ciracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact pore tightening sheet title; Grace single sheet not changed to40pack.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+      "originalBrand": "Ciracle",
+      "provenance": "retailer_english",
+      "verifiedName": "Ciracle Pore Control Tightening Sheet",
+      "before": {
+        "ru": "Салфетки для сужения пор"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+        "sha256": "ce38737ea34c9220a3e46a9a1c25f67d2f53ab14ae87ac31b158456e39b862ad",
+        "basis": {
+          "brand": "Ciracle",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact pore tightening sheet title; Grace single sheet not changed to40pack.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc000591",
+      "originalName": "Точечное средство для лица Ciracle 35 шт",
+      "graceVariants": [
+        {
+          "id": "gc000591",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://cosmetix.com.ua/lico/blackhead/ciracle-pore-control-blackhead-off-sheet",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+      "pendingReason": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode.",
+      "originalBrand": "Ciracle",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+        "sha256": "ce38737ea34c9220a3e46a9a1c25f67d2f53ab14ae87ac31b158456e39b862ad",
+        "basis": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode."
+      }
+    },
+    {
+      "productId": "gc000592",
+      "originalName": "Салфетки для удаления черных точек точечное средство для лица Ciracle 1 шт",
+      "graceVariants": [
+        {
+          "id": "gc000592",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Ciracle Pore Control Blackhead Off Sheet"
+      },
+      "sourceUrl": "https://cosmetix.com.ua/lico/blackhead/ciracle-pore-control-blackhead-off-sheet",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Ciracle",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact blackhead removing sheet title; Grace single sheet preserved not substituted35pack.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+      "originalBrand": "Ciracle",
+      "provenance": "retailer_english",
+      "verifiedName": "Ciracle Pore Control Blackhead Off Sheet",
+      "before": {
+        "ru": "Салфетки от чёрных точек"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-015-extracts.json",
+        "sha256": "ce38737ea34c9220a3e46a9a1c25f67d2f53ab14ae87ac31b158456e39b862ad",
+        "basis": {
+          "brand": "Ciracle",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact blackhead removing sheet title; Grace single sheet preserved not substituted35pack.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

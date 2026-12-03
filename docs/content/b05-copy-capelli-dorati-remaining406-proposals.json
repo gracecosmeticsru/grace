@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Capelli Dorati",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 1,
+    "pending": 2,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000529",
+      "originalName": "Кондиционер Capelli Dorati 200 мл",
+      "graceVariants": [
+        {
+          "id": "gc000529",
+          "label": "200мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://capellidorati.com/shop",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "evidenceFile": null,
+      "pendingReason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "originalBrand": "Capelli Dorati",
+      "provenance": "unresolved",
+      "unavailableHistoricalEvidence": ".unlazy/b05-remaining-first-pass/web-012.json",
+      "evidenceStatus": "Historical search capture unavailable; pending identity remains unproven, no copy proposed.",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": null
+    },
+    {
+      "productId": "gc000530",
+      "originalName": "Молочко для волос несмываемый уход для волос Capelli Dorati 200 мл",
+      "graceVariants": [
+        {
+          "id": "gc000530",
+          "label": "200мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Capelli Dorati Latte Nutriente"
+      },
+      "sourceUrl": "https://t.me/s/trendybox_ru/1830",
+      "sourceKind": "retailer_social_catalog",
+      "sourceMethod": "web_open_find",
+      "identityBasis": {
+        "brand": "Capelli Dorati",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer lists exact historical Latte Nutriente hair milk200ml. Official shop confirms milk family; do not assign revised Numero Uno presentation.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-011c.json",
+      "originalBrand": "Capelli Dorati",
+      "provenance": "retailer_english",
+      "verifiedName": "Capelli Dorati Latte Nutriente",
+      "sourceNameLanguage": "it",
+      "englishMethod": "Preserve attested Latin-script Italian product name in English display field; not a new official English translation.",
+      "before": {
+        "ru": "Несмываемое молочко для волос"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-011c.json",
+        "sha256": "2d99622c618d1126cfd5ab6ad63419277b8e12257e6660e2cbeaa97f5c05d3db",
+        "basis": {
+          "brand": "Capelli Dorati",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer lists exact historical Latte Nutriente hair milk200ml. Official shop confirms milk family; do not assign revised Numero Uno presentation.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc000531",
+      "originalName": "Шампунь Capelli Dorati 300 мл",
+      "graceVariants": [
+        {
+          "id": "gc000531",
+          "label": "300мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://capellidorati.com/shop",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "evidenceFile": null,
+      "pendingReason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+      "originalBrand": "Capelli Dorati",
+      "provenance": "unresolved",
+      "unavailableHistoricalEvidence": ".unlazy/b05-remaining-first-pass/web-012.json",
+      "evidenceStatus": "Historical search capture unavailable; pending identity remains unproven, no copy proposed.",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": null
+    }
+  ]
+}

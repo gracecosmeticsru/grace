@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Gucci",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 5,
+    "verified": 5,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc002501",
+      "originalName": "Бронзер для лица 01 Gucci",
+      "graceVariants": [
+        {
+          "id": "gc002501",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gucci Poudre De Beauté Éclat Soleil 01"
+      },
+      "sourceUrl": "https://www.gucci.com/be/fr/pr/beauty/beauty-makeup/01-poudre-de-beaute-eclat-soleil-powder-p-6249759PBR20001",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Gucci",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Official face bronzer exact shade01, regular edition; do not infer newer Glow or blush01.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-038.json",
+      "originalBrand": "Gucci",
+      "provenance": "official_english",
+      "verifiedName": "Gucci Poudre De Beauté Éclat Soleil 01",
+      "sourceNameLanguage": "fr",
+      "englishMethod": "Preserve official Latin-script French product name in English display field, shade01 unchanged.",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-038.json",
+        "sha256": "cb67c2a1268ecf194adb206a842fae14a0fe94306e76115cd6ce83379b784bd7",
+        "basis": {
+          "brand": "Gucci",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Official face bronzer exact shade01, regular edition; do not infer newer Glow or blush01.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002502",
+      "originalName": "Бронзер для лица лимитка 01 Gucci",
+      "graceVariants": [
+        {
+          "id": "gc002502",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Gucci Poudre De Beauté Éclat Soleil Limited Edition 01"
+      },
+      "sourceUrl": "https://www.aucklanddutyfree.co.nz/gucci-poudre-de-beaute-eclat-soleil-bronzing-powder-limited-edition-01.html",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Gucci",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Retailer explicitly lists limited-edition bronzing powder01. No holiday year added because raw only says limited edition.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-037.json",
+      "originalBrand": "Gucci",
+      "provenance": "retailer_english",
+      "verifiedName": "Gucci Poudre De Beauté Éclat Soleil Limited Edition 01",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-037.json",
+        "sha256": "6fd6c6af01d1d51b9edbf1b6f84b7ba1c82e5a114fe9c3683bdec17068729e78",
+        "basis": {
+          "brand": "Gucci",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Retailer explicitly lists limited-edition bronzing powder01. No holiday year added because raw only says limited edition.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0057",
+      "originalName": "Gucci Flora Gorgeous Gardenia",
+      "graceVariants": [
+        {
+          "id": "perf-0057-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0057-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0057-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0057-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0057-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0057-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Gucci",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-036.json",
+      "originalBrand": "Gucci",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0057-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0057-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-036.json",
+        "sha256": "6b29471ddec265c1706b3ab3e56e1bfe32f8f4d9b77b27aa5c94e6b98c93e59c",
+        "basis": {
+          "brand": "Gucci",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0058",
+      "originalName": "Gucci Flora Gorgeous Magnolia",
+      "graceVariants": [
+        {
+          "id": "perf-0058-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0058-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0058-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0058-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0058-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0058-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Gucci",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-036.json",
+      "originalBrand": "Gucci",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0058-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0058-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-036.json",
+        "sha256": "6b29471ddec265c1706b3ab3e56e1bfe32f8f4d9b77b27aa5c94e6b98c93e59c",
+        "basis": {
+          "brand": "Gucci",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0059",
+      "originalName": "Gucci Flora Gorgeous Orchid",
+      "graceVariants": [
+        {
+          "id": "perf-0059-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0059-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0059-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0059-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0059-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0059-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Парфюмерная вода"
+      },
+      "sourceUrl": "https://www.gucci.com/us/en/ca/beauty/fragrances-c-beauty-fragrances",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Gucci",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-036.json",
+      "originalBrand": "Gucci",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Парфюмерная вода",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0059-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0059-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Парфюмерная вода",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-036.json",
+        "sha256": "6b29471ddec265c1706b3ab3e56e1bfe32f8f4d9b77b27aa5c94e6b98c93e59c",
+        "basis": {
+          "brand": "Gucci",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact Flora Gorgeous named fragrance in official catalog, ordinary Eau de Parfum distinct from Intense; raw English identity and variants retained.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Fenty Beauty",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 2,
+    "pending": 2,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc003492",
+      "originalName": "Молочко для лица тонер для лица Fenty Beauty 150 мл",
+      "graceVariants": [
+        {
+          "id": "gc003492",
+          "label": "150 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Fenty Beauty Fat Water Hydrating Milky Toner Essence"
+      },
+      "sourceUrl": "https://fentybeauty.com/en-pl/products/fat-water-hydrating-milky-toner-essence-with-hyaluronic-acid-tamarind",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Fenty Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Milky face toner150ml exactly distinguishes Milky Toner Essence from clear Toner Serum. Raw brandFentyBeauty kept; product under FentySkin umbrella.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-031.json",
+      "originalBrand": "Fenty Beauty",
+      "provenance": "official_english",
+      "verifiedName": "Fenty Beauty Fat Water Hydrating Milky Toner Essence",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-031.json",
+        "sha256": "cb8906d630b4574063bfe082716255bf6cce9bd3ff013dff0c8448a33bf3615d",
+        "basis": {
+          "brand": "Fenty Beauty",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Milky face toner150ml exactly distinguishes Milky Toner Essence from clear Toner Serum. Raw brandFentyBeauty kept; product under FentySkin umbrella.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003678",
+      "originalName": "Ночная маска для лица Fenty Beauty 75 мл",
+      "graceVariants": [
+        {
+          "id": "gc003678",
+          "label": "75мл"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://fentybeauty.com/en-lt/products/dew-n-plump-intense-hydration-face-mask",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-031.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent final identity review: generic overnight mask and75ml vs75g do not establish exact model",
+          "previousCopy": {
+            "en": "Fenty Beauty Dew N Plump Intense Hydration Slushie Overnight Face Mask"
+          },
+          "previousDecision": "verified"
+        }
+      ],
+      "pendingReason": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient.",
+      "originalBrand": "Fenty Beauty",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-031.json",
+        "sha256": "cb8906d630b4574063bfe082716255bf6cce9bd3ff013dff0c8448a33bf3615d",
+        "basis": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient."
+      }
+    },
+    {
+      "productId": "parent-0149",
+      "originalName": "Блеск для губ Fenty Beauty",
+      "graceVariants": [
+        {
+          "id": "gc002448",
+          "label": "01 Hot Cherry"
+        },
+        {
+          "id": "gc002449",
+          "label": "03 Glow Heat"
+        },
+        {
+          "id": "gc002450",
+          "label": "04 Sweet Mouth"
+        },
+        {
+          "id": "gc002451",
+          "label": "05 Hot Chocolit"
+        },
+        {
+          "id": "gc002452",
+          "label": "08 Riri"
+        },
+        {
+          "id": "gc002453",
+          "label": "Glow"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://www.lookfantastic.com/p/fenty-beauty-gloss-bomb-vault-2025/16897768/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-032.json",
+      "pendingReason": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat.",
+      "originalBrand": "Fenty Beauty",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-032.json",
+        "sha256": "d0d7d53a1543b844c9e59d94f759fb785101e4a375fab27366c2847c6359f780",
+        "basis": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat."
+      }
+    },
+    {
+      "productId": "parent-0154",
+      "originalName": "Блеск для губ в стике Fenty Beauty",
+      "graceVariants": [
+        {
+          "id": "gc002477",
+          "label": "03 Glow"
+        },
+        {
+          "id": "gc002478",
+          "label": "04 Is It Fussy"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Fenty Beauty Gloss Bomb Stix High-Shine Gloss Stick"
+      },
+      "sourceUrl": "https://fentybeauty.com/en-gm/products/gloss-bomb-stix-high-shine-gloss-stick-fenty-glow",
+      "sourceKind": "official",
+      "sourceMethod": "web_open_and_click",
+      "identityBasis": {
+        "brand": "Fenty Beauty",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact original Gloss Bomb Stix high-shine family directly linked for both raw Fenty Glow and Is It Fussy shades, distinct Shimmering Fenty Glow/Fussy links. Original shade pages opened. No new Shimmer line or shade substitutions.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-044-fenty-shades.json",
+      "corroboratingSources": [
+        {
+          "url": "https://fentybeauty.com/en-gm/products/gloss-bomb-stix-high-shine-gloss-stick-is-it-fuy",
+          "kind": "official_brand_product_page",
+          "method": "web_click",
+          "evidenceFile": ".unlazy/b05-remaining-first-pass/web-044-fenty-shades.json"
+        }
+      ],
+      "evidenceExcerpt": "Gloss Bomb Stix High-Shine Gloss Stick — Fenty Glow; Gloss Bomb Stix High-Shine Gloss Stick — Is it Fu$$y",
+      "originalBrand": "Fenty Beauty",
+      "provenance": "official_english",
+      "verifiedName": "Fenty Beauty Gloss Bomb Stix High-Shine Gloss Stick",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-044-fenty-shades.json",
+        "sha256": "493fc3e4840b0932953004365f326ce21ed3cc38b7301bedfe9a4bba9dcef6fa",
+        "basis": {
+          "brand": "Fenty Beauty",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact original Gloss Bomb Stix high-shine family directly linked for both raw Fenty Glow and Is It Fussy shades, distinct Shimmering Fenty Glow/Fussy links. Original shade pages opened. No new Shimmer line or shade substitutions.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

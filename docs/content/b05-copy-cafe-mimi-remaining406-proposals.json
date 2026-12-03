@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Cafe Mimi",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 2,
+    "verified": 2,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000524",
+      "originalName": "Подарочный набор Бурлящие шары для ванны Весёлые игры Cafe Mimi",
+      "graceVariants": [
+        {
+          "id": "gc000524",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Cafe Mimi Fun Games Bath Bomb Gift Set"
+      },
+      "sourceUrl": "https://xozyayushka.az/uhod-za-telom?page=2",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Cafe Mimi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Весёлые игры bath bomb gift set. English translates confirmed Russian name, no fragrance or contents invented.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-011d.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Cafe Mimi",
+      "verifiedName": "Cafe Mimi Fun Games Bath Bomb Gift Set",
+      "before": {
+        "ru": "Подарочные шары для ванны"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-011d.json",
+        "sha256": "f08f8e17e433a56336f137189e469a1b9e8b8b5f221f422cc13910935e1c30b9",
+        "basis": {
+          "brand": "Cafe Mimi",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact named Весёлые игры bath bomb gift set. English translates confirmed Russian name, no fragrance or contents invented.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc000525",
+      "originalName": "Подарочный набор Бурлящие шары для ванны Летние радости Cafe Mimi",
+      "graceVariants": [
+        {
+          "id": "gc000525",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Cafe Mimi Summer Joys Bath Bomb Gift Set"
+      },
+      "sourceUrl": "https://xozyayushka.az/uhod-za-telom?page=2",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Cafe Mimi",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact named Летние радости bath bomb gift set; literal confirmed-name translation.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-011d.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Cafe Mimi",
+      "verifiedName": "Cafe Mimi Summer Joys Bath Bomb Gift Set",
+      "before": {
+        "ru": "Подарочные шары для ванны"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-011d.json",
+        "sha256": "f08f8e17e433a56336f137189e469a1b9e8b8b5f221f422cc13910935e1c30b9",
+        "basis": {
+          "brand": "Cafe Mimi",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact named Летние радости bath bomb gift set; literal confirmed-name translation.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

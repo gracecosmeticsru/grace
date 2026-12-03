@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "productId": "gc000204",
+  "variantIds": [
+    "gc000204"
+  ],
+  "scope": "Only existing RU override and its already-counted A13 ledger entry; no A9/A13 count change.",
+  "previousSnapshot": {
+    "mapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "manifestSha256": "ec02d64852682e1000f9c50e5396df5016d9d019ebf22b737184c73de7dc70e0",
+    "milestoneSha256": "6fe9f566ba6e639d343512629250653b744ba889c6ce13fcf745611657563b5d",
+    "snapshotManifest": ".unlazy/b05-content-packages/sixth-before-visible202/manifest.json",
+    "independentQa": {
+      "path": ".unlazy/b05-qa/sixth-milestone/summary.json",
+      "sha256": "e822784cb99d2840ac40903c15e477b4c5f7c28b75b00ca7f6058843db058a98",
+      "status": "PASS_CHANGED_DATA_WITH_KNOWN_UNCHANGED_RU_GAP",
+      "limitation": "Full DOM/ARIA text PASS did not guarantee visible202 under existingENclamp. Prior768QA remains historical."
+    }
+  },
+  "before": {
+    "ru": "Светло-бежевый тональный крем",
+    "en": "Art-Visage Long-Lasting Foundation 202"
+  },
+  "after": {
+    "ru": "Тональный крем 202",
+    "en": "Art-Visage Long-Lasting Foundation 202"
+  },
+  "originalName": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+  "source": "existing_catalog_russian_name_and_verified_exact_shade",
+  "sourceUrl": "https://art-visage.ru/product/av_cover_face",
+  "sourceProposal": "docs/content/b05-copy-art-visage-remaining406-proposals.json",
+  "sourceProposalSha256": "d6da6fff26b623b71cd11369f82201ddc424a531bc9ae5eda399d8e3284926b4",
+  "sourceEvidence": {
+    "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+    "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1",
+    "basis": {
+      "brand": "Art-Visage",
+      "scope": "name_identity_only",
+      "exactTypeAndName": true,
+      "basis": "Manufacturer explicitly identifies long-lasting foundation and exact202 light beige/203 beige. Literal translation of confirmed legacy Russian type; no new formula or Cover Face redesign assigned.",
+      "sizeStatus": "raw_variants_preserved_not_verified",
+      "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+    }
+  },
+  "reason": "Shade202 was preserved in full English DOM/ARIA but clipped visually at320px after the full English name was filled. Keep shade visibly alongside product type in RU. Full light-beige descriptor stays in original accessible name/PDP; no shade substitution.",
+  "previousLedgerRecord": {
+    "productId": "gc000204",
+    "originalName": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+    "originalRu": "Устойчивый тональный крем светло-бежевый",
+    "shortRu": "Светло-бежевый тональный крем",
+    "type": "Тональный крем",
+    "keyFeature": "светло-бежевый оттенок",
+    "reason": "Сохранён тип средства и прямо названная область применения либо ключевой признак; убраны второстепенные уточнения и повторы.",
+    "source": "existing_catalog_russian_name",
+    "beforeRu": null,
+    "fitstatus": "CANVAS_PASS_PENDING_DOM",
+    "fit": {
+      "method": "Canvas word wrap with actual loaded Montserrat500; not final DOM gate",
+      "variants": 1,
+      "maxLines": 2,
+      "widths": [
+        156.328125,
+        130
+      ],
+      "fontSizes": [
+        14,
+        11
+      ]
+    },
+    "proposal": "docs/content/b05-ru-shortcopy-batch01.json",
+    "applied": true,
+    "beforeCopyExists": false
+  },
+  "domPreflight": {
+    "status": "PASS_PENDING_MERGED_SITE_QA",
+    "maxLines": 1,
+    "measurements": [
+      {
+        "viewport": 320,
+        "width": 130,
+        "fontSize": 11,
+        "lines": 1,
+        "text": "Тональный крем 202",
+        "wordSplits": []
+      },
+      {
+        "viewport": 761,
+        "width": 156.328125,
+        "fontSize": 14,
+        "lines": 1,
+        "text": "Тональный крем 202",
+        "wordSplits": []
+      }
+    ]
+  },
+  "preflightEvidence": ".unlazy/b05-content-packages/sixth-visible202-preflight.json",
+  "applied": true,
+  "appliedAt": "2026-12-03T00:33:17.029Z",
+  "independentRecheck": "PENDING_GC000204_EIGHT_WIDTHS",
+  "rollback": {
+    "beforeMap": ".unlazy/b05-content-packages/sixth-before-visible202/product-card-copy.json",
+    "beforeLedger": ".unlazy/b05-content-packages/sixth-before-visible202/b05-ru-shortcopy-ledger.json",
+    "fullPackagePatch": "docs/b05-content-1199-1795.patch"
+  }
+}

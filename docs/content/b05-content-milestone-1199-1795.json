@@ -1,0 +1,2219 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "dcee920853340e3ecfb3af9330c8ce03f7d804ac",
+  "baselinePublication": {
+    "CI": "SUCCESS",
+    "run": "https://github.com/gracecosmeticsru/grace/actions/runs/47001315780",
+    "remoteShaVerified": true
+  },
+  "state": "INDEPENDENT_TARGETED_RECHECK_PASS_READY_FOR_PUBLICATION",
+  "scope": "Sixth bounded content-only package:143 verified of first192,49 pending; exactly8 existing EN-dependent short RU resolved. No tail214, separateA13research21, runtime or additional hiding.",
+  "A9": {
+    "initialCandidates": 1747,
+    "verified": 1199,
+    "pending": 542,
+    "hidden": 6,
+    "addedVerified": 143,
+    "addedFields": {
+      "en": 96,
+      "ru": 47
+    },
+    "reviewedThisPackage": 192,
+    "pendingThisPackage": 49
+  },
+  "supplementalEnglish": {
+    "overall": 1,
+    "newThisPackage": 0,
+    "unchanged": true
+  },
+  "A13": {
+    "reviewed": 1800,
+    "changed": 1795,
+    "unchanged": 5,
+    "initialEstimateProducts": 1843,
+    "overlapWithMissingInventory": 737,
+    "missingFieldVerified": 1199,
+    "initialEstimateRemaining": 43,
+    "deferredReviewed": 43,
+    "totalReviewedIncludingDeferred": 1843,
+    "supplementalOutsideInitialEstimate": 108,
+    "allShortenedIncludingSupplemental": 1903,
+    "supplementalDeferred": 11,
+    "supplementalReviewed": 119,
+    "newShortenedOriginal": 7,
+    "newShortenedSupplemental": 1,
+    "resolvedDependencyIds": [
+      "gc003433",
+      "gc005307",
+      "gc003652",
+      "gc003477",
+      "gc003478",
+      "gc005289",
+      "gc003577",
+      "parent-0085"
+    ],
+    "historicalDeferredPreserved": true
+  },
+  "coverage": {
+    "changedRuProducts": 56,
+    "changedEnProducts": 96,
+    "changedProducts": 143,
+    "changedRuVariants": 262,
+    "changedEnVariants": 108,
+    "changedUniqueVariants": 360
+  },
+  "changes": {
+    "ru": [
+      {
+        "productId": "gc003433",
+        "before": null,
+        "after": "Глина гассул для лица",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0006",
+        "before": null,
+        "after": "Мускусный аромат",
+        "provenanceFile": "docs/content/b05-copy-alexandre-j-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0007",
+        "before": null,
+        "after": "Аромат с жасмином",
+        "provenanceFile": "docs/content/b05-copy-amouage-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0008",
+        "before": null,
+        "after": "Аромат с розой",
+        "provenanceFile": "docs/content/b05-copy-amouage-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0017",
+        "before": null,
+        "after": "Амбровый аромат",
+        "provenanceFile": "docs/content/b05-copy-boadicea-the-victorious-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0018",
+        "before": null,
+        "after": "Цветочный аромат",
+        "provenanceFile": "docs/content/b05-copy-boadicea-the-victorious-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0019",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-bvlgari-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005307",
+        "before": null,
+        "after": "Энзимная пенка для умывания",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0021",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-byredo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0022",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-byredo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0023",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-byredo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0024",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-byredo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0025",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-byredo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0026",
+        "before": null,
+        "after": "Цветочный аромат",
+        "provenanceFile": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0176",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-chloe-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0179",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-chloe-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0027",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-chopard-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0028",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-chopard-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0031",
+        "before": null,
+        "after": "Мускусный аромат",
+        "provenanceFile": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0032",
+        "before": null,
+        "after": "Аромат с табаком",
+        "provenanceFile": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0033",
+        "before": null,
+        "after": "Аромат с мате",
+        "provenanceFile": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003652",
+        "before": null,
+        "after": "Несмываемая сыворотка",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0034",
+        "before": null,
+        "after": "Аромат с розой",
+        "provenanceFile": "docs/content/b05-copy-creed-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0035",
+        "before": null,
+        "after": "Аромат с чаем",
+        "provenanceFile": "docs/content/b05-copy-creed-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0040",
+        "before": null,
+        "after": "Туалетная вода",
+        "provenanceFile": "docs/content/b05-copy-dolce-gabbana-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003477",
+        "before": null,
+        "after": "Мицеллярный шампунь",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc003478",
+        "before": null,
+        "after": "Мицеллярный шампунь",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc005289",
+        "before": null,
+        "after": "Шампунь для сухих волос",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "gc003577",
+        "before": null,
+        "after": "Дорожный набор для волос",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0042",
+        "before": null,
+        "after": "Цитрусовый аромат",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0043",
+        "before": null,
+        "after": "Амбровый аромат",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0044",
+        "before": null,
+        "after": "Древесный аромат",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0055",
+        "before": null,
+        "after": "Аромат с ирисом",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0118",
+        "before": null,
+        "after": "Аромат с ирисом",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0119",
+        "before": null,
+        "after": "Амбровый аромат",
+        "provenanceFile": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0045",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0046",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0047",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0048",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0049",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003859",
+        "before": null,
+        "after": "Древесный аромат",
+        "provenanceFile": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0050",
+        "before": null,
+        "after": "Аромат с грушей",
+        "provenanceFile": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0051",
+        "before": null,
+        "after": "Аромат с розой",
+        "provenanceFile": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0052",
+        "before": null,
+        "after": "Цветочный аромат",
+        "provenanceFile": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0053",
+        "before": null,
+        "after": "Парфюмерный экстракт",
+        "provenanceFile": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003862",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-genyum-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003864",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-giardini-di-toscana-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003851",
+        "before": null,
+        "after": "Пряный аромат",
+        "provenanceFile": "docs/content/b05-copy-giorgio-armani-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0085",
+        "before": null,
+        "after": "Румяна 4 в 1",
+        "provenanceFile": "docs/content/b05-ru-sixth-resolved-dependencies.json"
+      },
+      {
+        "productId": "perf-0056",
+        "before": null,
+        "after": "Цветочный аромат",
+        "provenanceFile": "docs/content/b05-copy-givenchy-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0057",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-gucci-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0058",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-gucci-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0059",
+        "before": null,
+        "after": "Парфюмерная вода",
+        "provenanceFile": "docs/content/b05-copy-gucci-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000049",
+        "before": null,
+        "after": "Туалетная вода",
+        "provenanceFile": "docs/content/b05-copy-guerlain-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0060",
+        "before": null,
+        "after": "Туалетная вода",
+        "provenanceFile": "docs/content/b05-copy-guerlain-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000204",
+        "before": "Светло-бежевый тональный крем",
+        "after": "Тональный крем 202",
+        "provenanceFile": "docs/content/b05-sixth-visible202-correction.json"
+      }
+    ],
+    "en": [
+      {
+        "productId": "gc001022",
+        "before": null,
+        "after": "Grace Day Coconut Nourishing Soothing Gel",
+        "provenanceFile": "docs/content/b05-copy-grace-day-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000073",
+        "before": null,
+        "after": "3W Clinic Black Pearl Eye Cream",
+        "provenanceFile": "docs/content/b05-copy-3w-clinic-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000204",
+        "before": null,
+        "after": "Art-Visage Long-Lasting Foundation 202",
+        "provenanceFile": "docs/content/b05-copy-art-visage-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000403",
+        "before": null,
+        "after": "BIOMATRIX Lamellar Cream Lipid Repair",
+        "provenanceFile": "docs/content/b05-copy-biomatrix-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000404",
+        "before": null,
+        "after": "BIOMATRIX Serum Anti Acne",
+        "provenanceFile": "docs/content/b05-copy-biomatrix-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000405",
+        "before": null,
+        "after": "BIOMATRIX Multi-Peptide Serum",
+        "provenanceFile": "docs/content/b05-copy-biomatrix-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000524",
+        "before": null,
+        "after": "Cafe Mimi Fun Games Bath Bomb Gift Set",
+        "provenanceFile": "docs/content/b05-copy-cafe-mimi-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000525",
+        "before": null,
+        "after": "Cafe Mimi Summer Joys Bath Bomb Gift Set",
+        "provenanceFile": "docs/content/b05-copy-cafe-mimi-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000530",
+        "before": null,
+        "after": "Capelli Dorati Latte Nutriente",
+        "provenanceFile": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000590",
+        "before": null,
+        "after": "Ciracle Pore Control Tightening Sheet",
+        "provenanceFile": "docs/content/b05-copy-ciracle-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000592",
+        "before": null,
+        "after": "Ciracle Pore Control Blackhead Off Sheet",
+        "provenanceFile": "docs/content/b05-copy-ciracle-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000630",
+        "before": null,
+        "after": "Current State Hyaluronic + Arnica Hydrating Serum",
+        "provenanceFile": "docs/content/b05-copy-current-state-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000631",
+        "before": null,
+        "after": "Current State Retinol + Marula Renewing Serum",
+        "provenanceFile": "docs/content/b05-copy-current-state-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002319",
+        "before": null,
+        "after": "3W Clinic Snail Eye Cream",
+        "provenanceFile": "docs/content/b05-copy-3w-clinic-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002329",
+        "before": null,
+        "after": "Dr. Althea Gentle Vitamin C Serum",
+        "provenanceFile": "docs/content/b05-copy-dr-althea-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002335",
+        "before": null,
+        "after": "Bio World Secret Life Cooling Anti-Cellulite Cream",
+        "provenanceFile": "docs/content/b05-copy-bio-world-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002336",
+        "before": null,
+        "after": "Bio World Secret Life Warming Anti-Cellulite Cream",
+        "provenanceFile": "docs/content/b05-copy-bio-world-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002515",
+        "before": null,
+        "after": "Dr. Althea Vitamin C Boosting Serum",
+        "provenanceFile": "docs/content/b05-copy-dr-althea-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002601",
+        "before": null,
+        "after": "COSRX Advanced Snail 92 All In One Cream",
+        "provenanceFile": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002615",
+        "before": null,
+        "after": "Art-Visage Fix & Care Super Hold Brow & Lash Gel",
+        "provenanceFile": "docs/content/b05-copy-art-visage-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002694",
+        "before": null,
+        "after": "BeauuGreen Sea Cucumber & Black Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-beauugreen-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002697",
+        "before": null,
+        "after": "BeauuGreen Pomegranate & Ruby Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-beauugreen-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002706",
+        "before": null,
+        "after": "Dr. Althea Gentle Pore Vegan Cleansing Oil",
+        "provenanceFile": "docs/content/b05-copy-dr-althea-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002840",
+        "before": null,
+        "after": "Habibi Natural Alunite Crystal Deodorant with Turmeric",
+        "provenanceFile": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002841",
+        "before": null,
+        "after": "Habibi Natural Natural Alunite Crystal Deodorant",
+        "provenanceFile": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002970",
+        "before": null,
+        "after": "Eva Mosaic Lip Color Make Up Coffee Pink",
+        "provenanceFile": "docs/content/b05-copy-eva-mosaic-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003293",
+        "before": null,
+        "after": "Dr.Jart+ Ctrl-A Teatreement Toner",
+        "provenanceFile": "docs/content/b05-copy-dr-jart-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003537",
+        "before": null,
+        "after": "Banila Co Clean It Zero Foam Cleanser",
+        "provenanceFile": "docs/content/b05-copy-banila-co-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003547",
+        "before": null,
+        "after": "Dr. Althea Pure Grinding Cleansing Balm",
+        "provenanceFile": "docs/content/b05-copy-dr-althea-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003550",
+        "before": null,
+        "after": "By Wishtrend Mandelic Acid 5% Skin Prep Water",
+        "provenanceFile": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003578",
+        "before": null,
+        "after": "Embrace Hair Boost Travel Kit",
+        "provenanceFile": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003668",
+        "before": null,
+        "after": "Biodance Hydro Cera-nol Real Deep Mask",
+        "provenanceFile": "docs/content/b05-copy-biodance-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003669",
+        "before": null,
+        "after": "Biodance Hydro Cera-nol Real Deep Mask Set",
+        "provenanceFile": "docs/content/b05-copy-biodance-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003670",
+        "before": null,
+        "after": "Biodance Bio Collagen Real Deep Mask",
+        "provenanceFile": "docs/content/b05-copy-biodance-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003671",
+        "before": null,
+        "after": "Biodance Bio Collagen Real Deep Mask Set",
+        "provenanceFile": "docs/content/b05-copy-biodance-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003672",
+        "before": null,
+        "after": "Biodance Rejuvenating Caviar PDRN Real Deep Mask",
+        "provenanceFile": "docs/content/b05-copy-biodance-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003693",
+        "before": null,
+        "after": "By Wishtrend Vitamin A-mazing Bakuchiol Night Cream",
+        "provenanceFile": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004004",
+        "before": null,
+        "after": "DreamWorks I'm The Real Shrek Pack",
+        "provenanceFile": "docs/content/b05-copy-dreamworks-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004014",
+        "before": null,
+        "after": "Etude House Baking Powder BB Deep Cleansing Foam",
+        "provenanceFile": "docs/content/b05-copy-etude-house-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004020",
+        "before": null,
+        "after": "Dr.Jart+ Clearing Solution",
+        "provenanceFile": "docs/content/b05-copy-dr-jart-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004195",
+        "before": null,
+        "after": "BeauuGreen Coral & Aqua Hydrogel Eye Patch",
+        "provenanceFile": "docs/content/b05-copy-beauugreen-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004199",
+        "before": null,
+        "after": "Anua Triple Acid Spot Care Microdart Patch",
+        "provenanceFile": "docs/content/b05-copy-anua-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004391",
+        "before": null,
+        "after": "By Wishtrend Propolis Energy Calming Ampoule",
+        "provenanceFile": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004446",
+        "before": null,
+        "after": "BIOMATRIX Lamellar Cream Lipid Repair",
+        "provenanceFile": "docs/content/b05-copy-biomatrix-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004635",
+        "before": null,
+        "after": "Etude House My Beauty Tool Exfoliating Jellyfish Silicon Brush",
+        "provenanceFile": "docs/content/b05-copy-etude-house-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004706",
+        "before": null,
+        "after": "Etude House My Beauty Tool Natural Konjac Face Cleansing Puff",
+        "provenanceFile": "docs/content/b05-copy-etude-house-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004771",
+        "before": null,
+        "after": "Blithe Targeted Blemish Serum Niacinamide 5.0",
+        "provenanceFile": "docs/content/b05-copy-blithe-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004783",
+        "before": null,
+        "after": "AXIS-Y Vegan Collagen Eye Serum",
+        "provenanceFile": "docs/content/b05-copy-axis-y-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004937",
+        "before": null,
+        "after": "Art-Visage Long-Lasting Foundation",
+        "provenanceFile": "docs/content/b05-copy-art-visage-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005050",
+        "before": null,
+        "after": "Black Rice Revitalizing Lifting Cream",
+        "provenanceFile": "docs/content/b05-copy-black-rice-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005085",
+        "before": null,
+        "after": "Dr.Jart+ Ceramidin Cream Mist",
+        "provenanceFile": "docs/content/b05-copy-dr-jart-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005115",
+        "before": null,
+        "after": "Dr.Jart+ Good Night Firming Sleeping Mask",
+        "provenanceFile": "docs/content/b05-copy-dr-jart-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005166",
+        "before": null,
+        "after": "Dr. Althea 147 Barrier Cream",
+        "provenanceFile": "docs/content/b05-copy-dr-althea-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0017",
+        "before": null,
+        "after": "Chanel Les Beiges Water-Fresh Tint",
+        "provenanceFile": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0224",
+        "before": null,
+        "after": "Genosys Intensive Multi Functional Cream",
+        "provenanceFile": "docs/content/b05-copy-genosys-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0225",
+        "before": null,
+        "after": "Genosys Intensive Hydro Soothing Cream",
+        "provenanceFile": "docs/content/b05-copy-genosys-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0226",
+        "before": null,
+        "after": "Genosys Intensive Problem Control Cream",
+        "provenanceFile": "docs/content/b05-copy-genosys-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003433",
+        "before": null,
+        "after": "Masterskaya Olesi Mustaevoi Moroccan Ghassoul Clay",
+        "provenanceFile": "docs/content/b05-copy-mustaeva-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003289",
+        "before": null,
+        "after": "A’Pieu Madecassoside Cleansing Foam",
+        "provenanceFile": "docs/content/b05-copy-a-pieu-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004993",
+        "before": null,
+        "after": "Art-Visage Pencil Sharpener",
+        "provenanceFile": "docs/content/b05-copy-art-visage-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000309",
+        "before": null,
+        "after": "Belor Design Rice Powder Fixative Final Touch",
+        "provenanceFile": "docs/content/b05-copy-belor-design-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002416",
+        "before": null,
+        "after": "Bielenda Make-Up Academie Gold 24K",
+        "provenanceFile": "docs/content/b05-copy-bielenda-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002435",
+        "before": null,
+        "after": "Bielenda Make-Up Academie Pearl Base",
+        "provenanceFile": "docs/content/b05-copy-bielenda-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002981",
+        "before": null,
+        "after": "Black Rice Foaming Cleanser",
+        "provenanceFile": "docs/content/b05-copy-black-rice-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005307",
+        "before": null,
+        "after": "By Wishtrend Green Tea & Enzyme Milky Foaming Wash",
+        "provenanceFile": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005311",
+        "before": null,
+        "after": "By Wishtrend Green Tea & Enzyme Powder Wash",
+        "provenanceFile": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0087",
+        "before": null,
+        "after": "Chanel Les Beiges Water-Fresh Blush",
+        "provenanceFile": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0088",
+        "before": null,
+        "after": "Chanel N°1 de Chanel Lip and Cheek Balm",
+        "provenanceFile": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002398",
+        "before": null,
+        "after": "Clinique Almost Lipstick 06 Black Honey",
+        "provenanceFile": "docs/content/b05-copy-clinique-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002600",
+        "before": null,
+        "after": "COSRX Advanced Snail 96 Mucin Power Essence",
+        "provenanceFile": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003652",
+        "before": null,
+        "after": "CP-1 Premium Silk Ampoule Hair Serum",
+        "provenanceFile": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+        "translationRevision": "docs/content/b05-sixth-translation-revisions.json"
+      },
+      {
+        "productId": "gc004389",
+        "before": null,
+        "after": "CP-1 BC Intense Nourishing Shampoo",
+        "provenanceFile": "docs/content/b05-copy-cp-1-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003172",
+        "before": null,
+        "after": "Deoproce Syn-Ake Intensive Wrinkle Care Cream",
+        "provenanceFile": "docs/content/b05-copy-deoproce-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003290",
+        "before": null,
+        "after": "Dr.Jart+ Ctrl-A Teatreement Moisturizer",
+        "provenanceFile": "docs/content/b05-copy-dr-jart-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003477",
+        "before": null,
+        "after": "Ecolatier Coconut & Mulberry Micellar Shampoo",
+        "provenanceFile": "docs/content/b05-copy-ecolatier-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003478",
+        "before": null,
+        "after": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+        "provenanceFile": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+        "translationRevision": "docs/content/b05-sixth-translation-revisions.json"
+      },
+      {
+        "productId": "gc005289",
+        "before": null,
+        "after": "Ecolatier Avocado & Mallow Nourishing Shampoo",
+        "provenanceFile": "docs/content/b05-copy-ecolatier-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003577",
+        "before": null,
+        "after": "Embrace Hair Revival Travel Kit",
+        "provenanceFile": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003420",
+        "before": null,
+        "after": "EO Laboratorie Nourishing Shower Oil",
+        "provenanceFile": "docs/content/b05-copy-eo-laboratorie-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0165",
+        "before": null,
+        "after": "Estrade Amélie Tint Velours",
+        "provenanceFile": "docs/content/b05-copy-estrade-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004644",
+        "before": null,
+        "after": "Etude House Baking Powder Crunch Pore Scrub",
+        "provenanceFile": "docs/content/b05-copy-etude-house-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002786",
+        "before": null,
+        "after": "Eva Mosaic Lip Color Make Up Velvet",
+        "provenanceFile": "docs/content/b05-copy-eva-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002787",
+        "before": null,
+        "after": "Eva Mosaic Lip Color Make Up Soft Pink",
+        "provenanceFile": "docs/content/b05-copy-eva-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002890",
+        "before": null,
+        "after": "Eva Mosaic Lip Color Make Up Flirt",
+        "provenanceFile": "docs/content/b05-copy-eva-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003492",
+        "before": null,
+        "after": "Fenty Beauty Fat Water Hydrating Milky Toner Essence",
+        "provenanceFile": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0154",
+        "before": null,
+        "after": "Fenty Beauty Gloss Bomb Stix High-Shine Gloss Stick",
+        "provenanceFile": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0085",
+        "before": null,
+        "after": "Givenchy Prisme Libre Blush",
+        "provenanceFile": "docs/content/b05-copy-givenchy-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc001011",
+        "before": null,
+        "after": "Golden Rose Dream Eyeliner 405",
+        "provenanceFile": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004631",
+        "before": null,
+        "after": "Grace Cosmetics Gift Certificate 10000 RUB",
+        "provenanceFile": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004632",
+        "before": null,
+        "after": "Grace Cosmetics Gift Certificate 2000 RUB",
+        "provenanceFile": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004633",
+        "before": null,
+        "after": "Grace Cosmetics Gift Certificate 3000 RUB",
+        "provenanceFile": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004634",
+        "before": null,
+        "after": "Grace Cosmetics Gift Certificate 5000 RUB",
+        "provenanceFile": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002501",
+        "before": null,
+        "after": "Gucci Poudre De Beauté Éclat Soleil 01",
+        "provenanceFile": "docs/content/b05-copy-gucci-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002502",
+        "before": null,
+        "after": "Gucci Poudre De Beauté Éclat Soleil Limited Edition 01",
+        "provenanceFile": "docs/content/b05-copy-gucci-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002773",
+        "before": null,
+        "after": "Habibi Natural Alunite Crystal Deodorant with Aloe Vera",
+        "provenanceFile": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002775",
+        "before": null,
+        "after": "Habibi Natural Alunite Crystal Deodorant with Black Cumin",
+        "provenanceFile": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json"
+      }
+    ],
+    "uniqueProductIds": [
+      "gc000049",
+      "gc000073",
+      "gc000204",
+      "gc000309",
+      "gc000403",
+      "gc000404",
+      "gc000405",
+      "gc000524",
+      "gc000525",
+      "gc000530",
+      "gc000590",
+      "gc000592",
+      "gc000630",
+      "gc000631",
+      "gc001011",
+      "gc001022",
+      "gc002319",
+      "gc002329",
+      "gc002335",
+      "gc002336",
+      "gc002398",
+      "gc002416",
+      "gc002435",
+      "gc002501",
+      "gc002502",
+      "gc002515",
+      "gc002600",
+      "gc002601",
+      "gc002615",
+      "gc002694",
+      "gc002697",
+      "gc002706",
+      "gc002773",
+      "gc002775",
+      "gc002786",
+      "gc002787",
+      "gc002840",
+      "gc002841",
+      "gc002890",
+      "gc002970",
+      "gc002981",
+      "gc003172",
+      "gc003289",
+      "gc003290",
+      "gc003293",
+      "gc003420",
+      "gc003433",
+      "gc003477",
+      "gc003478",
+      "gc003492",
+      "gc003537",
+      "gc003547",
+      "gc003550",
+      "gc003577",
+      "gc003578",
+      "gc003652",
+      "gc003668",
+      "gc003669",
+      "gc003670",
+      "gc003671",
+      "gc003672",
+      "gc003693",
+      "gc003851",
+      "gc003859",
+      "gc003862",
+      "gc003864",
+      "gc004004",
+      "gc004014",
+      "gc004020",
+      "gc004195",
+      "gc004199",
+      "gc004389",
+      "gc004391",
+      "gc004446",
+      "gc004631",
+      "gc004632",
+      "gc004633",
+      "gc004634",
+      "gc004635",
+      "gc004644",
+      "gc004706",
+      "gc004771",
+      "gc004783",
+      "gc004937",
+      "gc004993",
+      "gc005050",
+      "gc005085",
+      "gc005115",
+      "gc005166",
+      "gc005289",
+      "gc005307",
+      "gc005311",
+      "parent-0017",
+      "parent-0085",
+      "parent-0087",
+      "parent-0088",
+      "parent-0154",
+      "parent-0165",
+      "parent-0224",
+      "parent-0225",
+      "parent-0226",
+      "perf-0006",
+      "perf-0007",
+      "perf-0008",
+      "perf-0017",
+      "perf-0018",
+      "perf-0019",
+      "perf-0021",
+      "perf-0022",
+      "perf-0023",
+      "perf-0024",
+      "perf-0025",
+      "perf-0026",
+      "perf-0027",
+      "perf-0028",
+      "perf-0031",
+      "perf-0032",
+      "perf-0033",
+      "perf-0034",
+      "perf-0035",
+      "perf-0040",
+      "perf-0042",
+      "perf-0043",
+      "perf-0044",
+      "perf-0045",
+      "perf-0046",
+      "perf-0047",
+      "perf-0048",
+      "perf-0049",
+      "perf-0050",
+      "perf-0051",
+      "perf-0052",
+      "perf-0053",
+      "perf-0055",
+      "perf-0056",
+      "perf-0057",
+      "perf-0058",
+      "perf-0059",
+      "perf-0060",
+      "perf-0118",
+      "perf-0119",
+      "perf-0176",
+      "perf-0179"
+    ]
+  },
+  "unaccepted": {
+    "A9ThisPackage": [
+      {
+        "productId": "gc002495",
+        "reason": "Mixed all-varieties bath bombs; no fragrance, line, barcode or exact model. A single confirmed product name cannot represent all kinds.",
+        "proposal": "docs/content/b05-copy-cafe-krasoty-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000109",
+        "reason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+        "proposal": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000115",
+        "reason": "Catalog has several kits/product families; generic set or samples lacks component names and SKU. Cannot infer Travel Kit or Biomimetic Line.",
+        "proposal": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002318",
+        "reason": "Several AHC lifting eye creams/generations fit generic raw name. Ten Revolution is a candidate but season/model or packaging required before assigning it.",
+        "proposal": "docs/content/b05-copy-a-h-c-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000130",
+        "reason": "Multiple firming kits exist with different contents; raw set lacks contents/model, so 7 Days or Resilient & Firm cannot be chosen.",
+        "proposal": "docs/content/b05-copy-allies-of-skin-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000136",
+        "reason": "4-pan Glow in Love is candidate only; raw item lacks series/model/shades or image. Do not equate any four highlighters with exact HL-0601.",
+        "proposal": "docs/content/b05-copy-alvin-d-or-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0009",
+        "reason": "Raw Honour does not specify Man/Woman or43; brand offers multiple distinct products, require bottle/edition before adding specific descriptive Russian identity.",
+        "proposal": "docs/content/b05-copy-amouage-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004744",
+        "reason": "All-hair200ml applies to Original,Blush,Cherry,Fresh,Tropical etc; raw fragrance/line absent. Need package or SKU.",
+        "proposal": "docs/content/b05-copy-batiste-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000220",
+        "reason": "Numerous numbered gift sets with different contents; raw has no number or components.",
+        "proposal": "docs/content/b05-copy-beauterica-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002341",
+        "reason": "Raw hydrating base with effect omits the effect itself; Magic Base BB and Glass Skin are different products. Need line/full label or barcode.",
+        "proposal": "docs/content/b05-copy-bielenda-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003199",
+        "reason": "Several screen/spray sunscreens for face/body/decollete with different SPF. Raw name lacks SPF/line/package; no exact model chosen.",
+        "proposal": "docs/content/b05-copy-bio-world-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004196",
+        "reason": "Found algae/niacinamide patches and separate hyaluronic patches. Raw says hyaluronic plus algae; no exact label or product code to establish combined model.",
+        "proposal": "docs/content/b05-copy-bioaqua-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004754",
+        "reason": "Raw serum30ml lacks active/line. Niacinamide5% is candidate only; Black Rice also appears in another brand line. Need packaging or ingredient/model.",
+        "proposal": "docs/content/b05-copy-black-rice-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004383",
+        "reason": "Raw generic SPF sample lacks collagen/line/SPF number. Do not assign Collagen Bouncing from brand plus broad sunscreen type alone.",
+        "proposal": "docs/content/b05-copy-bliv-u-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004833",
+        "reason": "Foot file candidates differ in abrasive/handle/model; raw only generic heel grater, no identifying model or image.",
+        "proposal": "docs/content/b05-copy-camillen-60-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000529",
+        "reason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+        "proposal": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000531",
+        "reason": "Brand has several conditioners/shampoos by hair type and range. Raw name plus200/300ml cannot identify Aria, coloured-hair or Volume series.",
+        "proposal": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003106",
+        "reason": "Multiple Chanel cosmetic pouches and kits; raw provides no material, colour, model or associated kit. Need product photo/reference.",
+        "proposal": "docs/content/b05-copy-chanel-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005233",
+        "reason": "Exact Chanlanya crystal highlighter search produced no source. Need packaging spelling, product code or barcode; do not silently substitute similar brand.",
+        "proposal": "docs/content/b05-copy-chanlanya-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002992",
+        "reason": "Brand sells many different brushes CR01/02/03/05 etc; raw only says brush. Need brush number/photo or intended use.",
+        "proposal": "docs/content/b05-copy-chichodo-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000591",
+        "reason": "Only generic spot treatment35pieces in raw. Pack count suggests Blackhead Off but no sheet/pore/blackhead identifier; cannot identify from count alone. Need label or barcode.",
+        "proposal": "docs/content/b05-copy-ciracle-remaining406-proposals.json"
+      },
+      {
+        "productId": "perf-0030",
+        "reason": "1872 Feminine and Masculine are distinct official fragrances; raw does not distinguish. Need bottle label or gender/model.",
+        "proposal": "docs/content/b05-copy-clive-christian-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000629",
+        "reason": "70pad count shared by Original Clear and Green Hero Calming; raw omits line/colour/acids. Need jar label/barcode.",
+        "proposal": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003545",
+        "reason": "Gentle cleansing gel matches both Snail Mucin Power and Low pH Good Morning; raw lacks actives/line. Need label.",
+        "proposal": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004248",
+        "reason": "Salicylic acne foam may be Salicylic Acid Daily Gentle Cleanser or AC Collection Calming Foam, both observed. Need line/full label; do not choose by effect alone.",
+        "proposal": "docs/content/b05-copy-cosrx-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000643",
+        "reason": "DDK foundation raw lacks line/shade/package; observed Peony and Supreme products. Need packaging/model, no inference from generic foundation.",
+        "proposal": "docs/content/b05-copy-ddk-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000644",
+        "reason": "13 shade and50g suggest Violet CC, but raw only cream, category skincare; brand also Color Combo13. Need CC/BB or full label before assigning specific line.",
+        "proposal": "docs/content/b05-copy-deoproce-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004124",
+        "reason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+        "proposal": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004803",
+        "reason": "DoDo Girl palettes/eyeshadows have many models; raw triopalette/eyeshadow gives no shade/model or exact colours. Need label or barcode.",
+        "proposal": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003596",
+        "reason": "Snail face set raw lacks composition; several Black Snail Prestige/Royal kits differ in contents. Need kit list or boxbarcode.",
+        "proposal": "docs/content/b05-copy-dr-g-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000667",
+        "reason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+        "proposal": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000668",
+        "reason": "Exact DR.J name/type/volume search did not identify brand/product. Need full brand spelling and packaging; do not silently change DR.J to Dr.Jart+.",
+        "proposal": "docs/content/b05-copy-dr-j-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004043",
+        "reason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+        "proposal": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004384",
+        "reason": "Brand Embrace raw bag/samples has no model or contents. Bounded query did not locate identity; need bag photo or exact sample product names. Not Avon Eve Embrace.",
+        "proposal": "docs/content/b05-copy-embrace-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc004933",
+        "reason": "Raw collagen foundation13 lacks specific line/SPF; original Collagen Moisture and3X product families coexist. Need full bottle label, not infer from shade13.",
+        "proposal": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005028",
+        "reason": "Raw moisturizing collagen powder with refill lacks Hydro/Whitening line andSPF; several Two Way Cake editions observed. Need compact label/model.",
+        "proposal": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005066",
+        "reason": "Collagen moisturizing cream50ml matches Essential,3X andUltraX10; raw lacks identity beyond benefit/volume. Need full label.",
+        "proposal": "docs/content/b05-copy-enough-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003165",
+        "reason": "Raw ambiguously contains2%and4 in oneStandardvariant; distinct strengths not interchangeable. Need actualtube strength/barcode; cannot assign either or silently erase concentration.",
+        "proposal": "docs/content/b05-copy-expigment-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000975",
+        "reason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+        "proposal": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003531",
+        "reason": "Raw only eyebrow soap and catalog brandFarres; observed plain and aloe versions. Need exactpackage/model; avoid assigning unverified ingredient/type variant.",
+        "proposal": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0125",
+        "reason": "Generic eyeliner/brow pencil and02/03/04 do not identify a model; Farres8021/MB008/8806/DoubleEnd coexist. Need product model/barcode.",
+        "proposal": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0167",
+        "reason": "Variants mix086wooden sharpener pencil and300-series matte MB011; cannot assign one precise model to whole parent. Need per-variant packaging/model.",
+        "proposal": "docs/content/b05-copy-farres-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc003678",
+        "reason": "Need exact package/model name or barcode. Raw overnight Fenty mask75ml does not uniquely confirm Dew N Plump75g; similar type and near quantity are insufficient.",
+        "proposal": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0149",
+        "reason": "Parent mixes Hot Cherry/Glow Heat Heat plumper and Sweet Mouth OG Universal Lip Luminizer; no single precise family fits all. Need per-variant productline, cannot call entireparentHeat.",
+        "proposal": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc005210",
+        "reason": "Raw Foreo brush lacks Luna generation/mini/model. Do not assign availableLunaMini manual to unknowndevice. Need underside model/photo.",
+        "proposal": "docs/content/b05-copy-foreo-remaining406-proposals.json"
+      },
+      {
+        "productId": "parent-0246",
+        "reason": "Only poorly specified marketplace/social Gangster lotion listings; no manufacturer/model/name trustworthy enough to identify100/250pair. Need original label/manufacturer.",
+        "proposal": "docs/content/b05-copy-gangster-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc000999",
+        "reason": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution.",
+        "proposal": "docs/content/b05-copy-givenchy-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002858",
+        "reason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+        "proposal": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
+      },
+      {
+        "productId": "gc002859",
+        "reason": "Only thickness is provided; bounded brand-pencil search cannot establish eye/lip/brow purpose, exact line or shade. Need packaging/model or SKU.",
+        "proposal": "docs/content/b05-copy-golden-rose-remaining406-proposals.json"
+      }
+    ],
+    "A13Original": [
+      {
+        "productId": "gc002105",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «нероли грейпфрут кедр» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002165",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Бергамот нероли апельсин» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002170",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кедр Сандал Амбра Пачули» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002213",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Сохранён тип/область применения; отличительный признак «Путешествие за пределы чувств» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002403",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw data/products.json repeats contradictory Russian serum-booster and English Celimax Dual Barrier Skin Wearable Cream. No description/image/source-ledger match resolves it. Existing draft text is retained only as historical/unapplied proposal; choose neither product type.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002418",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Natural type-first «Мист «Скандинавское утро»» needs three desktop lines. Full fragrance cannot be shortened or inverted. Existing Belita Lovely Moments does not preserve the exact fragrance in English; defer until verified complete English permits a shorter natural Russian type/area.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002495",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «Кафе Красоты; все виды без конкретного аромата» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002550",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «бренд и назначение не указаны; только воск и гранулы» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002777",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Не применять короткую подпись, пока полное подтверждённое EN не сохраняет назначение для чувствительной кожи. Исходный полный RU остаётся на сайте.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002781",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Не применять короткую подпись, пока полное подтверждённое EN не сохраняет назначение для чувствительной кожи. Исходный полный RU остаётся на сайте.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc002902",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Сохранены тип/область применения и подтверждённое исходным названием отличие «натуральный коричневый; 45 в EN»; убраны второстепенные уточнения без добавления свойств.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc003165",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Сохранён тип/область применения; отличительный признак «гидрохинон; неоднозначная концентрация «2% 4» в исходном имени» не помещён в короткую RU-строку, а текущий EN неполон. Сокращение нельзя применять без подтверждённого полного EN.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch04.json"
+      },
+      {
+        "productId": "gc003557",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003579",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003591",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003617",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc003685",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Russian source names retinol and vitamin C, while existing English says Kojic Acid Turmeric Night Wrapping Mask. Resolve the product/ingredient mismatch before shortening.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004030",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004161",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Plural Sol de Janeiro mists have no specified aroma or assortment identity. Do not turn the ambiguous source into an apparently identified product.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004189",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004304",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004325",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004327",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004576",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Natural type-first full shade needs three lines at both widths. Existing EN retains Macaron 04 but there is no verified full English shade source in the registry and variant label only contains size. Do not silently drop/rename Натуральный розовый; defer.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004651",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004654",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004674",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004684",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting the distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch05.json"
+      },
+      {
+        "productId": "gc004996",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Application in original source is truncated as «масо». Do not guess masks versus oils or another application from the short title; product identity/application needs verification.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005093",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005146",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005180",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005298",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005299",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "gc005300",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0088",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Exact shade 5 Lively Rosewood plus both application areas lips/cheeks requires three lines. Do not abbreviate the shade or drop an application area to manufacture a PASS.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0171",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0323",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0326",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "parent-0327",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0093",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the green Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0094",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Source explicitly says the brown Lattafa aroma is unidentified. Preserve existing hidden status and original record; shortening does not identify this fragrance.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      },
+      {
+        "productId": "perf-0157",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "Complete verified English identity is required before omitting distinguishing source information stated in sourceFeature/reason.",
+        "proposal": "docs/content/b05-ru-shortcopy-batch06.json"
+      }
+    ],
+    "A13Supplemental": [
+      {
+        "productId": "gc000640",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw source starts with malformed «Ухой шампуньс». The proposed generic shampoo label does not establish whether the product is specifically dry shampoo; do not silently repair the product type without a verified source.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001087",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001090",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001107",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001110",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc001339",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc002181",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc002517",
+        "status": "DEFER_UNTIL_PRODUCT_IDENTITY_VERIFIED",
+        "reason": "Raw source explicitly leaves alternative product types «Масло или сыворотка для волос». Exact product identity/type is not established by brand-only Dabur Vatika.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc003461",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "gc003886",
+        "status": "DEFER_UNTIL_VERIFIED_EN",
+        "reason": "The distinguishing source feature stated in sourceFeature is omitted by this draft and absent from current full English. Do not apply until exact identity is preserved.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      },
+      {
+        "productId": "parent-0104",
+        "status": "DEFER_UNTIL_SHADE_FITS_WITHOUT_RENAMING",
+        "reason": "Full GildedGold, NaturaleLustre and PetalDewl labels plus cream-highlighter type require three lines. Do not chop a shade name or silently drop cream format with brand-only Pixi English.",
+        "proposal": "docs/content/b05-ru-shortcopy-supplemental118.json"
+      }
+    ],
+    "unidentified71Other70": {
+      "included": false,
+      "reason": "Known research-pending70 retained in historical proposal; final first-pass registry separate, no overrides or new hiding."
+    },
+    "tail214": {
+      "included": false
+    },
+    "separateA13Research21": {
+      "included": false
+    }
+  },
+  "sourceRegistry": {
+    "path": ".unlazy/b05-remaining-first-pass/first192-registry.json",
+    "sha256": "90e976610d4fadf48cef36dce3b993e897679bd09399799e1c9b7e669d81cb99"
+  },
+  "sourceFiles": [
+    {
+      "file": "docs/content/b05-copy-3w-clinic-remaining406-proposals.json",
+      "sha256": "8ef869aa3219f09c1f88d5b9720505bc7909e6de83daa91c993fa64554bf6c65"
+    },
+    {
+      "file": "docs/content/b05-copy-cafe-krasoty-remaining406-proposals.json",
+      "sha256": "0b504bef9db9296f66a174956a5c32a196b7ad6bae053307e2674589bbb0a9f7"
+    },
+    {
+      "file": "docs/content/b05-copy-mustaeva-remaining406-proposals.json",
+      "sha256": "0df951f4f7d73944a925c9047900e6ec2505f94ca178fabbf066207bc85b7f42"
+    },
+    {
+      "file": "docs/content/b05-copy-a-g-e-stop-remaining406-proposals.json",
+      "sha256": "35300ae8694df2aa4dc70a387667e95fc047836576743c60020d713fde70b7f0"
+    },
+    {
+      "file": "docs/content/b05-copy-a-h-c-remaining406-proposals.json",
+      "sha256": "86ea8c24018071f73ce6e9f81820241423592a4b1b2100f2bfea0b16d7641d59"
+    },
+    {
+      "file": "docs/content/b05-copy-a-pieu-remaining406-proposals.json",
+      "sha256": "10385b53d7d57c8dc85521371f9fce180c9eb131f1d003aa5d90c647406e7895"
+    },
+    {
+      "file": "docs/content/b05-copy-alexandre-j-remaining406-proposals.json",
+      "sha256": "75984faec09595463ea09c19b617881b816585a344223c7a79c8b26b03f561fb"
+    },
+    {
+      "file": "docs/content/b05-copy-allies-of-skin-remaining406-proposals.json",
+      "sha256": "8e7180107dae6691034f4987190cd7f58d8e0d65ae751e8e700f1569b4dea72c"
+    },
+    {
+      "file": "docs/content/b05-copy-alvin-d-or-remaining406-proposals.json",
+      "sha256": "57a26ab2bea3fb295062de8fc3486cb762ea8fea05e258b09dabec51b6b73c9d"
+    },
+    {
+      "file": "docs/content/b05-copy-amouage-remaining406-proposals.json",
+      "sha256": "6a51086c6d3099a47753cb9dfaa657d54e8849a90deb1c05ea6c16d14fc31155"
+    },
+    {
+      "file": "docs/content/b05-copy-anua-remaining406-proposals.json",
+      "sha256": "1af8abfef1fc3a10913f714b4b9ace1e8944cb9ea6e83f98af2e93da0a1ff20c"
+    },
+    {
+      "file": "docs/content/b05-copy-art-visage-remaining406-proposals.json",
+      "sha256": "d6da6fff26b623b71cd11369f82201ddc424a531bc9ae5eda399d8e3284926b4"
+    },
+    {
+      "file": "docs/content/b05-copy-axis-y-remaining406-proposals.json",
+      "sha256": "93537d64958b6b8eb613cf6dc57312638094042350fdb517d79af119b9764463"
+    },
+    {
+      "file": "docs/content/b05-copy-banila-co-remaining406-proposals.json",
+      "sha256": "e7cbb2f3b816f4a8021919073f11b43d5b2fb68f96a8b1aca7957c82cc7672b8"
+    },
+    {
+      "file": "docs/content/b05-copy-batiste-remaining406-proposals.json",
+      "sha256": "37d7aa58ddfee2820ea3dbb38e80ae87111447298e79bbdea75f7eb7600ce5d1"
+    },
+    {
+      "file": "docs/content/b05-copy-beauterica-remaining406-proposals.json",
+      "sha256": "9e4bbbaf23eeee7e3ed91dd6958bed6603c70b86883c9ebf759fbf458d736aea"
+    },
+    {
+      "file": "docs/content/b05-copy-beauugreen-remaining406-proposals.json",
+      "sha256": "c9199c42783408762336f305eb2707a2f6a2ac38f773111990175a72886cc213"
+    },
+    {
+      "file": "docs/content/b05-copy-belor-design-remaining406-proposals.json",
+      "sha256": "30a0e9d3e3cd2881bf6780e7b21a834b799076173732788a7d77da728fea0e1e"
+    },
+    {
+      "file": "docs/content/b05-copy-bielenda-remaining406-proposals.json",
+      "sha256": "bbe34af9374dd12d329e0024a73c0bb872564e68a389725349f62b0c9b7d1b10"
+    },
+    {
+      "file": "docs/content/b05-copy-bio-world-remaining406-proposals.json",
+      "sha256": "e8b8fbb47d365b33a45354521620095e32c1fb1f72172996e5bf832383d50962"
+    },
+    {
+      "file": "docs/content/b05-copy-bioaqua-remaining406-proposals.json",
+      "sha256": "31ac0d0ee5ec855b5f20ad993f90250dd704db8f905ca728eccd9b55362e0ec8"
+    },
+    {
+      "file": "docs/content/b05-copy-biodance-remaining406-proposals.json",
+      "sha256": "3dddb5b5b3c320963d46d33c1d6daa86e1963d9aebbeaa56d1b4694b989fcd22"
+    },
+    {
+      "file": "docs/content/b05-copy-biomatrix-remaining406-proposals.json",
+      "sha256": "1d87f07d73b5ac6c8411a05c706ef4ea1f16b00788cd41846eda705f45a0c035"
+    },
+    {
+      "file": "docs/content/b05-copy-black-rice-remaining406-proposals.json",
+      "sha256": "43dfa25c8084f5f976c3c78020befb8ac373c193b08ea42f8c16cc98a06c166d"
+    },
+    {
+      "file": "docs/content/b05-copy-blithe-remaining406-proposals.json",
+      "sha256": "f35a671ba650ed135692dd9937826225a21995c6b026493e5a125637a01e7d9e"
+    },
+    {
+      "file": "docs/content/b05-copy-bliv-u-remaining406-proposals.json",
+      "sha256": "3e0a9212a3c07d46541dcb606b1b07c45eb73fdd63e0e65e3a08aa3cbce072a5"
+    },
+    {
+      "file": "docs/content/b05-copy-boadicea-the-victorious-remaining406-proposals.json",
+      "sha256": "f34291ae42e6f6f363f55aee7f199a439f3e579fc4e330660420f4f0f409861b"
+    },
+    {
+      "file": "docs/content/b05-copy-bvlgari-remaining406-proposals.json",
+      "sha256": "72909c82531b59f68cdd25546e72d09f136955a32eda77d6d5cb3aa51708cfe6"
+    },
+    {
+      "file": "docs/content/b05-copy-by-wishtrend-remaining406-proposals.json",
+      "sha256": "6836a6542e242001a253536cfeaa062f2d3c524f24ba02c51a5e542419f0fb8f"
+    },
+    {
+      "file": "docs/content/b05-copy-byredo-remaining406-proposals.json",
+      "sha256": "4faa15f305ffb7a7e0b7db0f17c43e5c89722c5c4f7691b44cbc6e2838e2eead"
+    },
+    {
+      "file": "docs/content/b05-copy-cafe-mimi-remaining406-proposals.json",
+      "sha256": "a364af0754884e37944a96ab29ef7cee3b4fc0b941b9faa36997bb431e90ddfc"
+    },
+    {
+      "file": "docs/content/b05-copy-camillen-60-remaining406-proposals.json",
+      "sha256": "76e659f48669f330d041c22c74f5a9cd66440547e77de983055b4c33e5de8e39"
+    },
+    {
+      "file": "docs/content/b05-copy-capelli-dorati-remaining406-proposals.json",
+      "sha256": "43fc20a97d1de5c14572719a2af3476eb3583e5b16125b536be03cc78fee1d5f"
+    },
+    {
+      "file": "docs/content/b05-copy-chanel-remaining406-proposals.json",
+      "sha256": "b2973c489f8c1c07a489cc7e3614c0c96479cc0c30474f6c7a77c75eff90c6eb"
+    },
+    {
+      "file": "docs/content/b05-copy-chanlanya-remaining406-proposals.json",
+      "sha256": "4964369d69b094bd46e56d8db8c598ddc465f1e95f08419c47963bd8e7ca0f2b"
+    },
+    {
+      "file": "docs/content/b05-copy-chichodo-remaining406-proposals.json",
+      "sha256": "53ccad5f87cd2a3555d12c68cda1045dbcc62105344eb5e34da75d02296d34d4"
+    },
+    {
+      "file": "docs/content/b05-copy-chloe-remaining406-proposals.json",
+      "sha256": "eb9d6e7274ed64074b2486040b11c461ee25413ebfc8a8c50249682c9429b6bb"
+    },
+    {
+      "file": "docs/content/b05-copy-chopard-remaining406-proposals.json",
+      "sha256": "73c64091f17de2f684db9180ea3c9ca28bbf2507a68694fe8e15832fbae87b27"
+    },
+    {
+      "file": "docs/content/b05-copy-ciracle-remaining406-proposals.json",
+      "sha256": "71b8391aa33f9945026d49ffb764220344f1394e3e9fd95b76f41b5d6c1c95fa"
+    },
+    {
+      "file": "docs/content/b05-copy-clinique-remaining406-proposals.json",
+      "sha256": "1ae2bde68adb3f4cc9a698a1807fce9eaf30f6bd5c8e8f6cc1c67fcd0684cf5b"
+    },
+    {
+      "file": "docs/content/b05-copy-clive-christian-remaining406-proposals.json",
+      "sha256": "cfe44149144a725b6b579f74c2ee8d98b2e0d7b10286a508dedd39e61334d515"
+    },
+    {
+      "file": "docs/content/b05-copy-cosrx-remaining406-proposals.json",
+      "sha256": "d09f391151b866843660b6e9be287697f9766cae3acbbac9b19bde42e375b38a"
+    },
+    {
+      "file": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+      "sha256": "b9870df2b94c667b08db65cf5bb7a98c21b23c454d92465a00c31019c54c87bb"
+    },
+    {
+      "file": "docs/content/b05-copy-creed-remaining406-proposals.json",
+      "sha256": "2eb161f48484d9e094c25507fb9b09b70aa31ae979456b00db0f891fee77cda9"
+    },
+    {
+      "file": "docs/content/b05-copy-current-state-remaining406-proposals.json",
+      "sha256": "c6a044a9d355adcb314ed3f10095dca42414c2f5821cf567772871dc39e3e724"
+    },
+    {
+      "file": "docs/content/b05-copy-ddk-remaining406-proposals.json",
+      "sha256": "697c6ca762ceb530df6211a49ef3b262e4e6ef8157498a60368fa8404c44d3d0"
+    },
+    {
+      "file": "docs/content/b05-copy-deoproce-remaining406-proposals.json",
+      "sha256": "db7f2c22f254d15a0c28dc3ba65ba1372c1079c6463283446ee49fbd3edcf10c"
+    },
+    {
+      "file": "docs/content/b05-copy-dodo-girl-remaining406-proposals.json",
+      "sha256": "7ef6479118e3b96cefadfa98e05cb9029ed847b0bef08d7979d752e8a5b650c4"
+    },
+    {
+      "file": "docs/content/b05-copy-dolce-gabbana-remaining406-proposals.json",
+      "sha256": "35107c20665fda65916a0c0e345bbeaf7790cab6a5cc046c18f44c58e482f20f"
+    },
+    {
+      "file": "docs/content/b05-copy-dr-althea-remaining406-proposals.json",
+      "sha256": "c611a936ee02fe332136b9e799c6ceaf1f5e1312ba7ff1c259259c56b10b27d7"
+    },
+    {
+      "file": "docs/content/b05-copy-dr-jart-remaining406-proposals.json",
+      "sha256": "011e60ec74eba9886f349078839bb285342e300445ae76b8f1d22f7f8a7c1533"
+    },
+    {
+      "file": "docs/content/b05-copy-dr-g-remaining406-proposals.json",
+      "sha256": "777155d79093cbe1c08e6e0cc50c7959cd36f8bc96cad4b6f0fb64d23c0bfc7e"
+    },
+    {
+      "file": "docs/content/b05-copy-dr-j-remaining406-proposals.json",
+      "sha256": "29f184ed378364a15b0dc1ce2f412867137230ee7662d5a207552dfa671b0563"
+    },
+    {
+      "file": "docs/content/b05-copy-dreamworks-remaining406-proposals.json",
+      "sha256": "6597e9ac0dd244aa4ccb241779a93c65ff65d7cab8a1aa3f8dc8f4a0b821cc86"
+    },
+    {
+      "file": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+      "sha256": "76b62ebbb95af54fb674106272e266d92b82d6a01d74fd2f68d639d1aedb9c53"
+    },
+    {
+      "file": "docs/content/b05-copy-embrace-remaining406-proposals.json",
+      "sha256": "7f98c3834ab167c089f6a8174ef7fe39c9f71b3b370490d9e7625e24536a665c"
+    },
+    {
+      "file": "docs/content/b05-copy-enough-remaining406-proposals.json",
+      "sha256": "f0147fa981360dbfc2e5838dc7f91135c74446c3fe40ecafdb830e44d1022d57"
+    },
+    {
+      "file": "docs/content/b05-copy-eo-laboratorie-remaining406-proposals.json",
+      "sha256": "0f07dfa3c2f4e6641786a6858213a11bab65f941dcf1b6f3a049c2e5704be103"
+    },
+    {
+      "file": "docs/content/b05-copy-escentric-molecules-remaining406-proposals.json",
+      "sha256": "dac7529c47232ef8fe09285e526b787cb807b5baad596eacfe22c25d8d3fac08"
+    },
+    {
+      "file": "docs/content/b05-copy-essential-parfums-remaining406-proposals.json",
+      "sha256": "e4f5b715f0dd8bacb5497b817a3778459e61b21e659c1f5f35994d094b002f10"
+    },
+    {
+      "file": "docs/content/b05-copy-estrade-remaining406-proposals.json",
+      "sha256": "a3061cf1f50fbb0a58308ce8956004ed81cc3c41bcafca58d506c0f589562844"
+    },
+    {
+      "file": "docs/content/b05-copy-etude-house-remaining406-proposals.json",
+      "sha256": "854b0bd4ee743d516608872d150528fc5af6c703f2251d324641b39fa8f3e175"
+    },
+    {
+      "file": "docs/content/b05-copy-eva-remaining406-proposals.json",
+      "sha256": "76ddd5b98582463f8fcac007cc3b7b555733fa9bda7f6afdd6b4959eec6e2488"
+    },
+    {
+      "file": "docs/content/b05-copy-eva-mosaic-remaining406-proposals.json",
+      "sha256": "d1b7ecb1651586c7c4361506f2ffa006ed2b2b2bcf836152e673cb2a15ece7e5"
+    },
+    {
+      "file": "docs/content/b05-copy-ex-nihilo-remaining406-proposals.json",
+      "sha256": "f77d419e40da61a031110743958444c1ef587104d6a13350356230e49f2e61d8"
+    },
+    {
+      "file": "docs/content/b05-copy-expigment-remaining406-proposals.json",
+      "sha256": "3dadecb61237724c1cf4b40861fae1b8ee5fd8b0c96dbc377ca014499c1be09f"
+    },
+    {
+      "file": "docs/content/b05-copy-farres-remaining406-proposals.json",
+      "sha256": "a7a44821b4d73bbef882b52fc388e2367777cd6915f15f042423e146ae6625c6"
+    },
+    {
+      "file": "docs/content/b05-copy-fenty-beauty-remaining406-proposals.json",
+      "sha256": "a16dc3e3d8eaf664bb405094783ee369fe5fd8d87d67debbe6f46f4419097113"
+    },
+    {
+      "file": "docs/content/b05-copy-foreo-remaining406-proposals.json",
+      "sha256": "7e26e426fd34bb09c7c1d20fbd40810926319d5a604f9380d2302d6d8f041c7d"
+    },
+    {
+      "file": "docs/content/b05-copy-gangster-remaining406-proposals.json",
+      "sha256": "ae6efe74235f0d682ffcd4f72b25b8ceb0e2b267206f28feb3c2e49a4e618cae"
+    },
+    {
+      "file": "docs/content/b05-copy-genosys-remaining406-proposals.json",
+      "sha256": "573050a2058fbeab4628359a886f8c9027bcb7e51dd10accf220a7e03f68196e"
+    },
+    {
+      "file": "docs/content/b05-copy-genyum-remaining406-proposals.json",
+      "sha256": "51c393d1b0c47d591cf48d0cafa8d2664313dcb1e3352884b5752bf36b22ee52"
+    },
+    {
+      "file": "docs/content/b05-copy-giardini-di-toscana-remaining406-proposals.json",
+      "sha256": "01fda772d5af89d8776bc9c93aa5857a600e143eaf4d7daaf12138ef028bb865"
+    },
+    {
+      "file": "docs/content/b05-copy-giorgio-armani-remaining406-proposals.json",
+      "sha256": "4986acdb2fd18508c8db29036a04efcb32c5695808b7ac7999cea9b12084147c"
+    },
+    {
+      "file": "docs/content/b05-copy-givenchy-remaining406-proposals.json",
+      "sha256": "2f7c8a0859158b204f037d618e1de6415fdd0d5f9c7ff9a3347c506911d9f1e0"
+    },
+    {
+      "file": "docs/content/b05-copy-golden-rose-remaining406-proposals.json",
+      "sha256": "d9b48e858d3968bb9470e48412850ec82919076fdc7f92aed07145760e34d322"
+    },
+    {
+      "file": "docs/content/b05-copy-grace-cosmetics-remaining406-proposals.json",
+      "sha256": "346fe1c710be066854596d06272c9a13f5317e29163e385b91b7828588d98995"
+    },
+    {
+      "file": "docs/content/b05-copy-grace-day-remaining406-proposals.json",
+      "sha256": "607fd4678ae9ab09c590d04685087eda0fe83912ccd330358ee7a07e09966eec"
+    },
+    {
+      "file": "docs/content/b05-copy-gucci-remaining406-proposals.json",
+      "sha256": "36efb215c8d7e75d4b88d0973578f99e040e0dba2116259d3b1cbe5db4263fc9"
+    },
+    {
+      "file": "docs/content/b05-copy-guerlain-remaining406-proposals.json",
+      "sha256": "ab134ffb58ea43f75f670682fa1ff64162687d0c34e1e40fc30ed1e4848e1328"
+    },
+    {
+      "file": "docs/content/b05-copy-habibi-natural-remaining406-proposals.json",
+      "sha256": "60fe18796932efd03da0cc0c8c7aebb517832f8c2df76f7e03d95b30f8860cfc"
+    }
+  ],
+  "translationRevisions": {
+    "file": "docs/content/b05-sixth-translation-revisions.json",
+    "sha256": "556702ef0013f2377c39d55e1006bc8b0a53195e22f47e27a806d6e252e1043e",
+    "count": 2,
+    "scope": "Verified core names retained; Hair Serum and for Sensitive Scalp explicitly translated from exact source Russian, not claimed as verbatim official full titles."
+  },
+  "semanticReview": {
+    "all143OriginalCopyPairsRead": true,
+    "rootReviewed192Pairs": true,
+    "rootProof": ".unlazy/b05-content-packages/root-source-review-remaining406.json",
+    "eightDependencyPairs": "Root reviewed all8; hair leave-in/scalp purpose maintained through explicit source-supported RU/EN pair revisions. Full Givenchy shade names and4-in-1 presentation retained.",
+    "numericPreservation": "Art-Visage202 retained after corrected source registry; Givenchy malformed standalone1 restored as4в1, not treated as shade. All changed variants checked against before by unchanged formatter.",
+    "visibleShade202": "Shade202 was preserved in full English DOM/ARIA but clipped visually at320px after the full English name was filled. Keep shade visibly alongside product type in RU. Full light-beige descriptor stays in original accessible name/PDP; no shade substitution."
+  },
+  "beforeHashes": {
+    "data/product-card-copy.json": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "docs/content/b05-card-copy-sources.json": "60658c4f089988d9b48e6eeb7b2799552de50253d1baf36ac7daa3ac78dc1821",
+    "docs/content/b05-card-copy-inventory.json": "18242191b616344a2d24f5a17afa5453e538b36a6a33d3774ce2ca5d85f379aa",
+    "docs/content/b05-ru-shortcopy-ledger.json": "604bf5cb00c2864e1d1efd72b43e729c4fc28e4605c91b287b3af6dabda4c3d7"
+  },
+  "hashes": {
+    "data/product-card-copy.json": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+    "docs/content/b05-card-copy-sources.json": "a278e7d0ee852743387cd255152349827131a7004a877c7bcb783a97ed116fde",
+    "docs/content/b05-card-copy-inventory.json": "4aa5ee8dbe572452dddccc5c1fc54ecb784c1cd3c62ce355ccb0c2d1204d7cc6",
+    "docs/content/b05-ru-shortcopy-ledger.json": "b28f31abe91f6df5aabde70238da567fcb9154160562d0d032440aaf6e144563"
+  },
+  "protectedHashes": {
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "docs/content/b05-card-copy-supplemental.json": "bf82ffb8bce26649ca8d35878d70b767fd4562313fde78214493865fc234917d",
+    "lib/brand-card-title.ts": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "components/variant-product-card.tsx": "e2c2ab59b9dbb931b8f190709295b18de91cc049e5fcd74e669bee237574651b",
+    "components/variant-product-card.module.css": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa",
+    "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e"
+  },
+  "selfQa": {
+    "previousSnapshot": {
+      "actualRoutes": {
+        "cases": 546,
+        "pass": 546,
+        "changedRuVariants": 261,
+        "englishSampleVariants": 6
+      },
+      "actualRouteEvidence": ".unlazy/b05-content-packages/sixth-self-dom.json",
+      "actualFontPreflight": {
+        "products": 55,
+        "variants": 261,
+        "measurements": 522,
+        "pass": 522,
+        "evidence": ".unlazy/b05-content-packages/sixth-ru-dom-preflight.json",
+        "initialFailures": ".unlazy/b05-content-packages/sixth-ru-dom-preflight-initial-fail.json"
+      },
+      "independent": "NOT_RUN"
+    },
+    "correctionPreflight": {
+      "products": 1,
+      "variants": 1,
+      "measurements": 2,
+      "pass": 2,
+      "evidence": ".unlazy/b05-content-packages/sixth-visible202-preflight.json"
+    },
+    "independentHistorical": {
+      "path": ".unlazy/b05-qa/sixth-milestone/summary.json",
+      "sha256": "e822784cb99d2840ac40903c15e477b4c5f7c28b75b00ca7f6058843db058a98",
+      "status": "PASS_CHANGED_DATA_WITH_KNOWN_UNCHANGED_RU_GAP",
+      "limitation": "Full DOM/ARIA text PASS did not guarantee visible202 under existingENclamp. Prior768QA remains historical."
+    },
+    "independentCurrent": "PASS targeted8; reuse760 unchanged, see independentQa"
+  },
+  "validation": {
+    "exactChanged143Ids": true,
+    "exactWholeMapEquality": true,
+    "noOtherRUENChanges": true,
+    "sourceEvidenceForEveryField": true,
+    "rawCatalogPriceStockVariantImagesUnchanged": true,
+    "runtimeUnchanged": true,
+    "A9Denominator1747": true,
+    "A13Original1843AndAdditional119": true
+  },
+  "rollback": {
+    "beforeSnapshot": ".unlazy/b05-content-packages/sixth-before/manifest.json",
+    "patch": "docs/b05-content-1199-1795.patch",
+    "method": "Reverse this forward four-JSON patch only after --check. It returns content to dcee920, keeping the separate miniature formatter. Actual rollback requires tests/browser QA.",
+    "performed": false,
+    "reverseCheck": "PASS",
+    "patchSha256": "0458006480fed74c36f98b02a321a303806ec1282e960ab29723a50970bfeaeb"
+  },
+  "limits": [
+    "Name identity only; no formula/SKU/package assertions.",
+    "Independent final route QA pending; no owner acceptance or physical Safari.",
+    "Remaining49 package pending and54 A13 remain open.",
+    "A9 and A13 intersect and must not be added together.",
+    "No ContextOS operations.",
+    "Full English DOM/ARIA text is exact; existing two-line EN clamp may hide trailing words. CP1/Ecolatier descriptors remain clipped at some widths; this patch only restores visible202 in RU."
+  ],
+  "frozenAt": "2026-12-03T00:33:17.462Z",
+  "previousSnapshot": {
+    "mapSha256": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+    "manifestSha256": "ec02d64852682e1000f9c50e5396df5016d9d019ebf22b737184c73de7dc70e0",
+    "milestoneSha256": "6fe9f566ba6e639d343512629250653b744ba889c6ce13fcf745611657563b5d",
+    "snapshotManifest": ".unlazy/b05-content-packages/sixth-before-visible202/manifest.json",
+    "independentQa": {
+      "path": ".unlazy/b05-qa/sixth-milestone/summary.json",
+      "sha256": "e822784cb99d2840ac40903c15e477b4c5f7c28b75b00ca7f6058843db058a98",
+      "status": "PASS_CHANGED_DATA_WITH_KNOWN_UNCHANGED_RU_GAP",
+      "limitation": "Full DOM/ARIA text PASS did not guarantee visible202 under existingENclamp. Prior768QA remains historical."
+    },
+    "coverage": {
+      "changedRuProducts": 55,
+      "changedEnProducts": 96,
+      "changedProducts": 143,
+      "changedRuVariants": 261,
+      "changedEnVariants": 108,
+      "changedUniqueVariants": 360
+    },
+    "selfQa": {
+      "actualRoutes": {
+        "cases": 546,
+        "pass": 546,
+        "changedRuVariants": 261,
+        "englishSampleVariants": 6
+      },
+      "actualRouteEvidence": ".unlazy/b05-content-packages/sixth-self-dom.json",
+      "actualFontPreflight": {
+        "products": 55,
+        "variants": 261,
+        "measurements": 522,
+        "pass": 522,
+        "evidence": ".unlazy/b05-content-packages/sixth-ru-dom-preflight.json",
+        "initialFailures": ".unlazy/b05-content-packages/sixth-ru-dom-preflight-initial-fail.json"
+      },
+      "independent": "NOT_RUN"
+    }
+  },
+  "correction": {
+    "file": "docs/content/b05-sixth-visible202-correction.json",
+    "sha256": "96bd9c509e7195e14ceb849b01e34ff2ce63a68ee8dd3e914864d82c50e89d20",
+    "changedExistingRu": 1,
+    "changedEN": 0,
+    "countIncrementA9": 0,
+    "countIncrementA13": 0
+  },
+  "independentQa": {
+    "historical": {
+      "summary": "docs/design-references/2026-12-03/b05-sixth/historical-summary.json",
+      "map": "f2d3bb6d9166df394ae225adb5260f56062855a49274a04963891038e5c023c5",
+      "passed": 768,
+      "alignment": 8
+    },
+    "current": {
+      "summary": "docs/design-references/2026-12-03/b05-sixth/visible202-summary.json",
+      "map": "34d3ff3664af4d23d893999dea0a1922109780d83a74500729bce728d18de20e",
+      "freshPassed": 8,
+      "reusedUnchanged": 760,
+      "combinedCoverage": 768,
+      "notNewFullRun": true,
+      "sourceHashesStable": true,
+      "pageErrors": 0,
+      "writes": 0
+    },
+    "limitations": [
+      "Full EN textContent/ARIA equality is not full visual visibility; existing clamp clips long names at some widths.",
+      "Old parent-0088 RU gap in3 variants remains explicitly deferred.",
+      "No physical Safari/device or owner acceptance."
+    ],
+    "ownerAcceptance": "PENDING",
+    "physicalSafari": "NOT_RUN"
+  },
+  "publication": {
+    "status": "PENDING_SEPARATE_COMMIT_PUSH_EXACT_CI",
+    "receipt": ".unlazy/b05-content-packages/publication-1199-1795.json"
+  }
+}

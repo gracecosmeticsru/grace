@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Etude House",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 4,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc004014",
+      "originalName": "Очищающая пенка для снятия BB-крема с содой Etude House 160 мл",
+      "graceVariants": [
+        {
+          "id": "gc004014",
+          "label": "160 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Etude House Baking Powder BB Deep Cleansing Foam"
+      },
+      "sourceUrl": "https://market.yandex.ru/card/etude-house-penka-dlya-umyvaniya-s-sodoy-i-glubokoy-ochistki-litsa-baking-powder-bb-deep-cleansing-foam-160-ml/6106905471",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Etude House",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact BB removing sodafoam160ml; distinct Pore Cleansing Foam withoutBB.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-029.json",
+      "originalBrand": "Etude House",
+      "provenance": "retailer_english",
+      "verifiedName": "Etude House Baking Powder BB Deep Cleansing Foam",
+      "before": {
+        "ru": "Содовая пенка для BB-крема"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-029.json",
+        "sha256": "d040fc0c762ec62bc31c171d2c18ff1262b888f05ebbc89af1e9ef223f040e37",
+        "basis": {
+          "brand": "Etude House",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact BB removing sodafoam160ml; distinct Pore Cleansing Foam withoutBB.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004635",
+      "originalName": "Силиконовая щеточка для умывания Осьминожка Etude House",
+      "graceVariants": [
+        {
+          "id": "gc004635",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Etude House My Beauty Tool Exfoliating Jellyfish Silicon Brush"
+      },
+      "sourceUrl": "https://evazia174opt.ru/category/aksyessuary/sponzhy/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Etude House",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact branded silicone octopus cleansing brush Russian/English bridge; generic lookalikes not reassigned.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-029.json",
+      "originalBrand": "Etude House",
+      "provenance": "retailer_english",
+      "verifiedName": "Etude House My Beauty Tool Exfoliating Jellyfish Silicon Brush",
+      "before": {
+        "ru": "Щёточка «Осьминожка»"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-029.json",
+        "sha256": "d040fc0c762ec62bc31c171d2c18ff1262b888f05ebbc89af1e9ef223f040e37",
+        "basis": {
+          "brand": "Etude House",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact branded silicone octopus cleansing brush Russian/English bridge; generic lookalikes not reassigned.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004644",
+      "originalName": "Скраб для лица с содой Etude House 200 мл",
+      "graceVariants": [
+        {
+          "id": "gc004644",
+          "label": "200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Etude House Baking Powder Crunch Pore Scrub"
+      },
+      "sourceUrl": "https://beautenature.online/brands/etude-house/baking-powder/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Etude House",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact soda face scrub200ml Crunch, not cleanser160ml or single packet.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-029.json",
+      "originalBrand": "Etude House",
+      "provenance": "retailer_english",
+      "verifiedName": "Etude House Baking Powder Crunch Pore Scrub",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-029.json",
+        "sha256": "d040fc0c762ec62bc31c171d2c18ff1262b888f05ebbc89af1e9ef223f040e37",
+        "basis": {
+          "brand": "Etude House",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact soda face scrub200ml Crunch, not cleanser160ml or single packet.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004706",
+      "originalName": "Спонж конняку спонж или аппликатор Etude House",
+      "graceVariants": [
+        {
+          "id": "gc004706",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Etude House My Beauty Tool Natural Konjac Face Cleansing Puff"
+      },
+      "sourceUrl": "https://www.mikaela-beauty.com/products/etude-house-my-beauty-tool-natural-konjac-face-cleansing-puff",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Etude House",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact brand and natural konjac cleansing sponge; RU bridge also kaori catalog.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-030.json",
+      "originalBrand": "Etude House",
+      "provenance": "retailer_english",
+      "verifiedName": "Etude House My Beauty Tool Natural Konjac Face Cleansing Puff",
+      "before": {
+        "ru": "Спонж конняку"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-030.json",
+        "sha256": "7ba0ff3692b008df44992196106c25aff3d7ea91698b88760fdf2d53b551e8f3",
+        "basis": {
+          "brand": "Etude House",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact brand and natural konjac cleansing sponge; RU bridge also kaori catalog.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

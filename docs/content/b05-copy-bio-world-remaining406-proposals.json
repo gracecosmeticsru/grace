@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Bio World",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 2,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc002335",
+      "originalName": "Антицеллюлитный крем-эстетик охлаждающий Bio World 170 мл",
+      "graceVariants": [
+        {
+          "id": "gc002335",
+          "label": "170 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Bio World Secret Life Cooling Anti-Cellulite Cream"
+      },
+      "sourceUrl": "https://beautyvit.ru/catalog/i/line_secret_life_dlya_tela/",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Bio World",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact cooling aesthetic body cream170ml under Secret Life; English is literal translation of confirmed RU.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008a.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Bio World",
+      "verifiedName": "Bio World Secret Life Cooling Anti-Cellulite Cream",
+      "before": {
+        "ru": "Охлаждающий крем-эстетик"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008a.json",
+        "sha256": "ed9e8370cbeba6bf90c0c9c6bf9e7720fb1c653764d9a6c437211cd1fbf6d371",
+        "basis": {
+          "brand": "Bio World",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact cooling aesthetic body cream170ml under Secret Life; English is literal translation of confirmed RU.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc002336",
+      "originalName": "Антицеллюлитный крем-эстетик согревающий Bio World 170 мл",
+      "graceVariants": [
+        {
+          "id": "gc002336",
+          "label": "170 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Bio World Secret Life Warming Anti-Cellulite Cream"
+      },
+      "sourceUrl": "https://beautyvit.ru/catalog/i/line_secret_life_dlya_tela/",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_open",
+      "identityBasis": {
+        "brand": "Bio World",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact warming aesthetic body cream170ml under Secret Life, not cooling version. Literal confirmed-RU translation.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-restored-008a.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Bio World",
+      "verifiedName": "Bio World Secret Life Warming Anti-Cellulite Cream",
+      "before": {
+        "ru": "Согревающий крем-эстетик"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-restored-008a.json",
+        "sha256": "ed9e8370cbeba6bf90c0c9c6bf9e7720fb1c653764d9a6c437211cd1fbf6d371",
+        "basis": {
+          "brand": "Bio World",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact warming aesthetic body cream170ml under Secret Life, not cooling version. Literal confirmed-RU translation.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc003199",
+      "originalName": "Крем-экран для лица и декольте Bio World",
+      "graceVariants": [
+        {
+          "id": "gc003199",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://beluxshop.com/bio-world",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "identityBasis": "Several screen/spray sunscreens for face/body/decollete with different SPF. Raw name lacks SPF/line/package; no exact model chosen.",
+      "evidenceFile": null,
+      "pendingReason": "Several screen/spray sunscreens for face/body/decollete with different SPF. Raw name lacks SPF/line/package; no exact model chosen.",
+      "originalBrand": "Bio World",
+      "provenance": "unresolved",
+      "unavailableHistoricalEvidence": ".unlazy/b05-remaining-first-pass/web-008.json",
+      "evidenceStatus": "Historical search capture unavailable; pending identity remains unproven, no copy proposed.",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": null
+    }
+  ]
+}

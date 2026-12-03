@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "scope": "Explicit source-supported display translation refinements after frozen proposal review; original81 proposal files and registry unchanged.",
+  "applied": true,
+  "records": [
+    {
+      "productId": "gc003478",
+      "originalName": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
+      "field": "en",
+      "proposalValue": "Ecolatier Aloe Vera & Verbena Micellar Shampoo",
+      "value": "Ecolatier Aloe Vera & Verbena Micellar Shampoo for Sensitive Scalp",
+      "provenance": "translated_verified_russian",
+      "ruOriginal": "Мицеллярный шампунь для чувствительной кожи головы алоэ вера & вербена Ecolatier 600 мл",
+      "sourceUrl": "https://market.yandex.ru/card/ecolatier--mitsellyarnyy-shampun-dlya-chuvstvitelnoy-kozhi-golovy-aloe-vera-i-verbena--600-ml/102619797736",
+      "sourceKind": "retailer_marketplace",
+      "sourceMethod": "web_index",
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-026.json",
+        "sha256": "2f42af7ba8bf00a3c06b56f1724e4034e6a2d9d0884bf0616c0bce9d0fe9ab39",
+        "basis": {
+          "brand": "Ecolatier",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Literal translation of verified exact Russian aloe/verbena micellar shampoo sensitive scalp600ml.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      },
+      "proposal": "docs/content/b05-copy-ecolatier-remaining406-proposals.json",
+      "proposalSha256": "76b62ebbb95af54fb674106272e266d92b82d6a01d74fd2f68d639d1aedb9c53",
+      "reason": "Keep source sensitive-scalp purpose in the pair while short RU fits two lines; this is a literal verified Russian translation, not a quoted official English title.",
+      "authorizedBy": "Root explicit semantic review before sixth package, 2026-12-03",
+      "previousFitFailure": ".unlazy/b05-content-packages/sixth-ru-dom-preflight-initial-fail.json"
+    },
+    {
+      "productId": "gc003652",
+      "originalName": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
+      "field": "en",
+      "proposalValue": "CP-1 Premium Silk Ampoule",
+      "verifiedCoreTitle": "CP-1 Premium Silk Ampoule",
+      "translatedDescriptor": "Hair Serum",
+      "value": "CP-1 Premium Silk Ampoule Hair Serum",
+      "provenance": "retailer_english_with_translated_verified_russian_descriptor",
+      "ruOriginal": "Несмываемая шёлковая сыворотка для волос CP-1 150 мл",
+      "sourceUrl": "https://drjartshop.ru/shop/nesmyvaemaya-shyolkovaya-syvorotka-dlya-volos-cp-1-premium-silk-ampoule/",
+      "sourceKind": "retailer",
+      "sourceMethod": "web_index",
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-019.json",
+        "sha256": "b2c45dd35b83a66ed7678a8ea8d8ab9a8c93b9a9037dd33798f5dfec505fe3db",
+        "basis": {
+          "brand": "CP-1",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact leave-in silk hair serum Russian title paired with Premium Silk Ampoule.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      },
+      "proposal": "docs/content/b05-copy-cp-1-remaining406-proposals.json",
+      "proposalSha256": "b9870df2b94c667b08db65cf5bb7a98c21b23c454d92465a00c31019c54c87bb",
+      "reason": "Keep source hair application beside the complete retailer core name while RU preserves leave-in. Hair Serum is a literal verified Russian type descriptor, not claimed as part of the verbatim manufacturer title.",
+      "authorizedBy": "Root explicit semantic review before sixth package, 2026-12-03",
+      "previousFitFailure": ".unlazy/b05-content-packages/sixth-ru-dom-preflight-initial-fail.json"
+    }
+  ],
+  "appliedAt": "2026-12-03T00:22:59.747Z"
+}

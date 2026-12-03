@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Art-Visage",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 4,
+    "verified": 4,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000204",
+      "originalName": "Устойчивый тональный крем светло-бежевый Art-Visage 202 25 мл",
+      "graceVariants": [
+        {
+          "id": "gc000204",
+          "label": "25 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Art-Visage Long-Lasting Foundation 202"
+      },
+      "sourceUrl": "https://art-visage.ru/product/av_cover_face",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Art-Visage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer explicitly identifies long-lasting foundation and exact202 light beige/203 beige. Literal translation of confirmed legacy Russian type; no new formula or Cover Face redesign assigned.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Art-Visage",
+      "verifiedName": "Art-Visage Long-Lasting Foundation 202",
+      "before": {
+        "ru": "Светло-бежевый тональный крем"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+        "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1",
+        "basis": {
+          "brand": "Art-Visage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Manufacturer explicitly identifies long-lasting foundation and exact202 light beige/203 beige. Literal translation of confirmed legacy Russian type; no new formula or Cover Face redesign assigned.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      },
+      "numberPreservationRevision": {
+        "at": "2026-12-03T00:15:57.636Z",
+        "reason": "Preserve confirmed shade202 from the original name and official shade chart; no formula, raw variant or A9 status change.",
+        "before": "Art-Visage Long-Lasting Foundation",
+        "after": "Art-Visage Long-Lasting Foundation 202",
+        "sourceUrl": "https://art-visage.ru/product/av_cover_face",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+        "exactEvidence": "202 — светло-бежевый",
+        "notApplied": true
+      }
+    },
+    {
+      "productId": "gc002615",
+      "originalName": "Гель для бровей и ресниц Суперфиксация прозрачный Art-Visage",
+      "graceVariants": [
+        {
+          "id": "gc002615",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Art-Visage Fix & Care Super Hold Brow & Lash Gel"
+      },
+      "sourceUrl": "https://www.podrygka.ru/catalog/makiyazh/brovi/gel_dlya_brovei/216384-gel-dlya-brovey-i-resnits-art-visage-fix-care-superfiksatsiya-prozrachnyy/",
+      "sourceKind": "retailer_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Art-Visage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact clear Суперфиксация and brows/lashes family confirmed; Super Hold Brow & Lash Gel translates confirmed type, Fix & Care named explicitly.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Art-Visage",
+      "verifiedName": "Art-Visage Fix & Care Super Hold Brow & Lash Gel",
+      "before": {
+        "ru": "Прозрачный гель-суперфиксация"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+        "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1",
+        "basis": {
+          "brand": "Art-Visage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact clear Суперфиксация and brows/lashes family confirmed; Super Hold Brow & Lash Gel translates confirmed type, Fix & Care named explicitly.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004937",
+      "originalName": "Тональный крем устойчивый с увлажняющим комплексом и витамином Е 203 тон бежевый Art-Visage",
+      "graceVariants": [
+        {
+          "id": "gc004937",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Art-Visage Long-Lasting Foundation"
+      },
+      "sourceUrl": "https://art-visage.ru/product/av_cover_face",
+      "sourceKind": "official_brand_source",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Art-Visage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Manufacturer explicitly identifies long-lasting foundation and exact202 light beige/203 beige. Literal translation of confirmed legacy Russian type; no new formula or Cover Face redesign assigned.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Art-Visage",
+      "verifiedName": "Art-Visage Long-Lasting Foundation",
+      "before": {
+        "ru": "Стойкий тональный крем 203"
+      },
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+        "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1",
+        "basis": {
+          "brand": "Art-Visage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Manufacturer explicitly identifies long-lasting foundation and exact202 light beige/203 beige. Literal translation of confirmed legacy Russian type; no new formula or Cover Face redesign assigned.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "gc004993",
+      "originalName": "Точилка для карандашей Art-Visage",
+      "graceVariants": [
+        {
+          "id": "gc004993",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Art-Visage Pencil Sharpener"
+      },
+      "sourceUrl": "https://www.europarfum.ru/newsite/datas/goods/art-visazh/art-visage.pdf#page=35",
+      "sourceKind": "retailer_hosted_brand_catalog",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Art-Visage",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Catalog cosmetic accessory section confirms branded sharpener. Literal type translation, no invented model.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-006.json",
+      "provenance": "translated_verified_russian",
+      "originalBrand": "Art-Visage",
+      "verifiedName": "Art-Visage Pencil Sharpener",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-006.json",
+        "sha256": "4734f0f87122d747643b81a0ceec41e5f3ec6301d7cbe62e053dde6e7f59a9f1",
+        "basis": {
+          "brand": "Art-Visage",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Catalog cosmetic accessory section confirms branded sharpener. Literal type translation, no invented model.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

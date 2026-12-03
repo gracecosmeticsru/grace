@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Givenchy",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 3,
+    "verified": 2,
+    "pending": 1,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "gc000999",
+      "originalName": "Набор Румяна 02 + Бальзам 01 Givenchy",
+      "graceVariants": [
+        {
+          "id": "gc000999",
+          "label": "Стандарт"
+        }
+      ],
+      "decision": "pending",
+      "copy": {},
+      "sourceUrl": "https://www.givenchybeauty.com/gb/makeup/face/blush-highlighter/",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution.",
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-037.json",
+      "pendingReason": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution.",
+      "originalBrand": "Givenchy",
+      "provenance": "unresolved",
+      "before": null,
+      "applied": false,
+      "readiness": "PENDING_IDENTIFICATION_NO_CHANGE",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-037.json",
+        "sha256": "6fd6c6af01d1d51b9edbf1b6f84b7ba1c82e5a114fe9c3683bdec17068729e78",
+        "basis": "Bounded search found Prisme Libre/Perfecto families and other sets, but not exact blush02+balm01 kit. Need kit barcode/photo or exact manufacturer set name, not generic set substitution."
+      }
+    },
+    {
+      "productId": "parent-0085",
+      "originalName": "Румяна рассыпчатые 4 в Givenchy 1",
+      "graceVariants": [
+        {
+          "id": "gc004581",
+          "label": "Mousseline Lilas"
+        },
+        {
+          "id": "gc004582",
+          "label": "Taffetas Rose"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "en": "Givenchy Prisme Libre Blush"
+      },
+      "sourceUrl": "https://www.givenchybeauty.com/gb/p/prisme-libre-blush-P080564.html",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Givenchy",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact loose four-colour blush, Mousseline Lilas and Taffetas Rose supported in official collection; existing variants preserved.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-034.json",
+      "originalBrand": "Givenchy",
+      "provenance": "official_english",
+      "verifiedName": "Givenchy Prisme Libre Blush",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "NO_NEW_RUSSIAN_TEXT",
+        "finalDomQa": "PENDING_AFTER_MERGE"
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-034.json",
+        "sha256": "fab81d4140a9d849bc63f125f05feb156be8f2f61dc68d29f2140ae40f501f8f",
+        "basis": {
+          "brand": "Givenchy",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact loose four-colour blush, Mousseline Lilas and Taffetas Rose supported in official collection; existing variants preserved.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0056",
+      "originalName": "Givenchy L'INTERDIT",
+      "graceVariants": [
+        {
+          "id": "perf-0056-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0056-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0056-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0056-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0056-3c867eda",
+          "label": "Флакон 35 мл"
+        },
+        {
+          "id": "perf-0056-f96f25b0",
+          "label": "Флакон 50 мл"
+        },
+        {
+          "id": "perf-0056-36e5a8f2",
+          "label": "Флакон 80 мл"
+        },
+        {
+          "id": "perf-0056-960372f7",
+          "label": "Флакон 100 мл"
+        },
+        {
+          "id": "perf-0056-6e98dff0",
+          "label": "Флакон 125 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Цветочный аромат"
+      },
+      "sourceUrl": "https://www.givenchybeauty.com/fr/fr/p/l-interdit-P069002.html",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Givenchy",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Exact L Interdit family floral character; no EDP/EDT concentration added.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-035.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.givenchybeauty.com/fr/fr/p/l-interdit-P069002.html",
+          "previousIdentityBasis": "L Interdit family identified; raw lacks concentration, no EDT/EDP assignment made."
+        }
+      ],
+      "originalBrand": "Givenchy",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Цветочный аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0056-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-3c867eda",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-f96f25b0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-36e5a8f2",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-6e98dff0",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-3c867eda",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-f96f25b0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-36e5a8f2",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0056-6e98dff0",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цветочный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-035.json",
+        "sha256": "3a02f245bd0335b7be70f356a4f04b4c6ca856a612243e839ebd66fb6ed80d5c",
+        "basis": {
+          "brand": "Givenchy",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Exact L Interdit family floral character; no EDP/EDT concentration added.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

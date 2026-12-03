@@ -1,0 +1,1246 @@
+{
+  "schemaVersion": 1,
+  "scope": "A9 finite first pass; first192 sub-assignment of remaining406; research-only, not applied",
+  "brand": "Escentric Molecules",
+  "assignment": ".unlazy/b05-remaining-first-pass/first192-assignment.json",
+  "parentAssignment": ".unlazy/b05-remaining-first-pass/assignment.json",
+  "parentAssignmentSha256": "ce64aba41891b247a7a0db1c8dc98dcd843a99787e85d1132e03c8a2ea31b7a8",
+  "sourceHashes": {
+    "catalog": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "copy": "488294f893465f7795c21585d2d31d045289e17e6cf4e8f3ffc982d5036d1bb3",
+    "formatter": "a00339849b22a9662788940133b8f18e079f46436058bf23629a81c438803cfa",
+    "cardCss": "60c9b7fecf9c3d108e09233132dd5d9d1af93c45d5a76a5ba741aa8284fcc1fa"
+  },
+  "counts": {
+    "total": 6,
+    "verified": 6,
+    "pending": 0,
+    "applied": 0
+  },
+  "records": [
+    {
+      "productId": "perf-0042",
+      "originalName": "Escentric Molecules Molecule 01 + Mandarin",
+      "graceVariants": [
+        {
+          "id": "perf-0042-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0042-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0042-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0042-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0042-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0042-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Цитрусовый аромат"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Molecule01+Mandarin exact section describes citrus freshness and mandarin.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Цитрусовый аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0042-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0042-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Цитрусовый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Molecule01+Mandarin exact section describes citrus freshness and mandarin.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0043",
+      "originalName": "Escentric Molecules Molecule 02",
+      "graceVariants": [
+        {
+          "id": "perf-0043-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0043-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0043-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0043-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0043-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0043-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Амбровый аромат"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Molecule02 exact section Mineral Amber and Ambroxan, no inferred natural ambergris ingredient.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Амбровый аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0043-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0043-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Molecule02 exact section Mineral Amber and Ambroxan, no inferred natural ambergris ingredient.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0044",
+      "originalName": "Escentric Molecules Molecule 05",
+      "graceVariants": [
+        {
+          "id": "perf-0044-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0044-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0044-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0044-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0044-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0044-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Древесный аромат"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Molecule05 exact section describes dry warm woodiness and resinous pine, no natural ingredient inference.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Древесный аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0044-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0044-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Древесный аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Molecule05 exact section describes dry warm woodiness and resinous pine, no natural ingredient inference.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0055",
+      "originalName": "Escentric Molecules Molecule 01 + Iris",
+      "graceVariants": [
+        {
+          "id": "perf-0055-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0055-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0055-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0055-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0055-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0055-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с ирисом"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Molecule01+Iris exact section iris pallida note.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с ирисом",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0055-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0055-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Molecule01+Iris exact section iris pallida note.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0118",
+      "originalName": "Escentric Molecules Escentric 01",
+      "graceVariants": [
+        {
+          "id": "perf-0118-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0118-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0118-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0118-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0118-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0118-960372f7",
+          "label": "Флакон 100 мл"
+        },
+        {
+          "id": "perf-0118-184ccd2b",
+          "label": "Флакон 200 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Аромат с ирисом"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Escentric01 exact section orris heart note, not Molecule01 or body product.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Аромат с ирисом",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0118-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-184ccd2b",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0118-184ccd2b",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Аромат с ирисом",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Escentric01 exact section orris heart note, not Molecule01 or body product.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    },
+    {
+      "productId": "perf-0119",
+      "originalName": "Escentric Molecules Escentric 02",
+      "graceVariants": [
+        {
+          "id": "perf-0119-48d46f94",
+          "label": "5 мл"
+        },
+        {
+          "id": "perf-0119-23087991",
+          "label": "10 мл"
+        },
+        {
+          "id": "perf-0119-aaa8b000",
+          "label": "20 мл"
+        },
+        {
+          "id": "perf-0119-56458cb8",
+          "label": "30 мл"
+        },
+        {
+          "id": "perf-0119-db5f8e39",
+          "label": "Флакон 30 мл"
+        },
+        {
+          "id": "perf-0119-960372f7",
+          "label": "Флакон 100 мл"
+        }
+      ],
+      "decision": "verified",
+      "copy": {
+        "ru": "Амбровый аромат"
+      },
+      "sourceUrl": "https://www.escentric.com/en-eu/blogs/news/the-line-up",
+      "sourceKind": "official",
+      "sourceMethod": "web_index",
+      "identityBasis": {
+        "brand": "Escentric Molecules",
+        "scope": "name_identity_only",
+        "exactTypeAndName": true,
+        "basis": "Escentric02 exact section sensual amber molecule; no Extrait concentration assignment.",
+        "sizeStatus": "raw_variants_preserved_not_verified",
+        "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+      },
+      "evidenceFile": ".unlazy/b05-remaining-first-pass/web-041.json",
+      "reviewHistory": [
+        {
+          "reason": "Parent semantic review: informative RU instead of tautological generic perfume descriptor",
+          "previousCopy": {
+            "ru": "Парфюмерный аромат"
+          },
+          "previousSourceUrl": "https://www.escentric.com/en-eu/collections/escentric-molecules-collection",
+          "previousIdentityBasis": "Six exact fragrance names corroborated official catalog; distinguish Molecule and Escentric numbers/plus variants; no composition/concentration invented."
+        }
+      ],
+      "originalBrand": "Escentric Molecules",
+      "provenance": "localized_ru_description",
+      "verifiedName": "Амбровый аромат",
+      "before": null,
+      "applied": false,
+      "readiness": "READY_FOR_INDEPENDENT_REVIEW_NOT_APPLIED",
+      "fit": {
+        "status": "ISOLATED_ACTUAL_FONT_DOM_PASS_PENDING_MERGED_QA",
+        "evidenceFile": ".unlazy/b05-remaining-first-pass/first192-ru-dom.json",
+        "measurements": [
+          {
+            "variantId": "perf-0119-48d46f94",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-23087991",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-aaa8b000",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-56458cb8",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-db5f8e39",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-960372f7",
+            "viewport": 320,
+            "width": 130,
+            "fontSize": 11,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-48d46f94",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-23087991",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-aaa8b000",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-56458cb8",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-db5f8e39",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          },
+          {
+            "variantId": "perf-0119-960372f7",
+            "viewport": 761,
+            "width": 156.328125,
+            "fontSize": 14,
+            "text": "Амбровый аромат",
+            "lines": 1,
+            "wordSplits": [],
+            "tokenSplits": []
+          }
+        ]
+      },
+      "evidence": {
+        "path": ".unlazy/b05-remaining-first-pass/web-041.json",
+        "sha256": "c827c96463f30fe2963301782c662ebff30225e4de6cdd41fd8f40986bebc9c9",
+        "basis": {
+          "brand": "Escentric Molecules",
+          "scope": "name_identity_only",
+          "exactTypeAndName": true,
+          "basis": "Escentric02 exact section sensual amber molecule; no Extrait concentration assignment.",
+          "sizeStatus": "raw_variants_preserved_not_verified",
+          "limitation": "Display name or short description only. No physical SKU, formula/generation, size, shade, variant, stock or raw catalog changes."
+        }
+      }
+    }
+  ]
+}

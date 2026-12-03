@@ -10,8 +10,7 @@
  .header :global(.mobile-menu){flex:0 0 58px;width:58px;height:62px;justify-content:center}
  .header :global(.mobile-menu svg){width:20px;height:20px}
  .header :global(.header-wordmark){flex:0 1 156px;min-width:0;padding:0 5px 0 0}
- /* Source PNG dark bounds y131..717/778: center the visible mark, not its white canvas. */
- .header :global(.header-wordmark .brand-logo){width:156px;max-width:100%;max-height:60px;height:auto;filter:grayscale(1) contrast(2);mix-blend-mode:multiply;transform:translateY(-4.563%)}
+ .header :global(.header-wordmark .brand-logo){width:156px;max-width:100%;max-height:60px;height:auto;filter:brightness(0);mix-blend-mode:normal}
  .header :global(.header-actions){display:flex;flex:0 0 auto;align-items:center;width:auto;margin-left:auto;gap:0}
  .header .action,.header :global(.header-actions) .bag{display:flex;align-items:center;justify-content:center;flex:0 0 40px;min-width:40px;width:40px;height:62px;min-height:44px;padding:0;color:#777;border:0;background:transparent}
  .header .action svg,.header .bag svg{width:18px;height:18px;stroke-width:1.75}

@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "cases": 14,
+  "transitions": 2,
+  "failures": [],
+  "errors": [],
+  "pageErrors": [],
+  "writes": [],
+  "hashesStable": true,
+  "source": {
+    "sha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+    "bytes": 9843,
+    "viewBox": "0 0 1200 462",
+    "paths": 8,
+    "noEmbeddedRasterScriptOrExternalReference": true
+  },
+  "runtimeScope": [
+    "app/globals.css",
+    "components/homepage-mobile-header.module.css",
+    "components/store-shell.tsx",
+    "public/brand/grace-logo-header.svg"
+  ],
+  "screenshots": [
+    "home-320.png",
+    "home-428.png",
+    "home-761.png",
+    "home-1440.png",
+    "catalog-428.png",
+    "catalog-1440.png"
+  ],
+  "excludedMainBaselineComparisons": [
+    {
+      "route": "/",
+      "width": 760,
+      "before": {
+        "x": 16,
+        "y": 63,
+        "width": 713,
+        "height": 841
+      },
+      "after": {
+        "x": 0,
+        "y": 63,
+        "width": 745,
+        "height": 6774.6875
+      },
+      "reason": "Author before main was a different loading-layout snapshot; only this main comparison is excluded. Header and controls still compared."
+    },
+    {
+      "route": "/",
+      "width": 761,
+      "before": {
+        "x": 24,
+        "y": 195,
+        "width": 698,
+        "height": 601.890625
+      },
+      "after": {
+        "x": 0,
+        "y": 207,
+        "width": 746,
+        "height": 5131.671875
+      },
+      "reason": "Author before main was a different loading-layout snapshot; only this main comparison is excluded. Header and controls still compared."
+    }
+  ],
+  "limitations": [
+    "No physical iPhone/Safari test or owner visual acceptance.",
+    "This checks only the logo replacement, not the earlier 960 card scenarios.",
+    "The tightly cropped vector occupies more of the unchanged logo slot than the previous PNG with whitespace."
+  ]
+}

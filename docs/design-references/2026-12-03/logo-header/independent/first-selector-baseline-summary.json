@@ -1,0 +1,199 @@
+{
+  "status": "FAIL",
+  "cases": 14,
+  "transitions": 2,
+  "failures": [
+    {
+      "route": "/",
+      "width": 320,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/",
+      "width": 428,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/",
+      "width": 760,
+      "failed": [
+        "neighboursUnchanged",
+        "footerUnchanged"
+      ],
+      "geometryChanges": [
+        {
+          "selector": "main",
+          "key": "x",
+          "before": 16,
+          "after": 0
+        },
+        {
+          "selector": "main",
+          "key": "width",
+          "before": 713,
+          "after": 745
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 761,
+      "failed": [
+        "neighboursUnchanged",
+        "footerUnchanged"
+      ],
+      "geometryChanges": [
+        {
+          "selector": "main",
+          "key": "x",
+          "before": 24,
+          "after": 0
+        },
+        {
+          "selector": "main",
+          "key": "y",
+          "before": 195,
+          "after": 207
+        },
+        {
+          "selector": "main",
+          "key": "width",
+          "before": 698,
+          "after": 746
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 320,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 390,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 428,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 760,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 761,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 1440,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 1920,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/",
+      "width": 428,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    },
+    {
+      "route": "/catalog",
+      "width": 428,
+      "failed": [
+        "footerUnchanged"
+      ],
+      "geometryChanges": []
+    }
+  ],
+  "errors": [],
+  "pageErrors": [],
+  "writes": [],
+  "hashesStable": true,
+  "source": {
+    "sha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+    "bytes": 9843,
+    "viewBox": "0 0 1200 462",
+    "paths": 8,
+    "noEmbeddedRasterScriptOrExternalReference": true
+  },
+  "runtimeScope": [
+    "app/globals.css",
+    "components/homepage-mobile-header.module.css",
+    "components/store-shell.tsx",
+    "public/brand/grace-logo-header.svg"
+  ],
+  "screenshots": [
+    "home-320.png",
+    "home-428.png",
+    "home-761.png",
+    "home-1440.png",
+    "catalog-428.png",
+    "catalog-1440.png"
+  ],
+  "limitations": [
+    "No physical iPhone/Safari test or owner visual acceptance.",
+    "This checks only the logo replacement, not the earlier 960 card scenarios.",
+    "The tightly cropped vector occupies more of the unchanged logo slot than the previous PNG with whitespace."
+  ]
+}

@@ -1,0 +1,13 @@
+# Independent header logo QA — 2026-12-03
+
+PASS: 14 route/width cases and two desktop-to-mobile return transitions in an independent headless Chrome session. Routes `/` and `/catalog`; widths 320, 390, 428, 760, 761, 1440 and 1920 CSS px, height 926. Actual source SVG, font readiness and effective CSS filter were checked before measurements. User browser tabs were not used.
+
+All six saved header screenshots were visually inspected: home 320/428/761/1440 and catalog 428/1440. The supplied mark is complete and clear, black on the mobile homepage's white header and white on lilac elsewhere. No black rectangle, disappearing logo, stretching or clipping was observed. The logo remains vertically centered in its cell; header height and neighbouring control geometry match the valid header baseline at every tested width. The mobile homepage still meets the content immediately below the header without a gap.
+
+The SVG is byte-identical to the supplied 9843-byte file, SHA256 `a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2`. It has eight paths, viewBox `0 0 1200 462`, and no embedded image, script or external reference. `object-fit: contain`, unchanged viewBox and absence of transforms preserve its shape. The tightly cropped vector visibly fills more of the unchanged slot than the previous PNG with blank margins; no size change was introduced into the CSS.
+
+Exactly four runtime files differ from baseline `5ed1990f7fa4ba3d6f7568db15ff145aff02b04d`. The five B05 JSON files, raw products, hidden list and old PNG are unchanged. Footer source content is identical after normalising its pre-existing working-copy CRLF versus Git LF; its actual image URL remains the old PNG. Zero page errors and zero data-writing requests were observed. Frozen runtime and protected hashes were stable throughout.
+
+Initial harness results are retained. The first stopped before browser work because it compared CRLF footer bytes with Git LF. The first browser result used an obsolete footer class selector; that selector was corrected to `#site-footer`. Two author baseline `main` boxes at home widths 760/761 represented a different loading-layout snapshot, so only those `main` comparisons were excluded explicitly. Header and controls were compared for all 14 cases; current mobile adjacency was checked directly. No claim is made that the invalid two full-page baselines prove an unchanged hero. Other blocks are covered by the restricted source diff, not by a fresh full-page visual audit.
+
+Not checked: physical iPhone/Safari, owner acceptance or the earlier 960 product-card scenarios. No production code, content, user tabs, orders or Git history was changed by this QA.

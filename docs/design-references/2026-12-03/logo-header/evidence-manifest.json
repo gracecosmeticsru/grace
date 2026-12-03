@@ -1,0 +1,182 @@
+{
+  "baselineCommit": "5ed1990f7fa4ba3d6f7568db15ff145aff02b04d",
+  "state": "FROZEN_REVIEWED_PENDING_ROOT_PUBLICATION_AUTHORIZATION",
+  "sourceSvgSha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+  "runtime": [
+    {
+      "file": "app/globals.css",
+      "workingQaSha256": "209e0f83ebab76a0067986e07d4e4ea24323d9554b0e59c9bbd441ebce3c0642",
+      "expectedGitSha256": "9d8482ed2da9049476835bfd5928e9b8a304bb82f8d57db39eaadd5929c97407",
+      "gitBytePolicy": "CRLF_TO_LF_ONLY_EXISTING_RUNTIME_BASELINE_USES_LF"
+    },
+    {
+      "file": "components/homepage-mobile-header.module.css",
+      "workingQaSha256": "b71e1ffd348ec1fa615eca4fee73e34d69b389339701de895dbb12e94ef95820",
+      "expectedGitSha256": "8b9b376e51b57ac870bb8102e3e8c15fa97dac945ddee2cc6be9243fb766ec52",
+      "gitBytePolicy": "CRLF_TO_LF_ONLY_EXISTING_RUNTIME_BASELINE_USES_LF"
+    },
+    {
+      "file": "components/store-shell.tsx",
+      "workingQaSha256": "c5cbef6fc6ce1d98d5b4442d40c970a035f6e9197b8c4516e8b80f20817cf4c5",
+      "expectedGitSha256": "2c0bd5d632164d2459a0fb2766346300b28e41bbc7783099d31bf805fe77069b",
+      "gitBytePolicy": "CRLF_TO_LF_ONLY_EXISTING_RUNTIME_BASELINE_USES_LF"
+    },
+    {
+      "file": "public/brand/grace-logo-header.svg",
+      "workingQaSha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+      "expectedGitSha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+      "gitBytePolicy": "BYTE_IDENTICAL"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/after-home-1440.png",
+      "source": ".unlazy/logo-header-2026-12-03/after-home-1440.png",
+      "sha256": "7acc63d5ec51a3484e62bd0fa2fecc2851167c89eb9b212a9a6b55310130bd6d"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/after-home-428.png",
+      "source": ".unlazy/logo-header-2026-12-03/after-home-428.png",
+      "sha256": "2818ff803611d67205954e48b0d15d305effcc47977558f633016f73fc96eb29"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/after.json",
+      "source": ".unlazy/logo-header-2026-12-03/after.json",
+      "sha256": "e85673eb451ad705139c2326acea0a1c01879f123fe2e3d4fab5303aa6895653"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/before-home-1440.png",
+      "source": ".unlazy/logo-header-2026-12-03/before-home-1440.png",
+      "sha256": "3147ae023b431b5c2214a32106deea458858e04830b710556f2e1d514b02dc0d"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/before-home-428.png",
+      "source": ".unlazy/logo-header-2026-12-03/before-home-428.png",
+      "sha256": "72cddb0a3238a57669e9fa8442bf10e4c5f3c59da30ca1635c2582f2dad3d674"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/before.json",
+      "source": ".unlazy/logo-header-2026-12-03/before.json",
+      "sha256": "3d4e9e5aa255f5952fe1902ef652866f0d47c8d633454838ec66da7fb272de74"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/initial-after-fail.json",
+      "source": ".unlazy/logo-header-2026-12-03/initial-after-fail.json",
+      "sha256": "c036025111a558065652f0852e72d8442b93dc0d67aeb9e210a82f66c41b16f0"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/inspect.cjs",
+      "source": ".unlazy/logo-header-2026-12-03/inspect.cjs",
+      "sha256": "c9d38dbbb05400badd5ade2a0fa2710b6b0a9d1540338c6ac7bbee72d10938a6"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/second-after-invalid-main.json",
+      "source": ".unlazy/logo-header-2026-12-03/second-after-invalid-main.json",
+      "sha256": "158bfed045fddab517183f3bcdd472cd15a1bc9fa797a2639f17e085a7e0ff72"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/catalog-1440.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/catalog-1440.png",
+      "sha256": "a8cdee244c7258946df7c1a0c29fe4c9d4753496011ae3b749895d6edc299625"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/catalog-428.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/catalog-428.png",
+      "sha256": "d38333bcad314f8c3683cf88cf2c611afa28ff31b7e214d6cbe56a568c72b58b"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/first-selector-baseline-result.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/first-selector-baseline-result.json",
+      "sha256": "98a6014945cce5b065e328ceea60b5b2d6bbcd8fb5a13d3a96af11f1bfc3724b"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/first-selector-baseline-summary.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/first-selector-baseline-summary.json",
+      "sha256": "d81ee6597d402c1a3431e233c963e31c08ebac00333aad10b837645072879360"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/home-1440.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/home-1440.png",
+      "sha256": "a8cdee244c7258946df7c1a0c29fe4c9d4753496011ae3b749895d6edc299625"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/home-320.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/home-320.png",
+      "sha256": "a1f8335c1a5e11657c5dd66145482ce074efd7dfcd0c751af0ffc1b18d72b3e8"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/home-428.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/home-428.png",
+      "sha256": "133fe442e52fedf9066a09e5661861d02d0dabeb597381fb74ec96027d4cb155"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/home-761.png",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/home-761.png",
+      "sha256": "d61a1fc61d1c5f67c375b0c24311f83a712fc40979f98bf6c8be8a46cad648a3"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/initial-line-ending-result.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/initial-line-ending-result.json",
+      "sha256": "7a920ef1c3f1e2b246e905782a5cfcb1fc6ad979762fc9990daef31c89c31917"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/initial-line-ending-summary.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/initial-line-ending-summary.json",
+      "sha256": "d5b5c532765a6ea9a5f66d473dde07ff1b6f6597cd5897b2a6f196cffa79b18b"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/manifest.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/manifest.json",
+      "sha256": "e05540b61eafabe150b140558e4882545796cad84156a2925105d6c3009c5434"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/result.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/result.json",
+      "sha256": "79cd2edd274d23bc49b928e5e83b97942a8942a55cd87631346261230160bc45"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/summary.json",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/summary.json",
+      "sha256": "3ec0f14ad8c693c2ac4a59c094ff1ca3ec445a67b185c3abe2e071004f65777f"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/verify.cjs",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/verify.cjs",
+      "sha256": "d66aa1b0878bd2850af8ebdc326af625e0a1b20178a5d174fb5471925318c2b3"
+    },
+    {
+      "file": "docs/design-references/2026-12-03/logo-header/independent/visual-review.md",
+      "source": ".unlazy/logo-vector-2026-12-03/qa/visual-review.md",
+      "sha256": "d39d68b61075306435e251e2baff10a3c3e2b990c2501adc64bf6e345a7ccfb3"
+    }
+  ],
+  "protectedHashes": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+    "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459"
+  },
+  "checks": {
+    "authorCases": 14,
+    "independentCases": 14,
+    "resizeReturnCases": 2,
+    "sourceAndProtectedMatch": true,
+    "archiveByteIdentical": true,
+    "reversePatchCheck": "PASS_PREVIOUSLY_NO_RUNTIME_OR_PATCH_CHANGED_SINCE",
+    "rollbackPerformed": false
+  },
+  "limits": [
+    "Initial main loading-layout comparisons are not evidence of full-page before/after equality.",
+    "Physical Safari and owner visual acceptance not performed."
+  ],
+  "rollback": {
+    "file": "docs/logo-header-vector-2026-12-03.patch",
+    "sha256": "d0230d80b446b47553dfc458e588d8cfa6e7688dde5e688f82b59abca1b146e3"
+  }
+}

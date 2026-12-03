@@ -1,0 +1,28 @@
+{
+  "status": "FAIL",
+  "cases": 0,
+  "transitions": 0,
+  "failures": [],
+  "errors": [
+    {
+      "message": "components/site-footer.tsx\n+ actual - expected\n\n+ '58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6'\n- '09f3286df112e0ddea1d7db678620223cefdff7997795888b68916a589895f33'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: components/site-footer.tsx\n+ actual - expected\n\n+ '58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6'\n- '09f3286df112e0ddea1d7db678620223cefdff7997795888b68916a589895f33'\n\n    at C:\\Users\\pc\\.codex\\worktrees\\grace-reels-cards\\grace\\.unlazy\\logo-vector-2026-12-03\\qa\\verify.cjs:69:132\n    at Object.<anonymous> (C:\\Users\\pc\\.codex\\worktrees\\grace-reels-cards\\grace\\.unlazy\\logo-vector-2026-12-03\\qa\\verify.cjs:96:4)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    }
+  ],
+  "pageErrors": [],
+  "writes": [],
+  "hashesStable": false,
+  "source": {
+    "sha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+    "bytes": 9843,
+    "viewBox": "0 0 1200 462",
+    "paths": 8,
+    "noEmbeddedRasterScriptOrExternalReference": true
+  },
+  "screenshots": [],
+  "limitations": [
+    "No physical iPhone/Safari test or owner visual acceptance.",
+    "This checks only the logo replacement, not the earlier 960 card scenarios.",
+    "The tightly cropped vector occupies more of the unchanged logo slot than the previous PNG with whitespace."
+  ]
+}

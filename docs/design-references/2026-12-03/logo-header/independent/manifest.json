@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "baseline": "5ed1990f7fa4ba3d6f7568db15ff145aff02b04d",
+  "cases": 14,
+  "transitions": 2,
+  "maximumLogoCellVerticalError": 0,
+  "maximumMobileRowVerticalError": 0.0078125,
+  "files": [
+    {
+      "file": "catalog-1440.png",
+      "bytes": 12732,
+      "sha256": "a8cdee244c7258946df7c1a0c29fe4c9d4753496011ae3b749895d6edc299625"
+    },
+    {
+      "file": "catalog-428.png",
+      "bytes": 7636,
+      "sha256": "d38333bcad314f8c3683cf88cf2c611afa28ff31b7e214d6cbe56a568c72b58b"
+    },
+    {
+      "file": "first-selector-baseline-result.json",
+      "bytes": 81562,
+      "sha256": "98a6014945cce5b065e328ceea60b5b2d6bbcd8fb5a13d3a96af11f1bfc3724b"
+    },
+    {
+      "file": "first-selector-baseline-summary.json",
+      "bytes": 3871,
+      "sha256": "d81ee6597d402c1a3431e233c963e31c08ebac00333aad10b837645072879360"
+    },
+    {
+      "file": "home-1440.png",
+      "bytes": 12732,
+      "sha256": "a8cdee244c7258946df7c1a0c29fe4c9d4753496011ae3b749895d6edc299625"
+    },
+    {
+      "file": "home-320.png",
+      "bytes": 2486,
+      "sha256": "a1f8335c1a5e11657c5dd66145482ce074efd7dfcd0c751af0ffc1b18d72b3e8"
+    },
+    {
+      "file": "home-428.png",
+      "bytes": 2974,
+      "sha256": "133fe442e52fedf9066a09e5661861d02d0dabeb597381fb74ec96027d4cb155"
+    },
+    {
+      "file": "home-761.png",
+      "bytes": 11644,
+      "sha256": "d61a1fc61d1c5f67c375b0c24311f83a712fc40979f98bf6c8be8a46cad648a3"
+    },
+    {
+      "file": "initial-line-ending-result.json",
+      "bytes": 4374,
+      "sha256": "7a920ef1c3f1e2b246e905782a5cfcb1fc6ad979762fc9990daef31c89c31917"
+    },
+    {
+      "file": "initial-line-ending-summary.json",
+      "bytes": 1871,
+      "sha256": "d5b5c532765a6ea9a5f66d473dde07ff1b6f6597cd5897b2a6f196cffa79b18b"
+    },
+    {
+      "file": "result.json",
+      "bytes": 44203,
+      "sha256": "79cd2edd274d23bc49b928e5e83b97942a8942a55cd87631346261230160bc45"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1878,
+      "sha256": "3ec0f14ad8c693c2ac4a59c094ff1ca3ec445a67b185c3abe2e071004f65777f"
+    },
+    {
+      "file": "verify.cjs",
+      "bytes": 10707,
+      "sha256": "d66aa1b0878bd2850af8ebdc326af625e0a1b20178a5d174fb5471925318c2b3"
+    },
+    {
+      "file": "visual-review.md",
+      "bytes": 2690,
+      "sha256": "d39d68b61075306435e251e2baff10a3c3e2b990c2501adc64bf6e345a7ccfb3"
+    }
+  ]
+}

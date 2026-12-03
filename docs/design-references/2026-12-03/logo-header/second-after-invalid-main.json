@@ -1,0 +1,1155 @@
+{
+  "phase": "after",
+  "hashes": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+    "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459"
+  },
+  "rows": [
+    {
+      "route": "/",
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 44,
+          "y": 10.78125,
+          "width": 105,
+          "height": 40.421875
+        },
+        "filter": "brightness(0)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 63
+        },
+        ".header-inner": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 62
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 44,
+          "height": 62
+        },
+        ".header-wordmark": {
+          "x": 44,
+          "y": 10.78125,
+          "width": 110,
+          "height": 40.421875
+        },
+        ".header-actions": {
+          "x": 154,
+          "y": 0,
+          "width": 144,
+          "height": 62
+        },
+        ".search-area": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "main": {
+          "x": 0,
+          "y": 63,
+          "width": 305,
+          "height": 4151.796875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 58,
+          "y": 10.40625,
+          "width": 107,
+          "height": 41.1875
+        },
+        "filter": "brightness(0)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 63
+        },
+        ".header-inner": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 62
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 62
+        },
+        ".header-wordmark": {
+          "x": 58,
+          "y": 10.40625,
+          "width": 112,
+          "height": 41.1875
+        },
+        ".header-actions": {
+          "x": 208,
+          "y": 0,
+          "width": 160,
+          "height": 62
+        },
+        ".search-area": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "main": {
+          "x": 0,
+          "y": 63,
+          "width": 375,
+          "height": 4538.390625
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 58,
+          "y": 1.9375,
+          "width": 151,
+          "height": 58.125
+        },
+        "filter": "brightness(0)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 413,
+          "height": 63
+        },
+        ".header-inner": {
+          "x": 0,
+          "y": 0,
+          "width": 413,
+          "height": 62
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 62
+        },
+        ".header-wordmark": {
+          "x": 58,
+          "y": 1.9375,
+          "width": 156,
+          "height": 58.125
+        },
+        ".header-actions": {
+          "x": 246,
+          "y": 0,
+          "width": 160,
+          "height": 62
+        },
+        ".search-area": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "main": {
+          "x": 0,
+          "y": 63,
+          "width": 413,
+          "height": 4759.328125
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 58,
+          "y": 1.9375,
+          "width": 151,
+          "height": 58.125
+        },
+        "filter": "brightness(0)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 745,
+          "height": 63
+        },
+        ".header-inner": {
+          "x": 0,
+          "y": 0,
+          "width": 745,
+          "height": 62
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 58,
+          "height": 62
+        },
+        ".header-wordmark": {
+          "x": 58,
+          "y": 1.9375,
+          "width": 156,
+          "height": 58.125
+        },
+        ".header-actions": {
+          "x": 578,
+          "y": 0,
+          "width": 160,
+          "height": 62
+        },
+        ".search-area": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "main": {
+          "x": 0,
+          "y": 63,
+          "width": 745,
+          "height": 6774.6875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 24,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 746,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 24,
+          "y": 0,
+          "width": 698,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 24,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 541.171875,
+          "y": 23,
+          "width": 180.828125,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 236,
+          "y": 23,
+          "width": 287.171875,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 24,
+          "y": 94,
+          "width": 698,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 746,
+          "height": 55
+        },
+        "main": {
+          "x": 0,
+          "y": 207,
+          "width": 746,
+          "height": 5131.671875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 112.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 112.5,
+          "y": 0,
+          "width": 1200,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 112.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 1100.5,
+          "y": 23,
+          "width": 212,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 328.5,
+          "y": 23,
+          "width": 750,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 112.5,
+          "y": 94,
+          "width": 1200,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 1425,
+          "height": 55
+        },
+        "main": {
+          "x": 0,
+          "y": 207,
+          "width": 1425,
+          "height": 4992.8125
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 352.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1905,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 352.5,
+          "y": 0,
+          "width": 1200,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 352.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 1340.5,
+          "y": 23,
+          "width": 212,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 568.5,
+          "y": 23,
+          "width": 750,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 352.5,
+          "y": 94,
+          "width": 1200,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 1905,
+          "height": 55
+        },
+        "main": {
+          "x": 0,
+          "y": 207,
+          "width": 1905,
+          "height": 5161.265625
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 88.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 305,
+          "height": 160.265625
+        },
+        ".header-inner": {
+          "x": 16,
+          "y": 0,
+          "width": 273,
+          "height": 117.265625
+        },
+        ".mobile-menu": {
+          "x": 16,
+          "y": 10.625,
+          "width": 44,
+          "height": 44
+        },
+        ".header-wordmark": {
+          "x": 88.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        ".header-actions": {
+          "x": 245,
+          "y": 9.625,
+          "width": 44,
+          "height": 46
+        },
+        ".search-area": {
+          "x": 16,
+          "y": 65.265625,
+          "width": 273,
+          "height": 44
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 117.265625,
+          "width": 305,
+          "height": 42
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 160.265625,
+          "width": 305,
+          "height": 51
+        },
+        "main": {
+          "x": 16,
+          "y": 211.265625,
+          "width": 273,
+          "height": 4818.484375
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 123.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 160.265625
+        },
+        ".header-inner": {
+          "x": 16,
+          "y": 0,
+          "width": 343,
+          "height": 117.265625
+        },
+        ".mobile-menu": {
+          "x": 16,
+          "y": 10.625,
+          "width": 44,
+          "height": 44
+        },
+        ".header-wordmark": {
+          "x": 123.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        ".header-actions": {
+          "x": 315,
+          "y": 9.625,
+          "width": 44,
+          "height": 46
+        },
+        ".search-area": {
+          "x": 16,
+          "y": 65.265625,
+          "width": 343,
+          "height": 44
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 117.265625,
+          "width": 375,
+          "height": 42
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 160.265625,
+          "width": 375,
+          "height": 51
+        },
+        "main": {
+          "x": 16,
+          "y": 211.265625,
+          "width": 343,
+          "height": 5378.546875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 142.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 413,
+          "height": 160.265625
+        },
+        ".header-inner": {
+          "x": 16,
+          "y": 0,
+          "width": 381,
+          "height": 117.265625
+        },
+        ".mobile-menu": {
+          "x": 16,
+          "y": 10.625,
+          "width": 44,
+          "height": 44
+        },
+        ".header-wordmark": {
+          "x": 142.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        ".header-actions": {
+          "x": 353,
+          "y": 9.625,
+          "width": 44,
+          "height": 46
+        },
+        ".search-area": {
+          "x": 16,
+          "y": 65.265625,
+          "width": 381,
+          "height": 44
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 117.265625,
+          "width": 413,
+          "height": 42
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 160.265625,
+          "width": 413,
+          "height": 51
+        },
+        "main": {
+          "x": 16,
+          "y": 211.265625,
+          "width": 381,
+          "height": 5682.484375
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 308.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 745,
+          "height": 160.265625
+        },
+        ".header-inner": {
+          "x": 16,
+          "y": 0,
+          "width": 713,
+          "height": 117.265625
+        },
+        ".mobile-menu": {
+          "x": 16,
+          "y": 10.625,
+          "width": 44,
+          "height": 44
+        },
+        ".header-wordmark": {
+          "x": 308.5,
+          "y": 8,
+          "width": 128,
+          "height": 49.265625
+        },
+        ".header-actions": {
+          "x": 685,
+          "y": 9.625,
+          "width": 44,
+          "height": 46
+        },
+        ".search-area": {
+          "x": 16,
+          "y": 65.265625,
+          "width": 713,
+          "height": 44
+        },
+        ".main-nav": {
+          "x": 0,
+          "y": 117.265625,
+          "width": 745,
+          "height": 42
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 160.265625,
+          "width": 745,
+          "height": 51
+        },
+        "main": {
+          "x": 16,
+          "y": 211.265625,
+          "width": 713,
+          "height": 8338.421875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 24,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 746,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 24,
+          "y": 0,
+          "width": 698,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 24,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 541.171875,
+          "y": 23,
+          "width": 180.828125,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 236,
+          "y": 23,
+          "width": 287.171875,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 24,
+          "y": 94,
+          "width": 698,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 746,
+          "height": 55
+        },
+        "main": {
+          "x": 24,
+          "y": 195,
+          "width": 698,
+          "height": 3855.21875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 112.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 112.5,
+          "y": 0,
+          "width": 1200,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 112.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 1100.5,
+          "y": 23,
+          "width": 212,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 328.5,
+          "y": 23,
+          "width": 750,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 112.5,
+          "y": 94,
+          "width": 1200,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 1425,
+          "height": 55
+        },
+        "main": {
+          "x": 112.5,
+          "y": 195,
+          "width": 1200,
+          "height": 3540.875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    },
+    {
+      "route": "/catalog",
+      "width": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "img": {
+        "src": "/brand/grace-logo-header.svg",
+        "widthAttribute": "1200",
+        "heightAttribute": "462",
+        "naturalWidth": 300,
+        "naturalHeight": 116,
+        "box": {
+          "x": 352.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        "filter": "brightness(0) invert(1)",
+        "blend": "normal",
+        "transform": "none",
+        "objectFit": "contain"
+      },
+      "elements": {
+        ".site-header": {
+          "x": 0,
+          "y": 0,
+          "width": 1905,
+          "height": 140
+        },
+        ".header-inner": {
+          "x": 352.5,
+          "y": 0,
+          "width": 1200,
+          "height": 94
+        },
+        ".mobile-menu": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        ".header-wordmark": {
+          "x": 352.5,
+          "y": 10,
+          "width": 194,
+          "height": 74
+        },
+        ".header-actions": {
+          "x": 1340.5,
+          "y": 23,
+          "width": 212,
+          "height": 48
+        },
+        ".search-area": {
+          "x": 568.5,
+          "y": 23,
+          "width": 750,
+          "height": 48
+        },
+        ".main-nav": {
+          "x": 352.5,
+          "y": 94,
+          "width": 1200,
+          "height": 45
+        },
+        ".promo-navigation": {
+          "x": 0,
+          "y": 140,
+          "width": 1905,
+          "height": 55
+        },
+        "main": {
+          "x": 352.5,
+          "y": 195,
+          "width": 1200,
+          "height": 3540.875
+        },
+        ".site-footer": null
+      },
+      "footerSrc": "/brand/grace-logo-master.png"
+    }
+  ],
+  "pageErrors": [],
+  "writes": [],
+  "status": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: / 760 main.x\n    at C:\\Users\\pc\\.codex\\worktrees\\grace-reels-cards\\grace\\.unlazy\\logo-header-2026-12-03\\inspect.cjs:5:2964"
+}

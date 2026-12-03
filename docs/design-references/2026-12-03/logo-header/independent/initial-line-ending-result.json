@@ -1,0 +1,58 @@
+{
+  "baseline": "5ed1990f7fa4ba3d6f7568db15ff145aff02b04d",
+  "startedAt": "2026-12-03T01:24:25.998Z",
+  "rows": [],
+  "transitions": [],
+  "screenshots": [],
+  "errors": [
+    {
+      "message": "components/site-footer.tsx\n+ actual - expected\n\n+ '58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6'\n- '09f3286df112e0ddea1d7db678620223cefdff7997795888b68916a589895f33'\n",
+      "stack": "AssertionError [ERR_ASSERTION]: components/site-footer.tsx\n+ actual - expected\n\n+ '58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6'\n- '09f3286df112e0ddea1d7db678620223cefdff7997795888b68916a589895f33'\n\n    at C:\\Users\\pc\\.codex\\worktrees\\grace-reels-cards\\grace\\.unlazy\\logo-vector-2026-12-03\\qa\\verify.cjs:69:132\n    at Object.<anonymous> (C:\\Users\\pc\\.codex\\worktrees\\grace-reels-cards\\grace\\.unlazy\\logo-vector-2026-12-03\\qa\\verify.cjs:96:4)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47"
+    }
+  ],
+  "pageErrors": [],
+  "writes": [],
+  "source": {
+    "sha256": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+    "bytes": 9843,
+    "viewBox": "0 0 1200 462",
+    "paths": 8,
+    "noEmbeddedRasterScriptOrExternalReference": true
+  },
+  "protectedBefore": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459"
+  },
+  "limitations": [
+    "No physical iPhone/Safari test or owner visual acceptance.",
+    "This checks only the logo replacement, not the earlier 960 card scenarios.",
+    "The tightly cropped vector occupies more of the unchanged logo slot than the previous PNG with whitespace."
+  ],
+  "runtimeAfter": {
+    "public/brand/grace-logo-header.svg": "a8f3400d0e2e30bc2663b677c83c2dacf7bc53093492728d5c34435be1aeeab2",
+    "components/store-shell.tsx": "c5cbef6fc6ce1d98d5b4442d40c970a035f6e9197b8c4516e8b80f20817cf4c5",
+    "app/globals.css": "209e0f83ebab76a0067986e07d4e4ea24323d9554b0e59c9bbd441ebce3c0642",
+    "components/homepage-mobile-header.module.css": "b71e1ffd348ec1fa615eca4fee73e34d69b389339701de895dbb12e94ef95820"
+  },
+  "protectedAfter": {
+    "data/product-card-copy.json": "2bdadfb350e2c15cdf70af3b604c3b905fd1f38dc3602094ef9807a4b6de8df1",
+    "docs/content/b05-card-copy-sources.json": "0c94014e77e10d1e75a99f38e16934694fc9a249685f7bab2c56f3916a0b5911",
+    "docs/content/b05-card-copy-inventory.json": "b76686939bacc2ef9f4181de729fc423c4767365cf1f4e815bb2bed6cf0cff55",
+    "docs/content/b05-ru-shortcopy-ledger.json": "737b82deed6f587a69c4eef663743df7c619fc1266a756a590f27d27de14c6e2",
+    "docs/content/b05-card-copy-supplemental.json": "64870a89f49cadb5eb15b918a2664e14e14819bfde02ae43058eb9bbed593416",
+    "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+    "data/hidden-products.json": "d5354f2b2ecc3451eb631a64ce384e43d93ff41cc1bf74e2e8d1f48b6b05be97",
+    "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459",
+    "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6"
+  },
+  "hashesStable": false,
+  "failures": [],
+  "status": "FAIL",
+  "completedAt": "2026-12-03T01:24:26.443Z"
+}

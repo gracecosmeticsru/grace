@@ -64,7 +64,7 @@ export default function StoreShell({children}:{children:React.ReactNode}){
    <header className={'site-header '+(isHome?mobileHeader.header:'')+' '+(isHome&&mobileSearchOpen?mobileHeader.searchExpanded:'')}>
     <div className="header-inner wrap">
      <button className="icon-button mobile-menu" aria-label="Открыть каталог" aria-haspopup="dialog" aria-expanded={isHome?homeCatalogOpen:menu} onClick={openHeaderCatalog}><Menu/></button>
-     <Link href="/" className="wordmark header-wordmark" aria-label="Grace Cosmetics — главная"><img src="/brand/grace-logo-master.png" width={2022} height={778} alt="" className="brand-logo brand-logo-light" fetchPriority="high"/></Link>
+     <Link href="/" className="wordmark header-wordmark" aria-label="Grace Cosmetics — главная"><img src="/brand/grace-logo-header.svg" width={1200} height={462} alt="" className="brand-logo brand-logo-light" fetchPriority="high"/></Link>
      <div className="search-area" id={isHome?'homepage-header-search':undefined} onKeyDown={e=>{if(e.key==='Escape'){setSearchOpen(false);if(isHome&&window.matchMedia('(max-width:760px)').matches){setMobileSearchOpen(false);searchOpener.current?.focus();}else input.current?.focus();}}} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget as Node))setSearchOpen(false);}}>
       <form className="header-search" action="/search" role="search" onSubmit={rememberSearch}>
        <input ref={input} name="q" value={query} onFocus={()=>setSearchOpen(true)} onChange={e=>setQuery(e.target.value)} placeholder="Найти товар, бренд или оттенок" aria-label="Поиск по каталогу" autoComplete="off"/>

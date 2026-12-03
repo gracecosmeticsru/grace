@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "reusedLogoCases": 16,
+  "reusedLogoSourceHash": "6f5fe2164896fdadbf7f4fd4b2be5c28975b49f7813dff47f2104bb58c73c03e",
+  "cardCases": 16,
+  "flows": [
+    {
+      "entry": "shared card",
+      "sequence": "add -> remove exact variant -> reload -> re-add",
+      "siblingPreserved": true
+    },
+    {
+      "entry": "PDP",
+      "sequence": "add -> remove exact variant -> reload -> re-add",
+      "siblingPreserved": true
+    },
+    {
+      "entry": "legacy card",
+      "removedQuantity": 3,
+      "remainingSiblingQuantity": 2,
+      "entireExactRowRemoved": true,
+      "guardAfterReload": true
+    },
+    {
+      "entry": "legacy PDP",
+      "removedQuantity": 3,
+      "remainingSiblingQuantity": 2,
+      "entireExactRowRemoved": true,
+      "guardAfterReload": true
+    },
+    {
+      "entry": "isolated persistence error add",
+      "errorVisible": true,
+      "noSuccessToast": true
+    },
+    {
+      "entry": "isolated persistence error remove",
+      "errorVisible": true,
+      "noSuccessToast": true
+    }
+  ],
+  "checks": 64,
+  "failed": [],
+  "errors": [],
+  "pageErrors": [],
+  "writes": [],
+  "hashesStable": true,
+  "runtimeScope": [
+    "app/globals.css",
+    "components/homepage-mobile-header.module.css",
+    "components/product-detail.tsx",
+    "components/store-shell.tsx",
+    "components/variant-product-card.module.css",
+    "components/variant-product-card.tsx"
+  ],
+  "screenshots": [
+    "final-card-gc000221-320.png",
+    "final-card-gc000221-428.png",
+    "final-card-gc000221-761.png",
+    "final-card-perf-0139-48d46f94-320.png",
+    "final-card-perf-0139-48d46f94-428.png",
+    "final-card-perf-0139-48d46f94-761.png",
+    "toggle-card-in-bag-428.png",
+    "toggle-card-removed-428.png",
+    "legacy-unpriced-card-after-removal-428.png",
+    "preserved-storage-remove-error-428.png"
+  ],
+  "limitations": [
+    "No physical iPhone/Safari or owner visual acceptance.",
+    "No repeated 960-case product-content regression or new content research.",
+    "Verified unavailable stock with an existing price uses real-component SSR; live catalogue stock remains unknown.",
+    "PDP missing-price display and WhatsApp caption are outside this task; only PDP cart toggle changed."
+  ]
+}

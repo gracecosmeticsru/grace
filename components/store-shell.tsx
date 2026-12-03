@@ -1,7 +1,7 @@
 "use client";
 import Link from '@/components/site-link';
 import SiteFooter from './site-footer';
-import {usePathname,useRouter} from 'next/navigation';
+import {usePathname} from 'next/navigation';
 import {createContext,useContext,useEffect,useRef,useState} from 'react';
 import {Search,Menu,Heart,ShoppingBag,ArrowUpRight,ArrowRight,ChevronRight,X,Home,Clock,MessageCircle,ArrowUp,UserRound,Phone} from 'lucide-react';
 import {Sheet,SheetContent,SheetTitle,SheetDescription,SheetClose} from '@/components/ui/sheet';
@@ -31,7 +31,7 @@ const roots=nodes.filter(n=>!n.parent);
 export default function StoreShell({children}:{children:React.ReactNode}){
  const [favorites,setFavorites]=useState<SavedProduct[]>([]),[bag,setBag]=useState<BagLine[]>([]),[ready,setReady]=useState(false);
  const [menu,setMenu]=useState(false),[active,setActive]=useState('makeup'),[query,setQuery]=useState(''),[searchOpen,setSearchOpen]=useState(false),[recent,setRecent]=useState<string[]>([]);
- const pathname=usePathname(),router=useRouter();const input=useRef<HTMLInputElement>(null);
+ const pathname=usePathname();const input=useRef<HTMLInputElement>(null);
  const isHome=pathname==='/';
  const [homeCatalogOpen,setHomeCatalogOpen]=useState(false),[mobileSearchOpen,setMobileSearchOpen]=useState(false);
  const searchOpener=useRef<HTMLButtonElement>(null);
@@ -50,7 +50,7 @@ export default function StoreShell({children}:{children:React.ReactNode}){
  useEffect(()=>{setMenu(false);setHomeCatalogOpen(false);setMobileSearchOpen(false);},[pathname]);
  const toggleFavorite=(product:Product,variant:Variant)=>{if(ready)setFavorites(f=>toggleVariantFavorite(f,product,variant));};
  const removeFavorite=(entry:SavedProduct)=>{if(ready)setFavorites(f=>f.filter(item=>!sameSavedProduct(item,entry)));};
- const addToBag=(product:Product,variant:Variant)=>{if(!isProductVisible(product.id)){toast.info('Товар скрыт с витрины и недоступен для добавления.');return;}if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info('Достигнуто максимальное количество этого варианта.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));toast.success('Товар добавлен в корзину',{action:{label:'Открыть',onClick:()=>router.push('/bag')}});};
+ const addToBag=(product:Product,variant:Variant)=>{if(!isProductVisible(product.id)){toast.info('Товар скрыт с витрины и недоступен для добавления.');return;}if(!product.variants.some(v=>v.id===variant.id))return;if((bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit){toast.info('Достигнуто максимальное количество этого варианта.');return;}setBag(b=>addBagLine(b,product,variant,purchaseQuantityLimit));};
  const changeQuantity=(id:string,q:number)=>setBag(b=>updateBagQuantity(b,id,q,purchaseQuantityLimit));
  const consumeOrder=(items:Parameters<typeof consumeOrderedItems>[1])=>setBag(current=>consumeOrderedItems(current,items));
  // eslint-disable-next-line react-hooks/set-state-in-effect -- Browser-only history must not change the server or first hydration render.

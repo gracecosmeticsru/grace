@@ -1,0 +1,26 @@
+diff --git a/app/globals.css b/app/globals.css
+index c282957..ca3b80f 100644
+--- a/app/globals.css
++++ b/app/globals.css
+@@ -218,7 +218,7 @@ body {
+ .header-wordmark{align-items:center;padding:0;line-height:1;color:#fff}
+ .brand-logo{display:block;width:194px;height:74px;object-fit:contain;flex-shrink:0;filter:grayscale(1) contrast(2);mix-blend-mode:multiply}
+ .brand-logo-light{filter:grayscale(1) contrast(2) invert(1);mix-blend-mode:screen}
+-.header-wordmark .brand-logo{filter:brightness(0) invert(1);mix-blend-mode:normal}
++.header-wordmark .brand-logo{filter:none;mix-blend-mode:normal;transform:scale(.75)}
+ .header-search{border-color:var(--input)}
+ .header-search:focus-within{border-color:var(--ring);box-shadow:0 0 0 3px var(--ring)}
+ .header-action:hover,.catalog-toggle:hover,.mobile-menu:hover{color:var(--grace-action-hover)}
+diff --git a/components/homepage-mobile-header.module.css b/components/homepage-mobile-header.module.css
+index 6cb3067..5b018ce 100644
+--- a/components/homepage-mobile-header.module.css
++++ b/components/homepage-mobile-header.module.css
+@@ -10,7 +10,7 @@
+  .header :global(.mobile-menu){flex:0 0 58px;width:58px;height:62px;justify-content:center}
+  .header :global(.mobile-menu svg){width:20px;height:20px}
+  .header :global(.header-wordmark){flex:0 1 156px;min-width:0;padding:0 5px 0 0}
+- .header :global(.header-wordmark .brand-logo){width:156px;max-width:100%;max-height:60px;height:auto;filter:brightness(0);mix-blend-mode:normal}
++ .header :global(.header-wordmark .brand-logo){width:156px;max-width:100%;max-height:60px;height:auto;filter:none;mix-blend-mode:normal}
+  .header :global(.header-actions){display:flex;flex:0 0 auto;align-items:center;width:auto;margin-left:auto;gap:0}
+  .header .action,.header :global(.header-actions) .bag{display:flex;align-items:center;justify-content:center;flex:0 0 40px;min-width:40px;width:40px;height:62px;min-height:44px;padding:0;color:#777;border:0;background:transparent}
+  .header .action svg,.header .bag svg{width:18px;height:18px;stroke-width:1.75}

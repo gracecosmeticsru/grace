@@ -6,7 +6,7 @@ import type {Product,Variant} from '@/lib/catalog-types';
 import {formatPrice,hasPrice} from '@/lib/pricing';
 import {variantProductName,variantProductUrl,variantPurchaseState} from '@/lib/variant-product';
 import type {VerifiedStock} from '@/lib/variant-product';
-import {demoInventory,purchaseQuantityLimit} from '@/lib/demo-inventory';
+import {demoInventory} from '@/lib/demo-inventory';
 import {useShop} from './store-shell';
 import styles from './variant-product-card.module.css';
 import {productMedia} from '@/lib/product-media';
@@ -19,7 +19,7 @@ import {isProductVisible} from '@/lib/product-visibility';
 const copyByProduct:Record<string,ProductCardCopy>=cardCopy;
 
 export default function VariantProductCard({product,variant,stock='unknown',promotion}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
-  const {favorites,toggleFavorite,addToBag,bag,ready}=useShop();
+  const {favorites,toggleFavorite,addToBag,changeQuantity,bag,ready}=useShop();
   const noteId=useId();
   const image=useRef<HTMLImageElement>(null);
   const [failedSource,setFailedSource]=useState('');
@@ -31,8 +31,8 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
   const href=variantProductUrl(product,variant);
   const saved=favoriteMatches(favorites,product.id,variant.id);
   const purchase=variantPurchaseState(variant,stock);
-  const note=purchase.waiting?'Подписка в WhatsApp пока недоступна':!demoInventory.enabled?(stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'):undefined;
-  const atLimit=(bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit;
+  const note=!purchase.waiting&&!demoInventory.enabled?(stock==='unknown'?'Наличие уточняется':'Наличие подтверждено'):undefined;
+  const inBag=bag.some(line=>line.variant.id===variant.id&&line.quantity>0);
   if(!isProductVisible(product.id))return null;
   return <article className={styles.card} data-product-id={product.id} data-variant-id={variant.id}>
     <a href={href} className={styles.visual} draggable={false} aria-label={'Открыть товар: '+name}>
@@ -46,11 +46,11 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
     <div className={styles.copy}>
       <h3 className={styles.name}><a href={href} aria-label={productCardAccessibleName(name,copyByProduct[product.id])} title={name}><span className={styles.titleLead}>{title.description}</span><span className={styles.titleEnglish}>{title.title}</span></a></h3>
       <div className={styles.purchase}>
-        <span className={styles.price+(!hasPrice(variant.price)?' '+styles.noDesktopPrice:'')} aria-label={purchase.waiting&&variant.price===null?'Цена пока не указана':undefined}>{formatPrice(variant.price)}</span>
-        {purchase.waiting
+        <span className={styles.price}>{hasPrice(variant.price)?formatPrice(variant.price):null}</span>
+        {purchase.waiting&&!inBag
           ? <button type="button" className={styles.waiting} disabled aria-describedby={note?noteId:undefined}>Добавить в лист ожидания</button>
-          : <button type="button" className={styles.buy} disabled={!ready||atLimit} aria-label={(atLimit?'В корзине: ':'Купить: ')+name} aria-describedby={note?noteId:undefined} onClick={()=>{if(purchase.canAdd)addToBag(product,variant);}}><ShoppingBag size={16}/>{atLimit?'В корзине':'Купить'}</button>}
-        {note&&<span className={styles.note+(purchase.waiting?' '+styles.previewNotice:'')} id={noteId}>{note}</span>}
+          : <button type="button" className={styles.buy} disabled={!ready} aria-label={(inBag?'В корзине. Удалить из корзины: ':'Купить: ')+name} aria-describedby={note?noteId:undefined} onClick={()=>{if(inBag)changeQuantity(variant.id,0);else if(purchase.canAdd)addToBag(product,variant);}} data-in-bag={inBag||undefined}><ShoppingBag size={16}/>{inBag?'В корзине':'Купить'}</button>}
+        {note&&<span className={styles.note} id={noteId}>{note}</span>}
       </div>
     </div>
   </article>;

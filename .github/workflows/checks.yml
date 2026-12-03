@@ -105,7 +105,8 @@ jobs:
             tests/shop-state.test.mjs \
             tests/telegram-local.test.mjs \
             tests/telegram-outbox.test.mjs \
-            tests/variant-cards.test.mjs 2>&1 | tee evidence/tests.tap
+            tests/variant-cards.test.mjs \
+            tests/card-controls.test.mjs 2>&1 | tee evidence/tests.tap
 
       - name: Catalog API on isolated local server
         run: |

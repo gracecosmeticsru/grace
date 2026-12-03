@@ -21,20 +21,21 @@
 .titleLead{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;height:3.4em;font-size:14px;font-weight:500;line-height:1.7}
 .titleEnglish{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;height:44.2122px;padding-top:5px;font-size:15px;font-weight:700;line-height:19.6061px}
 .name a:hover{color:var(--primary)}
-.price{margin-bottom:8px;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3}
-.buy,.waiting{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--primary);border-radius:3px;font-size:14px;font-weight:500;line-height:1.4;text-align:center}
-.buy{position:relative;isolation:isolate;min-height:44px;padding:0 6px;border:0;border-radius:0;background:transparent;color:var(--primary-foreground);cursor:pointer;font:400 10.2662px/14.666px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;gap:6px}
-.buy::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:50%;height:32px;transform:translateY(-50%);background:var(--primary)}
+.price{min-height:1.3em;margin-bottom:8px;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3}
+.buy,.waiting{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:44px;min-height:44px;padding:0 6px;border:0;border-radius:0;background:transparent;font:400 10.2662px/14.666px 'Grace Cards Montserrat',Arial,sans-serif;text-align:center}
+.buy{color:var(--primary-foreground);cursor:pointer;letter-spacing:.8px;text-transform:uppercase}
+.buy::before,.waiting::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:50%;height:32px;transform:translateY(-50%);background:var(--primary)}
 .buy svg{width:12px;height:12px}
 .buy:hover::before{background:var(--grace-action-hover)}
+.buy[data-in-bag]:not(:disabled)::before{background:color-mix(in srgb,var(--primary) 85%,white)}
 .buy:disabled{cursor:default;opacity:.7}
-.waiting{background:var(--secondary);color:var(--muted-foreground);border-color:var(--border);cursor:not-allowed}
+.waiting{color:var(--muted-foreground);cursor:not-allowed}
+.waiting::before{background:var(--secondary)}
 .note{margin-top:8px;font-size:12px;line-height:1.4;color:var(--muted-foreground)}
 .card a:focus-visible,.card button:focus-visible{outline:2px solid var(--ring);outline-offset:3px}
 .visual:focus-visible{outline-offset:-4px}
 @media(min-width:761px){
  .price{grid-row:3}.buy,.waiting{grid-row:4}.note{grid-row:5}
- .noDesktopPrice,.previewNotice{display:none}
 }
 @media(max-width:760px){.visual{aspect-ratio:3/4}.image{padding:10px}.name{margin:10px 0 8px}.titleLead{font-size:11px;line-height:1.7}.titleEnglish{height:44px;font-size:13px;line-height:19.5px}.price{margin-bottom:7px;font-size:16px}.note{margin-top:7px}}
 @supports not (grid-template-rows:subgrid){.card{display:flex;flex-direction:column;grid-row:auto;flex:1}.visual{flex:none}.copy{display:flex;flex-direction:column;flex:1;min-width:0}.purchase{display:flex;flex-direction:column;margin-top:auto}}

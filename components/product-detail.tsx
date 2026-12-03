@@ -9,7 +9,7 @@ import {ProductImage} from './product-card';
 import VariantProductCard from './variant-product-card';
 import type {Product,NavNode,VariantCatalogItem} from '@/lib/catalog-types';
 import {formatPrice,hasPrice} from '@/lib/pricing';
-import {demoInventory,purchaseQuantityLimit,stockNotice} from '@/lib/demo-inventory';
+import {demoInventory,stockNotice} from '@/lib/demo-inventory';
 import {productMedia} from '@/lib/product-media';
 import {resolveProductVariant,variantProductName} from '@/lib/variant-product';
 import type {ProductContent} from '@/lib/product-content';
@@ -22,11 +22,11 @@ export default function ProductDetail({product:p,related,trail,initialVariantId,
  const router=useRouter();
  const needsChoice=query.get('choose')==='1';
  const variant=needsChoice?undefined:resolveProductVariant(p,query.get('variant')||initialVariantId);
- const {favorites,toggleFavorite,addToBag,bag,ready}=useShop();
+ const {favorites,toggleFavorite,addToBag,changeQuantity,bag,ready}=useShop();
  const media=variant?productMedia(p,variant):null;
  const content=variant?contentByVariant[variant.id]:undefined;
  const saved=!!variant&&favoriteMatches(favorites,p.id,variant.id);
- const atLimit=!!variant&&(bag.find(line=>line.variant.id===variant.id)?.quantity||0)>=purchaseQuantityLimit;
+ const inBag=!!variant&&bag.some(line=>line.variant.id===variant.id&&line.quantity>0);
  const isShade=p.variants.some(v=>v.type==='Оттенок');
  useEffect(()=>{if(variant)rememberVariantViewed(p,variant);},[p,variant]);
  function selectVariant(id:string){
@@ -51,7 +51,7 @@ export default function ProductDetail({product:p,related,trail,initialVariantId,
     <RadioGroup className={styles.options} value={variant?.id||''} onValueChange={selectVariant} aria-label={isShade?'Выберите оттенок':'Выберите вариант товара'}>{p.variants.map(v=><label key={v.id} className={styles.option+(variant?.id===v.id?' '+styles.selected:'')}><RadioGroupItem value={v.id} className="sr-only"/><span>{v.label}</span></label>)}</RadioGroup>
     {p.decant&&<p className={styles.caption}>Отливант — аромат в отдельном атомайзере. Доступность полноразмерного флакона уточняется отдельно.</p>}
     <div className={styles.actions}>
-     <button type="button" className={'button primary '+styles.buy} onClick={()=>variant&&addToBag(p,variant)} disabled={!variant||!hasPrice(variant.price)||!ready||atLimit} data-buy-variant={variant?.id}><ShoppingBag size={18}/>{!variant?'Выберите вариант':!hasPrice(variant.price)?'Добавить в лист ожидания':atLimit?'В корзине':'Купить'}</button>
+     <button type="button" className={'button primary '+styles.buy} onClick={()=>{if(!variant)return;if(inBag)changeQuantity(variant.id,0);else if(hasPrice(variant.price))addToBag(p,variant);}} disabled={!variant||!ready||(!inBag&&!hasPrice(variant.price))} aria-label={inBag?'В корзине. Удалить из корзины':undefined} data-buy-variant={variant?.id} data-in-bag={inBag||undefined}><ShoppingBag size={18}/>{!variant?'Выберите вариант':inBag?'В корзине':!hasPrice(variant.price)?'Добавить в лист ожидания':'Купить'}</button>
      <button type="button" className={styles.favorite} disabled={!ready||!variant} onClick={()=>variant&&toggleFavorite(p,variant)} aria-label={saved?'Убрать из избранного':'Добавить в избранное'} aria-pressed={saved}><Heart fill={saved?'currentColor':'none'} strokeWidth={1.5}/></button>
     </div>
     {variant&&!hasPrice(variant.price)&&<p className={styles.caption}>Подписка в WhatsApp пока недоступна.</p>}

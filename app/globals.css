@@ -213,6 +213,37 @@ body {
 @media(max-width:760px){.variant-rail{--rail-columns:2;--rail-gap:13px}.product-grid,.curated-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-grid>[data-product-id],.curated-grid>[data-product-id]{margin-bottom:27px}}
 @supports not (grid-template-rows:subgrid){.variant-rail .rail-track{grid-template-rows:auto}.variant-rail .rail-item{display:flex;grid-row:auto}}
 
+/* Measured normal home rails; the Anua composition and collection banners own their geometry. */
+.home-section.wrap:not([aria-label="Бренд Anua"]){width:100%;max-width:1560px;margin-top:0;padding:30px 30px 0}
+.home-section.wrap:not([aria-label="Бренд Anua"]) .section-heading{min-height:34px;margin-bottom:33px;padding-top:8px;align-items:flex-start}
+.home-section.wrap:not([aria-label="Бренд Anua"]) .section-heading h2{font:500 22.4px/25.2224px 'Grace Header Montserrat',Arial,sans-serif;letter-spacing:normal}
+.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--rail-columns:5;--rail-gap:0px;--product-card-inset:24.5px}
+@media(width < 1360px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--rail-columns:4}}
+@media(width < 1200px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--rail-columns:3}}
+@media(width < 768px){
+ .home-section.wrap:not([aria-label="Бренд Anua"]){padding-inline:16px}
+ .home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--rail-columns:2}
+ .home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-inline:30px;scroll-padding-inline:30px}
+}
+@media(max-width:600px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--product-card-inset:4.5px;margin-inline:-16px}}
+@media(width < 600px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-inline:25px;scroll-padding-inline:25px}}
+
+/* Scoped directory geometry; data, pagination and filter controls stay in their existing components. */
+.curated-main.wrap,.brands-main.wrap,.personal-main.wrap{width:100%;max-width:1560px;padding-inline:30px}
+.curated-main .curated-grid,.personal-main .favorites-grid{--product-card-inset:24.5px;--product-card-lead-size:12px;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:0}
+.personal-main .bag-layout,.personal-main>div:has(>form[aria-label="Данные для заказа"]){max-width:1200px;margin-inline:auto}
+.brands-main .brand-directory>section>div{grid-template-columns:repeat(4,minmax(0,1fr))}
+.brands-main .alphabet{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain}
+.brands-main .alphabet button{flex-shrink:0}
+@media(width < 1200px){.curated-main .curated-grid,.personal-main .favorites-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(width < 992px){.curated-main .curated-grid,.personal-main .favorites-grid,.brands-main .brand-directory>section>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(width < 768px){.curated-main.wrap,.brands-main.wrap,.personal-main.wrap{padding-inline:16px}.brands-main .brand-directory>section>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.curated-main .curated-grid,.personal-main .favorites-grid{--product-card-inset:4.5px}}
+
+/* Page titles use two bounded sizes; viewport growth never enlarges them indefinitely. */
+main#main h1:not(.sr-only){font-family:'Grace Header Montserrat',Arial,sans-serif;font-size:29.862px;line-height:33.6246px;font-weight:500;letter-spacing:normal}
+@media(width < 768px){main#main h1:not(.sr-only){font-size:23.996px;line-height:27.0195px}}
+
 /* Grace brand application: shared surfaces and states; campaign artwork stays intact. */
 .site-header{background:var(--grace-lilac);border-color:var(--grace-action)}
 .header-wordmark{align-items:center;padding:0;line-height:1;color:#fff}

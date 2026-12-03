@@ -7,10 +7,12 @@
 .goods h2{margin:0;padding-bottom:30.8px;font-size:18.666px;line-height:26.133px;font-weight:500}
 .toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px;min-height:44px;font-size:12px;color:#707070}
 .sort{min-width:195px;max-width:100%;min-height:44px;font-size:12px;border:0;box-shadow:none;border-radius:0;color:#333}
-.productGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
+.productGrid{--product-card-inset:24.5px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 0}
 .back{border-top:1px solid #ececec;padding-top:30px}
 .back a{display:inline-flex;align-items:center;gap:15px;min-height:44px;font-size:13px;line-height:20px}
 .back a:hover{text-decoration:underline;text-underline-offset:3px}
 .back a:focus-visible{outline:2px solid var(--ring);outline-offset:3px}
+@media(width < 1200px){.productGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(width < 992px){.productGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(width < 768px){.page{padding-inline:16px}.page h1{font-size:23.996px;line-height:27.019px}.productGrid{gap:28px 14px}}
+@media(width < 768px){.page{padding-inline:16px}.page h1{font-size:23.996px;line-height:27.019px}.productGrid{row-gap:28px}}
+@media(max-width:600px){.productGrid{--product-card-inset:4.5px;--product-card-lead-size:12px}}

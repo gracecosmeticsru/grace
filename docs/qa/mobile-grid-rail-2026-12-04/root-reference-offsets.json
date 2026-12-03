@@ -1,0 +1,29 @@
+{
+  "method": "Coordinator read-only DOM measurements in IAB. User tabs only observed; responsive matrix taken in separate temporary tabs, then closed. Viewport can round fractional widths. Values are CSS pixels.",
+  "homeUrl": "https://www.heybabescosmetics.com/",
+  "categoryUrl": "https://www.heybabescosmetics.com/catalog/osnovnoy_ukhod/ochishchayushchie_sredstva/aksessuary_dlya_ochishcheniya_litsa/",
+  "sameUserWidth": {
+    "viewport": 443, "client": 428,
+    "home": {"headingX":16,"gridX":0,"photoX":5,"photoWidth":180,"photoGap":9,"secondPhotoX":194},
+    "category": {"headingX":16,"gridX":0,"gridWidth":427,"photoX":5,"photoWidth":204.5,"photoGap":9,"secondPhotoX":218.5},
+    "graceBeforeHome": {"headingX":16,"viewportX":0,"viewportPaddingLeft":25,"cardInset":4.5,"photoX":29.5}
+  },
+  "homeMatrix": [
+    {"viewport":320,"client":305,"gridX":0,"gridWidth":304.8,"photoX":5,"photoWidth":118.5,"stagePadding":"0px 25px 0px 0px"},
+    {"viewport":600,"client":585,"gridX":0,"gridWidth":584.8,"photoX":5,"photoWidth":253.5,"stagePadding":"0px 30px 0px 0px"},
+    {"viewport":602,"client":586,"gridX":16,"gridWidth":554.4,"photoX":41,"photoWidth":198,"stagePadding":"0px 30px 0px 0px"},
+    {"viewport":767,"client":752,"gridX":30,"gridWidth":692,"photoX":55,"photoWidth":267,"stagePadding":"0px 30px 0px 0px"},
+    {"viewport":768,"client":753,"gridX":30,"gridWidth":692.8,"photoX":55,"photoWidth":182,"stagePadding":"0px"}
+  ],
+  "categoryMatrix": [
+    {"viewport":320,"client":305,"gridX":0,"gridWidth":303.8,"photoX":5,"photoWidth":142.9,"photoGap":9},
+    {"viewport":428,"client":413,"gridX":0,"gridWidth":411.8,"photoX":5,"photoWidth":196.9,"photoGap":9},
+    {"viewport":600,"client":585,"gridX":0,"gridWidth":583.8,"photoX":5,"photoWidth":282.9,"photoGap":9},
+    {"viewport":602,"client":586,"gridX":0,"gridWidth":585.4,"photoX":25,"photoWidth":243.7,"photoGap":49},
+    {"viewport":767,"client":752,"gridX":30,"gridWidth":691,"photoX":55,"photoWidth":296.5,"photoGap":49},
+    {"viewport":768,"client":753,"gridX":30,"gridWidth":691.8,"photoX":55,"photoWidth":296.9,"photoGap":49},
+    {"viewport":992,"client":977,"gridX":30,"gridWidth":915.8,"photoX":55,"photoWidth":256.26,"photoGap":49},
+    {"viewport":1440,"client":1425,"gridX":30,"gridWidth":1363.8,"photoX":55,"photoWidth":291.95,"photoGap":49}
+  ],
+  "limits": ["Reference desktop full-width product grid differs from retained Grace sidebar layout; this change is mobile only.","Fractional viewport/media discontinuity near767 is not copied into Grace's continuous width<768 rule.","Home carousel item sizing deducts both stage gutters even though the rendered CSS removes the left stage padding; Grace matches track width using right padding only."]
+}

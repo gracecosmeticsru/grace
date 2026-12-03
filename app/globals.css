@@ -223,10 +223,10 @@ body {
 @media(width < 768px){
  .home-section.wrap:not([aria-label="Бренд Anua"]){padding-inline:16px}
  .home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--rail-columns:2}
- .home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-inline:30px;scroll-padding-inline:30px}
+ .home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-inline:0 60px;scroll-padding-inline:0}
 }
 @media(max-width:600px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail{--product-card-inset:4.5px;margin-inline:-16px}}
-@media(width < 600px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-inline:25px;scroll-padding-inline:25px}}
+@media(width < 600px){.home-section.wrap:not([aria-label="Бренд Anua"]) .variant-rail .rail-viewport{padding-right:50px}}
 
 /* Scoped directory geometry; data, pagination and filter controls stay in their existing components. */
 .curated-main.wrap,.brands-main.wrap,.personal-main.wrap{width:100%;max-width:1560px;padding-inline:30px}

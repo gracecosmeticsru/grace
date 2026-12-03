@@ -1,0 +1,130 @@
+{
+  "scope": "Only catalog761/767/768 boundary correction plus767filter open/close/focus",
+  "before": "7acaa642dd0a54a890588b7246778fb009ca5f60afa2b2a96f6d229082634290",
+  "rows": [
+    {
+      "width": 761,
+      "client": 746,
+      "scroll": 746,
+      "grid": {
+        "x": 0,
+        "y": 416.515625,
+        "w": 746,
+        "h": 7822.6875,
+        "right": 746
+      },
+      "image": {
+        "x": 24.5,
+        "y": 416.515625,
+        "w": 324,
+        "h": 432,
+        "right": 348.5
+      },
+      "name": {
+        "x": 24.5,
+        "y": 860.515625,
+        "w": 324,
+        "h": 91.796875,
+        "right": 348.5
+      },
+      "buy": {
+        "x": 24.5,
+        "y": 992.40625,
+        "w": 324,
+        "h": 44,
+        "right": 348.5
+      },
+      "sidebar": false,
+      "filter": true,
+      "count": 24,
+      "pass": true
+    },
+    {
+      "width": 767,
+      "client": 752,
+      "scroll": 752,
+      "grid": {
+        "x": 0,
+        "y": 416.515625,
+        "w": 752,
+        "h": 7870.6875,
+        "right": 752
+      },
+      "image": {
+        "x": 24.5,
+        "y": 416.515625,
+        "w": 327,
+        "h": 436,
+        "right": 351.5
+      },
+      "name": {
+        "x": 24.5,
+        "y": 864.515625,
+        "w": 327,
+        "h": 91.796875,
+        "right": 351.5
+      },
+      "buy": {
+        "x": 24.5,
+        "y": 996.40625,
+        "w": 327,
+        "h": 44,
+        "right": 351.5
+      },
+      "sidebar": false,
+      "filter": true,
+      "count": 24,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "client": 753,
+      "scroll": 753,
+      "grid": {
+        "x": 219,
+        "y": 398.625,
+        "w": 504,
+        "h": 5886.5625,
+        "right": 723
+      },
+      "image": {
+        "x": 243.5,
+        "y": 398.625,
+        "w": 203,
+        "h": 270.65625,
+        "right": 446.5
+      },
+      "name": {
+        "x": 243.5,
+        "y": 681.28125,
+        "w": 203,
+        "h": 91.796875,
+        "right": 446.5
+      },
+      "buy": {
+        "x": 243.5,
+        "y": 813.171875,
+        "w": 203,
+        "h": 44,
+        "right": 446.5
+      },
+      "sidebar": true,
+      "filter": false,
+      "count": 24,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "interaction": {
+    "bounds": {
+      "x": 0,
+      "right": 360,
+      "width": 360,
+      "client": 767
+    },
+    "focused": true,
+    "pass": true
+  },
+  "after": "7acaa642dd0a54a890588b7246778fb009ca5f60afa2b2a96f6d229082634290",
+  "status": "PASS"
+}

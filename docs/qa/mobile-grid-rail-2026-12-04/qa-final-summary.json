@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "baseline": "de18a8bc3b31f677ae0156039e6e4fe5a3ae7d45",
+  "gates": {
+    "categories": true,
+    "reference": true,
+    "boundary": true,
+    "stable": true,
+    "scope": true,
+    "protected": true
+  },
+  "currentRuntimeHashes": {
+    "app/globals.css": "8393d687dbefa78ddc7a849686ad65b1f7b97ed5b07c6d9c8582e4fe5d1ef4c3",
+    "components/catalog-view.module.css": "7acaa642dd0a54a890588b7246778fb009ca5f60afa2b2a96f6d229082634290",
+    "components/homepage-category-icon.module.css": "b25f145f9897005f6bf6a549329fd30a7e9baa4e0b33d24cc13a24b49369bc62",
+    "components/homepage-owner.module.css": "490c8a4e3a093310ee28e21105a1e47c0a2630908c4b820863fba4f77689652e",
+    "components/variant-product-card.module.css": "d47f17490f03b507b6fac8fa302f4ec8114d637ce7d1ef98e6d042893821e998",
+    "components/storefront.tsx": "e47e969f54b41c5fce50d90b7e85a278b8dd5dcb86bc735e72bc60095d0d78a6",
+    "components/product-rail.tsx": "67dcabb3d1cca1a9bf03f1ccd51330f61de6353ce1ceebe9c2a9ee0d8c4dcfd7",
+    "components/store-shell.tsx": "ab4f800faac8812a683b77fceafd732c595974eb27660c0dfebe0dd94ffe4121"
+  },
+  "scope": "Mobile category4x2 and reference-based normal home/catalog left padding only",
+  "counts": {
+    "acceptedCategoryWidths": 7,
+    "acceptedCategoryTabLinks": 8,
+    "finalHomeWidths": 7,
+    "finalCatalogWidths": 7,
+    "initialFinalAssertions": 58,
+    "initialFinalPassed": 57,
+    "boundaryRecheckWidths": 3,
+    "filterOpenCloseFocus": 1,
+    "railEndHome": 1
+  },
+  "widths": [
+    320,
+    428,
+    600,
+    601,
+    767,
+    768,
+    1440
+  ],
+  "result": {
+    "homePhotoX": {
+      "through600": 4.5,
+      "from601through767": 40.5,
+      "desktop768and1440": 54.5
+    },
+    "catalogPhotoX": {
+      "through600": 4.5,
+      "from601through767": 24.5
+    },
+    "mobileCategoryGrid": "4 columns x2 rows <768, no horizontal scroll",
+    "desktop": "Unchanged >=768; sidebar retained there",
+    "Anua": "Unchanged source and21.5px inset"
+  },
+  "resolvedIssue": {
+    "case": "Catalog767 retained old sidebar and imageX213.5",
+    "source": "qa-reference-final.json",
+    "fix": "Scoped catalog mobile rules extended from<=760 to<768; hide desktop filters and show existing filter button",
+    "recheck": "qa-catalog-boundary.json",
+    "result": "761/767 gridX0/photoX24.5;768 sidebar retained;767 sheet open/Escape/focus return passes"
+  },
+  "superseded": "qa-interim-align16.json is PASS for former align16 requirement only, not current rail acceptance; categories reused by unchanged hash",
+  "baselineLimit": "New live before not obtained. Initial test fixture used legacy viewed ID strings without variantId and was invalid for the selected card locator; later fixture used valid productId/variantId. Prior geometry and exact baseline source diff used. No simulated baseline presented as live.",
+  "runtimeDiff": [
+    "app/globals.css",
+    "components/catalog-view.module.css",
+    "components/homepage-category-icon.module.css"
+  ],
+  "protectedDiff": [],
+  "artifacts": [
+    "qa-reference-final.json",
+    "qa-catalog-boundary.json",
+    "qa-interim-align16.json",
+    "qa-after-categories-428.png",
+    "qa-reference-reels-428-clear.png",
+    "qa-catalog-fixed-767.png"
+  ],
+  "limits": [
+    "Isolated Chrome CSS viewport with15px scrollbar, not physical iPhone/Safari.",
+    "Competitor coordinates supplied by coordinator live measurements; this child independently verifies Grace against those numbers.",
+    "No product clicks, orders, filters applied, authentication, business logic or broad site rerun.",
+    "User tabs and5194 untouched; QA edited only local evidence files."
+  ]
+}

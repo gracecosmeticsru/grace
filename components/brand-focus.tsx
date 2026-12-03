@@ -2,9 +2,9 @@ import Link from '@/components/site-link';
 import {graceCollections} from '@/lib/grace-collections';
 import styles from './brand-focus.module.css';
 
-export function CollectionTiles() {
+export function CollectionTiles({limit}:{limit?:number}) {
   return <div id="grace-collection-tiles" className={styles.grid}>
-      {graceCollections.map(collection=><Link key={collection.slug} href={'/collections/'+collection.slug} className={styles.card} aria-label={collection.title}>
+      {graceCollections.slice(0,limit).map(collection=><Link key={collection.slug} href={'/collections/'+collection.slug} className={styles.card} aria-label={collection.title}>
         <div className={styles.cover}>
           <img className={styles.art} src={'/images/collections/'+collection.slug+'.png'} alt="" loading="lazy" decoding="async" draggable={false}/>
         </div>
@@ -19,6 +19,6 @@ export default function GraceCollections() {
       <h2 id="grace-collections-title">Подборки от Grace</h2>
       <Link href="/collections" className={styles.viewAll}>Все подборки</Link>
     </div>
-    <CollectionTiles/>
+    <CollectionTiles limit={4}/>
   </section>;
 }

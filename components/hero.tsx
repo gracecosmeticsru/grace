@@ -43,7 +43,7 @@ export default function Hero(){
  },[api]);
  useEffect(()=>{
   const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
-  const mobileViewport=window.matchMedia('(max-width: 760px)');
+  const mobileViewport=window.matchMedia('(width < 768px)');
   const syncMotion=()=>setReducedMotion(preference.matches);
   const syncMobile=()=>setMobile(mobileViewport.matches);
   const syncVisibility=()=>setVisible(!document.hidden);

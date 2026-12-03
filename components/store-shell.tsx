@@ -32,13 +32,12 @@ export default function StoreShell({children}:{children:React.ReactNode}){
  const [favorites,setFavorites]=useState<SavedProduct[]>([]),[bag,setBag]=useState<BagLine[]>([]),[ready,setReady]=useState(false);
  const [menu,setMenu]=useState(false),[active,setActive]=useState('makeup'),[query,setQuery]=useState(''),[searchOpen,setSearchOpen]=useState(false),[recent,setRecent]=useState<string[]>([]);
  const pathname=usePathname();const input=useRef<HTMLInputElement>(null);
- const isHome=pathname==='/';
  const [homeCatalogOpen,setHomeCatalogOpen]=useState(false),[mobileSearchOpen,setMobileSearchOpen]=useState(false);
  const searchOpener=useRef<HTMLButtonElement>(null);
  const catalogOpener=useRef<HTMLButtonElement>(null),accountOpener=useRef<HTMLButtonElement>(null);
  const [accountOpen,setAccountOpen]=useState(false);
  const openCatalog=(event:React.MouseEvent<HTMLButtonElement>)=>{catalogOpener.current=event.currentTarget;setSearchOpen(false);setMenu(true);};
- const openHeaderCatalog=(event:React.MouseEvent<HTMLButtonElement>)=>{if(!isHome){openCatalog(event);return;}catalogOpener.current=event.currentTarget;setSearchOpen(false);setMobileSearchOpen(false);setHomeCatalogOpen(true);};
+ const openHeaderCatalog=(event:React.MouseEvent<HTMLButtonElement>)=>{catalogOpener.current=event.currentTarget;setSearchOpen(false);setMobileSearchOpen(false);setHomeCatalogOpen(true);};
  const openAccount=(event:React.MouseEvent<HTMLButtonElement>)=>{accountOpener.current=event.currentTarget;setAccountOpen(true);};
  const toggleMobileSearch=()=>{setMobileSearchOpen(value=>!value);setSearchOpen(false);if(!mobileSearchOpen)requestAnimationFrame(()=>input.current?.focus());};
  const persisted=useRef<{favorites:SavedProduct[];bag:BagLine[]}|null>(null);
@@ -61,11 +60,11 @@ export default function StoreShell({children}:{children:React.ReactNode}){
  const groups=nodes.filter(n=>n.parent===active);
  return <Shop.Provider value={{favorites,toggleFavorite,removeFavorite,bag,addToBag,changeQuantity,consumeOrder,ready}}>
    <a className="skip-link" href="#main">Перейти к содержимому</a>
-   <header className={'site-header '+(isHome?mobileHeader.header:'')+' '+(isHome&&mobileSearchOpen?mobileHeader.searchExpanded:'')}>
+   <header className={'site-header '+mobileHeader.header+' '+(mobileSearchOpen?mobileHeader.searchExpanded:'')}>
     <div className="header-inner wrap">
-     <button className="icon-button mobile-menu" aria-label="Открыть каталог" aria-haspopup="dialog" aria-expanded={isHome?homeCatalogOpen:menu} onClick={openHeaderCatalog}><Menu/></button>
+     <button className="icon-button mobile-menu" aria-label="Открыть каталог" aria-haspopup="dialog" aria-expanded={homeCatalogOpen} onClick={openHeaderCatalog}><Menu/></button>
      <Link href="/" className="wordmark header-wordmark" aria-label="Grace Cosmetics — главная"><img src="/brand/grace-logo-header.svg" width={1200} height={462} alt="" className="brand-logo brand-logo-light" fetchPriority="high"/></Link>
-     <div className="search-area" id={isHome?'homepage-header-search':undefined} onKeyDown={e=>{if(e.key==='Escape'){setSearchOpen(false);if(isHome&&window.matchMedia('(max-width:760px)').matches){setMobileSearchOpen(false);searchOpener.current?.focus();}else input.current?.focus();}}} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget as Node))setSearchOpen(false);}}>
+     <div className="search-area" id="homepage-header-search" onKeyDown={e=>{if(e.key==='Escape'){setSearchOpen(false);if(window.matchMedia('(width < 992px)').matches){setMobileSearchOpen(false);searchOpener.current?.focus();}else input.current?.focus();}}} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget as Node))setSearchOpen(false);}}>
       <form className="header-search" action="/search" role="search" onSubmit={rememberSearch}>
        <input ref={input} name="q" value={query} onFocus={()=>setSearchOpen(true)} onChange={e=>setQuery(e.target.value)} placeholder="Найти товар, бренд или оттенок" aria-label="Поиск по каталогу" autoComplete="off"/>
        {query&&<button type="button" onClick={()=>{setQuery('');input.current?.focus();}} aria-label="Очистить поиск"><X size={17}/></button>}
@@ -74,16 +73,16 @@ export default function StoreShell({children}:{children:React.ReactNode}){
       {searchOpen&&<div className="search-suggestions"><div className="suggestion-title">{query?'Искать в каталоге':'Последние запросы'}{!query&&recent.length>0&&<button onClick={()=>{if(removeStoredValue(shopKeys.searches))setRecent([]);else toast.error('Не удалось очистить историю поиска в этом браузере.');}}>Очистить</button>}</div>{query?<a href={'/search?q='+encodeURIComponent(query)} onClick={rememberSearch}><Search size={17}/>{query}<ArrowRight size={16}/></a>:recent.length?recent.map(q=><a key={q} href={'/search?q='+encodeURIComponent(q)}><Clock size={16}/>{q}</a>):<p>Здесь появятся ваши поиски</p>}<div className="suggestion-title">Бренды в каталоге</div><div className="search-brand-chips">{['Anua','Dior','Rare Beauty','Dr. Althea','Tom Ford'].map(b=><a key={b} href={brandUrl(b)}>{b}</a>)}</div></div>}
      </div>
      <div className="header-actions">
-      {isHome&&<><a href={'tel:'+storeDetails.phone} className={mobileHeader.action} aria-label="Позвонить в Grace"><Phone size={18}/></a><button type="button" className={mobileHeader.action} ref={searchOpener} aria-label={mobileSearchOpen?'Закрыть поиск':'Открыть поиск'} aria-expanded={mobileSearchOpen} aria-controls="homepage-header-search" onClick={toggleMobileSearch}>{mobileSearchOpen?<X size={18}/>:<Search size={18}/>}</button><button type="button" className={mobileHeader.action} aria-label="Личный кабинет" aria-haspopup="dialog" aria-expanded={accountOpen} onClick={openAccount}><UserRound size={18}/></button></>}
+      <a href={'tel:'+storeDetails.phone} className={mobileHeader.action} aria-label="Позвонить в Grace"><Phone size={18}/></a><button type="button" className={mobileHeader.action} ref={searchOpener} aria-label={mobileSearchOpen?'Закрыть поиск':'Открыть поиск'} aria-expanded={mobileSearchOpen} aria-controls="homepage-header-search" onClick={toggleMobileSearch}>{mobileSearchOpen?<X size={18}/>:<Search size={18}/>}</button><button type="button" className={mobileHeader.action} aria-label="Личный кабинет" aria-haspopup="dialog" aria-expanded={accountOpen} onClick={openAccount}><UserRound size={18}/></button>
       <Link href="/favorites" className="header-action" aria-label={'Избранное, '+visibleFavoriteCount}><span className="count-icon"><Heart size={25}/>{visibleFavoriteCount>0&&<b>{visibleFavoriteCount}</b>}</span><span>Избранное</span></Link>
-      <Link href="/bag" className={'header-action '+(isHome?mobileHeader.bag:'')} aria-label={'Корзина, '+bag.reduce((a,b)=>a+b.quantity,0)}><span className="count-icon"><ShoppingBag size={25}/>{bag.length>0&&<b>{bag.reduce((a,b)=>a+b.quantity,0)}</b>}</span><span>Корзина</span></Link>
+      <Link href="/bag" className={'header-action '+mobileHeader.bag} aria-label={'Корзина, '+bag.reduce((a,b)=>a+b.quantity,0)}><span className="count-icon"><ShoppingBag size={25}/>{bag.length>0&&<b>{bag.reduce((a,b)=>a+b.quantity,0)}</b>}</span><span>Корзина</span></Link>
       <a href="https://www.instagram.com/grace_cosmetics.ru/" target="_blank" rel="noreferrer" className="header-action header-help" aria-label="Помощь — связаться с Grace"><MessageCircle size={25}/><span>Помощь</span></a>
      </div>
     </div>
     <nav className="main-nav wrap" aria-label="Основная навигация"><button className="catalog-toggle" aria-haspopup="dialog" aria-expanded={menu} onClick={openCatalog}><Menu size={21}/> Каталог</button><span className="nav-divider"/>{roots.map(n=><Link key={n.path} className={pathname.startsWith('/catalog/'+n.path)?'nav-active':''} href={'/catalog/'+n.path}>{n.name}</Link>)}</nav>
    </header>
-   <div className={'promo-navigation '+(isHome?mobileHeader.promotions:'')}><nav className="promo-nav wrap" aria-label="Подборки Grace">{collectionMeta.map(c=>{const Icon={flower:Flower2,diamond:Diamond,gift:Gift,bag:ShoppingBag,play:Play,tag:Tag}[c.icon];return <Link key={c.slug} href={'/collections/'+c.slug} className={'promo-entry '+(pathname==='/collections/'+c.slug?'is-current':'')} aria-current={pathname==='/collections/'+c.slug?'page':undefined}><Icon size={17} strokeWidth={1.5}/><span>{c.title}</span></Link>;})}</nav></div>
-   {isHome&&<HomepageMobileCatalog open={homeCatalogOpen} onOpenChange={setHomeCatalogOpen} opener={catalogOpener}/>}
+   <div className={'promo-navigation '+mobileHeader.promotions}><nav className="promo-nav wrap" aria-label="Подборки Grace">{collectionMeta.map(c=>{const Icon={flower:Flower2,diamond:Diamond,gift:Gift,bag:ShoppingBag,play:Play,tag:Tag}[c.icon];return <Link key={c.slug} href={'/collections/'+c.slug} className={'promo-entry '+(pathname==='/collections/'+c.slug?'is-current':'')} aria-current={pathname==='/collections/'+c.slug?'page':undefined}><Icon size={17} strokeWidth={1.5}/><span>{c.title}</span></Link>;})}</nav></div>
+   <HomepageMobileCatalog open={homeCatalogOpen} onOpenChange={setHomeCatalogOpen} opener={catalogOpener}/>
    <Sheet open={menu} onOpenChange={setMenu}><SheetContent side="top" className="catalog-sheet" showCloseButton={false} onCloseAutoFocus={event=>{event.preventDefault();catalogOpener.current?.focus({preventScroll:true});}}>
     <div className="wrap"><div className="sheet-heading"><SheetTitle>Каталог</SheetTitle><SheetClose className="icon-button" aria-label="Закрыть каталог"><X/></SheetClose></div><SheetDescription className="sr-only">Разделы и подкатегории Grace Cosmetics</SheetDescription>
      <div className="mega-desktop"><div className="mega-roots">{roots.map(n=><button key={n.path} className={active===n.path?'active':''} onClick={()=>setActive(n.path)}><CategoryIcon name={n.path}/><span>{n.name}</span><ChevronRight size={17}/></button>)}<Link href="/catalog" onClick={()=>setMenu(false)}>Все товары <ArrowUpRight size={16}/></Link></div>
@@ -103,7 +102,7 @@ export default function StoreShell({children}:{children:React.ReactNode}){
     <button onClick={openCatalog} aria-haspopup="dialog" aria-expanded={menu} className={pathname.startsWith('/catalog')?'active':''}><Menu size={22}/><span>Каталог</span></button>
     <Link href="/collections/sale" className={pathname==='/collections/sale'?'active':''}><Tag size={22}/><span>Акции</span></Link>
    </nav>
-   <Sheet open={accountOpen} onOpenChange={setAccountOpen}><SheetContent side="bottom" className="account-sheet" onCloseAutoFocus={event=>{event.preventDefault();restoreAccountFocus(accountOpener.current,isHome,()=>document.querySelector<HTMLAnchorElement>('.header-wordmark'));}}><SheetTitle>Личный кабинет</SheetTitle><SheetDescription>Вход в личный кабинет пока недоступен. Корзина и избранное сохраняются в этом браузере.</SheetDescription><Link className="button primary" href="/bag" onClick={()=>setAccountOpen(false)}>Открыть корзину</Link><Link className="button secondary" href="/favorites" onClick={()=>setAccountOpen(false)}>Моё избранное</Link></SheetContent></Sheet>
+   <Sheet open={accountOpen} onOpenChange={setAccountOpen}><SheetContent side="bottom" className="account-sheet" onCloseAutoFocus={event=>{event.preventDefault();restoreAccountFocus(accountOpener.current,true,()=>document.querySelector<HTMLAnchorElement>('.header-wordmark'));}}><SheetTitle>Личный кабинет</SheetTitle><SheetDescription>Вход в личный кабинет пока недоступен. Корзина и избранное сохраняются в этом браузере.</SheetDescription><Link className="button primary" href="/bag" onClick={()=>setAccountOpen(false)}>Открыть корзину</Link><Link className="button secondary" href="/favorites" onClick={()=>setAccountOpen(false)}>Моё избранное</Link></SheetContent></Sheet>
    <a href="#" className="back-top" aria-label="В начало страницы"><ArrowUp size={20}/><span>Наверх</span></a>
    <Toaster position="bottom-right" theme="light"/>
  </Shop.Provider>;

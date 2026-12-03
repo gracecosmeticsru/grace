@@ -43,7 +43,7 @@ function CatalogLevels({onNavigate}:{onNavigate:()=>void}){
 export default function HomepageMobileCatalog({open,onOpenChange,opener}:{open:boolean;onOpenChange:(open:boolean)=>void;opener:RefObject<HTMLButtonElement|null>}){
  const dialog=useRef<HTMLDivElement>(null);
  useEffect(()=>{
-  const mobile=window.matchMedia('(max-width:760px)');
+  const mobile=window.matchMedia('(width < 992px)');
   const closeOnDesktop=()=>{if(!mobile.matches)onOpenChange(false);};
   mobile.addEventListener('change',closeOnDesktop);
   return()=>mobile.removeEventListener('change',closeOnDesktop);

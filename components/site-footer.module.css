@@ -1,4 +1,7 @@
 .footer{background:var(--foreground);color:var(--primary-foreground);padding:36px 0 24px}
+.footer :global(.wrap){width:min(1560px,100%);padding-inline:30px}
+@media(width >= 768px){.footer .bottom{padding-right:78px}}
+@media(width < 768px){.footer :global(.wrap){padding-inline:16px}}
 .columns{display:grid;grid-template-columns:.9fr .9fr 1fr 1.1fr 1.2fr;gap:18px}
 .identity{min-width:0}
 .logo{display:inline-flex;max-width:100%;padding:4px 0}

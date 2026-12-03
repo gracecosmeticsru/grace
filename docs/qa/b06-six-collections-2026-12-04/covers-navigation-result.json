@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "navigationOnly": true,
+  "rows": [],
+  "links": [
+    {
+      "from": "/",
+      "to": "clean-start",
+      "status": "PASS"
+    },
+    {
+      "from": "/",
+      "to": "lip-focus",
+      "status": "PASS"
+    },
+    {
+      "from": "/",
+      "to": "body-ritual",
+      "status": "PASS"
+    },
+    {
+      "from": "/",
+      "to": "hair-routine",
+      "status": "PASS"
+    },
+    {
+      "from": "/",
+      "to": "winter-comfort",
+      "status": "PASS"
+    },
+    {
+      "from": "/",
+      "to": "little-joys",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "clean-start",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "lip-focus",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "body-ritual",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "hair-routine",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "winter-comfort",
+      "status": "PASS"
+    },
+    {
+      "from": "/collections",
+      "to": "little-joys",
+      "status": "PASS"
+    }
+  ],
+  "hover": {
+    "before": {
+      "cover": [
+        30,
+        232.109375,
+        321,
+        442.015625
+      ],
+      "title": [
+        30,
+        674.125,
+        321,
+        43.328125
+      ],
+      "transform": "none",
+      "transition": "0.8s"
+    },
+    "hover": {
+      "cover": [
+        30,
+        232.109375,
+        321,
+        442.015625
+      ],
+      "title": [
+        30,
+        674.125,
+        321,
+        43.328125
+      ],
+      "transform": "matrix(1.1, 0, 0, 1.1, 0, 0)",
+      "transition": "0.8s"
+    },
+    "reduced": {
+      "cover": [
+        30,
+        232.109375,
+        321,
+        442.015625
+      ],
+      "title": [
+        30,
+        674.125,
+        321,
+        43.328125
+      ],
+      "transform": "none",
+      "transition": "1e-05s"
+    },
+    "focus": {
+      "style": "solid",
+      "width": "2px"
+    }
+  },
+  "errors": [],
+  "writes": [],
+  "imageHashes": {
+    "public/images/collections/clean-start.png": "aa2eee5695dee0fb52e96d4b73493fbbd6deb172cb8f45367d7de67ab9a1c617",
+    "public/images/collections/lip-focus.png": "87a3e8bd1233ca876dbc31024234661cde820674fec8852174238364155aab57",
+    "public/images/collections/body-ritual.png": "4187310f4fddfb2dc73d6ec7c759f0731473300a65b6328dbac44294b926a34f",
+    "public/images/collections/hair-routine.png": "c969acd320ff9298144ee76829f3b698119cb416d4102ec14ec2065da268ebf8",
+    "public/images/collections/winter-comfort.png": "4e6002ff315329e184991f7cef59f22ddb45787cffe40dd026941abec7e5f995",
+    "public/images/collections/little-joys.png": "a9ecc74fd5144cb1471a08e72e25b1aab6c77e7d8bfb7febfa1d7d26c2229eb2"
+  },
+  "detailFreezeUnchanged": true,
+  "limitations": [
+    "Responsive desktop Chrome, no physical iPhone/Safari",
+    "Existing neighbor geometry baseline from accepted 5194",
+    "Lazy image loading accelerated only inside isolated screenshot browser context",
+    "Generated cover packaging fidelity reviewed separately by art owner"
+  ]
+}

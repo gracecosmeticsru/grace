@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03/04",
+  "method": "CUA hidden IAB tab, documented viewport capability, read-only DOM getBoundingClientRect/getComputedStyle; source CSS fetched from observed stylesheet URLs",
+  "unit": "CSS pixels; rectangle values rounded below to 2 decimals",
+  "height": 926,
+  "viewportCaveat": "IAB Windows has ~15px scrollbar gutter. Requested 761 was innerWidth762. Fractional effective viewport made max-width:767 false at reported innerWidth767, and both max-width:991/min-width:992 false at reported innerWidth991. Those reference gaps are not intended Grace requirements.",
+  "homepage": [
+    {"requested":320,"innerWidth":320,"clientWidth":305,"layout":"rail","imageWidth":261,"imageHeight":357.56,"imageGapX":16,"imageLeft":16},
+    {"requested":375,"innerWidth":375,"clientWidth":360,"layout":"rail","imageWidth":261,"imageHeight":357.56,"imageGapX":16,"imageLeft":16},
+    {"requested":390,"innerWidth":390,"clientWidth":375,"layout":"rail","imageWidth":261,"imageHeight":357.56,"imageGapX":16,"imageLeft":16},
+    {"requested":428,"innerWidth":428,"clientWidth":413,"layout":"rail","imageWidth":261,"imageHeight":357.56,"imageGapX":16,"imageLeft":16},
+    {"requested":600,"innerWidth":600,"clientWidth":585,"layout":"rail","imageWidth":261,"imageHeight":357.56,"imageGapX":16,"imageLeft":16},
+    {"requested":601,"innerWidth":602,"clientWidth":586,"layout":"2 columns","imageWidth":261.2,"imageHeight":391.8,"imageGapX":32,"imageLeft":16},
+    {"requested":760,"innerWidth":760,"clientWidth":745,"layout":"2 columns","imageWidth":340.4,"imageHeight":510.6,"imageGapX":32,"imageLeft":16},
+    {"requested":761,"innerWidth":762,"clientWidth":746,"layout":"2 columns","imageWidth":341.2,"imageHeight":511.8,"imageGapX":32,"imageLeft":16},
+    {"requested":768,"innerWidth":768,"clientWidth":753,"layout":"2 columns","imageWidth":330.4,"imageHeight":495.6,"imageGapX":32,"imageLeft":30},
+    {"requested":992,"innerWidth":992,"clientWidth":977,"layout":"4 columns","imageWidth":205.2,"imageHeight":282.55,"imageGapX":32,"imageLeft":30},
+    {"requested":1024,"innerWidth":1024,"clientWidth":1009,"layout":"4 columns","imageWidth":213.2,"imageHeight":293.58,"imageGapX":32,"imageLeft":30},
+    {"requested":1440,"innerWidth":1440,"clientWidth":1425,"layout":"4 columns","imageWidth":317.2,"imageHeight":436.77,"imageGapX":32,"imageLeft":30},
+    {"requested":1920,"innerWidth":1920,"clientWidth":1905,"layout":"4 columns","imageWidth":351,"imageHeight":483.33,"imageGapX":32,"imageLeft":202.4,"outerContainer":1560,"innerContent":1500}
+  ],
+  "index": [
+    {"requested":320,"innerWidth":320,"clientWidth":305,"columns":1,"outerImageWidth":239.2,"outerImageHeight":354.8},
+    {"requested":375,"innerWidth":375,"clientWidth":360,"columns":1,"outerImageWidth":294.4,"outerImageHeight":437.6},
+    {"requested":390,"innerWidth":390,"clientWidth":375,"columns":1,"outerImageWidth":309.6,"outerImageHeight":460.4},
+    {"requested":428,"innerWidth":428,"clientWidth":413,"columns":1,"outerImageWidth":347.2,"outerImageHeight":516.8},
+    {"requested":500,"innerWidth":500,"clientWidth":485,"columns":1,"outerImageWidth":419.2,"outerImageHeight":624.8},
+    {"requested":501,"innerWidth":502,"clientWidth":486,"columns":2,"outerImageWidth":193.6,"outerImageHeight":286.4},
+    {"requested":600,"innerWidth":600,"clientWidth":585,"columns":2,"outerImageWidth":242.8,"outerImageHeight":360.2},
+    {"requested":760,"innerWidth":760,"clientWidth":745,"columns":2,"outerImageWidth":322.8,"outerImageHeight":474.2},
+    {"requested":761,"innerWidth":762,"clientWidth":746,"columns":2,"outerImageWidth":323.6,"outerImageHeight":475.4},
+    {"requested":768,"innerWidth":768,"clientWidth":753,"columns":2,"outerImageWidth":312.8,"outerImageHeight":459.2},
+    {"requested":992,"innerWidth":992,"clientWidth":977,"columns":4,"outerImageWidth":195.6,"outerImageHeight":262.77},
+    {"requested":1024,"innerWidth":1024,"clientWidth":1009,"columns":4,"outerImageWidth":203.6,"outerImageHeight":273.8},
+    {"requested":1440,"innerWidth":1440,"clientWidth":1425,"columns":4,"outerImageWidth":307.6,"outerImageHeight":417},
+    {"requested":1920,"innerWidth":1920,"clientWidth":1905,"columns":4,"outerImageWidth":341.4,"outerImageHeight":463.55}
+  ],
+  "indexCaveat": "outerImage dimensions include internal .image padding; raster frame is narrower. Index uses bordered cards and is not the homepage framing requested for Grace.",
+  "styles": {
+    "fontFamily":"Montserrat, Arial, sans-serif",
+    "heading":{"weight":500,"size":22.4,"lineHeight":25.2224,"color":"#333","letterSpacing":"normal"},
+    "allLink":{"weight":400,"size":10.08,"lineHeight":13.104,"color":"#999","letterSpacing":0.8,"textTransform":"uppercase"},
+    "caption":{"weight":500,"size":14.9338,"lineHeight":23.3341,"color":"#333","align":"center","horizontalPadding":10,"topPaddingMobile":18,"topPaddingAbove600":20},
+    "headingBlockBottomToFirstImage":{"mobileRail":27,"above600":33},
+    "wrappedRowGapAfterTallestCaption":32,
+    "outerMaxWidth":1560,
+    "outerPadding":{"max767":16,"min768":30},
+    "rasterFrameHeightPercent":{"homepageMax600":137,"max991Above600":150,"min992":137.7},
+    "hover":{"target":".hover_zoom .shine > * = .img_inner","scale":1.1,"transition":"transform ease .8s","proof":"source CSS + DOM target; native pointer-hover comparison not performed"}
+  },
+  "scopeException": "User explicitly requests 2 columns on phones, wrapping instead of reference rail. Preserve Grace 4 existing collections, no new collection invented."
+}

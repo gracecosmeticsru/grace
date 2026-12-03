@@ -1,10 +1,14 @@
 import { notFound } from 'next/navigation';
-import { ChevronRight } from 'lucide-react';
+import { ArrowLeft, ChevronRight } from 'lucide-react';
 import Link from '@/components/site-link';
 import ShowcaseProductCard from '@/components/showcase-product-card';
 import VariantProductCard from '@/components/variant-product-card';
 import { collections, getCollection } from '@/lib/collections';
 import { resolveProductVariant } from '@/lib/variant-product';
+import { graceCollections } from '@/lib/grace-collections';
+import CollectionProducts from '@/components/collection-products';
+import styles from '@/components/grace-collection-page.module.css';
+import '@/components/brand-focus.module.css';
 
 type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() {
@@ -17,6 +21,17 @@ export async function generateMetadata({ params }: Props) {
 export default async function CollectionPage({ params }: Props) {
   const collection = getCollection((await params).slug);
   if (!collection) notFound();
+  const graceCollection=graceCollections.find(item=>item.slug===collection.slug);
+  if(graceCollection) return <main id="main" className={styles.page} data-grace-collection={collection.slug}>
+    <h1>{collection.title}</h1>
+    <nav className="breadcrumbs" aria-label="Хлебные крошки"><Link href="/">Главная</Link><ChevronRight/><Link href="/collections">Все подборки</Link><ChevronRight/><span aria-current="page">{collection.title}</span></nav>
+    <div className={styles.intro}>{graceCollection.intro.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div>
+    <section className={styles.goods} aria-labelledby="collection-products-title">
+      <h2 id="collection-products-title">Товары образа</h2>
+      <CollectionProducts items={collection.products.map(product=>({product,variant:resolveProductVariant(product,collection.variantIds?.[product.id])}))}/>
+    </section>
+    <div className={styles.back}><Link href="/collections"><ArrowLeft size={18}/>Все подборки Grace</Link></div>
+  </main>;
   return <main id="main" className="wrap curated-main">
     <nav className="breadcrumbs" aria-label="Хлебные крошки"><Link href="/">Главная</Link><ChevronRight/><span>{collection.title}</span></nav>
     <div className="curated-intro">

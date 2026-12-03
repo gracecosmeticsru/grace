@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "scope": "B06 collection covers only; blog and accepted homepage blocks unchanged",
+  "tool": "built-in image_gen.imagegen",
+  "generationCalls": 6,
+  "correctionCalls": 3,
+  "rendering": "AI photographic composites from supplied real product reference photographs; not byte-identical source photo layers",
+  "status": "Six saved; art agent and coordinator visually reviewed all covers; independent responsive crop and hover QA PASS; owner visual acceptance pending",
+  "intendedMaster": "1520x2080 requested; actual tool outputs below, no synthetic upscaling claimed",
+  "assets": [
+    {
+      "slug": "body-ritual",
+      "headline": "ТЁПЛЫЙ РИТУАЛ",
+      "path": "public/images/collections/body-ritual.png",
+      "width": 1073,
+      "height": 1466,
+      "bytes": 2578528,
+      "sha256": "4187310f4fddfb2dc73d6ec7c759f0731473300a65b6328dbac44294b926a34f",
+      "referenceVariantIds": [
+        "gc004603",
+        "gc001867",
+        "gc001222"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-911b7683-9fa8-4b1b-9734-8a14e48fdbb8.png"
+    },
+    {
+      "slug": "clean-start",
+      "headline": "ЧИСТЫЙ СТАРТ",
+      "path": "public/images/collections/clean-start.png",
+      "width": 1075,
+      "height": 1464,
+      "bytes": 2327927,
+      "sha256": "aa2eee5695dee0fb52e96d4b73493fbbd6deb172cb8f45367d7de67ab9a1c617",
+      "referenceVariantIds": [
+        "gc002705",
+        "gc002718",
+        "gc002670"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-685c55c2-7312-4ef0-af38-b4e173b4099b.png"
+    },
+    {
+      "slug": "hair-routine",
+      "headline": "ВОЛОСЫ В ПОРЯДКЕ",
+      "path": "public/images/collections/hair-routine.png",
+      "width": 1072,
+      "height": 1467,
+      "bytes": 2465456,
+      "sha256": "c969acd320ff9298144ee76829f3b698119cb416d4102ec14ec2065da268ebf8",
+      "referenceVariantIds": [
+        "gc004731",
+        "gc003348",
+        "gc004388"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-8e5eac97-b445-45c7-983d-ab2a9f6960e0.png"
+    },
+    {
+      "slug": "lip-focus",
+      "headline": "ГУБЫ В ФОКУСЕ",
+      "path": "public/images/collections/lip-focus.png",
+      "width": 1073,
+      "height": 1466,
+      "bytes": 2905354,
+      "sha256": "87a3e8bd1233ca876dbc31024234661cde820674fec8852174238364155aab57",
+      "referenceVariantIds": [
+        "gc003374",
+        "gc002909",
+        "gc003423"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-53ccdb7c-032f-4012-a24c-a01ad778397a.png"
+    },
+    {
+      "slug": "little-joys",
+      "headline": "ПОДАРКИ С НАСТРОЕНИЕМ",
+      "path": "public/images/collections/little-joys.png",
+      "width": 1073,
+      "height": 1466,
+      "bytes": 2831236,
+      "sha256": "a9ecc74fd5144cb1471a08e72e25b1aab6c77e7d8bfb7febfa1d7d26c2229eb2",
+      "referenceVariantIds": [
+        "gc003374",
+        "gc002909",
+        "gc004603",
+        "gc004731"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-67e39722-9761-478f-87f7-513c90d419fc.png"
+    },
+    {
+      "slug": "winter-comfort",
+      "headline": "ЗИМНИЙ КОМФОРТ",
+      "path": "public/images/collections/winter-comfort.png",
+      "width": 1073,
+      "height": 1466,
+      "bytes": 2851784,
+      "sha256": "4e6002ff315329e184991f7cef59f22ddb45787cffe40dd026941abec7e5f995",
+      "referenceVariantIds": [
+        "gc001867",
+        "gc002718",
+        "gc003348",
+        "gc003423"
+      ],
+      "selectedOriginal": "C:\\Users\\pc\\.codex\\generated_images\\01a23daf-4c14-7901-b7dc-c962b8a0556e\\exec-fbd4831a-62f5-4a47-83b5-047d1d6fbdda.png"
+    }
+  ]
+}

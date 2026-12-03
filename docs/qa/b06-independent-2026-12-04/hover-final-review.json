@@ -1,0 +1,1033 @@
+{
+  "status": "PASS",
+  "method": "Targeted hover-only verification. Compare document-space geometry with subpixel tolerance and numeric transform scale. Reduced motion accepts non-effective transition <=.001s because global rule uses .01ms. Original strict failure kept unmodified.",
+  "rawSha": "acb02df2480cb8b14e49f3c1e2dcd2162663c89ab1defc5a1f28cb786e964895",
+  "rows": [
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 0,
+        "card": {
+          "x": 16,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 878.5,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 16,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/clean-start"
+      },
+      "after": {
+        "scrollY": 0,
+        "card": {
+          "x": 16,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 878.5,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": -1.0116119384765625,
+          "y": 342.2325744628906,
+          "width": 374.523193359375,
+          "height": 561.784912109375
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/clean-start"
+      },
+      "pass": true
+    },
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 0,
+        "card": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 878.5,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/lip-focus"
+      },
+      "after": {
+        "scrollY": 0,
+        "card": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 367.75,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 878.5,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 371.4884033203125,
+          "y": 342.2325744628906,
+          "width": 374.523193359375,
+          "height": 561.784912109375
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/lip-focus"
+      },
+      "pass": true
+    },
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 760,
+        "card": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 1464.578125,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/body-ritual"
+      },
+      "after": {
+        "scrollY": 760,
+        "card": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 1464.578125,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": -1.011627197265625,
+          "y": 928.3106689453125,
+          "width": 374.52325439453125,
+          "height": 561.784912109375
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/body-ritual"
+      },
+      "pass": true
+    },
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 760,
+        "card": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 1464.578125,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/hair-routine"
+      },
+      "after": {
+        "scrollY": 760,
+        "card": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 953.828125,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 1464.578125,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 371.48358154296875,
+          "y": 928.3034973144531,
+          "width": 374.5328369140625,
+          "height": 561.79931640625
+        },
+        "scale": 1.09995,
+        "scaleY": 1.09995,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/hair-routine"
+      },
+      "pass": true
+    },
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 1168,
+        "card": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 2050.65625,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/winter-comfort"
+      },
+      "after": {
+        "scrollY": 1168,
+        "card": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 16,
+          "y": 2050.65625,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": -1.0116424560546875,
+          "y": 1514.3887634277344,
+          "width": 374.5233154296875,
+          "height": 561.784912109375
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/winter-comfort"
+      },
+      "pass": true
+    },
+    {
+      "width": 760,
+      "before": {
+        "scrollY": 1168,
+        "card": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 2050.65625,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/little-joys"
+      },
+      "after": {
+        "scrollY": 1168,
+        "card": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "cover": {
+          "x": 388.5,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 510.75
+        },
+        "caption": {
+          "x": 388.5,
+          "y": 2050.65625,
+          "width": 340.5,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 16,
+          "y": 1539.90625,
+          "width": 340.5,
+          "height": 554.078125
+        },
+        "img": {
+          "x": 371.4884338378906,
+          "y": 1514.3888854980469,
+          "width": 374.5231628417969,
+          "height": 561.78466796875
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/little-joys"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 128,
+        "card": {
+          "x": 30,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 30,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 30,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 30,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/clean-start"
+      },
+      "after": {
+        "scrollY": 128,
+        "card": {
+          "x": 30,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 30,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 30,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 14.149978637695312,
+          "y": 341.17498779296875,
+          "width": 348.9500732421875,
+          "height": 480.4937744140625
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/clean-start"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 128,
+        "card": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 379.25,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/lip-focus"
+      },
+      "after": {
+        "scrollY": 128,
+        "card": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 379.25,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 379.25,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 363.4002380371094,
+          "y": 341.17535400390625,
+          "width": 348.9494934082031,
+          "height": 480.4930419921875
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/lip-focus"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 128,
+        "card": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 728.5,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/body-ritual"
+      },
+      "after": {
+        "scrollY": 128,
+        "card": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 728.5,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 728.5,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 712.64990234375,
+          "y": 341.17494201660156,
+          "width": 348.9501953125,
+          "height": 480.493896484375
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/body-ritual"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 128,
+        "card": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 1077.75,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/hair-routine"
+      },
+      "after": {
+        "scrollY": 128,
+        "card": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 1077.75,
+          "y": 363,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 1077.75,
+          "y": 799.84375,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 1061.8997802734375,
+          "y": 341.1747131347656,
+          "width": 348.950439453125,
+          "height": 480.4943542480469
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/hair-routine"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 429,
+        "card": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 30,
+          "y": 1312.015625,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/winter-comfort"
+      },
+      "after": {
+        "scrollY": 429,
+        "card": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 30,
+          "y": 1312.015625,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 14.14990234375,
+          "y": 853.3467407226562,
+          "width": 348.9501953125,
+          "height": 480.4940185546875
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/winter-comfort"
+      },
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "before": {
+        "scrollY": 429,
+        "card": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 379.25,
+          "y": 1312.015625,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "scale": 1,
+        "scaleY": 1,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": false,
+        "reduce": false,
+        "href": "/collections/little-joys"
+      },
+      "after": {
+        "scrollY": 429,
+        "card": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "cover": {
+          "x": 379.25,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 436.84375
+        },
+        "caption": {
+          "x": 379.25,
+          "y": 1312.015625,
+          "width": 317.25,
+          "height": 43.328125
+        },
+        "next": {
+          "x": 30,
+          "y": 875.171875,
+          "width": 317.25,
+          "height": 480.171875
+        },
+        "img": {
+          "x": 363.39990234375,
+          "y": 853.3467407226562,
+          "width": 348.9501953125,
+          "height": 480.4940185546875
+        },
+        "scale": 1.09992,
+        "scaleY": 1.09992,
+        "transition": 0.8,
+        "transitionProperty": "transform",
+        "hoverMatch": true,
+        "reduce": false,
+        "href": "/collections/little-joys"
+      },
+      "pass": true
+    }
+  ],
+  "reduced": [
+    {
+      "width": 760,
+      "transform": "none",
+      "duration": 0.00001,
+      "property": "none",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "transform": "none",
+      "duration": 0.00001,
+      "property": "none",
+      "pass": true
+    }
+  ],
+  "stable": true,
+  "errors": []
+}

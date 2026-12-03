@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "Independent detail-only B06 gate; covers/home/index still separate pending",
+  "detailLayouts": 23,
+  "sortActions": 18,
+  "detailBackLinks": 6,
+  "genericRoutes": 6,
+  "criteria": 122,
+  "originalHarnessFailures": 24,
+  "resolution": "8 checkout CRLF/LF hash mismatches contain identical normalized source. 16 mobile H1 Range boxes extend below the CSS line box, but all text fits horizontally, is overflow-visible and does not touch breadcrumbs; confirmed in targeted actual-page measurements. Runtime code was not changed.",
+  "rawFile": "detail-result.json",
+  "rawSha256": "c78c155c8aed7d469b139ea95e21d1747654aed5a4e36c10e76dae8a06f7a41c",
+  "resolutionFile": "detail-h1-review.json",
+  "resolutionSha256": "f126a7d139ecf93b1eccae1b4dbe2dc05ec7fc1c2c866c24e512371b3930f405",
+  "frozenHashes": {
+    "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+    "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+    "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+    "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f",
+    "components/brand-focus.module.css": "a2e19b8bd73aa9f549b3f27f5377ae0d7e1dd98dc9ad64c899b2be176f0fd9a0"
+  },
+  "hashesStable": true,
+  "runtimeErrors": 0,
+  "writes": 0,
+  "limitations": [
+    "No physical iPhone/Safari testing.",
+    "No live Hey!Babes detail viewport measurement claimed; only saved source facts used.",
+    "Blog hash-only, no blog content investigation or browser interaction.",
+    "No B05 content audit, real orders, backend or public deployment."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "ASSERTIONS_PASSED_BEFORE_NAVIGATION_HARNESS_ERROR",
+  "cases": 16,
+  "paths": [
+    "/",
+    "/collections"
+  ],
+  "widths": [
+    320,
+    390,
+    428,
+    600,
+    760,
+    761,
+    1440,
+    1920
+  ],
+  "allSixImagesDecoded": true,
+  "screenshots": [
+    "home-428.png",
+    "home-760.png",
+    "home-1440.png",
+    "index-428.png",
+    "index-760.png",
+    "index-1440.png"
+  ],
+  "limitation": "In-memory per-case bounding boxes were not serialized before navigation selector failed on hidden duplicate main during client transition. This note records completion of assertions, not a fully completed script. Navigation/hover tail rerun separately; independent final gate owns fresh per-width measurements."
+}

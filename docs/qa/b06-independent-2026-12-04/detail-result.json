@@ -1,0 +1,4163 @@
+{
+  "startedAt": "2026-12-03T21:24:07.369Z",
+  "base": "f5ff9b87636281432ec0f1b6575294b52bec8527",
+  "candidate": "http://127.0.0.1:5195",
+  "baseline": "http://127.0.0.1:5194",
+  "checks": [
+    {
+      "name": "Exact B06 runtime scope",
+      "pass": true,
+      "details": [
+        "app/collections/[slug]/page.tsx",
+        "app/collections/page.tsx",
+        "app/page.tsx",
+        "components/brand-focus.module.css",
+        "components/brand-focus.tsx",
+        "components/collection-products.tsx",
+        "components/grace-collection-page.module.css",
+        "components/storefront.tsx",
+        "lib/grace-collections.ts"
+      ]
+    },
+    {
+      "name": "Protected baseline data/products.json",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline data/hidden-products.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline data/product-card-copy.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-sources.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-inventory.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-ru-shortcopy-ledger.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-supplemental.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline lib/collections.ts",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline lib/collection-meta.ts",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline lib/collection-selection.ts",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline lib/variant-product.ts",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline docs/step05a-photo-sources.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline components/store-shell.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/homepage-mobile-header.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline public/brand/grace-logo-header.svg",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline public/brand/grace-logo-master.png",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/variant-product-card.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/variant-product-card.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/product-detail.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/product-detail.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/hero.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/hero.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/homepage-category-icon.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/autumn-editorial-promo.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/autumn-promo.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/homepage-owner.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/site-footer.tsx",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline components/site-footer.module.css",
+      "pass": true
+    },
+    {
+      "name": "Protected baseline app/globals.css",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only app/blog/[slug]/page.tsx",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only app/blog/autumn-skincare/page.tsx",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only app/blog/page.tsx",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only components/journal-strip.tsx",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only components/journal.module.css",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only components/journal.tsx",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/blog-comparison-measurements.json",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/blog-narrow-desktop-reference.json",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/homepage-evidence-2026-12-01/blog-1440.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only docs/homepage-evidence-2026-12-01/blog-390.jpg",
+      "pass": true
+    },
+    {
+      "name": "Blog unchanged hash only drizzle/meta/_journal.json",
+      "pass": true
+    },
+    {
+      "name": "Anua rules including media unchanged",
+      "pass": true
+    },
+    {
+      "name": "Six approved unique slugs",
+      "pass": true
+    },
+    {
+      "name": "Original title/data/pairs clean-start",
+      "pass": true
+    },
+    {
+      "name": "Original title/data/pairs lip-focus",
+      "pass": true
+    },
+    {
+      "name": "Original title/data/pairs body-ritual",
+      "pass": true
+    },
+    {
+      "name": "Original title/data/pairs hair-routine",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs clean-start",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs clean-start",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs lip-focus",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs lip-focus",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs body-ritual",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs body-ritual",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs hair-routine",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs hair-routine",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs winter-comfort",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs winter-comfort",
+      "pass": true
+    },
+    {
+      "name": "Two short original intro paragraphs little-joys",
+      "pass": true
+    },
+    {
+      "name": "Exact visible product variant pairs little-joys",
+      "pass": true
+    },
+    {
+      "name": "Storefront only removes B06 photo chain",
+      "pass": true
+    },
+    {
+      "name": "Old generic route JSX untouched",
+      "pass": true
+    },
+    {
+      "name": "Temporary photo helper removed",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit clean-start 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit clean-start 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit clean-start 1440",
+      "pass": true
+    },
+    {
+      "name": "Functional sort clean-start name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort clean-start brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort clean-start selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link clean-start",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit lip-focus 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit lip-focus 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit lip-focus 1440",
+      "pass": true
+    },
+    {
+      "name": "Functional sort lip-focus name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort lip-focus brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort lip-focus selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link lip-focus",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit body-ritual 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit body-ritual 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit body-ritual 1440",
+      "pass": true
+    },
+    {
+      "name": "Functional sort body-ritual name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort body-ritual brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort body-ritual selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link body-ritual",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit hair-routine 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 390",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 600",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 760",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 761",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 1440",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit hair-routine 1920",
+      "pass": true
+    },
+    {
+      "name": "Functional sort hair-routine name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort hair-routine brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort hair-routine selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link hair-routine",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit winter-comfort 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit winter-comfort 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit winter-comfort 1440",
+      "pass": true
+    },
+    {
+      "name": "Functional sort winter-comfort name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort winter-comfort brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort winter-comfort selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link winter-comfort",
+      "pass": true
+    },
+    {
+      "name": "Detail structure and fit little-joys 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit little-joys 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit little-joys 1440",
+      "pass": true
+    },
+    {
+      "name": "Functional sort little-joys name",
+      "pass": true
+    },
+    {
+      "name": "Functional sort little-joys brand",
+      "pass": true
+    },
+    {
+      "name": "Functional sort little-joys selection",
+      "pass": true
+    },
+    {
+      "name": "Detail back link little-joys",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained k-beauty",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained luxury",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained gifts",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained miniatures",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained reels",
+      "pass": true
+    },
+    {
+      "name": "Generic route retained sale",
+      "pass": true
+    }
+  ],
+  "grids": [],
+  "details": [
+    {
+      "slug": "clean-start",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2211.953125
+      },
+      "h1": "Чистый старт",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Хороший вечер начинается с простого шага — снять макияж и умыться. Мы собрали масло, бальзам, гель и пенку, чтобы вы могли выбрать привычную текстуру или познакомиться с новым форматом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть средства Anua, Beauty of Joseon и Dr. Althea. Это варианты для вашей полки, а не обязательный набор: выбирайте то, что подходит вашему способу очищения, и следуйте инструкции конкретного средства.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 273,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 273,
+          "height": 275
+        },
+        {
+          "x": 16,
+          "y": 674.421875,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2288.21875,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ],
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "clean-start",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2367.953125
+      },
+      "h1": "Чистый старт",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Хороший вечер начинается с простого шага — снять макияж и умыться. Мы собрали масло, бальзам, гель и пенку, чтобы вы могли выбрать привычную текстуру или познакомиться с новым форматом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть средства Anua, Beauty of Joseon и Dr. Althea. Это варианты для вашей полки, а не обязательный набор: выбирайте то, что подходит вашему способу очищения, и следуйте инструкции конкретного средства.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 215
+        },
+        {
+          "x": 16,
+          "y": 614.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2444.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ],
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "clean-start",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2158.8125
+      },
+      "h1": "Чистый старт",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Хороший вечер начинается с простого шага — снять макияж и умыться. Мы собрали масло, бальзам, гель и пенку, чтобы вы могли выбрать привычную текстуру или познакомиться с новым форматом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть средства Anua, Beauty of Joseon и Dr. Althea. Это варианты для вашей полки, а не обязательный набор: выбирайте то, что подходит вашему способу очищения, и следуйте инструкции конкретного средства.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 95
+        },
+        {
+          "x": 30,
+          "y": 484.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2218.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ],
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "lip-focus",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2218.484375
+      },
+      "h1": "Акцент на губы",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Иногда весь образ строится вокруг одного штриха. Масло, бальзам, блеск или карандаш — здесь собраны разные способы сделать губы главным акцентом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Начните с любимого формата и оттенка: в подборке есть Rare Beauty Hope, Clarins 01 и Charlotte Tilbury Pillow Talk. Точный вариант указан в каждой карточке, чтобы выбор цвета оставался за вами.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 273,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 365.34375,
+          "width": 273,
+          "height": 255
+        },
+        {
+          "x": 16,
+          "y": 680.953125,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2294.75,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "lip-focus",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2327.953125
+      },
+      "h1": "Акцент на губы",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Иногда весь образ строится вокруг одного штриха. Масло, бальзам, блеск или карандаш — здесь собраны разные способы сделать губы главным акцентом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Начните с любимого формата и оттенка: в подборке есть Rare Beauty Hope, Clarins 01 и Charlotte Tilbury Pillow Talk. Точный вариант указан в каждой карточке, чтобы выбор цвета оставался за вами.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 175
+        },
+        {
+          "x": 16,
+          "y": 574.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2404.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "lip-focus",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2138.8125
+      },
+      "h1": "Акцент на губы",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Иногда весь образ строится вокруг одного штриха. Масло, бальзам, блеск или карандаш — здесь собраны разные способы сделать губы главным акцентом.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Начните с любимого формата и оттенка: в подборке есть Rare Beauty Hope, Clarins 01 и Charlotte Tilbury Pillow Talk. Точный вариант указан в каждой карточке, чтобы выбор цвета оставался за вами.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 75
+        },
+        {
+          "x": 30,
+          "y": 464.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2198.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "body-ritual",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2245.5
+      },
+      "h1": "Уход за телом без спешки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Оставьте немного времени для себя: душ, любимая текстура и спокойный вечер без спешки. В этой подборке соседствуют гели для душа, скраб, кремы и лосьоны для тела.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "La Sultane de Saba, Tree Hut и Sol de Janeiro задают разное настроение ритуалу. Можно выбрать одно средство или составить собственную последовательность — все товары продаются отдельно.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 54.03125
+        },
+        {
+          "x": 16,
+          "y": 317.296875,
+          "width": 273,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 392.359375,
+          "width": 273,
+          "height": 255
+        },
+        {
+          "x": 16,
+          "y": 707.96875,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2321.765625,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "body-ritual",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2347.953125
+      },
+      "h1": "Уход за телом без спешки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Оставьте немного времени для себя: душ, любимая текстура и спокойный вечер без спешки. В этой подборке соседствуют гели для душа, скраб, кремы и лосьоны для тела.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "La Sultane de Saba, Tree Hut и Sol de Janeiro задают разное настроение ритуалу. Можно выбрать одно средство или составить собственную последовательность — все товары продаются отдельно.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 195
+        },
+        {
+          "x": 16,
+          "y": 594.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2424.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "body-ritual",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2138.8125
+      },
+      "h1": "Уход за телом без спешки",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Оставьте немного времени для себя: душ, любимая текстура и спокойный вечер без спешки. В этой подборке соседствуют гели для душа, скраб, кремы и лосьоны для тела.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "La Sultane de Saba, Tree Hut и Sol de Janeiro задают разное настроение ритуалу. Можно выбрать одно средство или составить собственную последовательность — все товары продаются отдельно.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 75
+        },
+        {
+          "x": 30,
+          "y": 464.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2198.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2265.5
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 54.03125
+        },
+        {
+          "x": 16,
+          "y": 317.296875,
+          "width": 273,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 392.359375,
+          "width": 273,
+          "height": 275
+        },
+        {
+          "x": 16,
+          "y": 727.96875,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2341.765625,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 390,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 375,
+        "height": 2365.515625
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 343,
+          "height": 54.03125
+        },
+        {
+          "x": 16,
+          "y": 317.296875,
+          "width": 343,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 392.359375,
+          "width": 343,
+          "height": 235
+        },
+        {
+          "x": 16,
+          "y": 687.96875,
+          "width": 343,
+          "height": 1688.484375
+        },
+        {
+          "x": 16,
+          "y": 2441.78125,
+          "width": 343,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2347.953125
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 195
+        },
+        {
+          "x": 16,
+          "y": 594.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2424.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 600,
+      "clientWidth": 585,
+      "scrollWidth": 585,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 585,
+        "height": 2651.96875
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 553,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 553,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 553,
+          "height": 155
+        },
+        {
+          "x": 16,
+          "y": 554.421875,
+          "width": 553,
+          "height": 2108.484375
+        },
+        {
+          "x": 16,
+          "y": 2728.234375,
+          "width": 553,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 760,
+      "clientWidth": 745,
+      "scrollWidth": 745,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 745,
+        "height": 2951.984375
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 713,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 713,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 713,
+          "height": 135
+        },
+        {
+          "x": 16,
+          "y": 534.421875,
+          "width": 713,
+          "height": 2428.5
+        },
+        {
+          "x": 16,
+          "y": 3028.25,
+          "width": 713,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 761,
+      "clientWidth": 746,
+      "scrollWidth": 746,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 746,
+        "height": 3004.0625
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 229,
+          "width": 714,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 274.015625,
+          "width": 714,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 322.546875,
+          "width": 714,
+          "height": 135
+        },
+        {
+          "x": 16,
+          "y": 518.15625,
+          "width": 714,
+          "height": 2480.578125
+        },
+        {
+          "x": 16,
+          "y": 3064.0625,
+          "width": 714,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2158.8125
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 95
+        },
+        {
+          "x": 30,
+          "y": 484.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2218.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "hair-routine",
+      "innerWidth": 1920,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "gutter": 15,
+      "main": {
+        "x": 172.5,
+        "y": 195,
+        "width": 1560,
+        "height": 2228.8125
+      },
+      "h1": "Волосы: от мытья до укладки",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Уход за волосами складывается из небольших привычек: мытьё, кондиционер, маска и любимый способ укладки. Мы собрали разные форматы, чтобы нужные средства было удобно найти в одном месте.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Среди них — кондиционер CP-1, маска La’dor и стайлинг-крем Gisou. Выберите те этапы, которые нужны именно вам; способ применения и выбранный объём можно уточнить в карточке товара.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 202.5,
+          "y": 229,
+          "width": 1500,
+          "height": 33.625
+        },
+        {
+          "x": 202.5,
+          "y": 280.625,
+          "width": 1500,
+          "height": 20.53125
+        },
+        {
+          "x": 202.5,
+          "y": 329.15625,
+          "width": 1500,
+          "height": 75
+        },
+        {
+          "x": 202.5,
+          "y": 464.765625,
+          "width": 1500,
+          "height": 1758.71875
+        },
+        {
+          "x": 202.5,
+          "y": 2288.8125,
+          "width": 1500,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "winter-comfort",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2258.484375
+      },
+      "h1": "Зимний комфорт",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Когда за окном холодно, особенно приятно замедлиться и уделить время привычному уходу. Здесь собраны средства для лица, губ, тела и волос — несколько идей для вашей зимней полки.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Очищающий бальзам Beauty of Joseon, масло для губ Clarins, гель для душа La Sultane de Saba, крем Sol de Janeiro, стайлинг-крем Gisou и маска La’dor можно выбирать по отдельности. Это подборка разных форматов, а не готовая программа ухода.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 273,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 365.34375,
+          "width": 273,
+          "height": 295
+        },
+        {
+          "x": 16,
+          "y": 720.953125,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2334.75,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "winter-comfort",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2367.953125
+      },
+      "h1": "Зимний комфорт",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Когда за окном холодно, особенно приятно замедлиться и уделить время привычному уходу. Здесь собраны средства для лица, губ, тела и волос — несколько идей для вашей зимней полки.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Очищающий бальзам Beauty of Joseon, масло для губ Clarins, гель для душа La Sultane de Saba, крем Sol de Janeiro, стайлинг-крем Gisou и маска La’dor можно выбирать по отдельности. Это подборка разных форматов, а не готовая программа ухода.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 215
+        },
+        {
+          "x": 16,
+          "y": 614.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2444.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "winter-comfort",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2158.8125
+      },
+      "h1": "Зимний комфорт",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Когда за окном холодно, особенно приятно замедлиться и уделить время привычному уходу. Здесь собраны средства для лица, губ, тела и волос — несколько идей для вашей зимней полки.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "Очищающий бальзам Beauty of Joseon, масло для губ Clarins, гель для душа La Sultane de Saba, крем Sol de Janeiro, стайлинг-крем Gisou и маска La’dor можно выбирать по отдельности. Это подборка разных форматов, а не готовая программа ухода.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 95
+        },
+        {
+          "x": 30,
+          "y": 484.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2218.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ]
+      ],
+      "columns": 4
+    },
+    {
+      "slug": "little-joys",
+      "innerWidth": 320,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 305,
+        "height": 2265.5
+      },
+      "h1": "Подарки с настроением",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Небольшой beauty-подарок может быть очень личным: знакомый оттенок, любимый формат или средство, которое давно хотелось попробовать. Мы собрали идеи для губ, тела и волос — для близкого человека или для себя.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть Rare Beauty Hope, Charlotte Tilbury Pillow Talk, Clarins 01, Tree Hut, Gisou и Sol de Janeiro. Это отдельные товары, а не готовые подарочные наборы; оттенок и объём выбирайте по карточке.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 273,
+          "height": 54.03125
+        },
+        {
+          "x": 16,
+          "y": 317.296875,
+          "width": 273,
+          "height": 47.0625
+        },
+        {
+          "x": 16,
+          "y": 392.359375,
+          "width": 273,
+          "height": 275
+        },
+        {
+          "x": 16,
+          "y": 727.96875,
+          "width": 273,
+          "height": 1548.46875
+        },
+        {
+          "x": 16,
+          "y": 2341.765625,
+          "width": 273,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "little-joys",
+      "innerWidth": 428,
+      "clientWidth": 413,
+      "scrollWidth": 413,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 211.265625,
+        "width": 413,
+        "height": 2367.953125
+      },
+      "h1": "Подарки с настроением",
+      "h1Fits": false,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "23.996px",
+      "paragraphs": [
+        {
+          "text": "Небольшой beauty-подарок может быть очень личным: знакомый оттенок, любимый формат или средство, которое давно хотелось попробовать. Мы собрали идеи для губ, тела и волос — для близкого человека или для себя.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть Rare Beauty Hope, Charlotte Tilbury Pillow Talk, Clarins 01, Tree Hut, Gisou и Sol de Janeiro. Это отдельные товары, а не готовые подарочные наборы; оттенок и объём выбирайте по карточке.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 16,
+          "y": 245.265625,
+          "width": 381,
+          "height": 27.015625
+        },
+        {
+          "x": 16,
+          "y": 290.28125,
+          "width": 381,
+          "height": 20.53125
+        },
+        {
+          "x": 16,
+          "y": 338.8125,
+          "width": 381,
+          "height": 215
+        },
+        {
+          "x": 16,
+          "y": 614.421875,
+          "width": 381,
+          "height": 1764.46875
+        },
+        {
+          "x": 16,
+          "y": 2444.21875,
+          "width": 381,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ]
+      ],
+      "columns": 2
+    },
+    {
+      "slug": "little-joys",
+      "innerWidth": 1440,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "gutter": 15,
+      "main": {
+        "x": 0,
+        "y": 195,
+        "width": 1425,
+        "height": 2178.8125
+      },
+      "h1": "Подарки с настроением",
+      "h1Fits": true,
+      "h1Font": "\"Grace Collections Montserrat\", Arial, sans-serif",
+      "h1Size": "29.862px",
+      "paragraphs": [
+        {
+          "text": "Небольшой beauty-подарок может быть очень личным: знакомый оттенок, любимый формат или средство, которое давно хотелось попробовать. Мы собрали идеи для губ, тела и волос — для близкого человека или для себя.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        },
+        {
+          "text": "В подборке есть Rare Beauty Hope, Charlotte Tilbury Pillow Talk, Clarins 01, Tree Hut, Gisou и Sol de Janeiro. Это отдельные товары, а не готовые подарочные наборы; оттенок и объём выбирайте по карточке.",
+          "fits": true,
+          "font": "13px",
+          "line": "20px"
+        }
+      ],
+      "order": [
+        {
+          "x": 30,
+          "y": 229,
+          "width": 1365,
+          "height": 33.625
+        },
+        {
+          "x": 30,
+          "y": 280.625,
+          "width": 1365,
+          "height": 20.53125
+        },
+        {
+          "x": 30,
+          "y": 329.15625,
+          "width": 1365,
+          "height": 115
+        },
+        {
+          "x": 30,
+          "y": 504.765625,
+          "width": 1365,
+          "height": 1668.71875
+        },
+        {
+          "x": 30,
+          "y": 2238.8125,
+          "width": 1365,
+          "height": 75
+        }
+      ],
+      "border": "1px",
+      "breadcrumbs": [
+        "/",
+        "/collections"
+      ],
+      "backHref": "/collections",
+      "coverInIntro": 0,
+      "imagesOutsideGoods": 0,
+      "products": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ]
+      ],
+      "columns": 4
+    }
+  ],
+  "links": [],
+  "sorts": [
+    {
+      "slug": "clean-start",
+      "mode": "name",
+      "order": [
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ]
+      ]
+    },
+    {
+      "slug": "clean-start",
+      "mode": "brand",
+      "order": [
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ],
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ]
+      ]
+    },
+    {
+      "slug": "clean-start",
+      "mode": "selection",
+      "order": [
+        [
+          "gc002705",
+          "gc002705"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "parent-0200",
+          "gc004234"
+        ],
+        [
+          "gc003540",
+          "gc003540"
+        ],
+        [
+          "gc002670",
+          "gc002670"
+        ],
+        [
+          "gc003649",
+          "gc003649"
+        ]
+      ]
+    },
+    {
+      "slug": "lip-focus",
+      "mode": "name",
+      "order": [
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ]
+      ]
+    },
+    {
+      "slug": "lip-focus",
+      "mode": "brand",
+      "order": [
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ]
+      ]
+    },
+    {
+      "slug": "lip-focus",
+      "mode": "selection",
+      "order": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0060",
+          "gc002390"
+        ],
+        [
+          "gc002480",
+          "gc002480"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0190",
+          "gc004799"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ]
+      ]
+    },
+    {
+      "slug": "body-ritual",
+      "mode": "name",
+      "order": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ]
+      ]
+    },
+    {
+      "slug": "body-ritual",
+      "mode": "brand",
+      "order": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ]
+      ]
+    },
+    {
+      "slug": "body-ritual",
+      "mode": "selection",
+      "order": [
+        [
+          "gc001029",
+          "gc001029"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0319",
+          "gc001046"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc001308",
+          "gc001308"
+        ]
+      ]
+    },
+    {
+      "slug": "hair-routine",
+      "mode": "name",
+      "order": [
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "parent-0275",
+          "gc005265"
+        ]
+      ]
+    },
+    {
+      "slug": "hair-routine",
+      "mode": "brand",
+      "order": [
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ]
+      ]
+    },
+    {
+      "slug": "hair-routine",
+      "mode": "selection",
+      "order": [
+        [
+          "parent-0275",
+          "gc005265"
+        ],
+        [
+          "parent-0289",
+          "gc004388"
+        ],
+        [
+          "gc000034",
+          "gc000034"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc003430",
+          "gc003430"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ]
+    },
+    {
+      "slug": "winter-comfort",
+      "mode": "name",
+      "order": [
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ]
+    },
+    {
+      "slug": "winter-comfort",
+      "mode": "brand",
+      "order": [
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ]
+      ]
+    },
+    {
+      "slug": "winter-comfort",
+      "mode": "selection",
+      "order": [
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc002718",
+          "gc002718"
+        ],
+        [
+          "gc001222",
+          "gc001222"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc003348",
+          "gc003348"
+        ]
+      ]
+    },
+    {
+      "slug": "little-joys",
+      "mode": "name",
+      "order": [
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ]
+      ]
+    },
+    {
+      "slug": "little-joys",
+      "mode": "brand",
+      "order": [
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ]
+      ]
+    },
+    {
+      "slug": "little-joys",
+      "mode": "selection",
+      "order": [
+        [
+          "gc003374",
+          "gc003374"
+        ],
+        [
+          "parent-0173",
+          "gc002909"
+        ],
+        [
+          "parent-0163",
+          "gc003423"
+        ],
+        [
+          "gc004603",
+          "gc004603"
+        ],
+        [
+          "parent-0234",
+          "gc004731"
+        ],
+        [
+          "gc001867",
+          "gc001867"
+        ]
+      ]
+    }
+  ],
+  "generic": [
+    {
+      "slug": "k-beauty",
+      "candidate": {
+        "title": "K-Beauty",
+        "pairs": [
+          [
+            "gc000048",
+            "gc000048"
+          ],
+          [
+            "gc003350",
+            "gc003350"
+          ],
+          [
+            "gc000813",
+            "gc000813"
+          ],
+          [
+            "gc001774",
+            "gc001774"
+          ],
+          [
+            "gc002583",
+            "gc002583"
+          ],
+          [
+            "gc002670",
+            "gc002670"
+          ],
+          [
+            "gc002687",
+            "gc002687"
+          ],
+          [
+            "gc003305",
+            "gc003305"
+          ],
+          [
+            "gc004735",
+            "gc004735"
+          ],
+          [
+            "gc004972",
+            "gc004972"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "K-Beauty",
+        "pairs": [
+          [
+            "gc000048",
+            "gc000048"
+          ],
+          [
+            "gc003350",
+            "gc003350"
+          ],
+          [
+            "gc000813",
+            "gc000813"
+          ],
+          [
+            "gc001774",
+            "gc001774"
+          ],
+          [
+            "gc002583",
+            "gc002583"
+          ],
+          [
+            "gc002670",
+            "gc002670"
+          ],
+          [
+            "gc002687",
+            "gc002687"
+          ],
+          [
+            "gc003305",
+            "gc003305"
+          ],
+          [
+            "gc004735",
+            "gc004735"
+          ],
+          [
+            "gc004972",
+            "gc004972"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "luxury",
+      "candidate": {
+        "title": "Люкс",
+        "pairs": [
+          [
+            "gc000062",
+            "gc000062"
+          ],
+          [
+            "gc000577",
+            "gc000577"
+          ],
+          [
+            "gc000999",
+            "gc000999"
+          ],
+          [
+            "gc004351",
+            "gc004351"
+          ],
+          [
+            "gc000071",
+            "gc000071"
+          ],
+          [
+            "gc001066",
+            "gc001066"
+          ],
+          [
+            "gc002501",
+            "gc002501"
+          ],
+          [
+            "gc002810",
+            "gc002810"
+          ],
+          [
+            "gc003185",
+            "gc003185"
+          ],
+          [
+            "gc003879",
+            "gc003879-48d46f94"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "Люкс",
+        "pairs": [
+          [
+            "gc000062",
+            "gc000062"
+          ],
+          [
+            "gc000577",
+            "gc000577"
+          ],
+          [
+            "gc000999",
+            "gc000999"
+          ],
+          [
+            "gc004351",
+            "gc004351"
+          ],
+          [
+            "gc000071",
+            "gc000071"
+          ],
+          [
+            "gc001066",
+            "gc001066"
+          ],
+          [
+            "gc002501",
+            "gc002501"
+          ],
+          [
+            "gc002810",
+            "gc002810"
+          ],
+          [
+            "gc003185",
+            "gc003185"
+          ],
+          [
+            "gc003879",
+            "gc003879-48d46f94"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "gifts",
+      "candidate": {
+        "title": "Подарки",
+        "pairs": [
+          [
+            "gc004328",
+            "gc004328"
+          ],
+          [
+            "gc000220",
+            "gc000220"
+          ],
+          [
+            "gc000048",
+            "gc000048"
+          ],
+          [
+            "gc000523",
+            "gc000523"
+          ],
+          [
+            "gc003669",
+            "gc003669"
+          ],
+          [
+            "gc000665",
+            "gc000665"
+          ],
+          [
+            "gc004321",
+            "gc004321"
+          ],
+          [
+            "gc004325",
+            "gc004325"
+          ],
+          [
+            "gc000047",
+            "gc000047"
+          ],
+          [
+            "gc001880",
+            "gc001880"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "Подарки",
+        "pairs": [
+          [
+            "gc004328",
+            "gc004328"
+          ],
+          [
+            "gc000220",
+            "gc000220"
+          ],
+          [
+            "gc000048",
+            "gc000048"
+          ],
+          [
+            "gc000523",
+            "gc000523"
+          ],
+          [
+            "gc003669",
+            "gc003669"
+          ],
+          [
+            "gc000665",
+            "gc000665"
+          ],
+          [
+            "gc004321",
+            "gc004321"
+          ],
+          [
+            "gc004325",
+            "gc004325"
+          ],
+          [
+            "gc000047",
+            "gc000047"
+          ],
+          [
+            "gc001880",
+            "gc001880"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "miniatures",
+      "candidate": {
+        "title": "Миниатюры",
+        "pairs": [
+          [
+            "gc003457",
+            "gc003457"
+          ],
+          [
+            "gc003461",
+            "gc003461"
+          ],
+          [
+            "gc003618",
+            "gc003618"
+          ],
+          [
+            "gc003639",
+            "gc003639"
+          ],
+          [
+            "gc001265",
+            "gc001265"
+          ],
+          [
+            "gc003321",
+            "gc003321"
+          ],
+          [
+            "gc004142",
+            "gc004142"
+          ],
+          [
+            "gc004512",
+            "gc004512"
+          ],
+          [
+            "gc003459",
+            "gc003459"
+          ],
+          [
+            "gc004171",
+            "gc004171"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "Миниатюры",
+        "pairs": [
+          [
+            "gc003457",
+            "gc003457"
+          ],
+          [
+            "gc003461",
+            "gc003461"
+          ],
+          [
+            "gc003618",
+            "gc003618"
+          ],
+          [
+            "gc003639",
+            "gc003639"
+          ],
+          [
+            "gc001265",
+            "gc001265"
+          ],
+          [
+            "gc003321",
+            "gc003321"
+          ],
+          [
+            "gc004142",
+            "gc004142"
+          ],
+          [
+            "gc004512",
+            "gc004512"
+          ],
+          [
+            "gc003459",
+            "gc003459"
+          ],
+          [
+            "gc004171",
+            "gc004171"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "reels",
+      "candidate": {
+        "title": "Из наших Reels",
+        "pairs": [
+          [
+            "gc003374",
+            "gc003374"
+          ],
+          [
+            "gc000577",
+            "gc000577"
+          ],
+          [
+            "gc001616",
+            "gc001616"
+          ],
+          [
+            "gc002693",
+            "gc002693"
+          ],
+          [
+            "gc003349",
+            "gc003349"
+          ],
+          [
+            "gc004779",
+            "gc004779"
+          ],
+          [
+            "gc005173",
+            "gc005173"
+          ],
+          [
+            "gc001867",
+            "gc001867"
+          ],
+          [
+            "gc002474",
+            "gc002474"
+          ],
+          [
+            "gc002604",
+            "gc002604"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "Из наших Reels",
+        "pairs": [
+          [
+            "gc003374",
+            "gc003374"
+          ],
+          [
+            "gc000577",
+            "gc000577"
+          ],
+          [
+            "gc001616",
+            "gc001616"
+          ],
+          [
+            "gc002693",
+            "gc002693"
+          ],
+          [
+            "gc003349",
+            "gc003349"
+          ],
+          [
+            "gc004779",
+            "gc004779"
+          ],
+          [
+            "gc005173",
+            "gc005173"
+          ],
+          [
+            "gc001867",
+            "gc001867"
+          ],
+          [
+            "gc002474",
+            "gc002474"
+          ],
+          [
+            "gc002604",
+            "gc002604"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "sale",
+      "candidate": {
+        "title": "Sale",
+        "pairs": [
+          [
+            "gc000222",
+            "gc000222"
+          ],
+          [
+            "gc000341",
+            "gc000341"
+          ],
+          [
+            "gc000533",
+            "gc000533"
+          ],
+          [
+            "gc000820",
+            "gc000820"
+          ],
+          [
+            "gc001789",
+            "gc001789"
+          ],
+          [
+            "gc002687",
+            "gc002687"
+          ],
+          [
+            "gc002718",
+            "gc002718"
+          ],
+          [
+            "gc004926",
+            "gc004926"
+          ],
+          [
+            "parent-0164",
+            "gc001680"
+          ],
+          [
+            "gc000806",
+            "gc000806"
+          ]
+        ],
+        "newBranch": 0,
+        "oldBranch": 1
+      },
+      "baseline": {
+        "title": "Sale",
+        "pairs": [
+          [
+            "gc000222",
+            "gc000222"
+          ],
+          [
+            "gc000341",
+            "gc000341"
+          ],
+          [
+            "gc000533",
+            "gc000533"
+          ],
+          [
+            "gc000820",
+            "gc000820"
+          ],
+          [
+            "gc001789",
+            "gc001789"
+          ],
+          [
+            "gc002687",
+            "gc002687"
+          ],
+          [
+            "gc002718",
+            "gc002718"
+          ],
+          [
+            "gc004926",
+            "gc004926"
+          ],
+          [
+            "parent-0164",
+            "gc001680"
+          ],
+          [
+            "gc000806",
+            "gc000806"
+          ]
+        ]
+      }
+    }
+  ],
+  "neighbors": [],
+  "screenshots": [
+    "detail-hair-320.png",
+    "detail-hair-428.png",
+    "detail-hair-1440.png"
+  ],
+  "pageErrors": [],
+  "writes": [],
+  "errors": [],
+  "limitations": [
+    "No physical iPhone/Safari testing.",
+    "No live Hey!Babes detail viewport measurement claimed; only saved source facts used.",
+    "Blog hash-only, no blog content investigation or browser interaction.",
+    "No B05 content audit, real orders, backend or public deployment."
+  ],
+  "detailFreeze": {
+    "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+    "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+    "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+    "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f",
+    "components/brand-focus.module.css": "a2e19b8bd73aa9f549b3f27f5377ae0d7e1dd98dc9ad64c899b2be176f0fd9a0"
+  },
+  "source": {
+    "before": {
+      "runtime": {
+        "app/page.tsx": "8b3ee19992d057f1717946b0e4cb6ba38a12e77551402afbf8988de23620af18",
+        "app/collections/page.tsx": "f75e452fccb34af83a8feedfd3d1c0c34c0128fa23818d21e61cf7cabc69631a",
+        "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+        "components/brand-focus.tsx": "59541ddde8b5791412fe85f98b16bf878498f89e43277d59be852b59d1a81522",
+        "components/brand-focus.module.css": "a2e19b8bd73aa9f549b3f27f5377ae0d7e1dd98dc9ad64c899b2be176f0fd9a0",
+        "components/storefront.tsx": "ba665943055f19cc2a318b405ad1bd19da5955dd0511f760ec8cd780d080dd30",
+        "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+        "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+        "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f"
+      },
+      "protected": {
+        "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+        "data/hidden-products.json": "27918ef03533340d6c625fe70fbcad029a9340bb479e67a863eba7e24dd5c598",
+        "data/product-card-copy.json": "57286f255efd9b729be74f5b6b81a22df28492842ed231249a241c5ef04dbf3b",
+        "docs/content/b05-card-copy-sources.json": "491f6c9f91d4312a8caef1f52919b086ca6057cff5b4539d6c0b16f571d2b946",
+        "docs/content/b05-card-copy-inventory.json": "6ca96afe15dfe7fd9184f7af6c460ff5b4c3780f0e825e9dbca2d6ffd6f66283",
+        "docs/content/b05-ru-shortcopy-ledger.json": "593ed3b33fde140e3e2ed6e3feab5b96fca9fce4065cc37fcaf3ac9ecf62792f",
+        "docs/content/b05-card-copy-supplemental.json": "becd85d28ff547f9dc72f5fedd8bca94ae41818b3ed812463662eecee594655b",
+        "lib/collections.ts": "a89095cb520796b4e6855fa99e7e06c6ed251679da154f94729b1c95b815c172",
+        "lib/collection-meta.ts": "50a40ece6bedcd28f132ab0c56f476e6038f31fef166520d1f063bd67a8c4222",
+        "lib/collection-selection.ts": "cfc09472f9796c0dec21f7745dc0671b6463c4f5d1caaa030fbb6cb0cf7e7f6d",
+        "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+        "docs/step05a-photo-sources.json": "994afc0fcfafc2ad3e6fc20065c95b93d069564bd21464c488838592facb9292",
+        "components/store-shell.tsx": "0f0dab8e04e89dacdb937b8edd9c4c16ca057e3dd7b4f7f9c6daeb8310cf2761",
+        "components/homepage-mobile-header.module.css": "31be952e615e982ac57d9b897d05cfeedcbe869381b446d6fee69632affd9a2c",
+        "public/brand/grace-logo-header.svg": "e3a4d6b6c3c606d0f51f6dd0f0cb3adb851fd9dd932661e08d1e7450afe7c2dc",
+        "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459",
+        "components/variant-product-card.tsx": "84ea7793838c9f73832b7353ae006058c25fd516d7f68f1387daa0588c2eb45b",
+        "components/variant-product-card.module.css": "0c388b9bef0fbd2031e8bcfa51b55256bd2754284c07aa477ec9341fb9850284",
+        "components/product-detail.tsx": "6d685303d52fcc705a81b323e556c82be673b912a6cfa5980763a88563433b02",
+        "components/product-detail.module.css": "5f83f1b78b58cef31d839239bc8c6e1c537e00dc97fb0fc6bdf0532f0c8ab617",
+        "components/hero.tsx": "9b32ee4c79cabc0bce74b29865c03cd4985e2cb54e30395962471512c5bf2fd9",
+        "components/hero.module.css": "2ca5617f0c39e01083026ce682613360dfc355ab9dd64651e24ffd52627f711b",
+        "components/homepage-category-icon.tsx": "cbe0e353372398754f3d07c7ba823976e193080af9ab3114cb03e6d8a05b3de5",
+        "components/autumn-editorial-promo.tsx": "879a11219d5b36bf888969da399ce7fa51d913117245c0718368fe445f62d34e",
+        "components/autumn-promo.module.css": "ba0741b5608960693e6e455256e691e9efbc2a0e4f6ebbeb31bd45ecddfc81a9",
+        "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+        "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+        "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+        "app/globals.css": "b7f17aefb9d2ad2eb24a59911dfcb687641ffcf39e7504e55313d6e18cd825d1"
+      },
+      "blog": {
+        "app/blog/[slug]/page.tsx": "d9fff6a6ce97f66cf38fda760d2135b3835927284e345eb14df9169315a7bde4",
+        "app/blog/autumn-skincare/page.tsx": "1a9ba409be74a5df7733ccd88124deb2d8507433461212038f1e6bdf26143dd8",
+        "app/blog/page.tsx": "372fb24018f371564d8fd8317caf8fafa9a2cb14c1ca78d6854087be2a5525c4",
+        "components/journal-strip.tsx": "cb5ab78abde26b338b0ff28df3bc1d51acca46ce8fe4e3fa3fb6e262170b2e32",
+        "components/journal.module.css": "632c92445ce3daea8508c9077c4ac3e26261c60a69384a6b35f5b3257505ee95",
+        "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+        "docs/design-references/2026-12-01/blog-comparison-measurements.json": "92eb753ff8c683dfea9714c24ad855ae5045d47e254d61bcd4b49a83350201e8",
+        "docs/design-references/2026-12-01/blog-narrow-desktop-reference.json": "f6a867257ed849496dc4fbc2174f512632f75e97f4e989ae161ef1e3338cedee",
+        "docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg": "5344c8770e7721265b020ff1a7b819e3202ea2eb43cec16e875c4ff15f820caa",
+        "docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg": "e9bd1927ca9a77874f922ec06bb22716eed3e6bfcbceb2b1bd7f537746cedfe9",
+        "docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg": "7a4d499953d706fb64069ebb1d2a3bccc7f0a2861b532770fa5da92aedd7681a",
+        "docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg": "9eaffee470bf88387b0efb8c2e19a95b96428583503bd76abd68a447f1256313",
+        "docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg": "1d019ea2b599b01dee12337879c2ca020e7ecdc867c3ecb4b1a619a77c67cead",
+        "docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg": "a010a135d3327e1053e60c42c57861efc4915aba37d9061061688957e0202e45",
+        "docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg": "6120b67b0608f13e529cd7c73e132f2470821f12ba2c84b7e8bd28b4d0635509",
+        "docs/homepage-evidence-2026-12-01/blog-1440.jpg": "c5e7f36ae48bc72c69729f24c86c0f75f3165fa474a1dcc17cac03a6fff6fc6d",
+        "docs/homepage-evidence-2026-12-01/blog-390.jpg": "4b6f7c98bbd064ba99182936dd8852af72ba9e3aa6b379379711d88772a9ea0b",
+        "drizzle/meta/_journal.json": "a890f1c270ee4d32dd5ca9f91398ed7a8eb4fe609f93ff61db6bf7134ec63e97"
+      }
+    },
+    "runtimePaths": [
+      "app/collections/[slug]/page.tsx",
+      "app/collections/page.tsx",
+      "app/page.tsx",
+      "components/brand-focus.module.css",
+      "components/brand-focus.tsx",
+      "components/collection-products.tsx",
+      "components/grace-collection-page.module.css",
+      "components/storefront.tsx",
+      "lib/grace-collections.ts"
+    ],
+    "blogFiles": [
+      "app/blog/[slug]/page.tsx",
+      "app/blog/autumn-skincare/page.tsx",
+      "app/blog/page.tsx",
+      "components/journal-strip.tsx",
+      "components/journal.module.css",
+      "components/journal.tsx",
+      "docs/design-references/2026-12-01/blog-comparison-measurements.json",
+      "docs/design-references/2026-12-01/blog-narrow-desktop-reference.json",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg",
+      "docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg",
+      "docs/homepage-evidence-2026-12-01/blog-1440.jpg",
+      "docs/homepage-evidence-2026-12-01/blog-390.jpg",
+      "drizzle/meta/_journal.json"
+    ]
+  },
+  "after": {
+    "runtime": {
+      "app/page.tsx": "8b3ee19992d057f1717946b0e4cb6ba38a12e77551402afbf8988de23620af18",
+      "app/collections/page.tsx": "f75e452fccb34af83a8feedfd3d1c0c34c0128fa23818d21e61cf7cabc69631a",
+      "app/collections/[slug]/page.tsx": "f1eae9f5e02d48a91d3b95fc4177a79b801fa62fed33d52f71dec21b0225dd47",
+      "components/brand-focus.tsx": "59541ddde8b5791412fe85f98b16bf878498f89e43277d59be852b59d1a81522",
+      "components/brand-focus.module.css": "a2e19b8bd73aa9f549b3f27f5377ae0d7e1dd98dc9ad64c899b2be176f0fd9a0",
+      "components/storefront.tsx": "ba665943055f19cc2a318b405ad1bd19da5955dd0511f760ec8cd780d080dd30",
+      "components/collection-products.tsx": "1caf5714f8b10969d17f422563167ab1d1b3938022d667d1c6b9900663b0ea08",
+      "components/grace-collection-page.module.css": "7c9ea6d3a9c03a5c917c7be501e39afaa44cdbedaa0d95b53307d80fe4eaadbc",
+      "lib/grace-collections.ts": "221613045c95692d61c7af1c858d63392d39aef51458e5f35addefb4fe40e77f"
+    },
+    "protected": {
+      "data/products.json": "791031763911e9644794cde22201ff628fc8a77cbf10daf5b74cb5aab97524d2",
+      "data/hidden-products.json": "27918ef03533340d6c625fe70fbcad029a9340bb479e67a863eba7e24dd5c598",
+      "data/product-card-copy.json": "57286f255efd9b729be74f5b6b81a22df28492842ed231249a241c5ef04dbf3b",
+      "docs/content/b05-card-copy-sources.json": "491f6c9f91d4312a8caef1f52919b086ca6057cff5b4539d6c0b16f571d2b946",
+      "docs/content/b05-card-copy-inventory.json": "6ca96afe15dfe7fd9184f7af6c460ff5b4c3780f0e825e9dbca2d6ffd6f66283",
+      "docs/content/b05-ru-shortcopy-ledger.json": "593ed3b33fde140e3e2ed6e3feab5b96fca9fce4065cc37fcaf3ac9ecf62792f",
+      "docs/content/b05-card-copy-supplemental.json": "becd85d28ff547f9dc72f5fedd8bca94ae41818b3ed812463662eecee594655b",
+      "lib/collections.ts": "a89095cb520796b4e6855fa99e7e06c6ed251679da154f94729b1c95b815c172",
+      "lib/collection-meta.ts": "50a40ece6bedcd28f132ab0c56f476e6038f31fef166520d1f063bd67a8c4222",
+      "lib/collection-selection.ts": "cfc09472f9796c0dec21f7745dc0671b6463c4f5d1caaa030fbb6cb0cf7e7f6d",
+      "lib/variant-product.ts": "c26e4eab509575b2b261d6e65a80b98f87eed165c862f9d3d952a0ea06870b9e",
+      "docs/step05a-photo-sources.json": "994afc0fcfafc2ad3e6fc20065c95b93d069564bd21464c488838592facb9292",
+      "components/store-shell.tsx": "0f0dab8e04e89dacdb937b8edd9c4c16ca057e3dd7b4f7f9c6daeb8310cf2761",
+      "components/homepage-mobile-header.module.css": "31be952e615e982ac57d9b897d05cfeedcbe869381b446d6fee69632affd9a2c",
+      "public/brand/grace-logo-header.svg": "e3a4d6b6c3c606d0f51f6dd0f0cb3adb851fd9dd932661e08d1e7450afe7c2dc",
+      "public/brand/grace-logo-master.png": "faef1b1a716387b3eeead8357720a4bf203bb1bfa388a84663923330c2c8a459",
+      "components/variant-product-card.tsx": "84ea7793838c9f73832b7353ae006058c25fd516d7f68f1387daa0588c2eb45b",
+      "components/variant-product-card.module.css": "0c388b9bef0fbd2031e8bcfa51b55256bd2754284c07aa477ec9341fb9850284",
+      "components/product-detail.tsx": "6d685303d52fcc705a81b323e556c82be673b912a6cfa5980763a88563433b02",
+      "components/product-detail.module.css": "5f83f1b78b58cef31d839239bc8c6e1c537e00dc97fb0fc6bdf0532f0c8ab617",
+      "components/hero.tsx": "9b32ee4c79cabc0bce74b29865c03cd4985e2cb54e30395962471512c5bf2fd9",
+      "components/hero.module.css": "2ca5617f0c39e01083026ce682613360dfc355ab9dd64651e24ffd52627f711b",
+      "components/homepage-category-icon.tsx": "cbe0e353372398754f3d07c7ba823976e193080af9ab3114cb03e6d8a05b3de5",
+      "components/autumn-editorial-promo.tsx": "879a11219d5b36bf888969da399ce7fa51d913117245c0718368fe445f62d34e",
+      "components/autumn-promo.module.css": "ba0741b5608960693e6e455256e691e9efbc2a0e4f6ebbeb31bd45ecddfc81a9",
+      "components/homepage-owner.module.css": "bbbaad575cfe95e9def7e8047737643f2e240eadc6b4eb94a30e15969ba085b8",
+      "components/site-footer.tsx": "58373e4e45ef3dcdd356a0e558d4e17c186bf3be1d7afdaf5ffd445aa3b0c2e6",
+      "components/site-footer.module.css": "0406ef3cdb1a9c3f55030c2aaf3f7373b5526736c2527bb3bf3e4abb6e6efc22",
+      "app/globals.css": "b7f17aefb9d2ad2eb24a59911dfcb687641ffcf39e7504e55313d6e18cd825d1"
+    },
+    "blog": {
+      "app/blog/[slug]/page.tsx": "d9fff6a6ce97f66cf38fda760d2135b3835927284e345eb14df9169315a7bde4",
+      "app/blog/autumn-skincare/page.tsx": "1a9ba409be74a5df7733ccd88124deb2d8507433461212038f1e6bdf26143dd8",
+      "app/blog/page.tsx": "372fb24018f371564d8fd8317caf8fafa9a2cb14c1ca78d6854087be2a5525c4",
+      "components/journal-strip.tsx": "cb5ab78abde26b338b0ff28df3bc1d51acca46ce8fe4e3fa3fb6e262170b2e32",
+      "components/journal.module.css": "632c92445ce3daea8508c9077c4ac3e26261c60a69384a6b35f5b3257505ee95",
+      "components/journal.tsx": "8bf6ac9f26a93f2cedd6e53d9953e78de5130ba09a75b3337da1c3f00616df5e",
+      "docs/design-references/2026-12-01/blog-comparison-measurements.json": "92eb753ff8c683dfea9714c24ad855ae5045d47e254d61bcd4b49a83350201e8",
+      "docs/design-references/2026-12-01/blog-narrow-desktop-reference.json": "f6a867257ed849496dc4fbc2174f512632f75e97f4e989ae161ef1e3338cedee",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1280.jpg": "5344c8770e7721265b020ff1a7b819e3202ea2eb43cec16e875c4ff15f820caa",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1440.jpg": "e9bd1927ca9a77874f922ec06bb22716eed3e6bfcbceb2b1bd7f537746cedfe9",
+      "docs/design-references/2026-12-01/grace-blog-before-desktop-1920.jpg": "7a4d499953d706fb64069ebb1d2a3bccc7f0a2861b532770fa5da92aedd7681a",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1280.jpg": "9eaffee470bf88387b0efb8c2e19a95b96428583503bd76abd68a447f1256313",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1440.jpg": "1d019ea2b599b01dee12337879c2ca020e7ecdc867c3ecb4b1a619a77c67cead",
+      "docs/design-references/2026-12-01/heybabes-blog-desktop-1920.jpg": "a010a135d3327e1053e60c42c57861efc4915aba37d9061061688957e0202e45",
+      "docs/design-references/2026-12-01/heybabes-blog-hover-1440.jpg": "6120b67b0608f13e529cd7c73e132f2470821f12ba2c84b7e8bd28b4d0635509",
+      "docs/homepage-evidence-2026-12-01/blog-1440.jpg": "c5e7f36ae48bc72c69729f24c86c0f75f3165fa474a1dcc17cac03a6fff6fc6d",
+      "docs/homepage-evidence-2026-12-01/blog-390.jpg": "4b6f7c98bbd064ba99182936dd8852af72ba9e3aa6b379379711d88772a9ea0b",
+      "drizzle/meta/_journal.json": "a890f1c270ee4d32dd5ca9f91398ed7a8eb4fe609f93ff61db6bf7134ec63e97"
+    }
+  },
+  "hashesStable": true,
+  "failed": [
+    {
+      "name": "Protected baseline data/hidden-products.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline data/product-card-copy.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-sources.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-inventory.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-ru-shortcopy-ledger.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/content/b05-card-copy-supplemental.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline docs/step05a-photo-sources.json",
+      "pass": false
+    },
+    {
+      "name": "Protected baseline public/brand/grace-logo-header.svg",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit clean-start 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit clean-start 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit lip-focus 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit lip-focus 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit body-ritual 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit body-ritual 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 390",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 600",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 760",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit hair-routine 761",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit winter-comfort 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit winter-comfort 428",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit little-joys 320",
+      "pass": false
+    },
+    {
+      "name": "Detail structure and fit little-joys 428",
+      "pass": false
+    }
+  ],
+  "status": "FAIL",
+  "completedAt": "2026-12-03T21:28:50.128Z"
+}

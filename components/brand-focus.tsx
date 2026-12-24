@@ -16,7 +16,7 @@ export function CollectionTiles({limit}:{limit?:number}) {
 export default function GraceCollections() {
   return <section className={'home-section '+styles.section} aria-labelledby="grace-collections-title">
     <div className={styles.heading}>
-      <h2 id="grace-collections-title">Подборки от Grace</h2>
+      <h2 id="grace-collections-title"><Link href="/collections">Подборки от Grace</Link></h2>
       <Link href="/collections" className={styles.viewAll}>Все подборки</Link>
     </div>
     <CollectionTiles limit={4}/>

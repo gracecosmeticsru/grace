@@ -3,7 +3,7 @@
 .section,.index{--focus-ink:#382747;width:100%;max-width:1560px;margin-inline:auto;padding-inline:30px;font-family:'Grace Collections Montserrat',Arial,sans-serif}
 .section:global(.home-section){margin-top:0;padding-top:30px;background:#fff}
 /* The next heading already has 8px above its text. */
-.section + :global(.home-section.wrap):has(:global(.home-tabs)){padding-top:12px}
+.section + :global(.home-section.wrap):has(:global(.home-tabs)){margin-top:16px;padding-top:12px}
 .heading{display:flex;justify-content:space-between;align-items:flex-start;min-height:34px;padding-top:8px;margin-bottom:33px}
 .heading h2{margin:0;color:#000;font-size:22.4px;font-weight:500;line-height:25.2224px;letter-spacing:normal}
 .heading h2 a:hover{color:#333}

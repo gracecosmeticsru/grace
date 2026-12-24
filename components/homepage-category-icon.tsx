@@ -1,5 +1,4 @@
 import CategoryIcon from './category-icon';
-import styles from './homepage-category-icon.module.css';
 
 // Simplified packaging contours; the existing circles and currentColor stay unchanged.
 const drawings = {
@@ -42,8 +41,5 @@ const drawings = {
 export default function HomepageCategoryIcon({name,size=25}:{name:string;size?:number}){
  const drawing=drawings[name as keyof typeof drawings];
  if(!drawing)return <CategoryIcon name={name} size={size}/>;
- return <>
-  <span className={styles.original}><CategoryIcon name={name} size={size}/></span>
-  <svg className={styles.mobile} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{drawing}</svg>
- </>;
+ return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{drawing}</svg>;
 }

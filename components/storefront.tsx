@@ -4,6 +4,7 @@ import {useEffect,useState,type ReactNode} from 'react';
 import {ChevronRight} from 'lucide-react';
 import {Tabs,TabsList,TabsTrigger,TabsContent} from '@/components/ui/tabs';
 import ProductRail from './product-rail';
+import AnuaRail from './anua-rail';
 import Hero from './hero';
 import AutumnEditorialPromo from './autumn-editorial-promo';
 import GraceCollections from './brand-focus';
@@ -49,7 +50,15 @@ export default function Storefront({selections,highlights,brandProducts,journal}
    </TabsContent>)}
   </Tabs>
  </section>
- <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua"><div className={ownerStyles.anuaLayout}><div className={styles.anua+' '+ownerStyles.anuaBanner}><div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><Link href="/brands/anua" className="text-link">Все средства Anua <ChevronRight size={17}/></Link></div><img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/></div><ProductRail products={brandProducts} label="Средства Anua" brandFocus/></div></section>
+ <section className={'wrap home-section '+ownerStyles.anuaSection} aria-label="Бренд Anua">
+  <div className={ownerStyles.anuaLayout}>
+   <Link href="/brands/anua" className={styles.anua+' '+ownerStyles.anuaBanner} aria-label="Все средства Anua">
+    <div className={styles.anuaCopy+' '+ownerStyles.anuaCopy}><span>BRAND FOCUS</span><h2>Anua</h2><p>Соберите ежедневный уход</p><div className="text-link">Все средства Anua <ChevronRight size={17}/></div></div>
+    <img className={styles.anuaPhoto} src="/images/anua-cleansing-oil-200ml.jpg" alt="Anua Heartleaf Pore Control Cleansing Oil, 200 мл" loading="lazy" decoding="async"/>
+   </Link>
+   <AnuaRail products={brandProducts}/>
+  </div>
+ </section>
  <section className="wrap home-section"><div className="section-heading"><h2>Парфюмерия</h2><Link href="/catalog/fragrance" className="text-link">Все ароматы <ChevronRight size={17}/></Link></div><ProductRail products={selections.fragrance} label="Парфюмерия"/></section>
  {journal}
  <RecentViewed/>

@@ -8,14 +8,33 @@
 .selections :global([data-slot=tabs]){container-type:inline-size}
 .selections :global(.home-tabs){flex-wrap:wrap;height:auto!important;row-gap:6px!important;overflow:visible}
 .selections :global(.home-tabs [role=tab]){height:auto;min-height:40px;white-space:nowrap}
-.anuaSection:global(.wrap){width:100%;margin-top:0;background:#f9f9fa}
-.anuaLayout{display:block;width:min(1560px,100%);margin-inline:auto;padding-inline:16px}
-.anuaSection .anuaBanner{aspect-ratio:1.4684;margin:35px 0 0}
-.anuaLayout>:global(.product-rail){--rail-columns:1;--rail-gap:0px;--product-card-inset:21.5px;min-width:0;margin-inline:-16px;padding:67px 0 45px}
+.anuaSection:global(.wrap){position:relative;width:100%;margin-top:0;border-top:25px solid white;background:#f9f9fa}
+.anuaLayout{display:flow-root;width:min(1560px,100%);margin-inline:auto;padding-inline:16px}
+.anuaSection .anuaBanner{display:block;width:min(768px,100%);aspect-ratio:768/523;margin:35px auto 0;border-radius:0}
+.anuaLayout>:global(.product-rail){--rail-columns:1;--rail-gap:0px;--product-card-inset:12px;min-width:0;margin-inline:-16px;padding:55px 0 75px}
+.anuaLayout :global(.rail-viewport[data-ready]){overflow:hidden;touch-action:pan-y pinch-zoom;scroll-snap-type:none}
+.anuaLayout :global(.rail-item) article{margin-inline:10px 9px;padding-block:12px;background:white}
+.anuaLayout article h3{margin-top:34px}
+.anuaArrows{display:none}
+.anuaDots{position:absolute;inset:auto 0 31px;display:flex;justify-content:center}
+.anuaDots button{display:grid;place-items:center;width:20px;height:24px;padding:0}
+.anuaDots button::before{content:'';width:8px;height:8px;border-radius:50%;background:#d6d6d6}
+.anuaDots button[aria-current]::before{background:#000}
+.anuaArrows button:focus-visible,.anuaDots button:focus-visible,.anuaBanner:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
 @media(width >= 380px){.anuaLayout>:global(.product-rail){--rail-columns:2}}
-@media(width >= 768px){.anuaLayout{padding-inline:30px}}
-@media(768px <= width < 992px){.anuaLayout>:global(.product-rail){--rail-columns:3}}
+@media(600px < width < 768px){.anuaLayout article h3{margin-top:22px}}
+@media(width >= 768px){
+ .anuaLayout{padding-inline:30px}
+ .anuaLayout>:global(.product-rail){--rail-columns:3;padding-bottom:48px}
+ .anuaLayout article h3{margin-top:37px}
+ .anuaDots{display:none}
+ .anuaArrows{position:absolute;inset:calc(50% - 15px) -14px auto;display:flex;justify-content:space-between;pointer-events:none}
+ .anuaArrows button{display:grid;place-items:center;width:40px;height:40px;border-radius:4px;background:white;color:#333;pointer-events:auto}
+ .anuaArrows button:hover{background:#333;color:white}
+}
 @media(width < 380px){
+ .anuaLayout :global(.rail-item) article{justify-self:start;max-width:calc(100% - 19px)}
+ .anuaLayout article h3{margin-top:10px}
  .anuaSection .anuaCopy h2{font-size:clamp(34px,11vw,42px);margin:8px 0}
  .anuaSection .anuaCopy p{margin-bottom:8px}
 }
@@ -45,14 +64,19 @@
 }
 @media(width >= 992px){
  .anuaLayout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0;align-items:start;padding:0 14px}
- .anuaSection .anuaBanner{margin:45px 25px}
+ .anuaSection .anuaBanner{width:auto;margin:45px 25px}
  .anuaSection .anuaCopy h2{font-size:clamp(34px,5.5vw,86px);margin:12px 0 16px}
  .anuaSection .anuaCopy p{font-size:clamp(13px,1.2vw,18px);margin-bottom:16px}
- .anuaLayout>:global(.product-rail){--rail-columns:2;margin-inline:0;padding:77px 30px 45px}
- .anuaLayout :global(.rail-controls){inset:0;display:block;pointer-events:none}
- .anuaLayout :global(.rail-controls [data-slot^=carousel-]){position:absolute!important;top:50%;transform:translateY(-50%)!important;width:40px;height:40px;pointer-events:auto}
- .anuaLayout :global([data-slot=carousel-previous]){left:-27px}
- .anuaLayout :global([data-slot=carousel-next]){right:-14px}
+ .anuaLayout>:global(.product-rail){--rail-columns:2;margin-inline:0;padding:65px 30px 48px}
+ .anuaLayout article h3{container:anua-card / inline-size}
+ .anuaArrows{inset:calc(50% - 10px) -9px auto}
+}
+/* Let the longest English title size the row when the banner shares the width. */
+@container anua-card (width < 155px){
+ .anuaLayout article h3 a span:last-child{height:auto;-webkit-line-clamp:3}
+}
+@container anua-card (width < 128px){
+ .anuaLayout article h3 a span:last-child{-webkit-line-clamp:4}
 }
 @media(992px <= width < 1200px){
  .anuaSection .anuaBanner{margin-block:65px 35px}

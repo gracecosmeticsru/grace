@@ -1,5 +1,8 @@
 .viewAll:global(.button){display:none;min-height:44px;height:44px;padding:8px 14px;gap:8px;white-space:nowrap}
 .reelsMobileViewAll{display:none}
+/* Paint the side gutters and existing section gaps without changing layout or scroll width. */
+.selections{background:#fff;border-image:linear-gradient(white,white) 0 fill / 0 / 16px 100vw 0}
+@media(width < 992px){.selections{border-image-outset:16px 100vw 35px}}
 .selections :global(.section-heading){position:relative}
 .selections .viewAll{display:inline-flex;position:absolute;right:0;top:3px}
 .selections :global([data-slot=tabs]){container-type:inline-size}

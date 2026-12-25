@@ -7,7 +7,7 @@ import type {Product} from '@/lib/catalog-types';
 
 type MouseDrag={pointerId:number;x:number;y:number;left:number;active:boolean};
 
-export default function ProductRail({products=[],label,children,controlsLeading,brandFocus=false}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode;brandFocus?:boolean}){
+export default function ProductRail({products=[],label,children,controlsLeading,brandFocus=false,showControls=true}:{products?:Product[];label:string;children?:ReactNode;controlsLeading?:ReactNode;brandFocus?:boolean;showControls?:boolean}){
  const viewport=useRef<HTMLDivElement>(null);
  const track=useRef<HTMLDivElement>(null);
  const drag=useRef<MouseDrag|null>(null);
@@ -17,7 +17,7 @@ export default function ProductRail({products=[],label,children,controlsLeading,
 
  useEffect(()=>{
   const element=viewport.current;
-  if(!element)return;
+  if(!element||!showControls)return;
   const update=()=>{
    const maximum=element.scrollWidth-element.clientWidth;
    const next={previous:element.scrollLeft>1,next:element.scrollLeft<maximum-1};
@@ -30,7 +30,7 @@ export default function ProductRail({products=[],label,children,controlsLeading,
   observer?.observe(element);
   if(track.current)observer?.observe(track.current);
   return ()=>{element.removeEventListener('scroll',update);window.removeEventListener('resize',update);observer?.disconnect();};
- },[products,children]);
+ },[products,children,showControls]);
 
  function positions(){
   const slides=Array.from(track.current?.children||[]) as HTMLElement[];
@@ -95,10 +95,10 @@ export default function ProductRail({products=[],label,children,controlsLeading,
    onKeyDown={event=>{if(event.altKey||event.ctrlKey||event.metaKey)return;if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();step(event.key==='ArrowLeft'?-1:1);}else if(event.key==='Home'||event.key==='End'){event.preventDefault();scrollTo(event.key==='Home'?0:event.currentTarget.scrollWidth);}}}>
    <div ref={track} className="rail-track">{children??products.map(product=><div className="rail-item" role="group" aria-roledescription="slide" key={product.id}><ProductCard product={product} brandFocus={brandFocus}/></div>)}</div>
   </div>
-  <div className="rail-controls">
+  {showControls&&<div className="rail-controls">
    {controlsLeading}
    <button type="button" className="icon-button" data-slot="carousel-previous" disabled={!canScroll.previous} onClick={()=>step(-1)} aria-controls={viewportId} aria-label={'Предыдущие товары: '+label}><ArrowLeft/></button>
    <button type="button" className="icon-button" data-slot="carousel-next" disabled={!canScroll.next} onClick={()=>step(1)} aria-controls={viewportId} aria-label={'Следующие товары: '+label}><ArrowRight/></button>
-  </div>
+  </div>}
  </div>;
 }

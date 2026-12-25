@@ -28,20 +28,35 @@ export default function AnuaRail({products}:{products:Product[]}){
   const rail=api.rootNode();
   const step=(delta:number)=>delta>0?api.scrollNext():api.scrollPrev();
 
-  // A trackpad swipe produces a burst of wheel events followed by an inertial tail.
-  let lastTime=-Infinity,distance=0,stepped=false;
+  // Count a new push after a decaying tail, and keep moving during a steady hold.
+  let lastTime=-Infinity,lastDelta=0,distance=0,falling=false,firstPush=true;
   function wheel(event:WheelEvent){
    if(event.ctrlKey||event.metaKey||event.altKey||event.defaultPrevented)return;
    const dx=event.shiftKey&&!event.deltaX?event.deltaY:event.deltaX;
    if(!dx||(!event.shiftKey&&Math.abs(dx)<=Math.abs(event.deltaY)))return;
    if(event.cancelable)event.preventDefault();
-   if(event.timeStamp-lastTime>160||dx*distance<0){distance=0;stepped=false;}
+   const elapsed=event.timeStamp-lastTime;
+   const previous=Math.abs(lastDelta),amount=Math.abs(dx);
+   const pixels=event.deltaMode===WheelEvent.DOM_DELTA_PIXEL;
+   // Separate wheel notches can vary slightly in strength, even in the same direction.
+   const notch=!pixels||(!falling&&elapsed>=40&&amount>=14&&Math.abs(amount-previous)<=previous*.2);
+   const restart=notch||elapsed>200||dx*lastDelta<0||(falling&&amount>previous*1.2);
    lastTime=event.timeStamp;
-   if(stepped)return;
-   distance+=dx;
-   if(event.deltaMode===WheelEvent.DOM_DELTA_PIXEL&&Math.abs(distance)<14)return;
-   stepped=true;
-   step(distance);
+   lastDelta=dx;
+   if(restart){
+    distance=0;falling=false;firstPush=true;
+   }else if(amount<previous){
+    falling=true;distance=0;return;
+   }else if(!firstPush&&amount>previous*1.2){
+    // The acceleration of the same flick is not a second gesture.
+    distance=0;return;
+   }
+   if(falling&&amount<4)return;
+   distance+=amount;
+   if(pixels&&distance<(firstPush?14:90))return;
+   distance=0;
+   firstPush=false;
+   step(dx);
   }
 
   // Only assist short, deliberate drags that Embla would snap back to the same item.

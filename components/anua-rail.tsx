@@ -8,7 +8,7 @@ import styles from './homepage-owner.module.css';
 
 export default function AnuaRail({products}:{products:Product[]}){
  const id=useId();
- const [viewport,api]=useEmblaCarousel({align:'start',loop:true,breakpoints:{'(prefers-reduced-motion: reduce)':{duration:0}}});
+ const [viewport,api]=useEmblaCarousel({align:'start',loop:true,dragThreshold:6,breakpoints:{'(prefers-reduced-motion: reduce)':{duration:0}}});
  const [first,setFirst]=useState(0);
  const [columns,setColumns]=useState(2);
  useEffect(()=>{
@@ -21,6 +21,48 @@ export default function AnuaRail({products}:{products:Product[]}){
   resize();
   api.on('select',select).on('reInit',resize);
   return ()=>{api.off('select',select).off('reInit',resize);};
+ },[api]);
+
+ useEffect(()=>{
+  if(!api)return;
+  const rail=api.rootNode();
+  const step=(delta:number)=>delta>0?api.scrollNext():api.scrollPrev();
+
+  // A trackpad swipe produces a burst of wheel events followed by an inertial tail.
+  let lastTime=-Infinity,distance=0,stepped=false;
+  function wheel(event:WheelEvent){
+   if(event.ctrlKey||event.metaKey||event.altKey||event.defaultPrevented)return;
+   const dx=event.shiftKey&&!event.deltaX?event.deltaY:event.deltaX;
+   if(!dx||(!event.shiftKey&&Math.abs(dx)<=Math.abs(event.deltaY)))return;
+   if(event.cancelable)event.preventDefault();
+   if(event.timeStamp-lastTime>160||dx*distance<0){distance=0;stepped=false;}
+   lastTime=event.timeStamp;
+   if(stepped)return;
+   distance+=dx;
+   if(event.deltaMode===WheelEvent.DOM_DELTA_PIXEL&&Math.abs(distance)<14)return;
+   stepped=true;
+   step(distance);
+  }
+
+  // Only assist short, deliberate drags that Embla would snap back to the same item.
+  let drag:{index:number;left:number}|undefined;
+  const down=()=>{
+   const index=api.selectedScrollSnap();
+   drag={index,left:api.slideNodes()[index].getBoundingClientRect().left};
+  };
+  const up=()=>{
+   const start=drag;
+   drag=undefined;
+   if(!start||start.index!==api.selectedScrollSnap())return;
+   const dx=start.left-api.slideNodes()[start.index].getBoundingClientRect().left;
+   if(Math.abs(dx)>=24)step(dx);
+  };
+  rail.addEventListener('wheel',wheel,{passive:false});
+  api.on('pointerDown',down).on('pointerUp',up);
+  return ()=>{
+   rail.removeEventListener('wheel',wheel);
+   api.off('pointerDown',down).off('pointerUp',up);
+  };
  },[api]);
 
  return <div className="product-rail variant-rail" role="region" aria-roledescription="Карусель" aria-label="Средства Anua">

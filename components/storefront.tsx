@@ -59,7 +59,13 @@ export default function Storefront({selections,highlights,brandProducts,journal}
    <AnuaRail products={brandProducts}/>
   </div>
  </section>
- <section className="wrap home-section"><div className="section-heading"><h2>Парфюмерия</h2><Link href="/catalog/fragrance" className="text-link">Все ароматы <ChevronRight size={17}/></Link></div><ProductRail products={selections.fragrance} label="Парфюмерия"/></section>
+ <section className="wrap home-section">
+  <div className={'section-heading '+ownerStyles.fragranceHeading}>
+   <h2>Парфюмерия</h2>
+   <Link href="/catalog/fragrance" className={'button secondary '+ownerStyles.viewAll}>Смотреть всё<ChevronRight size={17}/></Link>
+  </div>
+  <ProductRail products={selections.fragrance} label="Парфюмерия" showControls={false}/>
+ </section>
  {journal}
  <RecentViewed/>
  </main>;

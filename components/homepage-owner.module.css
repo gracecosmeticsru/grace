@@ -5,6 +5,10 @@
 @media(width < 992px){.selections{border-image-outset:16px 100vw 35px}}
 .selections :global(.section-heading){position:relative}
 .selections .viewAll{display:inline-flex;position:absolute;right:0;top:3px}
+/* B09 has no rail arrows. Keep both items in flow and the rail at its original height. */
+.fragranceHeading:global(.section-heading){padding-right:0!important;gap:8px}
+.fragranceHeading>*{align-self:center}
+.fragranceHeading .viewAll{display:inline-flex;flex:none;margin-block:-10px}
 .selections :global([data-slot=tabs]){container-type:inline-size}
 .selections :global(.home-tabs){flex-wrap:wrap;height:auto!important;row-gap:6px!important;overflow:visible}
 .selections :global(.home-tabs [role=tab]){height:auto;min-height:40px;white-space:nowrap}
@@ -43,10 +47,12 @@
  .reels :global(.section-heading) h2{max-width:none;margin:0;font:500 22.4px/25.2224px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:normal;color:#333}
  .selections :global(.section-heading){padding-right:104px}
  .selections :global(.section-heading h2){max-width:none}
- .selections .viewAll:global(.button){padding:0;height:auto;min-height:0;border:0;background:transparent}
- .selections .viewAll svg{display:none}
- .reelsMobileViewAll,.selections .viewAll:global(.button){display:block;position:absolute;top:20px;right:0;font:400 10.08px/13.104px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;color:#707070;text-decoration:none}
- .reelsMobileViewAll::after,.selections .viewAll::after{content:'';position:absolute;inset:-6px 0}
+ .selections .viewAll:global(.button),.fragranceHeading .viewAll:global(.button){padding:0;height:auto;min-height:0;border:0;background:transparent}
+ .selections .viewAll svg,.fragranceHeading .viewAll svg{display:none}
+ .reelsMobileViewAll,.selections .viewAll:global(.button){position:absolute;top:20px;right:0}
+ .fragranceHeading .viewAll{position:relative;margin-block:0}
+ .reelsMobileViewAll,.selections .viewAll:global(.button),.fragranceHeading .viewAll:global(.button){display:block;font:400 10.08px/13.104px 'Grace Cards Montserrat',Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;white-space:nowrap;color:#707070;text-decoration:none}
+ .reelsMobileViewAll::after,.selections .viewAll::after,.fragranceHeading .viewAll::after{content:'';position:absolute;inset:-6px 0}
  .reels :global(.rail-controls){display:none}
 }
 /* Keep the last pair together until the five labels and four gaps fit. */

@@ -125,6 +125,20 @@ test('price boundaries are inclusive in rubles, unknown prices remain distinct',
   }
 });
 
+test('URL price sort labels hand control back to Radix for the ordinary menu',()=>{
+  for(const [sort,label] of [['price-asc','Сначала дешевле'],['price-desc','Сначала дороже']]){
+    const f=parseFilters({brand:'Dior',sort,maxPrice:'5000'});
+    assert.equal(page.priceSortLabel(f.sort),label);
+    for(const choice of ['selection','name','brand']){
+      const url=catalogUrl('/catalog',f,'sort',choice==='selection'?'':choice);
+      const next=parseFilters(Object.fromEntries(new URL(url,'https://local.invalid').searchParams));
+      assert.equal(page.priceSortLabel(next.sort),undefined);
+      assert.equal(next.brand,'Dior');
+      assert.equal(next.maxPrice,5000);
+    }
+  }
+});
+
 test('category navigation, sorting and pagination retain the query and criteria',()=>{
   const request={q:'Dior & Anua',brand:'Dior|Anua',type:'volume',shade:'00N',format:'bottle',
     volume:'30 ML',minPrice:'0',maxPrice:'3000,50',sort:'name',page:'13'};

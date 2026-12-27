@@ -21,6 +21,14 @@ export function parseFilters(q:PageQuery,path?:string):CatalogFilters{
   };
 }
 
+// The two URL-only price modes have no SelectItem. Radix supplies its own
+// title for the three menu options only when SelectValue children are undefined.
+export function priceSortLabel(sort?:string){
+  if(sort==='price-asc')return 'Сначала дешевле';
+  if(sort==='price-desc')return 'Сначала дороже';
+  return undefined;
+}
+
 export function hasVariantFilters(f:CatalogFilters){
   return !!(f.type||f.shade||f.format||f.volume!==undefined||f.minPrice!==undefined||f.maxPrice!==undefined);
 }

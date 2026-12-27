@@ -1,12 +1,13 @@
 import {z} from 'zod';
 import {emptyCheckoutFields, normalizePhone, validateCheckoutFields} from './guest-checkout.ts';
 import {parseCdekPoint, type CdekPickupPoint} from './cdek-pickup.ts';
-import type {OrderCatalogVariant, OrderResult, OrderSubmission} from './order-contract.ts';
+import type {OrderCatalogVariant, OrderQuoteLine, OrderResult, OrderSubmission} from './order-contract.ts';
 import {storeDetails} from './store-details.ts';
 
 const maxBodyBytes = 32_768;
 const sessionLifetime = 30 * 24 * 60 * 60 * 1000;
 const rateWindow = 10 * 60 * 1000;
+const stockLifetime = 24 * 60 * 60 * 1000;
 const identifier = z.string().min(1).max(150).regex(/^[^\u0000-\u001f\u007f]+$/);
 const text = (max: number) => z.string().max(max).regex(/^[^\u0000-\u001f\u007f]*$/);
 const pickupSchema = z.object({
@@ -28,12 +29,14 @@ const submissionSchema = z.object({
     items: z.array(z.object({productId: identifier, variantId: identifier, quantity: z.number().int().min(1).max(99)}).strict()).min(1).max(100),
     comment: z.string().max(500).optional(),
   }).strict(),
-  expectedPrices: z.array(z.object({variantId: identifier, unitPriceKopecks: priceSchema}).strict()).min(1).max(100),
+  expectedPrices: z.array(z.object({variantId: identifier, unitPriceKopecks: priceSchema,
+    acceptUnconfirmedStock: z.literal(true).optional()}).strict()).min(1).max(100),
 }).strict();
 const catalogSchema = z.object({
   productId: identifier, variantId: identifier, name: text(500).min(1), label: text(500), sku: text(150).nullable(),
   unitPriceKopecks: priceSchema, available: z.number().int().nonnegative().safe().nullable(),
   revision: text(200).min(1), source: z.enum(['isolated-test', 'inventory', 'catalog-review']),
+  stockConfirmedAt: z.number().int().nonnegative().safe().nullable().optional(),
 }).strict();
 type SavedOrder = {id: string; request_hash: string; session_hash: string};
 type Options = {
@@ -183,19 +186,41 @@ export function createOrderService({db, enabled, lookupVariant, verifyPickup, no
         return error('rate_limited', 'Слишком много попыток. Попробуйте через 10 минут.', 429);
       }
 
-      const quote = [];
+      const quote: OrderQuoteLine[] = [];
       for (const item of order.items) {
         const checked = catalogSchema.safeParse(await lookupVariant(item.productId, item.variantId));
         if (!checked.success || checked.data.productId !== item.productId || checked.data.variantId !== item.variantId ||
-          checked.data.unitPriceKopecks === null || checked.data.available === null) {
+          checked.data.unitPriceKopecks === null || (checked.data.source !== 'inventory' && checked.data.available === null)) {
           return error('unavailable', 'Не удалось подтвердить цену или наличие товара. Проверьте корзину позднее.', 409);
         }
         const variant = checked.data;
-        quote.push({...variant, quantity: Math.min(item.quantity, variant.available!), requestedQuantity: item.quantity});
+        if (quote.length && (variant.source !== quote[0].source || (variant.source === 'inventory' && variant.revision !== quote[0].revision))) {
+          return error('unavailable', 'Каталог обновляется. Повторите проверку корзины.', 409);
+        }
+        let stockReview: OrderQuoteLine['stockReview'];
+        if (variant.source === 'inventory') {
+          const confirmed = variant.stockConfirmedAt;
+          if (confirmed != null && confirmed > timestamp) return unavailable();
+          if (confirmed != null && timestamp - confirmed >= stockLifetime) stockReview = 'stale';
+          else if (confirmed == null || variant.available === null) stockReview = 'unknown';
+        }
+        if (stockReview) {
+          quote.push({...variant, stockReview, available: null, quantity: item.quantity, requestedQuantity: item.quantity});
+        } else {
+          quote.push({...variant, quantity: Math.min(item.quantity, variant.available!), requestedQuantity: item.quantity});
+        }
       }
-      if (quote.some(line => line.quantity !== line.requestedQuantity ||
-        line.unitPriceKopecks !== expectedPrices.find(expected => expected.variantId === line.variantId)!.unitPriceKopecks)) {
-        return respond({ok: false, code: 'cart_changed', message: 'Цена или доступное количество изменились. Проверьте новый состав и подтвердите его.', quote}, 409);
+      if (quote.some(line => {
+        const expected = expectedPrices.find(entry => entry.variantId === line.variantId)!;
+        return line.quantity !== line.requestedQuantity || line.unitPriceKopecks !== expected.unitPriceKopecks ||
+          (line.stockReview && !expected.acceptUnconfirmedStock);
+      })) {
+        const review = quote.flatMap((line, index) => line.stockReview ? [index + 1] : []);
+        const message = review.length
+          ? 'Цена и наличие требуют подтверждения менеджером для позиций № ' + review.join(', ') +
+            '. Указано запрошенное количество. Проверьте состав и цены перед отправкой заявки.'
+          : 'Цена или доступное количество изменились. Проверьте новый состав и подтвердите его.';
+        return respond({ok: false, code: 'cart_changed', message, quote}, 409);
       }
       let total = 0;
       for (const item of quote) {

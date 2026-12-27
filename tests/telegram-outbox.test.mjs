@@ -5,6 +5,7 @@ import {tmpdir} from 'node:os';
 import {resolve, sep} from 'node:path';
 import {createTelegramOutbox, formatTelegramOrder, preflightTelegram, discoverTelegramGroup} from '../lib/telegram-outbox.ts';
 import {openLocalDatabase, seedDemo, fakeTelegram} from '../scripts/telegram-local.mjs';
+import {createTelegramWorker} from '../lib/telegram-worker.ts';
 import {storeDetails} from '../lib/store-details.ts';
 
 const token = '123456789:isolated_fixture_no_external_network';
@@ -12,6 +13,7 @@ const chatId = '-1001234567890';
 let storage, db, directory;
 let clock = Date.now() + 10_000;
 const processor = (extra = {}) => createTelegramOutbox({db, enabled: true, token, chatId, expectedTitle: 'Тест группа', fetcher: fakeTelegram(), now: () => clock, ...extra});
+const worker = (extra = {}) => createTelegramWorker({db, enabled: true, token, chatId, expectedTitle: 'Тест группа', fetcher: fakeTelegram(), now: () => clock, ...extra});
 const job = id => db.prepare('SELECT * FROM order_outbox WHERE order_id=?').bind(id).first();
 const snapshot = async id => JSON.parse((await db.prepare('SELECT snapshot_json FROM guest_orders WHERE id=?').bind(id).first()).snapshot_json);
 function transport(send, calls = [], overrides = {}) {
@@ -261,4 +263,116 @@ test('multipart checkpoint survives full Miniflare restart, and group change pre
   for (let i = 1; i < parts.length; i++) { clock += 4000; await processor({fetcher: transport(() => accepted(501 + i), calls)}).processOne(id); }
   assert.equal((await job(id)).state, 'sent');
   assert.deepEqual(calls.filter(call => call.method === 'sendMessage').map(call => call.body.text), parts);
+});
+
+test('scheduled loop drains a 503 then a 429 without checkout traffic or preflight during the cooldown', async () => {
+  const id = await seedDemo(db);
+  const calls = [], results = [], delays = [];
+  let attempts = 0;
+  const fetcher = transport(() => {
+    attempts++;
+    if (attempts === 1) return Response.json({ok: false, error_code: 503}, {status: 503});
+    if (attempts === 2) return Response.json({ok: false, error_code: 429, parameters: {retry_after: 20}}, {status: 429});
+    return accepted();
+  }, calls);
+  const runner = worker({fetcher});
+  const controller = new AbortController();
+  await runner.run(controller.signal, result => {
+    results.push(result);
+    if (result.state === 'sent' || results.length > 5) controller.abort();
+  }, async ms => {delays.push(ms); clock += ms;});
+  assert.deepEqual(results.map(r => [r.state, r.code]), [
+    ['pending', 'provider_rejected'], ['pending', 'rate_limited'], ['idle', undefined], ['sent', undefined],
+  ]);
+  assert.deepEqual(delays, [4000, 15_000, 5000]);
+  assert.equal((await runner.tick()).state, 'idle');
+  assert.equal(calls.length, 12, 'only three preflights and three sends');
+  assert.equal(results.at(-1).queue.pending, 0);
+  assert.equal(attempts, 3);
+  assert.deepEqual(JSON.parse((await job(id)).message_ids_json), [501]);
+  for (const privateValue of [id, token, chatId, '+70000000000', 'Тестовая область']) assert.ok(!JSON.stringify(results).includes(privateValue));
+});
+
+test('scheduler handles stuck leases and lost replies as manual review, then drains the next job after restart', async () => {
+  const expired = await seedDemo(db), lost = await seedDemo(db);
+  await db.prepare("UPDATE order_outbox SET state='sending', lease_until=?, claim_token='dead', target_chat_id=? WHERE order_id=?")
+    .bind(clock, chatId, expired).run();
+  let sends = 0;
+  const result = await worker({fetcher: transport(() => {sends++; throw Error('lost acknowledgement');})}).tick();
+  assert.equal(result.state, 'unknown');
+  assert.equal(result.queue.uncertain, 2);
+  assert.equal(result.queue.rejected, 0);
+  for (const id of [expired, lost]) assert.equal((await job(id)).failure_code, 'delivery_unknown');
+  const next = await seedDemo(db);
+  await storage.dispose();
+  storage = await openLocalDatabase({directory}); db = storage.db;
+  clock += 120_000;
+  const fetcher = transport(() => {sends++; return accepted();});
+  const a = worker({fetcher}), b = worker({fetcher});
+  const first = a.tick();
+  assert.equal(first, a.tick());
+  const concurrent = await Promise.all([first, b.tick()]);
+  assert.deepEqual(concurrent.map(tick => tick.state).sort(), ['idle', 'sent']);
+  const final = await a.tick();
+  assert.deepEqual(final.queue, {pending: 0, sending: 0, rejected: 0, uncertain: 2, oldestPendingMs: 0});
+  assert.equal((await job(next)).state, 'sent');
+  assert.equal(sends, 2);
+});
+
+test('disabled, missing transport, blocked destination and failed storage cannot issue an unsolicited delivery', async () => {
+  const id = await seedDemo(db);
+  const blockedDb = {prepare: () => {throw Error('private storage detail');}};
+  assert.throws(() => worker({fetcher: undefined}));
+  assert.throws(() => worker({expectedTitle: ''}));
+  assert.equal((await worker({enabled: false, db: blockedDb}).tick()).state, 'disabled');
+  assert.deepEqual(await worker({db: blockedDb}).tick(), {state: 'blocked', code: 'storage_unavailable', queue: null, nextCheckMs: 15_000});
+  let sends = 0;
+  const blocked = await worker({expectedTitle: 'Другая группа', fetcher: transport(() => {sends++; return accepted();})}).tick();
+  assert.equal(blocked.code, 'group_unverified');
+  assert.equal(blocked.queue.pending, 1);
+  assert.equal((await job(id)).attempts, 0);
+  assert.equal(sends, 0);
+  const denied = await worker({fetcher: transport(() => Response.json({ok: false, error_code: 403}, {status: 403}))}).tick();
+  assert.equal(denied.state, 'failed');
+  assert.equal(denied.queue.rejected, 1);
+  assert.equal(denied.queue.uncertain, 0);
+});
+
+test('a worker that wakes after its lease expired cannot send a saved part', async () => {
+  const id = await seedDemo(db);
+  await db.prepare('UPDATE order_outbox SET message_parts_json=? WHERE order_id=?').bind(JSON.stringify(['saved part']), id).run();
+  const paused = {
+    prepare: sql => db.prepare(sql),
+    async batch(statements) {
+      const result = await db.batch(statements);
+      clock += 60_001;
+      return result;
+    },
+  };
+  let sends = 0;
+  const runner = worker({db: paused, fetcher: transport(() => {sends++; return accepted();})});
+  assert.equal((await runner.tick()).code, 'claim_lost');
+  assert.equal((await runner.tick()).queue.uncertain, 1);
+  assert.equal(sends, 0);
+});
+
+test('exhausting retries on 429 retains the shared cooldown for subsequent jobs across restarts', async () => {
+  const first = await seedDemo(db);
+  await db.prepare('UPDATE order_outbox SET retry_count=5 WHERE order_id=?').bind(first).run();
+  const failure = await worker({fetcher: transport(() => Response.json({
+    ok: false, error_code: 429, parameters: {retry_after: 30},
+  }, {status: 429}))}).tick();
+  assert.equal(failure.code, 'retry_exhausted');
+  const second = await seedDemo(db);
+  await storage.dispose();
+  storage = await openLocalDatabase({directory}); db = storage.db;
+  const calls = [];
+  const runner = worker({fetcher: fakeTelegram(calls)});
+  clock += 29_999;
+  assert.equal((await runner.tick()).state, 'idle');
+  assert.equal(calls.length, 0);
+  clock += 1;
+  assert.equal((await runner.tick()).state, 'sent');
+  assert.equal((await job(second)).attempts, 1);
+  assert.equal((await job(first)).state, 'failed');
 });

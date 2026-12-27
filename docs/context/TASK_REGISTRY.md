@@ -29,3 +29,4 @@ Pointers only. State, requirements and next action live in each task; evidence l
 | [TASK-20261204-001](tasks/TASK-20261204-001.md) | [checkpoint](checkpoints/TASK-20261204-001-0004.md) |
 | [TASK-20261204-002](tasks/TASK-20261204-002.md) | [checkpoint](checkpoints/TASK-20261204-002-0004.md) |
 | [TASK-20261228-001](tasks/TASK-20261228-001.md) | [checkpoint](checkpoints/TASK-20261228-001-0007.md) |
+| [TASK-20261228-006](tasks/TASK-20261228-006.md) | [checkpoint](checkpoints/TASK-20261228-006-0002.md) |

@@ -1,3 +1,4 @@
+import {buildCatalogSearch,matchesVariant} from './catalog-search';
 import rawProducts from '@/data/products.json';
 import rawNavigation from '@/data/navigation.json';
 import rawBrands from '@/data/brands.json';
@@ -10,11 +11,8 @@ export const navigation=(rawNavigation as NavNode[]).map(node=>({...node,count:p
 export const brands=(rawBrands as Brand[]).map(brand=>({...brand,count:products.filter(p=>p.brand===brand.name).length}));
 export {summary};
 export const roots=navigation.filter(n=>!n.parent);
-const norm=(s:string)=>s.toLocaleLowerCase('ru').replace(/ё/g,'е').normalize('NFKC');
-const searchable=new Map(products.map(p=>[p.id,norm([p.name,p.brand,...p.sourceSkus,...p.variants.map(v=>v.label+' '+(v.sku||''))].join(' '))]));
 const productMap=new Map(products.map(p=>[p.id,p]));
 const variantItems:VariantCatalogItem[]=products.flatMap(product=>product.variants.map(variant=>({product,variant})));
-const variantSearchable=new Map(variantItems.map(({product,variant})=>[variant.id,norm([product.name,product.brand,variant.id,variant.label,variant.sku||''].join(' '))]));
 export const variantNavigation=navigation.map(node=>({...node,count:products.reduce((count,p)=>count+(p.paths.some(path=>path===node.path||path.startsWith(node.path+'/'))?p.variants.length:0),0)}));
 export const variantBrands=brands.map(brand=>({...brand,count:products.reduce((count,p)=>count+(p.brand===brand.name?p.variants.length:0),0)}));
 const featuredBrands=['Anua','Celimax','Dr. Althea','Round Lab','Rare Beauty','Dior','Tom Ford','La Sultane de Saba','Sol de Janeiro','Hempz'];
@@ -24,34 +22,69 @@ const compareProducts=(sort?:string)=>(a:Product,b:Product)=>{
   const ai=featuredBrands.indexOf(a.brand),bi=featuredBrands.indexOf(b.brand);
   return (ai<0?999:ai)-(bi<0?999:bi)||b.variants.length-a.variants.length;
 };
-const matchesType=(p:Product,type?:string)=>type==='shade'?p.variants.some(v=>v.type==='Оттенок'):type==='volume'?p.variants.some(v=>v.type==='Объём')&&p.variants.length>1:type==='decant'?Boolean(p.decant):true;
-export function getProduct(id:string){return productMap.get(id.toLowerCase());}
-export function queryCatalog(f:CatalogFilters={}):CatalogResult{
-  const words=norm(f.q||'').split(/\s+/).filter(Boolean);
+let search:ReturnType<typeof buildCatalogSearch>|undefined;
+function selectVariants(f:CatalogFilters,families=false){
+  const q=f.q?.trim();
+  const ranking=q?(search??=buildCatalogSearch(variantItems,navigation))(q):undefined;
   const ids=f.ids?new Set(f.ids):undefined;
-  let found=products.filter(p=>(!f.path||p.paths.some(x=>x===f.path||x.startsWith(f.path+'/')))&&words.every(w=>searchable.get(p.id)!.includes(w))&&(!ids||ids.has(p.id)));
-  const available=new Set(found.map(p=>p.brand));
-  const facets=brands.filter(b=>available.has(b.name));
-  const brandNames=(f.brand||'').split('|').filter(Boolean);
-  if(brandNames.length)found=found.filter(p=>brandNames.includes(p.brand));
-  found=found.filter(p=>matchesType(p,f.type));
-  found.sort(compareProducts(f.sort));
-  const total=found.length,pages=Math.max(1,Math.ceil(total/24)),page=Math.min(pages,Math.max(1,Math.floor(Number(f.page)||1)));
-  return {products:found.slice((page-1)*24,page*24),total,page,pages,brands:facets};
-}
-export function queryVariantCatalog(f:CatalogFilters={}):VariantCatalogResult{
-  const words=norm(f.q||'').split(/\s+/).filter(Boolean);
-  const ids=f.ids?new Set(f.ids):undefined;
-  let found=variantItems.filter(({product,variant})=>(!f.path||product.paths.some(path=>path===f.path||path.startsWith(f.path+'/')))&&(!ids||ids.has(product.id))&&words.every(word=>variantSearchable.get(variant.id)!.includes(word)));
+  const selected=new Set(f.brand?.split('|').filter(Boolean));
   const counts=new Map<string,number>();
-  for(const {product} of found)counts.set(product.brand,(counts.get(product.brand)||0)+1);
-  const facets=brands.filter(b=>counts.has(b.name)).map(b=>({...b,count:counts.get(b.name)!}));
-  const brandNames=(f.brand||'').split('|').filter(Boolean);
-  found=found.filter(({product})=>(!brandNames.length||brandNames.includes(product.brand))&&matchesType(product,f.type));
+  const counted=families?new Set<Product>():null;
+  const found:VariantCatalogItem[]=[];
+  for(const item of ranking?.keys()??variantItems){
+    const p=item.product;
+    if(ids&&!ids.has(p.id))continue;
+    if(f.path&&!p.paths.some(x=>x===f.path||x.startsWith(f.path+'/')))continue;
+    if(!matchesVariant(item,f))continue;
+    if(!counted?.has(p))counts.set(p.brand,(counts.get(p.brand)??0)+1);
+    counted?.add(p);
+    if(!selected.size||selected.has(p.brand))found.push(item);
+  }
   const compare=compareProducts(f.sort);
-  found.sort((a,b)=>compare(a.product,b.product));
-  const total=found.length,pages=Math.max(1,Math.ceil(total/24)),page=Math.min(pages,Math.max(1,Math.floor(Number(f.page)||1)));
-  return {items:found.slice((page-1)*24,page*24),total,page,pages,brands:facets};
+  found.sort((a,b)=>{
+    if(f.sort==='price-asc'||f.sort==='price-desc'){
+      const x=a.variant.price,y=b.variant.price;
+      if(x===null||y===null)return Number(x===null)-Number(y===null);
+      return (x-y)*(f.sort==='price-desc'?-1:1);
+    }
+    if(ranking&&(!f.sort||f.sort==='selection')){
+      const diff=ranking.get(b)!-ranking.get(a)!;
+      if(diff)return diff;
+    }
+    return compare(a.product,b.product);
+  });
+  const facets=brands.filter(b=>counts.has(b.name)).map(b=>({...b,count:counts.get(b.name)!}));
+  return {found,facets};
+}
+
+function pageOf<T>(found:T[],requested?:number){
+  const total=found.length,pages=Math.max(1,Math.ceil(total/24));
+  const page=Math.min(pages,Math.max(1,Math.floor(Number(requested)||1)));
+  return {items:found.slice((page-1)*24,page*24),total,page,pages};
+}
+
+export function getProduct(id:string){return productMap.get(id.toLowerCase());}
+
+export function queryCatalog(f:CatalogFilters={}):CatalogResult{
+  const {found,facets}=selectVariants(f,true);
+  // Keep the family API shape and every sibling variant for saved products.
+  const families=[...new Set(found.map(row=>row.product))];
+  const {items,...paging}=pageOf(families,f.page);
+  return {products:items,...paging,brands:facets};
+}
+
+export function queryVariantCatalog(f:CatalogFilters={}):VariantCatalogResult{
+  const {found,facets}=selectVariants(f);
+  const childCounts:Record<string,number>={};
+  if(f.q||f.brand||f.type||f.shade||f.format||f.ids||
+    f.minPrice!==undefined||f.maxPrice!==undefined||f.volume!==undefined){
+    const children=variantNavigation.filter(n=>n.parent===(f.path||null));
+    for(const node of children){
+      childCounts[node.path]=found.filter(({product})=>
+        product.paths.some(path=>path===node.path||path.startsWith(node.path+'/'))).length;
+    }
+  }
+  return {...pageOf(found,f.page),brands:facets,childCounts};
 }
 export function featured(path:string,count=8){
  const pool=products.filter(p=>!path||p.paths.some(x=>x===path||x.startsWith(path+'/')));

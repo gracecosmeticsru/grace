@@ -4,5 +4,7 @@ export type NavNode={path:string;name:string;label:string;parent:string|null;cou
 export type Brand={name:string;slug:string;count:number};
 export type CatalogResult={products:Product[];total:number;page:number;pages:number;brands:Brand[]};
 export type VariantCatalogItem={product:Product;variant:Variant};
-export type VariantCatalogResult={items:VariantCatalogItem[];total:number;page:number;pages:number;brands:Brand[]};
-export type CatalogFilters={q?:string;path?:string;brand?:string;sort?:string;type?:string;page?:number;ids?:string[]};
+export type VariantCatalogResult={childCounts:Record<string,number>;items:VariantCatalogItem[];total:number;page:number;pages:number;brands:Brand[]};
+export type CatalogFilters={q?:string;path?:string;brand?:string;sort?:string;type?:string;page?:number;ids?:string[];
+  volume?:number;shade?:string;format?:'decant'|'bottle'|'miniature';minPrice?:number;maxPrice?:number;
+};

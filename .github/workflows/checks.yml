@@ -87,6 +87,7 @@ jobs:
           node --experimental-strip-types --test --test-reporter=tap --test-concurrency=1 \
             tests/brand-card-title.test.mjs \
             tests/catalog-variants.test.mjs \
+            tests/catalog-search.test.mjs \
             tests/cdek-list-state.test.mjs \
             tests/cdek-service.test.mjs \
             tests/context-os.test.mjs \

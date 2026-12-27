@@ -2,7 +2,10 @@ import Link from '@/components/site-link';
 import {CollectionTiles} from '@/components/brand-focus';
 import styles from '@/components/brand-focus.module.css';
 
-export const metadata={title:'Все подборки Grace',description:'Шесть подборок Grace: очищение лица, макияж губ, уход за телом и волосами, зимний комфорт и идеи подарков.'};
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
+
+export async function generateMetadata(){return pageSeo(await storefrontOrigin(),'/collections',{title:'Все подборки Grace',description:'Шесть подборок Grace: очищение лица, макияж губ, уход за телом и волосами, зимний комфорт и идеи подарков.'});}
 
 export default function CollectionsPage(){
   return <main id="main" className={styles.index}>

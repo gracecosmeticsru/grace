@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
   },
-  ...(previewVersion ? {robots: {index: false, follow: false}} : {}),
+  robots: {index: false, follow: false},
 };
 
 export default function RootLayout({

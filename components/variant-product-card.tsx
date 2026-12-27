@@ -12,11 +12,7 @@ import styles from './variant-product-card.module.css';
 import {productMedia} from '@/lib/product-media';
 import {favoriteMatches} from '@/lib/shop-state';
 import {productCardTitle,productCardAccessibleName} from '@/lib/brand-card-title';
-import type {ProductCardCopy} from '@/lib/brand-card-title';
-import cardCopy from '@/data/product-card-copy.json';
 import {isProductVisible} from '@/lib/product-visibility';
-
-const copyByProduct:Record<string,ProductCardCopy>=cardCopy;
 
 export default function VariantProductCard({product,variant,stock='unknown',promotion}:{product:Product;variant:Variant;stock?:VerifiedStock;promotion?:string;brandFocus?:boolean}) {
   const {favorites,toggleFavorite,addToBag,changeQuantity,bag,ready}=useShop();
@@ -27,7 +23,7 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
   const source=media?.src||'';
   useEffect(()=>{if(source&&image.current?.complete&&image.current.naturalWidth===0)setFailedSource(source);},[source]);
   const name=variantProductName(product,variant);
-  const title=productCardTitle(product.name,product.brand,product.decant&&variant.format!=='Флакон'?`Отливант ${variant.label}`:variant.label,copyByProduct[product.id]);
+  const title=productCardTitle(product.name,product.brand,product.decant&&variant.format!=='Флакон'?`Отливант ${variant.label}`:variant.label,product.cardCopy);
   const href=variantProductUrl(product,variant);
   const saved=favoriteMatches(favorites,product.id,variant.id);
   const purchase=variantPurchaseState(variant,stock);
@@ -44,7 +40,7 @@ export default function VariantProductCard({product,variant,stock='unknown',prom
     </a>
     <button type="button" className={styles.favorite+(saved?' '+styles.saved:'')} onClick={()=>toggleFavorite(product,variant)} disabled={!ready} aria-label={(saved?'Убрать из избранного: ':'В избранное: ')+name} aria-pressed={saved}><Heart size={21} strokeWidth={1.5} fill={saved?'currentColor':'none'}/></button>
     <div className={styles.copy}>
-      <h3 className={styles.name}><a href={href} aria-label={productCardAccessibleName(name,copyByProduct[product.id])} title={name}><span className={styles.titleLead}>{title.description}</span><span className={styles.titleEnglish}>{title.title}</span></a></h3>
+      <h3 className={styles.name}><a href={href} aria-label={productCardAccessibleName(name,product.cardCopy)} title={name}><span className={styles.titleLead}>{title.description}</span><span className={styles.titleEnglish}>{title.title}</span></a></h3>
       <div className={styles.purchase}>
         <span className={styles.price}>{hasPrice(variant.price)?formatPrice(variant.price):null}</span>
         {purchase.waiting&&!inBag

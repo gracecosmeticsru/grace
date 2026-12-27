@@ -10,13 +10,16 @@ import CollectionProducts from '@/components/collection-products';
 import styles from '@/components/grace-collection-page.module.css';
 import '@/components/brand-focus.module.css';
 
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
 type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() {
   return collections.map(({ slug }) => ({ slug }));
 }
 export async function generateMetadata({ params }: Props) {
   const collection = getCollection((await params).slug);
-  return { title: collection?.title || 'Подборка', description: collection?.description };
+  return pageSeo(await storefrontOrigin(),collection?.products.length ? '/collections/'+collection.slug : null,
+    {title:collection?.title||'Подборка',description:collection?.description});
 }
 export default async function CollectionPage({ params }: Props) {
   const collection = getCollection((await params).slug);

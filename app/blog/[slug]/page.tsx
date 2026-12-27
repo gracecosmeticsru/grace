@@ -4,8 +4,16 @@ import {ArrowDown,ArrowLeft,ArrowUpRight} from 'lucide-react';
 import {bodyArticles} from '@/lib/body-editorial';
 import {ArticleProducts} from '@/components/journal';
 import styles from '@/components/journal.module.css';
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
 type Props={params:Promise<{slug:string}>};
-export async function generateMetadata({params}:Props){const {slug}=await params;const article=bodyArticles.find(item=>item.slug===slug);return {title:article?.title||'Статья не найдена',description:article?.subtitle};}
+
+export async function generateMetadata({params}:Props){
+ const {slug}=await params;
+ const article=bodyArticles.find(item=>item.slug===slug);
+ return pageSeo(await storefrontOrigin(),article ? '/blog/'+article.slug : null,
+   {title:article?.title||'Статья не найдена',description:article?.subtitle});
+}
 export default async function BodyArticle({params}:Props){
  const {slug}=await params,article=bodyArticles.find(item=>item.slug===slug);if(!article)notFound();
  return <main id="main" className={'wrap '+styles.article}>

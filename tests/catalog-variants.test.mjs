@@ -1,24 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {createRequire} from 'node:module';
-import ts from 'typescript';
+import {catalog,visibility} from './catalog-fixture.mjs';
 import {reviewCatalogVariant} from '../lib/friend-orders.ts';
 import {loadShopState,readSavedProducts,savedProductId,shopKeys} from '../lib/shop-state.ts';
 
-// Execute production catalog and visibility modules with the existing compiler and JSON data.
-const require=createRequire(new URL('../lib/catalog.ts',import.meta.url));
-const source=readFileSync(new URL('../lib/catalog.ts',import.meta.url),'utf8');
-const compiled=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true}});
-const visibility={};
-const visibilitySource=ts.transpileModule(readFileSync(new URL('../lib/product-visibility.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,esModuleInterop:true}});
-new Function('require','exports',visibilitySource.outputText)(id=>require('../'+id.slice(2)),visibility);
-const catalog={};
-new Function('require','exports',compiled.outputText)(id=>{
-  if(id==='./product-visibility')return visibility;
-  assert.ok(id.startsWith('@/data/')&&id.endsWith('.json'),'Unexpected catalog runtime dependency: '+id);
-  return require('../'+id.slice(2));
-},catalog);
 const {queryCatalog,queryVariantCatalog,variantNavigation,variantBrands}=catalog;
 const sourceProducts=JSON.parse(readFileSync(new URL('../data/products.json',import.meta.url),'utf8'));
 const hidden=JSON.parse(readFileSync(new URL('../data/hidden-products.json',import.meta.url),'utf8'));
@@ -71,9 +57,9 @@ test('shade search matches the selected shade instead of another shade in its fa
     assert.ok(variant);
     assert.deepEqual(ids(queryVariantCatalog({q:family.name+' '+label}).items),[variant.id]);
   }
-  // Existing substring search still permits 0N inside 00N, but never borrows a sibling's label.
+  // Shade codes are exact tokens, never substrings of a sibling's code.
   const glow=products.find(p=>p.id==='parent-0010');
-  assert.deepEqual(ids(queryVariantCatalog({q:glow.name+' 0N'}).items),glow.variants.filter(v=>v.label.includes('0N')).map(v=>v.id));
+  assert.deepEqual(ids(queryVariantCatalog({q:glow.name+' 0N'}).items),glow.variants.filter(v=>v.label==='0N').map(v=>v.id));
 });
 
 test('shared name finds all sibling variants; Russian and Unicode search normalization remains available',()=>{
@@ -84,13 +70,13 @@ test('shared name finds all sibling variants; Russian and Unicode search normali
   assert.deepEqual(ids(all({q:russian.name})),ids(all({q:russian.name.replaceAll('ё','е').toUpperCase()})));
 });
 
-test('category, multiple brands and family-level variant filters preserve their original meaning',()=>{
+test('category, multiple brands and variant filters preserve product and variant boundaries',()=>{
   const filters=[{path:'skincare'},{brand:'Anua|Celimax'},{type:'shade'},{type:'volume'},{type:'decant'},
     {path:'skincare',brand:'Anua|Celimax',type:'volume'},{ids:[anua.id]}, {type:'unknown'}];
   for(const f of filters){
-    const expected=rows.filter(({product:p})=>(!f.path||p.paths.some(x=>x===f.path||x.startsWith(f.path+'/')))
+    const expected=rows.filter(({product:p,variant})=>(!f.path||p.paths.some(x=>x===f.path||x.startsWith(f.path+'/')))
       &&(!f.brand||f.brand.split('|').includes(p.brand))&&(!f.ids||f.ids.includes(p.id))
-      &&(f.type==='shade'?p.variants.some(v=>v.type==='Оттенок'):f.type==='volume'?p.variants.length>1&&p.variants.some(v=>v.type==='Объём'):f.type==='decant'?p.decant:true));
+      &&(f.type==='shade'?p.variants.some(v=>v.type==='Оттенок'):f.type==='volume'?p.variants.length>1&&p.variants.some(v=>v.type==='Объём'):f.type==='decant'?variant.format==='Отливант'&&!variant.label.startsWith('Заводская миниатюра'):true));
     const actual=all(f);
     assert.equal(actual.length,expected.length,JSON.stringify(f));
     assert.deepEqual(new Set(ids(actual)),new Set(ids(expected)),JSON.stringify(f));
@@ -119,7 +105,8 @@ test('category and brand presentation counts agree with visible variant and fami
   for(const node of catalog.navigation)assert.equal(node.count,queryCatalog({path:node.path}).total);
   const result=queryVariantCatalog({q:anua.name,brand:'not-a-brand',type:'shade'});
   assert.equal(result.total,0);
-  assert.equal(result.brands.find(b=>b.name==='Anua').count,2,'Facets remain available before brand/type filters');
+  assert.deepEqual(result.brands,[],'Facets respect other criteria, even when the selected brand is missing');
+  assert.equal(queryVariantCatalog({q:anua.name,brand:'not-a-brand'}).brands.find(b=>b.name==='Anua').count,2);
 });
 
 test('page bounds and empty queries return consistent counts and slices',()=>{

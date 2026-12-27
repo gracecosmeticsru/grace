@@ -2,7 +2,10 @@ import Link from '@/components/site-link';
 import styles from '@/components/site-footer.module.css';
 import {storeDetails as store} from '@/lib/store-details';
 
-export const metadata={title:'О Grace, доставке и оплате',description:'Grace Cosmetics: каталог косметики и парфюмерии, согласование заказа с менеджером, доставка и оплата.'};
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
+
+export async function generateMetadata(){return pageSeo(await storefrontOrigin(),'/info',{title:'О Grace, доставке и оплате',description:'Grace Cosmetics: каталог косметики и парфюмерии, согласование заказа с менеджером, доставка и оплата.'});}
 
 export default function StoreInfo(){
  return <main id="main" className={'wrap '+styles.info}>

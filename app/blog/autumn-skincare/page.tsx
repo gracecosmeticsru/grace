@@ -1,11 +1,13 @@
 import Link from '@/components/site-link';
-import type { Metadata } from 'next';
 import { ArrowDown, ArrowLeft, ArrowUpRight, ChevronRight } from 'lucide-react';
 import {ArticleProducts} from '@/components/journal';
 import { autumnEditorial, autumnChapters, editorialSources } from '@/lib/autumn-editorial';
 import styles from '@/components/autumn-editorial.module.css';
 
-export const metadata: Metadata = { title: autumnEditorial.title, description: autumnEditorial.subtitle };
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
+
+export async function generateMetadata(){return pageSeo(await storefrontOrigin(),'/blog/autumn-skincare',{ title: autumnEditorial.title, description: autumnEditorial.subtitle });}
 
 function Source({ name }: { name: keyof typeof editorialSources }) {
   const source = editorialSources[name];

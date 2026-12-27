@@ -4,10 +4,13 @@ import {legalDocuments} from '@/lib/legal-documents';
 import {storeDetails as store} from '@/lib/store-details';
 import styles from '@/components/site-footer.module.css';
 
+import {pageSeo} from '@/lib/seo';
+import {storefrontOrigin} from '@/lib/seo-runtime';
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}){
  const {slug}=await params;
  const document=legalDocuments.find(d=>d.slug===slug);
- return {title:document?.title??'Документ не найден'};
+ return pageSeo(await storefrontOrigin(),document ? '/legal/'+document.slug : null,
+   {title:document?.title??'Документ не найден',description:document?.intro});
 }
 
 export default async function LegalPage({params}:{params:Promise<{slug:string}>}){

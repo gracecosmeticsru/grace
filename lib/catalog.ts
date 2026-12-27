@@ -3,9 +3,16 @@ import rawNavigation from '@/data/navigation.json';
 import rawBrands from '@/data/brands.json';
 import summary from '@/data/summary.json';
 import productImages from '@/data/product-images.json';
+import cardCopy from '@/data/product-card-copy.json';
 import {isProductVisible} from './product-visibility';
 import type { Product, NavNode, Brand, CatalogFilters, CatalogResult, VariantCatalogItem, VariantCatalogResult } from './catalog-types';
-export const products=(rawProducts as Product[]).filter(p=>isProductVisible(p.id)).map(p=>({...p,image:(productImages as Record<string,string>)[p.id]||p.image}));
+// Only send the two public captions for each rendered item, never the entire dictionary.
+const captions:Record<string,Product['cardCopy']>=cardCopy;
+export const products:Product[]=(rawProducts as Product[]).filter(p=>isProductVisible(p.id)).map(p=>{
+  const copy=captions[p.id];
+  return {...p,image:(productImages as Record<string,string>)[p.id]||p.image,
+    ...(copy ? {cardCopy:{...(copy.ru ? {ru:copy.ru} : {}),...(copy.en ? {en:copy.en} : {})}} : {})};
+});
 export const navigation=(rawNavigation as NavNode[]).map(node=>({...node,count:products.filter(p=>p.paths.some(path=>path===node.path||path.startsWith(node.path+'/'))).length}));
 export const brands=(rawBrands as Brand[]).map(brand=>({...brand,count:products.filter(p=>p.brand===brand.name).length}));
 export {summary};

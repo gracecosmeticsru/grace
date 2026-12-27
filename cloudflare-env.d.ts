@@ -1,6 +1,8 @@
 declare namespace Cloudflare {
   interface Env {
     DB?: D1Database;
+    GRACE_SITE_ORIGIN?: string;
+    GRACE_INDEXING_ENABLED?: string;
     GRACE_ORDER_TEST_MODE?: string;
     GRACE_ORDERS_ENABLED?: string;
     GRACE_ORDER_HOST?: string;

@@ -31,5 +31,5 @@ Pointers only. State, requirements and next action live in each task; evidence l
 | [TASK-20261228-001](tasks/TASK-20261228-001.md) | [checkpoint](checkpoints/TASK-20261228-001-0007.md) |
 | [TASK-20261228-002](tasks/TASK-20261228-002.md) | [checkpoint](checkpoints/TASK-20261228-002-0001.md) |
 | [TASK-20261228-003](tasks/TASK-20261228-003.md) | none |
-| [TASK-20261228-004](tasks/TASK-20261228-004.md) | none |
+| [TASK-20261228-004](tasks/TASK-20261228-004.md) | [checkpoint](checkpoints/TASK-20261228-004-0003.md) |
 | [TASK-20261228-005](tasks/TASK-20261228-005.md) | none |

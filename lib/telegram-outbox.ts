@@ -13,6 +13,7 @@ const snapshotSchema = z.object({
       pickupPoint: z.object({code: plain(50), city: plain(120), address: plain(250), countryCode: z.literal('RU')})}),
   ]),
   items: z.array(z.object({productId: plain(150).min(1), variantId: plain(150).min(1), name: plain(500).min(1),
+    stockReview: z.enum(['unknown', 'stale']).optional(),
     label: plain(500), sku: plain(150).nullable(), quantity: z.number().int().min(1).max(99),
     unitPriceKopecks: z.number().int().positive().safe(), source: z.enum(['isolated-test', 'inventory', 'catalog-review'])})).min(1).max(100),
   totalKopecks: z.number().int().positive().safe(), comment: plain(500).optional(),
@@ -30,7 +31,9 @@ export function formatTelegramOrder(orderId: string, input: unknown): string[] {
       `Доставка: ${delivery.method === 'post' ? 'Почта России' : 'СДЭК, курьер'}`,
       `${delivery.region}, ${delivery.city}${delivery.method === 'post' ? ', ' + delivery.postcode : ''}`,
       `${delivery.address}${delivery.apartment ? ', кв. ' + delivery.apartment : ''}`,
-    ]), 'Состав заявки:', ...order.items.map((item, index) => `${index + 1}. ${item.name} — ${item.label || 'без отдельного названия варианта'}\nВариант: ${item.variantId}${item.sku ? '; артикул: ' + item.sku : ''}\n${item.quantity} шт. × ${money(item.unitPriceKopecks)} = ${money(item.unitPriceKopecks * item.quantity)}`),
+    ]), 'Состав заявки:', ...order.items.map((item, index) => `${index + 1}. ${item.name} — ${item.label || 'без отдельного названия варианта'}\nВариант: ${item.variantId}${item.sku ? '; артикул: ' + item.sku : ''}\n` +
+      (item.stockReview ? `Цена и наличие требуют подтверждения (${item.stockReview === 'stale' ? 'остаток устарел' : 'остаток неизвестен'}). Запрошено ` : '') +
+      `${item.quantity} шт. × ${money(item.unitPriceKopecks)} = ${money(item.unitPriceKopecks * item.quantity)}`),
     `Сумма товаров: ${money(total)}`, 'Цена, наличие, доставка и оплата подтверждаются менеджером.', ...(order.comment ? [`Комментарий: ${order.comment}`] : [])];
   const bodies: string[] = [];
   let current = '';
@@ -119,10 +122,14 @@ type DispatchResult = {state: 'disabled' | 'blocked' | 'idle' | 'sent' | 'pendin
 type Options = TelegramConfig & {db: D1Database; enabled: boolean; now?: () => number};
 
 export function createTelegramOutbox({db, enabled, token, chatId, fetcher = fetch, expectedTitle, now = Date.now}: Options) {
-  async function finish(job: Job, state: string, failure: string | null, ids: number[], next: number, retries = job.retry_count) {
-    const result = await db.prepare(`UPDATE order_outbox SET state=?, failure_code=?, message_ids_json=?, next_attempt_at=?,
+  async function finish(job: Job, state: string, failure: string | null, ids: number[], next: number, retries = job.retry_count, cooldown?: number) {
+    const update = db.prepare(`UPDATE order_outbox SET state=?, failure_code=?, message_ids_json=?, next_attempt_at=?,
       retry_count=?, claim_token=NULL, lease_until=NULL, accepted_at=? WHERE order_id=? AND state='sending' AND claim_token=?`)
-      .bind(state, failure, JSON.stringify(ids), next, retries, state === 'sent' ? now() : null, job.order_id, job.claim_token).run();
+      .bind(state, failure, JSON.stringify(ids), next, retries, state === 'sent' ? now() : null, job.order_id, job.claim_token);
+    // Even the last rejected attempt imposes a cooldown on the whole group.
+    const result = cooldown === undefined ? await update.run() : (await db.batch([
+      update, db.prepare('UPDATE telegram_dispatch SET next_send_at=MAX(next_send_at, ?) WHERE id=1').bind(cooldown),
+    ]))[0];
     return result.meta.changes === 1;
   }
 
@@ -134,7 +141,12 @@ export function createTelegramOutbox({db, enabled, token, chatId, fetcher = fetc
       let ids: number[] = [];
       try {
         await db.prepare(`UPDATE order_outbox SET state='failed', failure_code='delivery_unknown', claim_token=NULL, lease_until=NULL
-          WHERE state='sending' AND lease_until <= ? AND (? IS NULL OR order_id=?)`).bind(now(), orderId ?? null, orderId ?? null).run();
+          WHERE state='sending' AND (lease_until IS NULL OR lease_until <= ?) AND (? IS NULL OR order_id=?)`).bind(now(), orderId ?? null, orderId ?? null).run();
+        // A scheduled idle tick must not contact the provider or preflight before retry_after.
+        const due = await db.prepare(`SELECT 1 FROM order_outbox o JOIN telegram_dispatch d ON d.id=1
+          WHERE o.state='pending' AND o.next_attempt_at<=? AND d.next_send_at<=? AND (? IS NULL OR o.order_id=?) LIMIT 1`)
+          .bind(now(), now(), orderId ?? null, orderId ?? null).first();
+        if (!due) return {state: 'idle'};
         const preflight = await preflightTelegram({token, chatId, fetcher, expectedTitle});
         if (!preflight.ok) return {state: 'blocked', code: preflight.code};
         const claim = crypto.randomUUID();
@@ -169,11 +181,11 @@ export function createTelegramOutbox({db, enabled, token, chatId, fetcher = fetc
           await finish(job, 'failed', 'destination_changed', ids, now());
           return {state: 'failed', code: 'destination_changed', orderId: job.order_id};
         }
-        if (!job.message_parts_json) {
-          const stored = await db.prepare("UPDATE order_outbox SET message_parts_json=? WHERE order_id=? AND state='sending' AND claim_token=?")
-            .bind(JSON.stringify(parts), job.order_id, job.claim_token).run();
-          if (stored.meta.changes !== 1) return {state: 'unknown', code: 'claim_lost', orderId: job.order_id};
-        }
+        // Recheck the lease even for resumed multipart jobs before crossing the transport boundary.
+        const stored = await db.prepare(`UPDATE order_outbox SET message_parts_json=COALESCE(message_parts_json, ?)
+          WHERE order_id=? AND state='sending' AND claim_token=? AND lease_until>?`)
+          .bind(JSON.stringify(parts), job.order_id, job.claim_token, now()).run();
+        if (stored.meta.changes !== 1) return {state: 'unknown', code: 'claim_lost', orderId: job.order_id};
         const result = await api(token!, 'sendMessage', {chat_id: chatId, text: parts[ids.length], link_preview_options: {is_disabled: true}}, fetcher);
         if (result.kind === 'ok' && record(result.result) && positive(result.result.message_id) && record(result.result.chat) && result.result.chat.id === Number(chatId) &&
           ['group', 'supergroup'].includes(String(result.result.chat.type)) && !ids.includes(result.result.message_id)) {
@@ -187,13 +199,14 @@ export function createTelegramOutbox({db, enabled, token, chatId, fetcher = fetc
           const retries = job.retry_count + 1;
           const delay = result.code === 429 ? (result.retryAfter ?? 30) * 1000 : Math.min(60_000, 1000 * 2 ** retries);
           const next = now() + delay;
+          const cooldown = result.code === 429 && Number.isSafeInteger(next) ? next : undefined;
           if (retryable && retries <= 5 && Number.isSafeInteger(next)) {
-            await finish(job, 'pending', result.code === 429 ? 'rate_limited' : 'provider_rejected', ids, next, retries);
-            if (result.code === 429) await db.prepare('UPDATE telegram_dispatch SET next_send_at=MAX(next_send_at, ?) WHERE id=1').bind(next).run();
-            return {state: 'pending', code: result.code === 429 ? 'rate_limited' : 'provider_rejected', orderId: job.order_id, part: ids.length + 1};
+            const code = result.code === 429 ? 'rate_limited' : 'provider_rejected';
+            if (!await finish(job, 'pending', code, ids, next, retries, cooldown)) return {state: 'unknown', code: 'claim_lost', orderId: job.order_id};
+            return {state: 'pending', code, orderId: job.order_id, part: ids.length + 1};
           }
           const code = retryable ? 'retry_exhausted' : 'provider_rejected';
-          await finish(job, 'failed', code, ids, now(), retries);
+          if (!await finish(job, 'failed', code, ids, now(), retries, cooldown)) return {state: 'unknown', code: 'claim_lost', orderId: job.order_id};
           return {state: 'failed', code, orderId: job.order_id};
         }
         await finish(job, 'failed', 'delivery_unknown', ids, now());

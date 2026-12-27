@@ -25,14 +25,16 @@ function validCart(value: unknown): value is AttemptCart {
     seen.add(item.variantId);
   }
   for (const price of value.expectedPrices) {
-    if (!record(price) || !exactKeys(price, ['variantId', 'unitPriceKopecks']) || !identifier(price.variantId) || !seen.delete(price.variantId) ||
+    if (!record(price) || !exactKeys(price, ['variantId', 'unitPriceKopecks', ...(price.acceptUnconfirmedStock === true ? ['acceptUnconfirmedStock'] : [])]) ||
+      !identifier(price.variantId) || !seen.delete(price.variantId) ||
       !(price.unitPriceKopecks === null || (integer(price.unitPriceKopecks, Number.MAX_SAFE_INTEGER) && price.unitPriceKopecks > 0))) return false;
   }
   return !seen.size;
 }
 function cartOf(submission: OrderSubmission): AttemptCart {
   return {items: submission.order.items.map(({productId, variantId, quantity}) => ({productId, variantId, quantity})),
-    expectedPrices: submission.expectedPrices.map(({variantId, unitPriceKopecks}) => ({variantId, unitPriceKopecks}))};
+    expectedPrices: submission.expectedPrices.map(({variantId, unitPriceKopecks, acceptUnconfirmedStock}) =>
+      ({variantId, unitPriceKopecks, ...(acceptUnconfirmedStock ? {acceptUnconfirmedStock} : {})}))};
 }
 function readAttempt(store: AttemptStorage): Attempt | null {
   const raw = store.getItem(orderAttemptKey);
@@ -65,10 +67,13 @@ function parseResult(value: unknown, submission: OrderSubmission): OrderResult |
     for (const line of value.quote) {
       if (!record(line) || !text(line.variantId, 200) || seen.has(line.variantId)) return null;
       const requested = submission.order.items.find(item => item.productId === line.productId && item.variantId === line.variantId);
+      const unconfirmed = line.source === 'inventory' && (line.stockReview === 'unknown' || line.stockReview === 'stale') &&
+        line.available === null && line.quantity === line.requestedQuantity && line.unitPriceKopecks !== null;
       if (!requested || line.requestedQuantity !== requested.quantity || !integer(line.quantity, requested.quantity) ||
         !(line.unitPriceKopecks === null || (integer(line.unitPriceKopecks, Number.MAX_SAFE_INTEGER) && line.unitPriceKopecks > 0)) ||
         !(line.available === null || integer(line.available, Number.MAX_SAFE_INTEGER)) ||
-        (line.available !== null && line.quantity > line.available) || ((line.available === null || line.unitPriceKopecks === null) && line.quantity !== 0) ||
+        (line.stockReview !== undefined && !unconfirmed) || (line.available !== null && line.quantity > line.available) ||
+        (!unconfirmed && (line.available === null || line.unitPriceKopecks === null) && line.quantity !== 0) ||
         !text(line.name, 500) || typeof line.label !== 'string' || line.label.length > 500 ||
         !(line.sku === null || (typeof line.sku === 'string' && line.sku.length <= 150)) || !text(line.revision, 200) ||
         !['isolated-test', 'inventory', 'catalog-review'].includes(String(line.source))) return null;
@@ -98,7 +103,8 @@ export function confirmOrderQuote(submission: OrderSubmission, quote: OrderQuote
     if (!Number.isSafeInteger(total)) return null;
   }
   return {order: {...submission.order, items: accepted.map(({productId, variantId, quantity}) => ({productId, variantId, quantity}))},
-    expectedPrices: accepted.map(({variantId, unitPriceKopecks}) => ({variantId, unitPriceKopecks}))};
+    expectedPrices: accepted.map(({variantId, unitPriceKopecks, stockReview}) =>
+      ({variantId, unitPriceKopecks, ...(stockReview ? {acceptUnconfirmedStock: true as const} : {})}))};
 }
 
 export function createOrderClient({fetcher = fetch, storage = () => window.sessionStorage, timeoutMs = 12000}: {
@@ -116,7 +122,7 @@ export function createOrderClient({fetcher = fetch, storage = () => window.sessi
           const response = await fetcher(path, {method: 'POST', credentials: 'same-origin', cache: 'no-store', redirect: 'error',
             headers: {'Content-Type': 'application/json', ...(key ? {'Idempotency-Key': key} : {})}, body, signal: controller.signal});
           if (!response.headers.get('content-type')?.toLowerCase().startsWith('application/json')) throw Error('Invalid response');
-          return {ok: response.ok, value: await response.json() as unknown};
+          return {ok: response.ok, status: response.status, value: await response.json() as unknown};
         })(),
         new Promise<never>((_, reject) => {timer = setTimeout(() => {controller.abort(); reject(Error('Timeout'));}, timeoutMs);}),
       ]);
@@ -127,9 +133,11 @@ export function createOrderClient({fetcher = fetch, storage = () => window.sessi
     const body = JSON.stringify(submission);
     let attempt: Attempt;
     let store: AttemptStorage;
+    let recovering = false;
     try {
       store = storage();
       const saved = readAttempt(store);
+      recovering = saved !== null;
       const key = saved ? saved.key : crypto.randomUUID();
       const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key + body));
       const hash = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
@@ -148,9 +156,14 @@ export function createOrderClient({fetcher = fetch, storage = () => window.sessi
       const response = await json('/api/orders', body, attempt.key);
       const result = parseResult(response.value, submission);
       if (!result || (result.ok && !response.ok) || (!result.ok && response.ok)) return networkFailure();
+      // These errors can precede the lookup of a previously committed order.
+      if (recovering && !result.ok && (result.code === 'rate_limited' ||
+        (result.code === 'unavailable' && response.status === 503))) return networkFailure();
       if (result.ok || !['network', 'conflict', 'session'].includes(result.code)) {
         // A definitive reply ends this attempt; uncertain replies must retain its key.
-        try {store.removeItem(orderAttemptKey);} catch {/* Keep the key for a safe replay. */}
+        try {
+          if (store.getItem(orderAttemptKey) === JSON.stringify(attempt)) store.removeItem(orderAttemptKey);
+        } catch {/* Keep the key for a safe replay. */}
       }
       return result;
     } catch {return networkFailure();}

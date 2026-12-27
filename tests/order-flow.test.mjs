@@ -6,6 +6,8 @@ import {resolve, sep} from 'node:path';
 import {Miniflare, Log, LogLevel} from 'miniflare';
 import {createOrderClient, confirmOrderQuote, orderAttemptKey, orderSubmission} from '../lib/order-client.ts';
 import {createOrderService} from '../lib/order-service.ts';
+import {createTelegramWorker} from '../lib/telegram-worker.ts';
+import {fakeTelegram} from '../scripts/telegram-local.mjs';
 import {consumeOrderedItems} from '../lib/shop-state.ts';
 import {prepareGuestOrder, emptyCheckoutFields} from '../lib/guest-checkout.ts';
 
@@ -210,7 +212,7 @@ test('accepted changed quote survives two lost committed responses and reload wi
   assert.deepEqual(changed.quote, quoteBefore);
 });
 
-test('zero or unknown stock cannot produce a confirmable order and leaves buyer data and items unchanged', async () => {
+test('legacy fixture cannot turn a zero or missing limit into an order', async () => {
   const input = submission(), original = structuredClone(input);
   const bridge = browserBridge(), client = createOrderClient(bridge.options);
   for (const available of [0, null]) {
@@ -227,4 +229,74 @@ test('zero or unknown stock cannot produce a confirmable order and leaves buyer 
     assert.deepEqual(input, original);
   }
   assert.equal(bridge.orders.length, 2);
+});
+
+test('a busy or unavailable service during recovery cannot discard the key of a committed order', async () => {
+  const input = submission(), bridge = browserBridge();
+  bridge.dropNextOrderResponse = true;
+  assert.equal((await createOrderClient(bridge.options).submit(input)).code, 'network');
+  const initialAttempt = bridge.storage.getItem(orderAttemptKey);
+  const saved = await db.prepare('SELECT id FROM guest_orders').first();
+  for (const [status, code] of [[429, 'rate_limited'], [503, 'unavailable']]) {
+    const transient = createOrderClient({...bridge.options, fetcher: (path, init) => path === '/api/orders'
+      ? Response.json({ok: false, code, message: 'Повторите позже'}, {status})
+      : bridge.options.fetcher(path, init)});
+    assert.equal((await transient.submit(input)).ok, false);
+    assert.equal(bridge.storage.getItem(orderAttemptKey), initialAttempt);
+  }
+  assert.deepEqual(await createOrderClient(bridge.options).submit(input), {ok: true, orderId: saved.id});
+  await counts(1);
+});
+
+test('inventory with unknown stock or an old zero needs explicit confirmation, survives reload and flags the manager', async () => {
+  const input = submission(), bridge = browserBridge(), client = createOrderClient(bridge.options);
+  const now = Date.now(), day = 86_400_000;
+  handler = createOrderService({db, enabled: true, now: () => now, lookupVariant: (_, id) => inventory.find(v => v.variantId === id)});
+  inventory = variants.map((item, index) => ({...item, source: 'inventory',
+    available: index ? 0 : null, stockConfirmedAt: index ? now - day : null}));
+  const offer = await client.submit(input);
+  assert.equal(offer.code, 'cart_changed');
+  assert.match(offer.message, /Цена и наличие требуют подтверждения/);
+  assert.deepEqual(offer.quote.map(line => [line.available, line.quantity, line.stockReview]), [[null, 3, 'unknown'], [null, 1, 'stale']]);
+  await counts(0);
+  const accepted = confirmOrderQuote(input, offer.quote);
+  assert.ok(accepted.expectedPrices.every(item => item.acceptUnconfirmedStock === true));
+  bridge.dropNextOrderResponse = true;
+  assert.equal((await client.submit(accepted, input)).code, 'network');
+  const reloaded = createOrderClient(bridge.options);
+  const recovered = reloaded.recoverSubmission(input);
+  assert.deepEqual(recovered.submission, accepted);
+  const saved = await db.prepare('SELECT id, snapshot_json FROM guest_orders').first();
+  assert.deepEqual(await reloaded.submit(recovered.submission), {ok: true, orderId: saved.id});
+  await counts(1);
+  const snapshot = JSON.parse(saved.snapshot_json);
+  assert.deepEqual(snapshot.items, offer.quote);
+  const calls = [];
+  const worker = createTelegramWorker({db, enabled: true, expectedTitle: 'Тест группа', now: () => now,
+    token: '123456789:isolated_fixture_no_external_network', chatId: '-1001234567890', fetcher: fakeTelegram(calls)});
+  assert.equal((await worker.tick()).state, 'sent');
+  assert.equal((await worker.tick()).state, 'idle');
+  const sent = calls.filter(call => call.method === 'sendMessage');
+  assert.equal(sent.length, 1);
+  assert.ok(sent[0].body.text.includes(saved.id));
+  assert.equal(sent[0].body.text.match(/Цена и наличие требуют подтверждения/g)?.length, 2);
+});
+
+test('unconfirmed-stock acknowledgement never overrides a new zero, changed price, missing price or conflicting revision', async () => {
+  const input = submission(), bridge = browserBridge(), client = createOrderClient(bridge.options);
+  const now = Date.now();
+  handler = createOrderService({db, enabled: true, now: () => now, lookupVariant: (_, id) => inventory.find(v => v.variantId === id)});
+  inventory = variants.map(item => ({...item, source: 'inventory', stockConfirmedAt: now - 86_400_000}));
+  const accepted = confirmOrderQuote(input, (await client.submit(input)).quote);
+  inventory = inventory.map(item => ({...item, available: 0, stockConfirmedAt: now - 86_399_999}));
+  const fresh = await client.submit(accepted);
+  assert.equal(fresh.code, 'cart_changed');
+  assert.equal(confirmOrderQuote(accepted, fresh.quote), null);
+  inventory = inventory.map(item => ({...item, available: null, unitPriceKopecks: 123}));
+  assert.equal((await client.submit(accepted)).code, 'cart_changed');
+  inventory[0].unitPriceKopecks = null;
+  assert.equal((await client.submit(accepted)).code, 'unavailable');
+  inventory[0] = {...inventory[0], unitPriceKopecks: 123, revision: 'new-version'};
+  assert.equal((await client.submit(accepted)).code, 'unavailable');
+  await counts(0);
 });
